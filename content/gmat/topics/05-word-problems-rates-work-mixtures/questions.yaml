@@ -1,0 +1,1027 @@
+- id: gq5.q01
+  concepts:
+  - gq.rate-equation
+  - gq.unit-conversion
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A cyclist rides 36 kilometers in 1 hour and 20 minutes at a constant speed. What is her speed, in kilometers per hour?
+  options:
+  - text: '24'
+    why: 'This treats 1 hour 20 minutes as 1.5 hours: $36 / 1.5 = 24$.'
+    misconception: gq.unit-conversion#minutes-as-decimal
+  - text: '27'
+    why: 'Correct. 1 hour 20 minutes is $\frac{4}{3}$ hours, and $36 \div \frac{4}{3} = 27$.'
+    correct: true
+  - text: '30'
+    why: 'This reads 1 hour 20 minutes as 1.2 hours: $36 / 1.2 = 30$. Twenty minutes is a third of an hour, not 0.2.'
+    misconception: gq.unit-conversion#minutes-as-decimal
+  - text: '36'
+    why: This ignores the 20 minutes and divides by 1 hour.
+  - text: '48'
+    why: 'This multiplies by $\frac{4}{3}$ instead of dividing: $36 \times \frac{4}{3} = 48$.'
+    misconception: gq.rate-equation#wrong-operation
+  why: '$r = d/t = 36 / \frac{4}{3} = 27$ km/h.'
+  status: draft
+- id: gq5.q02
+  concepts:
+  - gq.combined-work
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Pump A alone fills a tank in 6 hours and pump B alone fills it in 3 hours. Working together at these rates, how many hours do they take to fill the empty tank?
+  options:
+  - text: '1.5'
+    why: This is the time if both pumps were as fast as B. A is slower, so together they take longer than 1.5 hours.
+  - text: '2'
+    why: 'Correct. Rates add: $\frac{1}{6} + \frac{1}{3} = \frac{1}{2}$ tank per hour, so 2 hours.'
+    correct: true
+  - text: '3'
+    why: 3 hours is what B needs alone. Adding A must make the job faster than that.
+  - text: '4.5'
+    why: This averages the two times. Times do not average or add; rates add.
+    misconception: gq.combined-work#add-times
+  - text: '9'
+    why: This adds the two times. Two pumps working together cannot take longer than either alone.
+    misconception: gq.combined-work#add-times
+  why: 'Combined rate $\frac{1}{6} + \frac{1}{3} = \frac{1}{2}$ tank per hour. Time $= 1 \div \frac{1}{2} = 2$ hours.'
+  status: draft
+- id: gq5.q03
+  concepts:
+  - gq.mixture-weighted-average
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A lab mixes 4 liters of a 30% saline solution with 6 liters of a 10% saline solution. What percent of the mixture is saline?
+  options:
+  - text: 12%
+    why: 'This counts only the 1.2 liters of saline from the stronger solution: $1.2 / 10$. The weaker solution adds 0.6 liters more.'
+  - text: 18%
+    why: 'Correct. Saline: $0.3 \cdot 4 + 0.1 \cdot 6 = 1.8$ liters out of 10 liters.'
+    correct: true
+  - text: 20%
+    why: This is the simple average of 30% and 10%. It ignores that there is more of the weaker solution.
+    misconception: gq.mixture-weighted-average#unweighted-mean
+  - text: 22%
+    why: 'This swaps the weights: $(0.3 \cdot 6 + 0.1 \cdot 4)/10 = 22\%$.'
+    misconception: gq.alligation#ratio-flipped
+  - text: 40%
+    why: This adds the two concentrations. A mixture always lies between its parts.
+    misconception: gq.mixture-weighted-average#unweighted-mean
+  why: 'Track the pure ingredient: $1.2 + 0.6 = 1.8$ liters in 10 liters, so 18%. It lies closer to 10% because there is more of that solution.'
+  status: draft
+- id: gq5.q04
+  concepts:
+  - gq.simple-interest
+  - gq.answer-the-question
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Marta deposits \$5,000 in an account that pays 4% simple annual interest. How much interest has the account earned after 3 years?
+  options:
+  - text: \$200
+    why: This is one year of interest. The question asks for 3 years.
+  - text: \$600
+    why: 'Correct. Simple interest is $Prt = 5{,}000 \times 0.04 \times 3 = 600$.'
+    correct: true
+  - text: \$624.32
+    why: This is compound interest, $5{,}000(1.04^3 - 1)$. The account pays simple interest.
+    misconception: gq.compound-interest#simple-vs-compound
+  - text: \$5,200
+    why: This is the balance after one year, not the interest after three.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: \$5,600
+    why: This is the balance after 3 years. The question asks only for the interest.
+    misconception: gq.simple-interest#balance-for-interest
+  why: 'Simple interest grows by the same \$200 each year: $3 \times 200 = 600$.'
+  status: draft
+- id: gq5.q05
+  concepts:
+  - gq.unit-conversion
+  - gq.rate-equation
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A bottling machine fills 45 bottles per minute. At this rate, how many bottles does it fill in 2.5 hours?
+  options:
+  - text: '112.5'
+    why: This multiplies 45 by 2.5 without converting hours to minutes.
+    misconception: gq.unit-conversion#unit-mismatch
+  - text: '2,700'
+    why: This is one hour of output, $45 \times 60$.
+  - text: '6,750'
+    why: 'Correct. 2.5 hours is 150 minutes, and $45 \times 150 = 6{,}750$.'
+    correct: true
+  - text: '7,650'
+    why: This reads 2.5 hours as 2 hours 50 minutes (170 minutes). Half an hour is 30 minutes.
+    misconception: gq.unit-conversion#minutes-as-decimal
+  - text: '11,250'
+    why: This uses 250 minutes for 2.5 hours, a decimal shift instead of multiplying by 60.
+    misconception: gq.unit-conversion#unit-mismatch
+  why: 'Convert first: $2.5 \times 60 = 150$ minutes. Then $45 \times 150 = 6{,}750$.'
+  status: draft
+- id: gq5.q06
+  concepts:
+  - gq.cost-revenue-profit
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A retailer buys a jacket for \$80 and sells it for \$100. The profit is what percent of the cost?
+  options:
+  - text: 1.25%
+    why: 1.25 is the ratio of price to cost. As a percent that ratio is 125%, and the profit part of it is only 0.25.
+  - text: 20%
+    why: This is the profit as a percent of the selling price, $20/100$. The question asks for a percent of cost.
+    misconception: gq.cost-revenue-profit#wrong-base
+  - text: 25%
+    why: 'Correct. Profit is \$20, and $20 / 80 = 25\%$.'
+    correct: true
+  - text: 80%
+    why: This is cost as a percent of price, not profit as a percent of cost.
+    misconception: gq.cost-revenue-profit#wrong-base
+  - text: 125%
+    why: This is price as a percent of cost. Profit is the excess over 100%.
+  why: 'Profit $= 100 - 80 = 20$; as a percent of cost, $20/80 = 25\%$.'
+  status: draft
+- id: gq5.q07
+  concepts:
+  - gq.relative-speed
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Two trains are 300 kilometers apart on parallel tracks and travel toward each other, one at 70 km/h and the other at 80 km/h. In how many hours do they meet?
+  options:
+  - text: '1'
+    why: This divides half the gap, 150 km, by the combined speed. Together the trains must close the whole 300 km.
+  - text: '2'
+    why: 'Correct. Moving toward each other, they close the gap at $70 + 80 = 150$ km/h: $300/150 = 2$.'
+    correct: true
+  - text: '3.75'
+    why: This is the time for the faster train alone to cover 300 km, as if the other train stood still.
+  - text: '4'
+    why: This uses the average speed, 75 km/h. Approaching objects close the gap at the sum of their speeds.
+    misconception: gq.relative-speed#wrong-combination
+  - text: '30'
+    why: This subtracts the speeds. Subtract only when the two move in the same direction.
+    misconception: gq.relative-speed#wrong-combination
+  why: Opposite directions, so the closing speed is the sum, 150 km/h. $300 / 150 = 2$ hours.
+  status: draft
+- id: gq5.q08
+  concepts:
+  - gq.work-units
+  - gq.proportional-rates
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Six painters, working at the same constant rate, paint a fence in 10 days. How many days would 4 such painters take to paint the same fence?
+  options:
+  - text: $6\frac{2}{3}$
+    why: 'This scales days in the same direction as workers: $10 \times \frac{4}{6}$. Fewer workers need more days, not fewer.'
+    misconception: gq.proportional-rates#direct-instead-of-inverse
+  - text: '8'
+    why: This removes one day per missing painter. Time is inversely proportional to the number of workers, not linear in it.
+    misconception: gq.proportional-rates#direct-instead-of-inverse
+  - text: '12'
+    why: This adds one day per missing painter. Two painters fewer means a third less capacity, so the time rises by half, to 15.
+  - text: '15'
+    why: 'Correct. The job is $6 \times 10 = 60$ painter-days; $60 / 4 = 15$ days.'
+    correct: true
+  - text: '60'
+    why: 60 is the size of the job in painter-days, an intermediate step, not the number of days.
+    misconception: gq.answer-the-question#intermediate-value
+  why: 'Count the job in painter-days: $6 \times 10 = 60$. Four painters need $60/4 = 15$ days.'
+  status: draft
+- id: gq5.q09
+  concepts:
+  - gq.word-translation
+  - gq.answer-the-question
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Ana is 4 years older than twice Ben's age. The sum of their ages is 31. How old is Ana?
+  options:
+  - text: '9'
+    why: 9 is Ben's age. The question asks for Ana's.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '13'
+    why: This reads "4 years older than Ben", dropping the "twice". With Ben 9, Ana would be 13 and the sum 22, not 31.
+    misconception: gq.word-translation#misread-comparison
+  - text: '18'
+    why: 18 is twice Ben's age, before adding the 4 years.
+  - text: '22'
+    why: 'Correct. $A = 2B + 4$ and $A + B = 31$ give $3B + 4 = 31$, so $B = 9$ and $A = 22$.'
+    correct: true
+  - text: '27'
+    why: This subtracts 4 from the sum and stops. That is $A + B - 4$, which equals $3B$, not Ana's age.
+  why: 'Translate line by line: $A = 2B + 4$, $A + B = 31$. Then $B = 9$, $A = 22$. Check: $22 + 9 = 31$.'
+  status: draft
+- id: gq5.q10
+  concepts:
+  - gq.compound-interest
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: An investment of \$10,000 earns 10% annual interest, compounded annually. What is the value of the investment after 2 years?
+  options:
+  - text: \$2,100
+    why: This is the interest earned. The question asks for the value of the investment.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: \$11,000
+    why: This is the value after one year.
+  - text: \$12,000
+    why: This is simple interest, \$1,000 each year. Compounding pays interest on the first year's interest too.
+    misconception: gq.compound-interest#simple-vs-compound
+  - text: \$12,100
+    why: 'Correct. $10{,}000 \times 1.1^2 = 12{,}100$.'
+    correct: true
+  - text: \$12,155.06
+    why: This compounds 5% every half year, $10{,}000 \times 1.05^4$. The interest is compounded annually.
+    misconception: gq.compound-interest#period-rate
+  why: '$A = P(1 + r)^n = 10{,}000 \times 1.21 = 12{,}100$.'
+  status: draft
+- id: gq5.q11
+  concepts:
+  - gq.average-speed
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A driver covers 60 kilometers at 30 km/h and then another 60 kilometers at 60 km/h. What is her average speed for the whole trip, in km/h?
+  options:
+  - text: '30'
+    why: This is the slower leg's speed. The average must lie between the two speeds.
+  - text: '40'
+    why: 'Correct. Total distance 120 km, total time $2 + 1 = 3$ hours, so $120/3 = 40$.'
+    correct: true
+  - text: '45'
+    why: This averages the two speeds. The driver spends twice as long at 30 km/h, so the average leans toward 30.
+    misconception: gq.average-speed#mean-of-speeds
+  - text: '60'
+    why: This is the faster leg's speed. The average must lie between the two speeds.
+  - text: '90'
+    why: This adds the speeds. Average speed is total distance over total time.
+  why: 'Average speed $= \frac{\text{total distance}}{\text{total time}} = \frac{120}{3} = 40$. For equal distances it is the harmonic mean $\frac{2 \cdot 30 \cdot 60}{90}$.'
+  status: draft
+- id: gq5.q12
+  concepts:
+  - gq.combined-work
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Working alone, Ines can assemble a set of shelves in 12 hours. Working together, Ines and Tom assemble the same set in 8 hours. How many hours would Tom take working alone?
+  options:
+  - text: '4'
+    why: This subtracts the times, $12 - 8$. Subtract rates, not times.
+    misconception: gq.combined-work#add-times
+  - text: '10'
+    why: 'With Tom at 10 hours, together they would take $1 \div (\frac{1}{12} + \frac{1}{10}) = 5\frac{5}{11}$ hours, not 8.'
+  - text: '20'
+    why: This adds the times. Tom must be slower than the pair, but not by the sum of their times.
+    misconception: gq.combined-work#add-times
+  - text: '24'
+    why: 'Correct. Tom''s rate is $\frac{1}{8} - \frac{1}{12} = \frac{1}{24}$, so 24 hours.'
+    correct: true
+  - text: '96'
+    why: This is $12 \times 8$, the numerator of $\frac{12 \cdot 8}{12 - 8}$ without the division.
+  why: 'Subtract rates: $\frac{1}{8} - \frac{1}{12} = \frac{3 - 2}{24} = \frac{1}{24}$. Or use $\frac{ab}{b - a} = \frac{96}{4} = 24$.'
+  status: draft
+- id: gq5.q13
+  concepts:
+  - gq.pipes-and-drains
+  - gq.combined-work
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: An inlet pipe fills an empty tank in 4 hours. A drain empties a full tank in 6 hours. If both are opened when the tank is empty, how many hours does it take to fill the tank?
+  options:
+  - text: '2'
+    why: This subtracts the times, $6 - 4$. Subtract the rates instead.
+    misconception: gq.combined-work#add-times
+  - text: '2.4'
+    why: This adds the two rates as if the drain also filled the tank. The drain works against the inlet.
+    misconception: gq.pipes-and-drains#drain-sign
+  - text: '5'
+    why: This averages the times. The net rate is $\frac{1}{4} - \frac{1}{6}$.
+  - text: '10'
+    why: This adds the times. The net rate gives 12 hours.
+    misconception: gq.combined-work#add-times
+  - text: '12'
+    why: 'Correct. Net rate $\frac{1}{4} - \frac{1}{6} = \frac{1}{12}$ tank per hour.'
+    correct: true
+  why: 'A drain is a negative rate: $\frac{1}{4} - \frac{1}{6} = \frac{1}{12}$, so 12 hours.'
+  status: draft
+- id: gq5.q14
+  concepts:
+  - gq.relative-speed
+  - gq.rate-table
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A delivery truck leaves a depot at 9:00 and drives at a constant 60 km/h. A car leaves the same depot at 10:30 and follows the same road at a constant 90 km/h. At what time does the car catch the truck?
+  options:
+  - text: '11:06'
+    why: This divides the 90 km head start by $60 + 90 = 150$ km/h. Same direction means the gap closes at the difference, 30 km/h.
+    misconception: gq.relative-speed#wrong-combination
+  - text: '11:30'
+    why: This divides the head start by the car's full speed, as if the truck stopped at 10:30.
+  - text: '12:00'
+    why: The gap does close in 3 hours, but those 3 hours start at 10:30, not at 9:00.
+  - text: '13:30'
+    why: 'Correct. By 10:30 the truck is $60 \times 1.5 = 90$ km ahead. The gap closes at $90 - 60 = 30$ km/h, so in 3 hours: 13:30.'
+    correct: true
+  - text: '15:00'
+    why: This computes the head start with the car's speed, $1.5 \times 90 = 135$ km. The truck had the head start, at 60 km/h.
+  why: 'Head start 90 km, closing speed 30 km/h, 3 hours after 10:30. Check: at 13:30 the truck has driven 4.5 h (270 km) and the car 3 h (270 km).'
+  status: draft
+- id: gq5.q15
+  concepts:
+  - gq.alligation
+  - gq.mixture-weighted-average
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many liters of a 40% acid solution must be added to 12 liters of a 10% acid solution to produce a 20% acid solution?
+  options:
+  - text: '3'
+    why: 'This sets $0.4x + 1.2 = 0.2 \times 12$, forgetting that the new solution has $12 + x$ liters.'
+  - text: '4'
+    why: This divides by the full range, $12 \times \frac{10}{30}$. The see-saw compares the two distances to the target, 10 and 20.
+  - text: '6'
+    why: 'Correct. Distances to 20%: 10 points from the weak side, 20 from the strong side, so strong : weak $= 10 : 20 = 1 : 2$, and $x = 6$.'
+    correct: true
+  - text: '12'
+    why: Equal amounts would give the simple average, 25%, not 20%.
+  - text: '24'
+    why: This flips the see-saw. The target is closer to 10%, so the weak solution is the larger part.
+    misconception: gq.alligation#ratio-flipped
+  why: '$0.4x + 1.2 = 0.2(12 + x)$ gives $0.2x = 1.2$, $x = 6$. Check: 3.6 liters of acid in 18 liters is 20%.'
+  status: draft
+- id: gq5.q16
+  concepts:
+  - gq.markup-and-discount
+  - gq.cost-revenue-profit
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A store prices an item 50% above its cost and then sells it at 20% off that price. The profit is what percent of the cost?
+  options:
+  - text: 10%
+    why: This multiplies the two rates, $0.5 \times 0.2$. Successive changes multiply as factors, $1.5 \times 0.8$.
+    misconception: gq.markup-and-discount#add-percents
+  - text: 20%
+    why: 'Correct. Price is $1.5 \times 0.8 = 1.2$ times cost, a 20% profit.'
+    correct: true
+  - text: 30%
+    why: This subtracts 20 points from 50. The discount applies to the higher marked price, so it removes 30% of cost.
+    misconception: gq.markup-and-discount#add-percents
+  - text: 40%
+    why: This takes 20% off the markup only, $50\% \times 0.8$. The discount applies to the whole marked price.
+    misconception: gq.markup-and-discount#discount-base
+  - text: 70%
+    why: This adds the two percents. A discount lowers the price.
+    misconception: gq.markup-and-discount#add-percents
+  why: 'With cost 100: marked 150, sold at 120. Profit 20 on 100.'
+  status: draft
+- id: gq5.q17
+  concepts:
+  - gq.average-speed
+  - gq.convenient-totals
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Leo drives from his home to a lake at 40 km/h and returns by the same road at a constant speed $v$. His average speed for the round trip is 48 km/h. What is $v$, in km/h?
+  options:
+  - text: '50'
+    why: 'With $v = 50$ the average is $\frac{2 \cdot 40 \cdot 50}{90} \approx 44.4$, below 48.'
+  - text: '56'
+    why: This assumes 48 is the plain mean of 40 and $v$. On equal distances the slower leg takes longer and drags the average down.
+    misconception: gq.average-speed#mean-of-speeds
+  - text: '60'
+    why: 'Correct. $\frac{2 \cdot 40 v}{40 + v} = 48$ gives $80v = 1920 + 48v$, so $v = 60$.'
+    correct: true
+  - text: '66'
+    why: 'With $v = 66$ the average is $\frac{2 \cdot 40 \cdot 66}{106} \approx 49.8$, above 48.'
+  - text: '72'
+    why: 'With $v = 72$ the average is $\frac{2 \cdot 40 \cdot 72}{112} \approx 51.4$, above 48.'
+  why: 'Pick a distance of 240 km. At 48 km/h the round trip takes 10 hours; the outbound leg takes 6, so the return takes 4: $240/4 = 60$.'
+  status: draft
+- id: gq5.q18
+  concepts:
+  - gq.work-in-stages
+  - gq.combined-work
+  - gq.answer-the-question
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Alice can paint a room in 10 hours and Bruno can paint it in 15 hours. They start together, and after 3 hours Alice leaves. How many more hours does Bruno need to finish the room alone?
+  options:
+  - text: '4.5'
+    why: 'This takes half of Bruno''s 9 hours. The remaining half of the room needs half of 15 hours.'
+  - text: '6'
+    why: 6 hours is how long they would take together for the whole room. Alice leaves after 3.
+  - text: '7.5'
+    why: 'Correct. Together they paint $\frac{1}{10} + \frac{1}{15} = \frac{1}{6}$ per hour, so half the room in 3 hours. Bruno needs $\frac{1}{2} \times 15 = 7.5$ hours for the rest.'
+    correct: true
+  - text: '9'
+    why: This is $15 - 6$, Bruno's solo time minus the joint time. Times do not subtract; track the fraction of the room left.
+    misconception: gq.combined-work#add-times
+  - text: '10.5'
+    why: 10.5 is the total time from the start. The question asks how many more hours Bruno works after Alice leaves.
+    misconception: gq.answer-the-question#intermediate-value
+  why: 'Joint rate $\frac{1}{6}$; after 3 hours half is done. Bruno alone: $\frac{1}{2} \div \frac{1}{15} = 7.5$ hours.'
+  status: draft
+- id: gq5.q19
+  concepts:
+  - gq.replacement-mixture
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A 20-liter container is full of pure juice. Four liters are removed and replaced with water. Then 4 liters of the mixture are removed and replaced with water again. How many liters of juice remain?
+  options:
+  - text: '7.2'
+    why: 7.2 liters is the water in the container, not the juice.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '10.24'
+    why: This applies three replacements, $20 \times 0.8^3$. There are two.
+  - text: '12'
+    why: This removes 4 liters of juice both times. The second time the 4 liters removed are only 80% juice.
+    misconception: gq.replacement-mixture#linear-removal
+  - text: '12.8'
+    why: 'Correct. Each replacement keeps $\frac{16}{20} = 0.8$ of the juice: $20 \times 0.8^2 = 12.8$.'
+    correct: true
+  - text: '16'
+    why: This is the juice after one replacement only.
+  why: 'Each step removes a fifth of whatever is there: $20 \to 16 \to 12.8$.'
+  status: draft
+- id: gq5.q20
+  concepts:
+  - gq.compound-interest
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: \$8,000 is deposited at an annual interest rate of 8%, compounded quarterly. What is the balance after 6 months?
+  options:
+  - text: \$8,160
+    why: This is one quarter of interest. Six months is two quarters.
+  - text: \$8,320
+    why: This is simple interest at 4% for half a year. Quarterly compounding adds interest on the first quarter's interest, \$3.20 more.
+    misconception: gq.compound-interest#simple-vs-compound
+  - text: \$8,323.20
+    why: 'Correct. The quarterly rate is $8\% / 4 = 2\%$, and 6 months is 2 quarters: $8{,}000 \times 1.02^2 = 8{,}323.20$.'
+    correct: true
+  - text: \$8,640
+    why: This is a full year at 8%. Only half a year has passed.
+  - text: \$9,331.20
+    why: This applies the full 8% each quarter, $8{,}000 \times 1.08^2$. The annual rate must be divided by 4.
+    misconception: gq.compound-interest#period-rate
+  why: '$r/n = 0.02$ per quarter, $n t = 2$ quarters: $8{,}000 \times 1.0404 = 8{,}323.20$.'
+  status: draft
+- id: gq5.q21
+  concepts:
+  - gq.unit-conversion
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A faucet leaks 3 drops per second, and 20 drops make 1 milliliter. How many liters does it leak in 30 days?
+  options:
+  - text: '6.48'
+    why: This drops one factor of 60, counting 3 drops per minute instead of per second.
+    misconception: gq.unit-conversion#unit-mismatch
+  - text: '12.96'
+    why: This is the leak in one day. The question asks for 30 days.
+  - text: '388.8'
+    why: 'Correct. $3 \times 86{,}400 \times 30 = 7{,}776{,}000$ drops, $\div 20 = 388{,}800$ mL $= 388.8$ L.'
+    correct: true
+  - text: '3,888'
+    why: This divides milliliters by 100 instead of 1,000.
+    misconception: gq.unit-conversion#flip-factor
+  - text: '155,520'
+    why: 'This multiplies by 20 instead of dividing: drops per milliliter is a divisor here.'
+    misconception: gq.unit-conversion#flip-factor
+  why: 'One chain with units cancelling: $3 \frac{\text{drops}}{\text{s}} \cdot 86{,}400 \frac{\text{s}}{\text{day}} \cdot 30 \text{ days} \cdot \frac{1 \text{ mL}}{20 \text{ drops}} \cdot \frac{1 \text{ L}}{1{,}000 \text{ mL}} = 388.8$ L.'
+  status: draft
+- id: gq5.q22
+  concepts:
+  - gq.relative-speed
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Two runners start together from the same point on a 400-meter circular track and run in the same direction at constant speeds of 5 m/s and 3 m/s. After how many seconds does the faster runner first pass the slower one?
+  options:
+  - text: '50'
+    why: This adds the speeds, which applies when they run in opposite directions.
+    misconception: gq.relative-speed#wrong-combination
+  - text: '80'
+    why: This is one lap for the faster runner alone. By then the slower runner is 240 m along.
+  - text: '100'
+    why: This divides one lap by the average speed, 4 m/s. Only the gap between them matters.
+  - text: $133\frac{1}{3}$
+    why: This is one lap for the slower runner alone.
+  - text: '200'
+    why: 'Correct. The faster runner must gain a full lap, 400 m, at $5 - 3 = 2$ m/s.'
+    correct: true
+  why: 'Passing on a loop means gaining one lap: $400 / 2 = 200$ s. Check: 1,000 m against 600 m.'
+  status: draft
+- id: gq5.q23
+  concepts:
+  - gq.cost-revenue-profit
+  - gq.markup-and-discount
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A cafe sells 300 coffees a day at \$2.50 each. Each coffee costs \$1.00 to make, and fixed costs are \$270 a day. The cafe raises the price to \$3.00, and daily sales fall by 20%. By how much does daily profit change?
+  options:
+  - text: −\$30
+    why: This is the change in revenue, from \$750 to \$720. Fewer coffees also means lower variable cost.
+    misconception: gq.cost-revenue-profit#revenue-for-profit
+  - text: \$0
+    why: The price rises 20% and volume falls 20%, but these do not cancel. Profit depends on the margin per coffee, which rises from \$1.50 to \$2.00.
+    misconception: gq.markup-and-discount#add-percents
+  - text: +\$30
+    why: 'Correct. Profit goes from $300 \times 1.50 - 270 = 180$ to $240 \times 2.00 - 270 = 210$.'
+    correct: true
+  - text: +\$60
+    why: 'This gains \$0.50 on 240 coffees (\$120) and loses only the \$1 cost of the 60 lost coffees. A lost coffee costs its whole \$1.50 margin: $120 - 90 = 30$.'
+  - text: +\$150
+    why: This applies the \$0.50 increase to all 300 coffees and ignores the drop in sales.
+  why: 'Profit = volume × unit margin − fixed cost. Before: $300 \times 1.5 - 270 = 180$. After: $240 \times 2 - 270 = 210$.'
+  status: draft
+- id: gq5.q24
+  concepts:
+  - gq.average-speed
+  - gq.rate-table
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A bus travels for 2 hours at 45 km/h, then covers 90 kilometers at 60 km/h, then travels for 30 minutes at 80 km/h. What is its average speed for the whole journey, in km/h?
+  options:
+  - text: '50'
+    why: '50 km/h over 4 hours would mean 200 km. The distances are 90, 90 and 40 km, 220 in all.'
+  - text: '52'
+    why: '52 km/h over 4 hours would mean 208 km. The total is 220 km.'
+  - text: '55'
+    why: 'Correct. Distance $90 + 90 + 40 = 220$ km, time $2 + 1.5 + 0.5 = 4$ hours, $220/4 = 55$.'
+    correct: true
+  - text: '60'
+    why: '60 km/h over 4 hours would mean 240 km. It is only the middle leg''s speed.'
+  - text: $61\frac{2}{3}$
+    why: This is the mean of the three speeds. The legs last different times, so the speeds cannot be averaged directly.
+    misconception: gq.average-speed#mean-of-speeds
+  why: 'Fill a rate table leg by leg: distances 90, 90, 40; times 2, 1.5, 0.5. Then $220/4 = 55$.'
+  status: draft
+- id: gq5.q25
+  concepts:
+  - gq.word-translation
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A technician earns \$x per hour for the first 40 hours of a week and 1.5 times that rate for every hour above 40. One week she works 46 hours and earns \$1,176. What is $x$?
+  options:
+  - text: '17.04'
+    why: This divides by $46 \times 1.5$, paying every hour at the overtime rate.
+  - text: '22.62'
+    why: This pays overtime at double time, dividing by $40 + 2 \times 6 = 52$.
+  - text: '24.00'
+    why: 'Correct. Pay is $40x + 6(1.5x) = 49x = 1{,}176$, so $x = 24$.'
+    correct: true
+  - text: '25.57'
+    why: This divides by 46 hours, ignoring the overtime premium.
+  - text: '29.40'
+    why: This divides by 40 hours, as if the 6 overtime hours were unpaid.
+  why: 'Six overtime hours count as $6 \times 1.5 = 9$ regular hours, so $1{,}176 / 49 = 24$.'
+  status: draft
+- id: gq5.q26
+  concepts:
+  - gq.combined-work
+  - gq.word-translation
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Machines A and B, working together, complete an order in 6 hours. Working alone, A takes 5 hours longer than B does. How many hours does A take to complete the order alone?
+  options:
+  - text: '2'
+    why: 2 solves the quadratic but makes B's time negative. Reject roots that break the story.
+    misconception: gq.word-translation#extraneous-root
+  - text: '8.5'
+    why: 8.5 is half the sum of the two roots of the quadratic, not a solution.
+  - text: '10'
+    why: 10 hours is B's time. The question asks for A, the slower machine.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '12'
+    why: Doubling the joint time assumes the two machines are equally fast, but A is slower than B.
+  - text: '15'
+    why: 'Correct. $\frac{1}{a} + \frac{1}{a - 5} = \frac{1}{6}$ gives $a^2 - 17a + 30 = 0$, so $a = 15$ or $a = 2$; only 15 leaves B a positive time (10 hours).'
+    correct: true
+  why: 'Check $a = 15$, $b = 10$: $\frac{1}{15} + \frac{1}{10} = \frac{1}{6}$. Fast route: test the options, A must exceed 12 because it is the slower of two machines that together take 6.'
+  status: draft
+- id: gq5.q27
+  concepts:
+  - gq.current-and-wind
+  - gq.answer-the-question
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A boat whose speed in still water is 10 km/h travels 24 km downstream and then 24 km back upstream. The round trip takes 5 hours. What is the speed of the current, in km/h?
+  options:
+  - text: '1'
+    why: 'With a 1 km/h current the trip takes $\frac{24}{11} + \frac{24}{9} \approx 4.85$ hours, not 5.'
+  - text: '2'
+    why: 'Correct. $\frac{24}{10 + c} + \frac{24}{10 - c} = \frac{480}{100 - c^2} = 5$ gives $c^2 = 4$, $c = 2$. Check: $2 + 3 = 5$ hours.'
+    correct: true
+  - text: '4'
+    why: 4 is $c^2$. Take the square root.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '4.8'
+    why: This is one leg's distance over the total time. It is not a speed of anything in the story.
+  - text: '9.6'
+    why: This is the average speed for the round trip, $48/5$, not the current.
+  why: 'Downstream speed $10 + c$, upstream $10 - c$. The times add to 5. Testing $c = 2$: $24/12 + 24/8 = 2 + 3$.'
+  status: draft
+- id: gq5.q28
+  concepts:
+  - gq.replacement-mixture
+  - gq.alligation
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'A 60-liter tank holds milk and water in the ratio 4 : 1. How many liters of the mixture must be drained and replaced with water so that the tank holds milk and water in the ratio 3 : 2?'
+  options:
+  - text: '12'
+    why: 'This drains 12 liters because milk falls 20 points (80% to 60%) of 60 liters. But each liter drained is only 80% milk: draining 12 leaves 38.4 liters of milk, not 36.'
+    misconception: gq.replacement-mixture#linear-removal
+  - text: '15'
+    why: 'Correct. Milk must fall from 48 to 36 liters, a quarter of it. Draining $x$ liters removes the fraction $\frac{x}{60}$ of the milk, so $x = 15$.'
+    correct: true
+  - text: '20'
+    why: 'This is the water to add without draining: $48/(12 + w) = 3/2$ gives $w = 20$. But the tank holds 60 liters and the story drains first.'
+  - text: '24'
+    why: 24 liters is the final amount of water, an intermediate quantity.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '36'
+    why: 36 liters is the final amount of milk, not the amount drained.
+    misconception: gq.answer-the-question#intermediate-value
+  why: 'Draining and refilling with water keeps the volume at 60 and scales the milk by $1 - \frac{x}{60}$: $48(1 - \frac{x}{60}) = 36$, so $x = 15$.'
+  status: draft
+- id: gq5.q29
+  concepts:
+  - gq.compound-interest
+  - gq.simple-interest
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A sum of money earns \$1,200 of simple interest in 3 years. At the same annual rate, compounded annually, the same sum earns \$832 of interest in 2 years. What is the sum?
+  options:
+  - text: \$4,000
+    why: 'This would need a 10% rate ($4{,}000 \times 0.1 \times 3 = 1{,}200$), and then 2 years compounded would earn \$840, not \$832.'
+  - text: \$5,000
+    why: 'Correct. $Pr = 400$ from the simple interest. Two years compounded earn $2Pr + Pr^2 = 800 + Pr^2 = 832$, so $Pr^2 = 32$, $r = 0.08$, $P = 5{,}000$.'
+    correct: true
+  - text: \$6,400
+    why: 'This would need a 6.25% rate, and then 2 years compounded would earn \$825, not \$832.'
+  - text: \$8,000
+    why: 'This would need a 5% rate, and then 2 years compounded would earn \$820, not \$832.'
+  - text: \$10,000
+    why: This divides the \$32 of interest on interest by 800 instead of by $Pr = 400$, getting $r = 4\%$.
+  why: 'Interest on interest in year 2 is $P r^2 = 32$; one year of simple interest is $Pr = 400$. Dividing: $r = 8\%$, then $P = 400/0.08 = 5{,}000$.'
+  status: draft
+- id: gq5.q30
+  concepts:
+  - gq.average-speed
+  - gq.mixture-weighted-average
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A driver covers part of a trip at 30 km/h and the rest at 60 km/h. Her average speed for the whole trip is 48 km/h. What fraction of the distance did she cover at 30 km/h?
+  options:
+  - text: $\frac{1}{5}$
+    why: 'If $\frac{1}{5}$ of 240 km were at 30 km/h, the trip would take $1.6 + 3.2 = 4.8$ hours, an average of 50 km/h.'
+  - text: $\frac{1}{4}$
+    why: 'Correct. With 240 km: 48 km/h means 5 hours. If $d$ km is at 30 and the rest at 60, $\frac{d}{30} + \frac{240 - d}{60} = 5$ gives $d = 60$, a quarter of the distance.'
+    correct: true
+  - text: $\frac{1}{3}$
+    why: 'If $\frac{1}{3}$ were at 30 km/h, a 240 km trip would take $\frac{80}{30} + \frac{160}{60} = 5\frac{1}{3}$ hours, an average of 45 km/h.'
+  - text: $\frac{2}{5}$
+    why: This is the fraction of the time spent at 30 km/h. The 48 is an average weighted by time, so the see-saw gives time shares, not distance shares.
+    misconception: gq.average-speed#time-vs-distance-weights
+  - text: $\frac{3}{5}$
+    why: This is the fraction of the time spent at 60 km/h.
+    misconception: gq.average-speed#time-vs-distance-weights
+  why: 'Speeds average by time: $30 t_1 + 60 t_2 = 48(t_1 + t_2)$ gives $t_1 : t_2 = 2 : 3$. Distances are then $30 \cdot 2 = 60$ and $60 \cdot 3 = 180$, so the slow share is $\frac{60}{240} = \frac{1}{4}$.'
+  status: draft
+- id: gq5.q31
+  concepts:
+  - gq.work-units
+  - gq.proportional-rates
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Eight workers, each working at the same rate, build 4 identical walls in 12 days. At the same rate, how many days would 6 workers take to build 9 such walls?
+  options:
+  - text: '16'
+    why: This adjusts for the number of workers ($12 \times \frac{8}{6}$) but forgets that there are more walls.
+  - text: '20.25'
+    why: 'This scales the days in the same direction as the workers: $12 \times \frac{9}{4} \times \frac{6}{8}$. Fewer workers need more days.'
+    misconception: gq.work-units#workers-days-direct
+  - text: '27'
+    why: This scales only for the walls, $12 \times \frac{9}{4}$, as if there were still 8 workers.
+  - text: '36'
+    why: 'Correct. One wall takes $\frac{8 \times 12}{4} = 24$ worker-days. Nine walls take 216 worker-days, and $216 / 6 = 36$.'
+    correct: true
+  - text: '48'
+    why: 6 workers for 48 days is 288 worker-days, enough for 12 walls, not 9.
+  why: 'Unit of work: worker-days per wall $= 96/4 = 24$. Then $9 \times 24 / 6 = 36$.'
+  status: draft
+- id: gq5.q32
+  concepts:
+  - gq.relative-speed
+  - gq.proportional-rates
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Two cyclists leave towns P and Q at the same time and ride toward each other on the same road at constant speeds. After they meet, the cyclist from P needs 8 more hours to reach Q, and the cyclist from Q needs 18 more hours to reach P. How many hours after starting did they meet?
+  options:
+  - text: '10'
+    why: 'This subtracts the two times. If they met after 10 hours, the speed ratio would be $\frac{10}{8}$ from one rider and $\frac{18}{10}$ from the other, a contradiction.'
+  - text: '12'
+    why: 'Correct. Let $t$ be the meeting time. Each rider covers after the meeting what the other covered before it: $v_P \cdot 8 = v_Q t$ and $v_Q \cdot 18 = v_P t$. Multiplying gives $t^2 = 144$, so $t = 12$.'
+    correct: true
+  - text: '13'
+    why: This averages 8 and 18. The meeting time is their geometric mean, $\sqrt{8 \times 18}$.
+  - text: '26'
+    why: This adds the two times. Each rider spends $t$ hours before the meeting, which is shorter.
+  - text: '144'
+    why: 144 is $t^2$. Take the square root.
+    misconception: gq.answer-the-question#intermediate-value
+  why: '$\frac{v_P}{v_Q} = \frac{t}{8} = \frac{18}{t}$, so $t^2 = 144$, $t = 12$. Check with $v_P = 3$, $v_Q = 2$: P to Q is 60; they meet after 12 hours, 36 from P; the P rider needs $24/3 = 8$ more hours and the Q rider $36/2 = 18$.'
+  status: draft
+- id: gq5.q33
+  concepts:
+  - gq.alligation
+  - gq.markup-and-discount
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A roaster blends beans that cost \$12 per kilogram with beans that cost \$18 per kilogram and sells the blend at \$19.80 per kilogram, a profit of 20% on cost. In what ratio, by weight, are the cheaper and the dearer beans blended?
+  options:
+  - text: '1 : 3'
+    why: 'Correct. The blend costs $19.80 / 1.2 = 16.50$ per kg. Distances: $18 - 16.5 = 1.5$ and $16.5 - 12 = 4.5$, so cheap : dear $= 1.5 : 4.5 = 1 : 3$.'
+    correct: true
+  - text: '9 : 16'
+    why: 'This takes the cost as 80% of the price, \$15.84. A 20% profit on cost means price $= 1.2 \times$ cost, so cost $= 19.80 / 1.2$.'
+    misconception: gq.cost-revenue-profit#wrong-base
+  - text: '1 : 1'
+    why: Equal weights cost \$15 per kg, and 20% on that is \$18, not \$19.80.
+  - text: '16 : 9'
+    why: This takes the cost as \$15.84 and also flips the see-saw.
+    misconception: gq.alligation#ratio-flipped
+  - text: '3 : 1'
+    why: This flips the see-saw. The blend cost, \$16.50, is closer to \$18, so the dearer beans are the larger share.
+    misconception: gq.alligation#ratio-flipped
+  why: 'Remove the margin first: cost $= 19.80/1.2 = 16.50$. Then $12a + 18b = 16.5(a + b)$ gives $4.5a = 1.5b$, so $a : b = 1 : 3$.'
+  status: draft
+- id: gq5.q34
+  concepts:
+  - gq.compound-interest
+  - gq.simple-interest
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Mira and Leo each invest the same amount for 3 years at 10% a year. Mira's interest is compounded annually; Leo earns simple interest. Mira ends with \$93 more interest than Leo. How much did each invest?
+  options:
+  - text: \$930
+    why: This divides \$93 by the rate, 0.1. The gap after 3 years is $0.031P$, not $0.1P$.
+  - text: \$3,000
+    why: 'Correct. Compound interest is $P(1.1^3 - 1) = 0.331P$; simple interest is $0.3P$. The gap $0.031P = 93$ gives $P = 3{,}000$.'
+    correct: true
+  - text: \$3,100
+    why: 'With \$3,100 the gap is $0.031 \times 3{,}100 = 96.10$, not 93.'
+  - text: \$4,650
+    why: This uses $2r^2 = 0.02$ for the gap. Over 3 years it is $3r^2 + r^3 = 0.031$.
+    misconception: gq.compound-interest#two-year-gap-formula
+  - text: \$9,300
+    why: This uses the 2-year gap $Pr^2 = 0.01P$. Over 3 years the gap is $0.031P$.
+    misconception: gq.compound-interest#two-year-gap-formula
+  why: '$1.1^3 = 1.331$, so the compound gain is 33.1% against 30% simple. $93 / 0.031 = 3{,}000$.'
+  status: draft
+- id: gq5.q35
+  concepts:
+  - gq.rate-table
+  - gq.word-translation
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A train covers a 240-kilometer route at a constant speed. If its speed were 20 km/h higher, the trip would take 1 hour less. What is the train's usual speed, in km/h?
+  options:
+  - text: '40'
+    why: 'At 40 km/h the trip takes 6 hours; at 60 km/h it takes 4. That saves 2 hours, not 1.'
+  - text: '48'
+    why: 'At 48 km/h the trip takes 5 hours; at 68 km/h about 3.53. That saves almost 1.5 hours.'
+  - text: '60'
+    why: 'Correct. $\frac{240}{v} - \frac{240}{v + 20} = 1$ gives $v^2 + 20v - 4{,}800 = 0$, so $v = 60$: 4 hours against 3.'
+    correct: true
+  - text: '80'
+    why: 80 km/h is the faster speed in the story, not the usual one.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '120'
+    why: 'At 120 km/h the trip takes 2 hours; at 140 km/h about 1.71. That saves under 20 minutes.'
+  why: 'Look for $v(v + 20) = 4{,}800$: $60 \times 80$. Or test the options; 240 divides nicely by 60 and 80.'
+  status: draft
+- id: gq5.q36
+  concepts:
+  - gq.work-in-stages
+  - gq.proportional-rates
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Kai works twice as fast as Lin. Working together, they finish a report in 8 hours. Kai starts the report alone, and Lin joins him 3 hours later. How many hours after Kai starts is the report finished?
+  options:
+  - text: '6'
+    why: 6 hours is the time after Lin joins. The question asks for the time from when Kai starts.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '8'
+    why: 8 hours is the time if both worked from the start. Lin's late arrival must make the job longer.
+  - text: '9'
+    why: 'Correct. Together $3r = \frac{1}{8}$, so Lin does $\frac{1}{24}$ and Kai $\frac{1}{12}$ per hour. Kai does $\frac{3}{12} = \frac{1}{4}$ in 3 hours; the remaining $\frac{3}{4}$ at $\frac{1}{8}$ per hour takes 6 hours. Total 9.'
+    correct: true
+  - text: '10'
+    why: 'Finishing at 10 hours would mean $\frac{10}{12} + \frac{7}{24} = \frac{27}{24}$ of the report, more than one report.'
+  - text: '11'
+    why: This adds the 3 solo hours to the full joint time of 8 hours, ignoring the quarter Kai already did.
+    misconception: gq.work-in-stages#full-time-for-late-joiner
+  why: 'Kai''s 3 solo hours do $\frac{1}{4}$ of the report, which is 2 hours of joint work. So the job lasts $3 + (8 - 2) = 9$ hours.'
+  status: draft
+- id: gq5.q37
+  concepts:
+  - gq.compound-interest
+  - gq.simple-interest
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Account X pays 6% a year compounded semiannually. Account Y pays simple interest at $r\%$ a year. Equal deposits earn the same interest in both accounts over 2 years. To two decimal places, what is $r$?
+  options:
+  - text: '6.00'
+    why: 6% simple ignores compounding. Over 2 years X earns more than 12%.
+    misconception: gq.compound-interest#simple-vs-compound
+  - text: '6.09'
+    why: 'This is the effective annual rate of X, $1.03^2 - 1$. But Y''s simple interest does not compound in year 2, so it needs a higher rate to match.'
+  - text: '6.18'
+    why: This compounds 6% annually, $(1.06^2 - 1)/2$. X compounds every half year.
+    misconception: gq.compound-interest#period-rate
+  - text: '6.28'
+    why: 'Correct. X grows by $1.03^4 - 1 = 0.125509$ in 2 years. Y must earn that in 2 years of simple interest: $r = 12.5509\% / 2 \approx 6.28\%$.'
+    correct: true
+  - text: '12.55'
+    why: 12.55% is the total 2-year interest. The question asks for the annual rate.
+    misconception: gq.answer-the-question#intermediate-value
+  why: '$1.03^2 = 1.0609$, $1.0609^2 = 1.12551$. Simple rate $= 0.12551 / 2 = 6.28\%$.'
+  status: draft
+- id: gq5.q38
+  concepts:
+  - gq.combined-work
+  - gq.convenient-totals
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Printers A and B together print a batch in 4 hours. B and C together print it in 6 hours. A and C together print it in 4.8 hours. How many hours do all three printers take working together?
+  options:
+  - text: '1.6'
+    why: This adds the three pair rates and stops. Each printer appears in two pairs, so that sum is twice the joint rate.
+  - text: '2.4'
+    why: 'In 2.4 hours the three printers do $2.4 \times \frac{5}{16} = \frac{3}{4}$ of the batch.'
+  - text: '3.2'
+    why: 'Correct. Pair rates add to $\frac{1}{4} + \frac{1}{6} + \frac{1}{4.8} = \frac{5}{8}$, which is $2(a + b + c)$. So $a + b + c = \frac{5}{16}$ and the time is $3.2$ hours.'
+    correct: true
+  - text: '4.8'
+    why: 4.8 hours is the time for A and C alone. Adding B must make the job faster.
+  - text: '6.4'
+    why: This doubles the time instead of halving the summed rate.
+  why: 'Sum the pair rates with a 48-page batch: 12 + 8 + 10 = 30 pages per hour for two copies of each printer, so 15 per hour for the three. $48/15 = 3.2$.'
+  status: draft
+- id: gq5.q39
+  concepts:
+  - gq.relative-speed
+  - gq.unit-conversion
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A 150-meter train moving at 54 km/h meets a 250-meter train moving in the opposite direction on a parallel track. From the moment their fronts meet, it takes 16 seconds until their rear ends pass each other. What is the speed of the second train, in km/h?
+  options:
+  - text: '10'
+    why: 10 is the speed in meters per second. The question asks for km/h.
+    misconception: gq.unit-conversion#unit-mismatch
+  - text: '25'
+    why: 25 m/s is the relative speed of the two trains, not the speed of the second.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '36'
+    why: 'Correct. The trains must clear $150 + 250 = 400$ m in 16 s: 25 m/s relative. The first train does 54 km/h $= 15$ m/s, so the second does 10 m/s $= 36$ km/h.'
+    correct: true
+  - text: '90'
+    why: 90 km/h is the relative speed. Subtract the first train's 54 km/h.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '144'
+    why: 'This treats the trains as moving in the same direction: $25 + 15 = 40$ m/s. In opposite directions the speeds add to 25 m/s.'
+    misconception: gq.relative-speed#wrong-combination
+  why: 'Passing distance is the sum of the lengths. Relative speed $400/16 = 25$ m/s $= 90$ km/h; $90 - 54 = 36$.'
+  status: draft
+- id: gq5.q40
+  concepts:
+  - gq.mixture-weighted-average
+  - gq.answer-the-question
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A 50-kilogram batch of fresh tomatoes is 90% water by weight. After drying, the batch is 75% water by weight. What does the dried batch weigh, in kilograms?
+  options:
+  - text: '15'
+    why: 'At 15 kg the 5 kg of solids would be a third of the weight, so the batch would be 66.7% water, not 75%.'
+  - text: '20'
+    why: 'Correct. The solids, $0.1 \times 50 = 5$ kg, do not change. After drying they are 25% of the weight: $5 / 0.25 = 20$ kg.'
+    correct: true
+  - text: '37.5'
+    why: This takes 75% of 50 kg. The water share is 75% of the new weight, and only water leaves.
+  - text: '42.5'
+    why: This removes 15% of 50 kg because the water share falls 15 points. Percentage points of a changing total are not kilograms.
+    misconception: gq.replacement-mixture#linear-removal
+  - text: '45'
+    why: 'At 45 kg the 5 kg of solids would be 11% of the weight, so the batch would still be 89% water.'
+  why: Anchor on what stays constant, the solids. 5 kg is 10% before and 25% after, so the weight falls from 50 to 20.
+  status: draft

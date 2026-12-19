@@ -1,0 +1,39 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gd1
+section: di
+status: pilot
+study_hours: 10
+objectives:
+- Know the five fixed answer choices and the AD / BCE elimination grid.
+- Rephrase value and yes/no questions into their simplest form before reading the statements.
+- Judge each statement alone, forgetting the other ('wash your brain').
+- Test cases that satisfy the statement, including negative, zero, fractional and boundary cases.
+- Recognise when two equations do or do not fix a value, and when a ratio is enough.
+- Handle non-quant DS (business scenarios and logic) with the same method.
+question_types:
+- 'DS: value questions'
+- 'DS: yes/no questions'
+- 'DS: word-problem and business-context DS'
+- 'DS: inequalities, integers and number properties'
+traps:
+- Answering C when one statement alone suffices
+- Thinking a consistent 'no' is insufficient
+- Carrying information from statement 1 into statement 2
+- Assuming integers or positives not given
+- Counting equations instead of checking them
+gmat_ninja:
+- series: DI 0
+  title: How to Approach GMAT Data Insights
+  duration: '11:53'
+  url: https://www.youtube.com/watch?v=aojSKyvjVHs
+- series: DI 9
+  title: How to Approach Data Sufficiency
+  duration: '36:11'
+  url: https://www.youtube.com/watch?v=YPb38wBdhJM
+- series: Companion
+  title: Don't Forget to Wash Your Brain on Data Sufficiency
+  url: https://www.youtube.com/watch?v=ub9Ebot7pBE
+- series: Companion
+  title: Don't Get Intimidated by Data Insights
+  url: https://www.youtube.com/watch?v=aMGy-kDNo78

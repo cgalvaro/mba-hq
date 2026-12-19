@@ -1,0 +1,25 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gq4
+section: quant
+status: planned
+study_hours: 3
+objectives:
+- Use the product, quotient and power rules; handle negative and fractional exponents.
+- Rewrite numbers with a common base to compare or solve.
+- Factor out the smallest power in sums such as 2^20 + 2^22.
+- Simplify radicals and rationalise denominators.
+- Compare sizes of powers of fractions and of numbers between 0 and 1.
+question_types:
+- 'Problem solving: simplify, solve for an exponent, compare'
+- Data Sufficiency with exponent equations
+traps:
+- Adding powers as if they were multiplied (2^a + 2^a is 2^(a+1))
+- Square root of x squared is |x|, not x
+- Powers of fractions between 0 and 1 get smaller
+- Negative base with even versus odd exponent
+gmat_ninja:
+- series: Quant 4
+  title: Exponents
+  duration: '57:59'
+  url: https://www.youtube.com/watch?v=nvYgC_hDWhs

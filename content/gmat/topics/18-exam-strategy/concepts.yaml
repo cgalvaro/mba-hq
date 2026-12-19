@@ -1,0 +1,387 @@
+# gs1 exam strategy concepts. Facts from gmat/overview.md and gmat/plan.md; items labelled advice are coaching practice, not GMAC policy.
+- id: gs.section-timing
+  title: Section timing and averages
+  kind: concept
+  core: true
+  definition: 'Each section is 45 minutes: Quant 21 questions, Verbal 23, Data Insights 20. The averages are about 2:09, 1:57 and 2:15 a question.'
+  key_points:
+  - The clock counts down per section.
+  - The average is a budget for the running total, not a limit for each question.
+  - Easy questions should come in under the average to pay for hard ones.
+  misconceptions:
+  - id: average-per-question
+    text: Every question should take the average time.
+    fix: Control the running total at checkpoints. Easy items take less, hard items more.
+  example: 45 minutes over 21 Quant questions is 2 minutes 8.6 seconds each; over 23 Verbal questions, 1 minute 57.4 seconds.
+  tip: Memorise the three averages once; on the day you only need the checkpoints.
+  status: draft
+- id: gs.checkpoints
+  title: Time checkpoints by thirds
+  kind: concept
+  core: true
+  definition: 'Advice: check the clock only at the end of each third of a section. Quant after questions 7 and 14, Verbal after 8 and 16, Data Insights after 7 and 14, with at least 30:00 and 15:00 left.'
+  key_points:
+  - The same two numbers, 30 and 15, work for all three sections.
+  - Write them on the whiteboard before each section.
+  - A checkpoint tells you whether to plan a strategic guess, not whether to rush.
+  misconceptions:
+  - id: every-question
+    text: Checking the clock after every question keeps you on pace.
+    fix: It costs attention and feeds anxiety. Two checkpoints and the cut rule are enough.
+  relations:
+    requires:
+    - gs.section-timing
+  example: 'Quant at 2:00 a question: 31:00 left after question 7, 17:00 after question 14, 3:00 after question 21.'
+  status: draft
+- id: gs.time-buffer
+  title: The finishing buffer
+  kind: concept
+  core: false
+  definition: 'Advice: plan to answer the last question with about 2 to 3 minutes left, so the review screen is available for bookmarks.'
+  key_points:
+  - If time runs out in a section, you skip the review screen (fact).
+  - Unused time does not help the next section, so a buffer above about 3 minutes means you cut too early.
+  misconceptions:
+  - id: big-buffer
+    text: Finishing with 6 or more minutes left is safe pacing.
+    fix: It usually means questions were guessed or rushed that time could have solved. Aim for 2 to 3 minutes.
+  relations:
+    requires:
+    - gs.checkpoints
+    - gs.review-edit
+  example: Verbal at 1:50 a question finishes 23 questions in 42:10, leaving 2:50 for review.
+  status: draft
+- id: gs.question-adaptive
+  title: Question-adaptive scoring
+  kind: concept
+  core: true
+  definition: Each section adapts question by question. GMAC says the section score depends on which questions you answered right and wrong, their difficulty, and how many you left unanswered.
+  key_points:
+  - GMAC lists as myths that an early miss or a slow answer hurts the score, that a changed answer counts more, and that some question types weigh more.
+  - You cannot see item difficulty during the test.
+  - What an early struggle mostly costs is time taken from the end of the section.
+  misconceptions:
+  - id: first-ten
+    text: The first ten questions decide the score, so spend whatever it takes on them.
+    fix: GMAC calls the early-miss belief a myth. Overinvesting early produces rushed errors late.
+  - id: read-difficulty
+    text: You can tell how well you are doing from how hard the questions feel.
+    fix: Feelings about difficulty are unreliable, and harder items often follow correct answers. Keep the plan.
+  example: Two candidates with the same number right can get different section scores if they answered questions of different difficulty correctly.
+  status: draft
+- id: gs.unanswered-penalty
+  title: Unanswered questions are penalised
+  kind: concept
+  core: true
+  definition: GMAC says unanswered questions are penalised. A quick guess has a chance of being right and avoids the blank.
+  misconceptions:
+  - id: leave-blank
+    text: Leaving a question blank is safer than guessing wrong.
+    fix: Blanks are penalised by rule. Always answer every question.
+  example: 'Ninety seconds and three questions left: answer all three, two of them by fast elimination and guess.'
+  tip: If the last minute arrives with questions left, switch to answering, not solving.
+  status: draft
+- id: gs.score-scale
+  title: Score scale and what it measures
+  kind: concept
+  core: false
+  definition: Total 205 to 805 in steps of 10, each section 60 to 90, sections counting equally. The official standard error is 30 to 40 points on the total and 3 points per section.
+  key_points:
+  - Scores are valid five years.
+  - GMAC computes a Superscore from your best section scores across valid attempts; schools decide whether to use it.
+  - 'Working rule (judgement, not a published threshold): Quant and Verbal 85 or above, Data Insights 83 or above, none below 80.'
+  misconceptions:
+  - id: classic-scale
+    text: The 200 to 800 classic scale and the current scale can be compared directly.
+    fix: They cannot. Compare by percentile with GMAC's concordance tables.
+  example: A true 695 level will often score between about 665 and 725 on one sitting, which is why the plan keeps a retake slot.
+  status: draft
+- id: gs.cut-rule
+  title: The cut rule
+  kind: concept
+  core: true
+  definition: 'Advice: around 2 minutes into a question, ask whether you know the next step. If not, eliminate, guess, bookmark and move. Treat about double the section average as the hard stop.'
+  key_points:
+  - Hard stop near 4 minutes in Quant and Verbal and 4.5 in Data Insights.
+  - A second approach after a failed first one is the usual signal to cut.
+  - This is common coaching practice, not a GMAC rule.
+  misconceptions:
+  - id: sunk-time
+    text: I have already spent 3 minutes, so I must finish it.
+    fix: Time already spent is gone either way. Decide on the time still needed.
+  - id: rush-everything
+    text: When behind, speed up on every remaining question.
+    fix: Speeding up everything spreads errors over many questions. Make one controlled guess instead.
+  relations:
+    requires:
+    - gs.section-timing
+  example: 'Data Insights question 5, 2:40 spent, the second tab of a Multi-Source set still unclear: eliminate one clearly wrong option, guess, bookmark, move.'
+  status: draft
+- id: gs.strategic-guess
+  title: Strategic guess versus panic guess
+  kind: concept
+  core: false
+  definition: 'Advice: a strategic guess is chosen deliberately, when a checkpoint shows you behind, on the question that looks longest or is your weakest type. A panic guess happens in the last minutes on whatever question appears.'
+  key_points:
+  - Eliminate for 15 to 20 seconds before guessing.
+  - Bookmark the guess and note the options left on the whiteboard.
+  - 'Advice for a 705 target: zero panic guesses and at most one or two strategic guesses per section; check against your own mock data.'
+  misconceptions:
+  - id: panic-guess
+    text: Guessing the last few questions to finish on time is fine.
+    fix: Those are often questions you could answer. Plan the guess earlier, on a question you choose.
+  relations:
+    requires:
+    - gs.checkpoints
+    - gs.cut-rule
+  example: After Quant question 14 you are 3:30 behind. The next long rate problem gets a 30-second elimination and a guess; the other six get normal care.
+  status: draft
+- id: gs.review-edit
+  title: Question Review and Edit
+  kind: concept
+  core: true
+  definition: 'Fact: you can bookmark any number of questions, review as many as you want at the end of each section, and change up to three answers per section. If time runs out, you skip the review screen.'
+  key_points:
+  - Bookmarks are free; edits are scarce.
+  - Review needs a time buffer.
+  - GMAC says a changed answer does not count more than a first answer.
+  misconceptions:
+  - id: review-as-rescue
+    text: Review at the end can fix a time problem in the section.
+    fix: Review only exists if you answer every question in time, and it is a few minutes long. It is for specific doubts.
+  example: 'You finish Verbal with 2:30 left, review two bookmarks and change one answer: one of three edits used.'
+  status: draft
+- id: gs.bookmark-rule
+  title: What to bookmark
+  kind: concept
+  core: false
+  definition: 'Advice: bookmark strategic guesses and questions with a concrete doubt you can check in under a minute. Do not bookmark everything that felt hard.'
+  misconceptions:
+  - id: bookmark-everything
+    text: Bookmark every question you were not sure about.
+    fix: At 705 level that is most hard questions; review time covers two or three. Bookmark only what you can act on.
+  relations:
+    requires:
+    - gs.review-edit
+  example: 'Bookmark: a guessed Data Sufficiency item with two options left, a table question where you may have read the wrong row. Do not bookmark: a Critical Reasoning question you merely felt unsure about.'
+  status: draft
+- id: gs.edit-rule
+  title: When to change an answer
+  kind: concept
+  core: true
+  definition: 'Advice: change an answer only when you can name the error: a misread, an arithmetic slip, a missed word such as not or except, or a guess you can now solve.'
+  misconceptions:
+  - id: feeling-change
+    text: Second thoughts in review are usually better than first answers.
+    fix: Without a named error, a change is a coin flip against an answer you reasoned out with full context.
+  - id: late-edit-counts-more
+    text: A changed answer counts more than the first one.
+    fix: GMAC lists this as a myth. Every answer counts the same.
+  relations:
+    requires:
+    - gs.review-edit
+  example: Changing because you notice you used 12 instead of 21 is a good edit. Changing because the other option now feels better is not.
+  status: draft
+- id: gs.section-order
+  title: Choosing the section order
+  kind: concept
+  core: false
+  definition: 'Fact: you choose the order of the three sections. Advice: decide it from your own mocks and fix it about two weeks before the exam.'
+  key_points:
+  - No published evidence shows that one order scores higher.
+  - 'Common reasons: weakest first while fresh, or strongest first for confidence.'
+  - The three sections count equally whatever the order.
+  misconceptions:
+  - id: decide-on-day
+    text: Decide the order on the day, by mood.
+    fix: An order you have not rehearsed adds a new variable on the day that matters most.
+  example: Try Verbal first in one mock and Quant first in the next; compare the Verbal score and how the third section felt.
+  status: draft
+- id: gs.optional-break
+  title: The optional break
+  kind: concept
+  core: false
+  definition: 'Fact: one optional 10-minute break, taken after the first or after the second section, not both.'
+  key_points:
+  - 'Advice: take it, and rehearse its position in mocks.'
+  - Treat 10 minutes as a hard limit; what happens on an overrun was not confirmed in the pages this topic relies on.
+  misconceptions:
+  - id: skip-break
+    text: Skipping the break saves energy and time.
+    fix: The break does not shorten the sections. Ten minutes of food, water and movement helps the last section.
+  relations:
+    requires:
+    - gs.section-order
+  example: 'Order Verbal, Quant, Data Insights with the break after Quant: 90 minutes, break, 45 minutes.'
+  status: draft
+- id: gs.error-log
+  title: Error log
+  kind: concept
+  core: true
+  definition: A record of every wrong answer, right guess and slow right answer, each with its cause, the trap chosen and a rule for next time.
+  key_points:
+  - 'Fields: source and ID, section and type, topic, time, result, cause, trap, rule, redo dates.'
+  - Log right guesses and slow right answers too.
+  - Count by cause and type every week; the top two lines set next week's practice.
+  misconceptions:
+  - id: answer-only
+    text: Writing down the question and the right answer is enough.
+    fix: Without a cause and a rule, the log does not change what you do next time.
+  - id: only-wrong
+    text: Only wrong answers belong in the log.
+    fix: A lucky guess is a future miss and a slow right answer is the cause of a rushed finish. Log both.
+  example: 'gd1, Data Sufficiency, 3:40, wrong, cause trap (C trap), rule: before choosing C, test each statement alone with two cases.'
+  status: draft
+- id: gs.error-causes
+  title: Error cause categories
+  kind: concept
+  core: false
+  definition: 'Six causes: content (did not know it), method (slow or wrong approach), execution (a named slip), misread (answered a different question), trap (understood the question, chose a designed distractor), timing (guessed or rushed because of the clock).'
+  key_points:
+  - 'Each cause has a different fix: content needs study, method needs a better approach, execution a check step, misread a habit of restating the question, trap a trap list, timing the cut rule.'
+  misconceptions:
+  - id: careless-label
+    text: Most of my errors are just careless.
+    fix: 'Careless names no fix. Name the slip: copied a number, dropped a sign, misread except.'
+  relations:
+    requires:
+    - gs.error-log
+  example: Solving for $x$ when the question asked for $x + 2$ is a misread. Picking the C answer in Data Sufficiency when statement (1) alone was enough is a trap.
+  status: draft
+- id: gs.behaviour-rule
+  title: The behaviour rule
+  kind: concept
+  core: false
+  definition: Every error log entry ends with one sentence of the form "When I see X, I do Y", specific enough to apply on the next question of that type.
+  misconceptions:
+  - id: vague-rule
+    text: A rule such as be more careful is enough.
+    fix: Name the trigger and the action, or the rule cannot be applied.
+  relations:
+    requires:
+    - gs.error-log
+  example: When a Quant question asks for an expression, I write the expression asked on the whiteboard before solving.
+  status: draft
+- id: gs.spaced-redo
+  title: Redo at 7 and 30 days
+  kind: concept
+  core: false
+  definition: Redo each logged question 7 days and 30 days later, untimed and without looking at the solution. A redo you miss goes back in the log with new dates.
+  misconceptions:
+  - id: delete-when-understood
+    text: Once I understand the explanation, the error is fixed.
+    fix: Understanding a solution is not the same as producing it a week later. The redo tests that.
+  relations:
+    requires:
+    - gs.error-log
+  example: 'Ten questions redone on day 7, eight right: the two misses get new redo dates and a sharper rule.'
+  status: draft
+- id: gs.mock-review
+  title: Reviewing a mock
+  kind: concept
+  core: true
+  definition: 'Advice: log the scores, re-solve every wrong and guessed question untimed before reading solutions, read the timing, find error clusters, log each item, and write three lines of actions.'
+  key_points:
+  - The plan budgets two days of review per mock.
+  - List every question above double the section average.
+  - The Official Practice Exam report includes time management and a time pressure index (GMAC).
+  misconceptions:
+  - id: read-solutions-first
+    text: Read the explanations first, then log.
+    fix: You then log the solution's reasoning, not your own error. Re-solve first.
+  - id: score-only
+    text: The total score is what a mock tells you.
+    fix: The total moves within the measurement error. The timing and the error pattern tell you what to change.
+  relations:
+    requires:
+    - gs.error-log
+  example: 'Six of nine Verbal errors fell in the last seven questions: a pacing problem, not a content problem.'
+  status: draft
+- id: gs.official-mocks
+  title: Using the official practice exams
+  kind: concept
+  core: false
+  definition: GMAC says the Official Practice Exams use the same algorithm, scoring and timing as the real exam. The free Starter Kit includes Exams 1 and 2. They are the only reliable score readings, so they are spaced and taken under real conditions.
+  misconceptions:
+  - id: burn-early
+    text: Take the free official exams back to back to see where you are.
+    fix: The second one then measures nothing new. Space them so each reading follows real study.
+  - id: third-party-predicts
+    text: A third-party mock total predicts the real score.
+    fix: Third-party tests do not share GMAC's item bank. Use them for pacing and review practice.
+  relations:
+    requires:
+    - gs.mock-review
+  example: 'Plan: Exam 1 as the diagnostic, Exam 2 after about four weeks of study, later exams bought and spaced through the last phase.'
+  status: draft
+- id: gs.taper
+  title: The last week
+  kind: concept
+  core: false
+  definition: 'Advice: the final official mock 5 to 14 days before the exam, at the time of your slot; then light error-log review, short sets, no new material in the last two days, no third-party mock, and sleep.'
+  misconceptions:
+  - id: cram
+    text: The last days are the time to fix a weak topic.
+    fix: A topic learned in two days is fragile under time pressure. Protect sleep and the routines you already have.
+  example: Monday final mock, Tuesday and Wednesday its review, Thursday and Friday short sets and the error log, Saturday exam.
+  status: draft
+- id: gs.test-day-logistics
+  title: Test-day logistics
+  kind: concept
+  core: true
+  definition: 'Facts: a current ID whose name, date of birth, photo and signature match your mba.com profile; arrive 30 minutes early; phones, watches and calculators go in a locker; 5 laminated pages and 2 dry-erase markers; calculator on screen in Data Insights only.'
+  key_points:
+  - Without a valid ID you forfeit the fee.
+  - At a test centre, if one ID lacks one required element, bring a second ID.
+  - Account changes at least 72 hours before the exam.
+  misconceptions:
+  - id: id-mismatch
+    text: A small name difference between ID and profile is fixed at check-in.
+    fix: The name must match exactly, and changes need 72 hours. Check it a week before.
+  example: 'Your profile shows one surname and your passport two: fix the profile at least 72 hours before the exam.'
+  status: draft
+- id: gs.delivery-mode
+  title: Test centre or online
+  kind: concept
+  core: false
+  definition: 'Fact: the same exam and the same score in both. Online needs a physical or digital whiteboard, no work computer, VPN or second monitor, and proctoring is only in English.'
+  misconceptions:
+  - id: online-different
+    text: Online scores are treated differently or count separately.
+    fix: Same exam, same score, and attempts in both formats count toward the same limit of five in 12 months.
+  relations:
+    requires:
+    - gs.test-day-logistics
+  example: A candidate worried about a home network failure picks the test centre, as `gmat/overview.md` recommends.
+  status: draft
+- id: gs.reset-routine
+  title: Resetting after a bad stretch
+  kind: concept
+  core: false
+  definition: 'Advice: a 15-second routine for a section that feels bad: notice the thought, one slow breath, check clock and question number only, read the next question as if it were the first.'
+  misconceptions:
+  - id: carry-over
+    text: A bad section should be analysed during the break so it does not happen again.
+    fix: Replaying it costs attention for the next section, which is scored separately. Leave it.
+  relations:
+    requires:
+    - gs.question-adaptive
+  example: 'After two hard Data Insights questions in a row: breath, clock shows 21:00 at question 12, on pace, next question.'
+  status: draft
+- id: gs.retake-decision
+  title: Deciding a retake
+  kind: concept
+  core: false
+  definition: 'Facts: you can retake after at least 16 days, with at most five attempts in a rolling 12 months. Plan: decide on the day from the unofficial score, and book within a day or two; do not pre-book, because a cancellation refunds only part of the fee.'
+  key_points:
+  - You have 48 hours from the official report's availability to send the five free reports.
+  - One sitting carries a standard error of 30 to 40 points on the total.
+  misconceptions:
+  - id: prebook
+    text: Pre-book the retake in case you need it.
+    fix: A cancelled booking returns only part of the fee. Book it the day you see the unofficial score.
+  relations:
+    requires:
+    - gs.score-scale
+  example: 'First attempt on a Saturday: the earliest retake is the Monday 16 days later.'
+  status: draft

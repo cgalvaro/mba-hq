@@ -1,0 +1,5 @@
+- id: dd.read
+  title: Read the data
+  definition: Find the line the question needs.
+  misconceptions:
+    - {id: one-tab, text: Reading one tab only., fix: Skim every tab first.}

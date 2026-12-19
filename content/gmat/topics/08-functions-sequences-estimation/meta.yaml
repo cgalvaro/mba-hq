@@ -1,0 +1,30 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gq8
+section: quant
+status: planned
+study_hours: 3
+objectives:
+- Apply function notation and composite and custom-defined operations.
+- Find terms and sums of arithmetic sequences; recognise geometric growth.
+- Handle recursively defined sequences by writing the first terms.
+- Estimate with rounding in a known direction and benchmark fractions.
+- Use answer-choice spread to decide how precise to be.
+question_types:
+- 'Problem solving: function evaluation, sequences, approximation'
+traps:
+- Misreading a custom operation
+- Off-by-one in the number of terms
+- Rounding in the wrong direction when options are close
+gmat_ninja:
+- series: Quant 11
+  title: Counting & Sequences
+  duration: '1:01:59'
+  url: https://www.youtube.com/watch?v=7x8fZ2wXZjI
+- series: Companion
+  title: Why Long GMAT Quant Questions Are Easier Than They Look
+  url: https://www.youtube.com/watch?v=sQAoNVcd07c
+- series: Companion
+  title: How to Manage Time on an Adaptive Test Like the GMAT
+  duration: '6:40'
+  url: https://www.youtube.com/watch?v=6NejHz-JL5U

@@ -1,0 +1,440 @@
+- id: gq.linear-equations
+  title: Linear equations in one variable
+  kind: concept
+  core: true
+  definition: An equation where the unknown appears only to the first power. Expand, collect the $x$ terms on one side and the constants on the other, then divide.
+  key_points:
+  - Clear fractions first by multiplying every term by the common denominator.
+  - 'A coefficient multiplies everything inside the bracket: $3(x - 4) = 3x - 12$.'
+  - Check the answer in the original equation; it takes five seconds.
+  misconceptions:
+  - id: move-sign
+    text: Moving a term across the equals sign without changing its sign.
+    fix: Moving $-5$ to the other side makes it $+5$. Do the same operation to both sides instead of 'moving' terms.
+  - id: distribute-partially
+    text: Multiplying only the first term inside a bracket.
+    fix: $3(x - 4)$ is $3x - 12$, not $3x - 4$.
+  example: '$\tfrac{x}{3} + \tfrac{x}{4} = 14$: multiply by 12, $7x = 168$, $x = 24$.'
+  status: draft
+- id: gq.linear-systems
+  title: Systems of linear equations
+  kind: steps
+  core: true
+  definition: Two or more linear equations that must hold at once. Solve by elimination (add or subtract multiples) or substitution.
+  key_points:
+  - 'Elimination is usually faster on the GMAT: scale so one variable cancels.'
+  - If the question asks for a combination such as $x + y$, try adding or subtracting the equations first.
+  - 'With three unknowns and two equations, a particular combination can still be fixed: write it as $m \cdot (\text{eq}_1) + n \cdot (\text{eq}_2)$.'
+  misconceptions:
+  - id: elimination-sign-slip
+    text: Adding a multiple of an equation when you meant to subtract it, or the reverse.
+    fix: Write the multipliers with their signs, $3 \cdot \text{eq}_1 - 2 \cdot \text{eq}_2$, and apply the same signs to the constants.
+  - id: count-unknowns
+    text: Two equations and three unknowns means no expression can be found.
+    fix: The variables are not fixed, but some combinations are. Test whether the target is a combination of the equations.
+  relations:
+    requires:
+    - gq.linear-equations
+  example: '$3x + 2y = 17$ and $2x + 3y = 13$: adding gives $x + y = 6$, subtracting gives $x - y = 4$, so $x = 5$, $y = 1$.'
+  status: draft
+- id: gq.system-solution-count
+  title: When a linear system has one, none or infinitely many solutions
+  kind: compare
+  core: true
+  definition: 'For $a_1x + b_1y = c_1$ and $a_2x + b_2y = c_2$: one solution if $a_1b_2 - a_2b_1 \ne 0$. If the left sides are proportional, there are infinitely many solutions when the constants share the same ratio and none when they do not.'
+  key_points:
+  - 'Proportional left sides, proportional constants: same line, infinitely many solutions.'
+  - 'Proportional left sides, different constant ratio: parallel lines, no solution.'
+  - A zero determinant alone does not tell you which of the two; always check the constants.
+  misconceptions:
+  - id: zero-det-infinite
+    text: A zero determinant means infinitely many solutions.
+    fix: It means not exactly one. Compare the constants to separate 'same line' from 'parallel lines'.
+  - id: ratio-inverted
+    text: Setting $\tfrac{a_1}{a_2} = \tfrac{b_2}{b_1}$ instead of $\tfrac{a_1}{a_2} = \tfrac{b_1}{b_2}$.
+    fix: Keep the same equation on top in every ratio.
+  relations:
+    requires:
+    - gq.linear-systems
+    confused_with:
+    - gd.equations-count
+  example: '$2x + 3y = 5$ and $4x + 6y = 10$: same line. $2x + 3y = 5$ and $4x + 6y = 7$: parallel, no solution.'
+  status: draft
+- id: gq.integer-linear-solutions
+  title: Integer solutions of a linear equation
+  kind: steps
+  core: true
+  definition: 'When $ax + by = c$ must hold in positive integers, find one solution, then step: $x$ changes by $\tfrac{b}{g}$ and $y$ by $\tfrac{a}{g}$ in opposite directions, with $g = \gcd(a, b)$.'
+  key_points:
+  - 'Use divisibility to find the first solution: in $7a + 4b = 100$, $7a$ must be a multiple of 4, so $a$ is.'
+  - Stop stepping when either variable stops being positive.
+  - Word problems with prices and item counts are this concept in disguise.
+  misconceptions:
+  - id: ignore-positivity
+    text: Counting a solution where one variable is zero or negative.
+    fix: Check both variables at each end of the list.
+  - id: ignore-integrality
+    text: Using a bound such as $3x < 62$ as if every value in it worked.
+    fix: Each candidate must also make the other variable an integer.
+  relations:
+    requires:
+    - gq.linear-equations
+  example: '$3x + 5y = 62$: $(19, 1)$, then $(14, 4)$, $(9, 7)$, $(4, 10)$. Four positive pairs.'
+  status: draft
+- id: gq.zero-product-property
+  title: Zero product property
+  kind: concept
+  core: true
+  definition: A product is zero exactly when at least one factor is zero. Solve polynomial equations by moving everything to one side and factoring.
+  misconceptions:
+  - id: divide-by-variable
+    text: Dividing both sides by a variable, such as $x^2 = 5x \Rightarrow x = 5$.
+    fix: 'Dividing by $x$ assumes $x \ne 0$ and loses that root. Factor instead: $x(x - 5) = 0$.'
+  - id: nonzero-product-split
+    text: From $(x - 1)(x - 2) = 6$, setting each factor equal to 6.
+    fix: The property only works with 0 on one side. Expand and rewrite as a quadratic equal to 0.
+  example: '$x^3 = 4x$: $x(x - 2)(x + 2) = 0$, so $x = 0, 2, -2$. Dividing by $x$ would give only $\pm 2$.'
+  status: draft
+- id: gq.factoring-quadratics
+  title: Factoring quadratics
+  kind: steps
+  core: true
+  definition: $x^2 + bx + c = (x - r)(x - s)$ where $r + s = -b$ and $rs = c$. The roots are $r$ and $s$, the numbers that make each factor zero.
+  key_points:
+  - Search for two numbers with product $c$ and sum $b$; the roots have the opposite signs of those numbers.
+  - With a leading coefficient, use the ac method or test simple fractions.
+  - 'Homogeneous forms such as $x^2 - 5xy + 6y^2$ factor the same way: $(x - 2y)(x - 3y)$.'
+  misconceptions:
+  - id: root-sign-flip
+    text: 'Reading the root from the factor with the wrong sign: $(x + 3) = 0$ gives $x = 3$.'
+    fix: 'Set the factor to zero: $x + 3 = 0 \Rightarrow x = -3$.'
+  relations:
+    requires:
+    - gq.zero-product-property
+  example: '$x^2 - x - 12$: product $-12$, sum $-1$: $-4$ and $3$, so $(x - 4)(x + 3)$ and the roots are $4$ and $-3$.'
+  status: draft
+- id: gq.special-products
+  title: Special products
+  kind: formula
+  core: true
+  definition: 'Three identities you must see instantly in both directions: $(a + b)^2 = a^2 + 2ab + b^2$, $(a - b)^2 = a^2 - 2ab + b^2$ and $a^2 - b^2 = (a + b)(a - b)$.'
+  key_points:
+  - $a^2 + b^2 = (a + b)^2 - 2ab = (a - b)^2 + 2ab$.
+  - $(a + b)^2 - (a - b)^2 = 4ab$.
+  - $x^2 + \tfrac{1}{x^2} = \left(x + \tfrac{1}{x}\right)^2 - 2$.
+  misconceptions:
+  - id: square-of-sum
+    text: $(a + b)^2 = a^2 + b^2$.
+    fix: 'The middle term $2ab$ is always there. Check with $a = b = 1$: $4 \ne 2$.'
+  - id: middle-term-sign
+    text: Getting the sign of $2ab$ wrong when moving between $(a - b)^2$ and $a^2 + b^2$.
+    fix: $(a - b)^2 = a^2 + b^2 - 2ab$, so $a^2 + b^2 = (a - b)^2 + 2ab$.
+  - id: sum-difference-swap
+    text: Giving $a^2 + b^2$ or $(a + b)^2$ when the question asks for $a^2 - b^2$, or the reverse.
+    fix: Write the target expression down before computing and match it to its identity.
+  blocks:
+  - type: formula
+    tex:
+    - (a \pm b)^2 = a^2 \pm 2ab + b^2
+    - a^2 - b^2 = (a + b)(a - b)
+  example: '$x - y = 5$, $xy = 6$: $x^2 + y^2 = 25 + 12 = 37$ and $(x + y)^2 = 37 + 12 = 49$.'
+  status: draft
+- id: gq.discriminant
+  title: Discriminant and the number of real roots
+  kind: formula
+  core: true
+  definition: For $ax^2 + bx + c = 0$, $D = b^2 - 4ac$. Two real roots if $D > 0$, one (a double root) if $D = 0$, none if $D < 0$.
+  key_points:
+  - $x^2 + bx + c$ is positive for every $x$ exactly when $D < 0$ (with $a > 0$).
+  - 'Completing the square gives the same test and the minimum value: $x^2 + 4x + k = (x + 2)^2 + (k - 4)$.'
+  misconceptions:
+  - id: b-squared-only
+    text: Setting $k = b^2$ for a double root of $x^2 + bx + k$.
+    fix: The condition is $b^2 = 4k$, so $k = (b/2)^2$.
+  - id: boundary
+    text: Treating $D = 0$ as 'always positive'.
+    fix: With $D = 0$ the expression touches 0 at the vertex. Strictly positive needs $D < 0$.
+  blocks:
+  - type: formula
+    tex:
+    - D = b^2 - 4ac
+    - x = \frac{-b \pm \sqrt{D}}{2a}
+  example: '$x^2 + 6x + k$ has one root when $36 = 4k$, $k = 9$: $(x + 3)^2$.'
+  status: draft
+- id: gq.vieta
+  title: Sum and product of roots (Vieta)
+  kind: formula
+  core: true
+  definition: The roots of $ax^2 + bx + c = 0$ satisfy $r + s = -\tfrac{b}{a}$ and $rs = \tfrac{c}{a}$, whether or not they are integers.
+  key_points:
+  - Use it to get symmetric expressions such as $r^2 + s^2$ or $\tfrac{1}{r} + \tfrac{1}{s}$ without finding the roots.
+  - Given one root, the other follows from the product (or the sum).
+  - Integer-root questions reduce to factor pairs of $\tfrac{c}{a}$.
+  misconceptions:
+  - id: sum-sign
+    text: Taking the sum of roots as $+\tfrac{b}{a}$.
+    fix: $r + s = -\tfrac{b}{a}$. In $x^2 + 5x - 24$ the roots $3$ and $-8$ sum to $-5$.
+  - id: ignore-leading-coefficient
+    text: Using $-b$ and $c$ when $a \ne 1$.
+    fix: 'Divide by $a$ first: $2x^2 - 10x + 7$ has sum 5 and product $\tfrac{7}{2}$.'
+  relations:
+    requires:
+    - gq.factoring-quadratics
+  blocks:
+  - type: formula
+    tex:
+    - r + s = -\frac{b}{a}
+    - rs = \frac{c}{a}
+  example: '$2x^2 - 10x + 7 = 0$: $r^2 + s^2 = 5^2 - 2 \cdot \tfrac{7}{2} = 18$.'
+  status: draft
+- id: gq.extraneous-roots
+  title: Extraneous roots and forbidden values
+  kind: concept
+  core: true
+  definition: Squaring both sides or multiplying by an expression that contains $x$ can create solutions the original equation does not have. Values that make a denominator zero are never solutions.
+  key_points:
+  - Before clearing denominators, write the forbidden values.
+  - For $\sqrt{A} = B$, require $B \ge 0$ as well as $A = B^2$.
+  - Check every candidate in the original equation.
+  misconceptions:
+  - id: keep-extraneous
+    text: Keeping every root of the squared equation.
+    fix: A square root is never negative. Reject roots that make the other side negative.
+  - id: excluded-value
+    text: Accepting a root that makes a denominator zero.
+    fix: Cross-multiplying hides the restriction. Write $x \ne \ldots$ first.
+  relations:
+    requires:
+    - gq.factoring-quadratics
+  example: '$\sqrt{x + 7} = x - 5$: squaring gives $x = 2$ or $9$, but $x = 2$ makes the right side $-3$. Only $x = 9$.'
+  status: draft
+- id: gq.linear-inequalities
+  title: Linear inequalities
+  kind: concept
+  core: true
+  definition: Solve like an equation, except that multiplying or dividing by a negative number reverses the inequality.
+  key_points:
+  - Adding or subtracting anything keeps the direction.
+  - Never multiply by a variable unless you know its sign.
+  misconceptions:
+  - id: no-flip
+    text: Dividing by a negative number and keeping the direction.
+    fix: '$-2x > 6$ means $x < -3$. Check with one value: $x = -4$ gives $8 > 6$.'
+  relations:
+    requires:
+    - gq.linear-equations
+  example: $5 - 2x > 11 \Rightarrow -2x > 6 \Rightarrow x < -3$.
+  status: draft
+- id: gq.compound-inequalities
+  title: Compound inequalities and combining ranges
+  kind: concept
+  core: true
+  definition: A chain such as $3 < 2x - 5 \le 11$ is solved by doing the same operation to all three parts. Inequalities pointing the same way can be added, never subtracted.
+  key_points:
+  - Track which ends are strict; integer counts depend on it.
+  - To bound $x - y$, add $x$'s range to the range of $-y$ (whose ends swap).
+  - Count integers in a range by listing the first and last, then last minus first plus one.
+  misconceptions:
+  - id: subtract-inequalities
+    text: 'Subtracting inequalities term by term: from $a < b$ and $c < d$ concluding $a - c < b - d$.'
+    fix: 'Negate the second ($-d < -c$) and add: $a - d < b - c$.'
+  - id: endpoint-slip
+    text: Including an endpoint that the strict inequality excludes, or dropping one it includes.
+    fix: Plug each endpoint into the original inequality before counting.
+  relations:
+    requires:
+    - gq.linear-inequalities
+  example: '$3 < 2x - 5 \le 11 \Rightarrow 4 < x \le 8$: integers 5, 6, 7, 8.'
+  status: draft
+- id: gq.inequality-extremes
+  title: Extreme values from ranges
+  kind: steps
+  core: true
+  definition: Given ranges for $x$ and $y$, the extremes of a sum or difference come from matching ends; the extremes of a product come from testing all four corner pairs.
+  key_points:
+  - Max of $x - y$ is max $x$ minus min $y$.
+  - For $xy$, two negatives can give the maximum; check every corner.
+  - For $x^2$, the minimum is 0 if the range contains 0, not an endpoint.
+  - With strict inequalities the extremes are limits, not attained values.
+  misconceptions:
+  - id: matching-endpoints
+    text: Using the largest value of both variables to maximise a difference or a product with a minus sign.
+    fix: Ask what each variable does to the expression and pick its end accordingly.
+  - id: corner-miss
+    text: Checking only some corners of a product.
+    fix: Write all four products, $x_{\min}y_{\min}$, $x_{\min}y_{\max}$, $x_{\max}y_{\min}$, $x_{\max}y_{\max}$.
+  - id: open-endpoint
+    text: Treating an extreme as reachable when the endpoints are excluded.
+    fix: With $<$ the value can get as close as you like but never equal the corner product.
+  relations:
+    requires:
+    - gq.compound-inequalities
+  example: '$-5 \le a \le 2$, $-3 \le b \le 4$: corners $15, -20, -6, 8$, so $-20 \le ab \le 15$.'
+  status: draft
+- id: gq.quadratic-inequalities
+  title: Quadratic inequalities
+  kind: steps
+  core: true
+  definition: Factor, mark the roots on a number line and read the sign. An upward parabola is negative between its roots and positive outside them.
+  key_points:
+  - $x^2 < k$ (with $k > 0$) means $-\sqrt{k} < x < \sqrt{k}$; $x^2 > k$ means $x < -\sqrt{k}$ or $x > \sqrt{k}$.
+  - Strict or not decides whether the roots are included.
+  misconceptions:
+  - id: root-one-side
+    text: 'Taking a square root of one side only: $x^2 < 9 \Rightarrow x < 3$.'
+    fix: $x^2 < 9 \iff |x| < 3 \iff -3 < x < 3$.
+  - id: inside-outside
+    text: Swapping 'between the roots' and 'outside the roots'.
+    fix: Test one value, such as 0, to see which region you need.
+  relations:
+    requires:
+    - gq.factoring-quadratics
+  example: $x^2 - 2x - 15 < 0 \iff (x - 5)(x + 3) < 0 \iff -3 < x < 5$.
+  status: draft
+- id: gq.rational-inequalities
+  title: Inequalities with the variable in a denominator
+  kind: steps
+  core: false
+  definition: Bring everything to one side as a single fraction, find where the numerator and the denominator are zero, and read the sign on a number line. Points that zero the denominator are always excluded.
+  misconceptions:
+  - id: multiply-unknown-sign
+    text: Multiplying both sides by an expression such as $x - 1$ without knowing its sign.
+    fix: Subtract instead and compare the fraction with 0, or multiply by the square of the denominator.
+  - id: include-excluded
+    text: Including a value that makes the denominator zero because the inequality is non-strict.
+    fix: $\le$ includes the numerator's zeros only.
+  relations:
+    requires:
+    - gq.quadratic-inequalities
+  example: $\tfrac{x}{x - 1} > 2 \iff \tfrac{2 - x}{x - 1} > 0 \iff 1 < x < 2$.
+  status: draft
+- id: gq.absolute-value
+  title: Absolute value as distance
+  kind: concept
+  core: true
+  definition: $|x - a|$ is the distance from $x$ to $a$ on the number line. So $|x - a| = d$ with $d > 0$ has two solutions, $a + d$ and $a - d$.
+  key_points:
+  - $|A| = |B|$ means $A = B$ or $A = -B$.
+  - $|A| = B$ needs $B \ge 0$; check each case.
+  - The two solutions of $|x - a| = d$ sum to $2a$.
+  misconceptions:
+  - id: one-case-only
+    text: Solving only the positive case.
+    fix: Write both cases every time, then check each.
+  - id: abs-sign-slip
+    text: 'Solving the negative case with a sign error: $x - 3 = -7 \Rightarrow x = -10$.'
+    fix: 'Add 3 to both sides: $x = -4$. The solutions are $a \pm d$.'
+  example: '$|x - 3| = 7$: $x = 10$ or $x = -4$.'
+  status: draft
+- id: gq.absolute-value-inequalities
+  title: Absolute value inequalities
+  kind: formula
+  core: true
+  definition: $|x - a| < r$ means $a - r < x < a + r$ (inside an interval). $|x - a| > r$ means $x < a - r$ or $x > a + r$ (two rays).
+  key_points:
+  - Any interval $p < x < q$ is $|x - \tfrac{p + q}{2}| < \tfrac{q - p}{2}$.
+  - $|x + a|$ is the distance to $-a$, not to $a$.
+  misconceptions:
+  - id: center-sign
+    text: Reading $|x + 4|$ as the distance to $+4$.
+    fix: '$|x + 4| = |x - (-4)|$: the centre is $-4$.'
+  - id: center-radius-swap
+    text: Using the radius as the centre or the reverse.
+    fix: Centre is the midpoint, radius is half the width.
+  - id: wrong-region
+    text: Giving the inside region for a 'greater than' inequality or the reverse.
+    fix: $<$ is inside, $>$ is outside. Test one point.
+  relations:
+    requires:
+    - gq.absolute-value
+  blocks:
+  - type: formula
+    tex:
+    - '|x - a| < r \iff a - r < x < a + r'
+  example: $-3 < x < 11$ is $|x - 4| < 7$.
+  status: draft
+- id: gq.piecewise-absolute
+  title: Sums and comparisons of absolute values
+  kind: concept
+  core: false
+  definition: $|x - a| + |x - b|$ is the total distance to $a$ and $b$. It equals $|a - b|$ for every $x$ between them and grows outside. $|x - a| > |x - b|$ says $x$ is closer to $b$, so the boundary is the midpoint.
+  key_points:
+  - Split the line at the points where each bracket is zero and solve each piece.
+  - In the middle piece the $x$ terms can cancel; then the equation is true for the whole piece or for none of it.
+  misconceptions:
+  - id: endpoints-only
+    text: Solving the outer pieces only and missing the whole middle interval.
+    fix: Always solve the middle piece too.
+  - id: identity-as-contradiction
+    text: Reading '$8 = 8$' in a piece as 'no solution'.
+    fix: A true identity means every $x$ in that piece is a solution.
+  - id: equidistant-point
+    text: Including the midpoint in a strict comparison of distances.
+    fix: At the midpoint the two distances are equal.
+  relations:
+    requires:
+    - gq.absolute-value
+  example: $|x + 3| + |x - 5| = 8$ holds for all $-3 \le x \le 5$; $= 10$ holds only at $x = -4$ and $x = 6$.
+  status: draft
+- id: gq.sqrt-of-square
+  title: The square root of a square
+  kind: formula
+  core: true
+  definition: $\sqrt{x^2} = |x|$ for every real $x$. The radical sign means the non-negative root.
+  misconceptions:
+  - id: root-of-square-is-x
+    text: Simplifying $\sqrt{(x + 2)^2}$ to $x + 2$ without checking the sign.
+    fix: It is $|x + 2|$, which equals $-(x + 2)$ when $x < -2$.
+  relations:
+    requires:
+    - gq.absolute-value
+  example: 'If $x < -2$: $\sqrt{(x + 2)^2} = -x - 2$.'
+  status: draft
+- id: gq.abs-triangle-inequality
+  title: Triangle inequality for absolute values
+  kind: concept
+  core: false
+  definition: $|a + b| \le |a| + |b|$, with equality exactly when $ab \ge 0$. Equivalently $|a - b| = |a| + |b|$ exactly when $ab \le 0$.
+  key_points:
+  - $|a + b| < |a| + |b|$ means $a$ and $b$ have strictly opposite signs.
+  - Zero belongs to both equality cases; it decides many 'must be true' answers.
+  misconceptions:
+  - id: abs-additive
+    text: $|a + b| = |a| + |b|$ always.
+    fix: $|3 + (-5)| = 2$, not 8.
+  - id: strict-sign
+    text: Forgetting that $a = 0$ or $b = 0$ also satisfies the equality.
+    fix: Write the condition with $\le$ or $\ge$ and test 0.
+  relations:
+    requires:
+    - gq.absolute-value
+  example: '$|a - b| = |a| + |b|$ with $a = -1$, $b = 2$: $3 = 3$, and $ab = -2 \le 0$.'
+  status: draft
+- id: gq.quadratic-form-substitution
+  title: Quadratics in disguise
+  kind: steps
+  core: false
+  definition: Expressions such as $x^4 - 13x^2 + 36$, $(x^2 - 5)^2 < 16$ or $x^2 - 5xy + 6y^2 = 0$ become ordinary quadratics after a substitution ($u = x^2$, $u = x^2 - 5$, $t = \tfrac{x}{y}$).
+  key_points:
+  - 'After solving for $u$, go back to $x$: $x^2 = 4$ gives two values.'
+  - For homogeneous forms, divide by $y^2$ (allowed when $y \ne 0$) and solve for the ratio.
+  misconceptions:
+  - id: drop-negative-root
+    text: Keeping only $x = 2$ from $x^2 = 4$.
+    fix: $x^2 = 4 \iff x = \pm 2$.
+  relations:
+    requires:
+    - gq.factoring-quadratics
+  example: '$x^4 - 13x^2 + 36 = 0$: $u^2 - 13u + 36 = 0$, $u = 4$ or $9$, so $x = \pm 2, \pm 3$.'
+  status: draft
+- id: gq.backsolving
+  title: Backsolving and test values
+  kind: steps
+  core: true
+  definition: Plug the answer choices into the stem, or pick values that satisfy the stem, instead of doing the algebra. Numeric choices are in ascending order, so start with the middle one.
+  key_points:
+  - For 'which range' or 'which set' questions, one test value usually eliminates three options.
+  - Pick test values on both sides of every critical point and at the critical points themselves.
+  - For 'could be' questions find one working case; for 'must be' find one counterexample.
+  example: '$\tfrac{x}{x - 1} > 2$: $x = 0$ fails and $x = 1.5$ works, which eliminates every option except $1 < x < 2$.'
+  status: draft

@@ -1,0 +1,40 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gv3
+section: verbal
+status: planned
+study_hours: 8
+objectives:
+- Pick inferences that must be true from the facts, rejecting the plausible but unforced.
+- Resolve paradoxes with a fact that makes both sides true at once.
+- Label boldface parts as conclusion, premise, intermediate conclusion or counterpoint, and their relation.
+- Describe the method of an argument or a reply in abstract terms.
+question_types:
+- 'CR: inference / must be true'
+- 'CR: explain the discrepancy'
+- 'CR: boldface'
+- 'CR: method of reasoning'
+traps:
+- Inferences that are likely but not certain
+- Paradox options that explain only one side
+- Word matching in boldface descriptions
+- Too-strong inference language
+gmat_ninja:
+- series: CR 6
+  title: Falling in love with an answer choice
+  duration: '32:34'
+  url: https://www.youtube.com/watch?v=H7AyAmiIaBI
+- series: CR 8
+  title: Word Matching
+  duration: '27:49'
+  url: https://www.youtube.com/watch?v=L-rfYY0v44s
+- series: CR 9
+  title: Rejecting Imperfect Answer Choices
+  duration: '34:50'
+  url: https://www.youtube.com/watch?v=4YqOQYVfcsk
+- series: Companion
+  title: Don't Fall in Love on GMAT Critical Reasoning
+  url: https://www.youtube.com/watch?v=zmZNgX-DuL4
+- series: Companion
+  title: Don't Be a Perfectionist on GMAT Verbal
+  url: https://www.youtube.com/watch?v=ej0q9HGLnl0

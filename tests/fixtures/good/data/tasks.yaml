@@ -1,0 +1,44 @@
+- id: gmat-diagnostic
+  title: Take an official diagnostic mock
+  track: gmat
+  status: todo
+  priority: high
+  due: 2027-01-10
+  page: gmat/plan.md
+  notes: Use Official Practice Exam 1.
+  why: It decides your study track.
+  when: now
+- id: gmat-book
+  title: Buy the official guide
+  track: gmat
+  status: done
+  priority: medium
+- id: rdp-gpa
+  title: Send transcript GPA
+  track: scholarships
+  status: waiting-alvaro
+  priority: high
+  due: 2026-12-12
+  page: scholarships/programs/rafael-del-pino.md
+- id: rdp-letters
+  title: Ask two recommenders for the scholarship
+  track: scholarships
+  status: doing
+  priority: medium
+  due: 2027-01-20
+- id: mba-shortlist
+  title: Fix the school shortlist and rounds
+  track: mba
+  status: todo
+  priority: medium
+  page: mba/schools/stanford-gsb.md
+- id: profile-volunteer
+  title: Pick a volunteering commitment aligned with the story
+  track: profile
+  status: todo
+  priority: low
+- id: profile-linkedin
+  title: Refresh LinkedIn headline
+  track: profile
+  status: blocked
+  priority: low

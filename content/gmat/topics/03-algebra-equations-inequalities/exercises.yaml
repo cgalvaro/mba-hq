@@ -1,0 +1,211 @@
+- id: gq3.x01
+  concepts:
+  - gq.linear-systems
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Elimination with unequal coefficients
+  statement: Solve $4x - 3y = 10$ and $6x + 5y = 34$.
+  hints:
+  - 'Make the $x$ coefficients equal: multiply the first by 3 and the second by 2.'
+  steps:
+  - 'Safe method, step 1: $3 \times$ first: $12x - 9y = 30$. $2 \times$ second: $12x + 10y = 68$.'
+  - 'Step 2: subtract: $19y = 38$, so $y = 2$.'
+  - 'Step 3: back into the first: $4x - 6 = 10$, $x = 4$.'
+  - 'Step 4: check in the second: $24 + 10 = 34$.'
+  result: $x = 4$, $y = 2$.
+  alternatives: 'Fast method: eliminate the variable with the smaller LCM of coefficients (here $x$, LCM 12, rather than $y$, LCM 15). If the answer choices give values, plug the middle choice into both equations instead.'
+  status: draft
+- id: gq3.x02
+  concepts:
+  - gq.absolute-value
+  - gq.extraneous-roots
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Absolute value equal to an expression
+  statement: Solve $|x - 4| = 2x + 1$.
+  hints:
+  - Split into $x - 4 = 2x + 1$ and $x - 4 = -(2x + 1)$.
+  - The right side must not be negative.
+  steps:
+  - 'Safe method, step 1: case $x - 4 = 2x + 1$ gives $x = -5$.'
+  - 'Step 2: check: the right side is $2(-5) + 1 = -9 < 0$, impossible for an absolute value. Reject.'
+  - 'Step 3: case $x - 4 = -2x - 1$ gives $3x = 3$, $x = 1$.'
+  - 'Step 4: check: $|1 - 4| = 3$ and $2(1) + 1 = 3$. Keep.'
+  result: $x = 1$ only.
+  alternatives: 'Fast method: write the condition $2x + 1 \ge 0$, so $x \ge -\tfrac12$, before solving. Then $x = -5$ is rejected the moment it appears.'
+  status: draft
+- id: gq3.x03
+  concepts:
+  - gq.factoring-quadratics
+  - gq.vieta
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Factoring with a leading coefficient
+  statement: Solve $3x^2 - 7x - 6 = 0$ and confirm the sum and product of the roots.
+  hints:
+  - Find two numbers with product $3 \times (-6) = -18$ and sum $-7$.
+  steps:
+  - 'Safe method, step 1: $-9$ and $2$. Split: $3x^2 - 9x + 2x - 6$.'
+  - 'Step 2: group: $3x(x - 3) + 2(x - 3) = (3x + 2)(x - 3)$.'
+  - 'Step 3: roots $x = 3$ and $x = -\tfrac{2}{3}$.'
+  - 'Step 4: check with Vieta: sum $3 - \tfrac23 = \tfrac73 = -\tfrac{-7}{3}$; product $-2 = \tfrac{-6}{3}$.'
+  result: $x = 3$ or $x = -\tfrac{2}{3}$; sum $\tfrac{7}{3}$, product $-2$.
+  alternatives: 'Fast method: test the rational candidates $\pm\tfrac{\text{factor of } 6}{\text{factor of } 3}$; $x = 3$ gives $27 - 21 - 6 = 0$. Then the product $\tfrac{c}{a} = -2$ gives the other root $-\tfrac{2}{3}$ at once.'
+  status: draft
+- id: gq3.x04
+  concepts:
+  - gq.special-products
+  - gd.combined-expressions
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Powers of x + 1/x
+  statement: If $x + \tfrac{1}{x} = 5$, find $x^2 + \tfrac{1}{x^2}$ and $x^3 + \tfrac{1}{x^3}$.
+  hints:
+  - Square $x + \tfrac1x$. The cross term is $2 \cdot x \cdot \tfrac1x = 2$.
+  - For the cube, expand $(x + \tfrac1x)^3$.
+  steps:
+  - 'Safe method, step 1: $\left(x + \tfrac1x\right)^2 = x^2 + 2 + \tfrac{1}{x^2} = 25$, so $x^2 + \tfrac{1}{x^2} = 23$.'
+  - 'Step 2: $\left(x + \tfrac1x\right)^3 = x^3 + \tfrac{1}{x^3} + 3\left(x + \tfrac1x\right) = 125$.'
+  - 'Step 3: $x^3 + \tfrac{1}{x^3} = 125 - 15 = 110$.'
+  result: $23$ and $110$.
+  alternatives: 'Fast method: with $s = x + \tfrac1x$, remember $s^2 - 2$ and $s^3 - 3s$. Check: solving $x^2 - 5x + 1 = 0$ gives $x \approx 4.79$, and $4.79^2 + 4.79^{-2} \approx 22.96 + 0.04 = 23$.'
+  status: draft
+- id: gq3.x05
+  concepts:
+  - gq.inequality-extremes
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Three ranges from the same two intervals
+  statement: If $-3 \le x \le 5$ and $-4 \le y \le 2$, find the ranges of $x - y$, $xy$ and $x^2 - y$.
+  hints:
+  - For $xy$, list all four corner products.
+  - For $x^2$, the range of $x$ contains 0.
+  steps:
+  - 'Safe method, step 1: $x - y$: least $-3 - 2 = -5$, greatest $5 - (-4) = 9$.'
+  - 'Step 2: $xy$ corners: $(-3)(-4) = 12$, $(-3)(2) = -6$, $5(-4) = -20$, $5 \cdot 2 = 10$. So $-20 \le xy \le 12$.'
+  - 'Step 3: $x^2$ runs from 0 (at $x = 0$) to 25 (at $x = 5$), not from 9 to 25.'
+  - 'Step 4: $x^2 - y$: least $0 - 2 = -2$, greatest $25 + 4 = 29$.'
+  result: $-5 \le x - y \le 9$, $-20 \le xy \le 12$, $-2 \le x^2 - y \le 29$.
+  alternatives: 'Fast method: for each variable, ask whether the expression rises or falls with it, then take that end. Only products and squares need the full corner check or the zero check.'
+  status: draft
+- id: gq3.x06
+  concepts:
+  - gq.rational-inequalities
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: A fraction compared with a number
+  statement: Solve $\dfrac{x + 1}{x - 3} \ge 2$.
+  hints:
+  - Do not multiply by $x - 3$; its sign is unknown.
+  - Subtract 2 and write one fraction.
+  steps:
+  - 'Safe method, step 1: $\tfrac{x + 1}{x - 3} - 2 = \tfrac{x + 1 - 2x + 6}{x - 3} = \tfrac{7 - x}{x - 3} \ge 0$.'
+  - 'Step 2: critical points $x = 7$ (numerator zero, allowed) and $x = 3$ (denominator zero, excluded).'
+  - 'Step 3: test one value per region. $x = 0$: $\tfrac{7}{-3} < 0$. $x = 5$: $\tfrac{2}{2} > 0$. $x = 8$: $\tfrac{-1}{5} < 0$.'
+  - 'Step 4: keep $3 < x \le 7$. Check $x = 7$: $\tfrac{8}{4} = 2 \ge 2$.'
+  result: $3 < x \le 7$.
+  alternatives: 'Fast method: test one value in each answer range (for example 0, 5 and 8) in the original inequality, and check the critical points last. The excluded denominator zero is always an open end.'
+  status: draft
+- id: gq3.x07
+  concepts:
+  - gq.piecewise-absolute
+  - gq.absolute-value-inequalities
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Sum of two distances below a bound
+  statement: Solve $|x - 1| + |x + 5| < 10$ and count the integer solutions.
+  hints:
+  - The sum of the distances to 1 and $-5$ is at least 6, the gap between them.
+  - Outside the interval, the sum grows by 2 for each unit you move.
+  steps:
+  - 'Safe method, step 1: for $x \ge 1$: $(x - 1) + (x + 5) = 2x + 4 < 10$, so $x < 3$.'
+  - 'Step 2: for $-5 \le x < 1$: $(1 - x) + (x + 5) = 6 < 10$, always true.'
+  - 'Step 3: for $x < -5$: $(1 - x) - (x + 5) = -2x - 4 < 10$, so $x > -7$.'
+  - 'Step 4: together $-7 < x < 3$. Integers $-6$ to $2$: nine of them.'
+  result: $-7 < x < 3$; 9 integers.
+  alternatives: 'Fast method: the centre of $-5$ and $1$ is $-2$. The sum equals $2|x + 2|$ outside the interval, so $2|x + 2| < 10$ gives $|x + 2| < 5$, $-7 < x < 3$ (and the middle is inside anyway).'
+  status: draft
+- id: gq3.x08
+  concepts:
+  - gq.integer-linear-solutions
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Spending an exact amount
+  statement: A shop sells mugs at \$7 and bowls at \$3. A customer spends exactly \$59 and buys at least one of each. What is the greatest number of items the customer can buy?
+  hints:
+  - Write $7m + 3b = 59$ with $m, b \ge 1$.
+  - More items means more of the cheaper bowls.
+  steps:
+  - 'Safe method, step 1: $59 - 7m$ must be a positive multiple of 3. $m = 1$: 52, no. $m = 2$: 45, yes, $b = 15$.'
+  - 'Step 2: further solutions step $m$ up by 3 and $b$ down by 7: $(5, 8)$, $(8, 1)$. Next, $(11, -6)$, is not allowed.'
+  - 'Step 3: totals: $17$, $13$, $9$.'
+  - 'Step 4: the greatest is 17 items: 2 mugs and 15 bowls. Check: $14 + 45 = 59$.'
+  result: 17 items (2 mugs, 15 bowls).
+  alternatives: 'Fast method: to maximise the count, minimise the expensive item. Try $m = 1, 2, \ldots$ and stop at the first $m$ that makes $59 - 7m$ divisible by 3.'
+  status: draft
+- id: gq3.x09
+  concepts:
+  - gq.system-solution-count
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: A system with two parameters
+  statement: For which values of $a$ and $b$ does the system $2x + ay = 6$ and $ax + 8y = b$ have exactly one solution, no solution, or infinitely many solutions?
+  hints:
+  - Exactly one solution when $2 \cdot 8 - a \cdot a \ne 0$.
+  - For the zero-determinant values of $a$, compare the constants.
+  steps:
+  - 'Safe method, step 1: $16 - a^2 = 0$ at $a = \pm 4$. For every other $a$ there is exactly one solution, whatever $b$ is.'
+  - 'Step 2: $a = 4$: the first equation is $x + 2y = 3$ and the second $4x + 8y = b$, that is $x + 2y = \tfrac{b}{4}$. Same line if $b = 12$, parallel otherwise.'
+  - 'Step 3: $a = -4$: the first is $x - 2y = 3$ and the second $-4x + 8y = b$, that is $x - 2y = -\tfrac{b}{4}$. Same line if $b = -12$, parallel otherwise.'
+  - 'Step 4: summary below.'
+  result: One solution if $a \ne \pm 4$. Infinitely many if $(a, b) = (4, 12)$ or $(-4, -12)$. No solution if $a = \pm 4$ with any other $b$.
+  alternatives: 'Fast method: for infinitely many solutions every ratio must match: $\tfrac{2}{a} = \tfrac{a}{8} = \tfrac{6}{b}$. The first gives $a = \pm 4$, the second $b = \tfrac{6a}{2} = 3a$. Remember the sign of $a$ carries into $b$.'
+  status: draft
+- id: gq3.x10
+  concepts:
+  - gq.vieta
+  - gq.discriminant
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: A condition on the roots
+  statement: The roots of $x^2 - 8x + k = 0$ are real, and one root is three times the other. Find $k$.
+  hints:
+  - Call the roots $s$ and $3s$.
+  - Use the sum of the roots first; it does not involve $k$.
+  steps:
+  - 'Safe method, step 1: $s + 3s = 8$, so $s = 2$ and the roots are 2 and 6.'
+  - 'Step 2: $k = rs = 2 \times 6 = 12$.'
+  - 'Step 3: check: $x^2 - 8x + 12 = (x - 2)(x - 6)$, and the discriminant $64 - 48 = 16 > 0$.'
+  result: $k = 12$.
+  alternatives: 'Fast method: a condition that links the roots plus the known sum fixes both roots; the product then gives $k$. Use the discriminant only to confirm the roots are real.'
+  status: draft

@@ -1,0 +1,12 @@
+- q: How much algebra is on the current GMAT Quant section?
+  a: Algebra and arithmetic make up the whole Quant section since geometry was removed, and equations, inequalities and absolute value sit inside many word problems. Expect several questions that are pure algebra and many more where an equation is the main step.
+- q: Should I solve algebraically or plug in the answer choices?
+  a: Plug in when the choices are numbers and the equation is awkward, starting with the middle choice. Use test values when the choices are ranges or expressions. Solve algebraically when a short manipulation, such as adding the equations, gives the answer directly.
+- q: When can I divide both sides by a variable?
+  a: Only when you know it is not zero, and for inequalities only when you also know its sign. Otherwise factor (for equations) or move everything to one side and compare with zero (for inequalities).
+- q: Do two equations always give a unique solution for two unknowns?
+  a: No. Linear equations with proportional left sides give no solution or infinitely many, and non-linear equations can give several solutions. Check the ratios of the coefficients and constants rather than counting equations.
+- q: What is the fastest way to handle absolute value?
+  a: Read $|x - a|$ as the distance from $x$ to $a$. Most equations and inequalities then become a picture on the number line. Fall back on cases when the expression inside is complicated, and check every case.
+- q: How do I avoid extraneous roots?
+  a: Write the forbidden values (zero denominators, negative square roots) before solving, and check each root in the original equation. It costs seconds and protects against the most common trap answer.

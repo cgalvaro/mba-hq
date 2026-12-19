@@ -1,0 +1,33 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gq3
+section: quant
+status: planned
+study_hours: 5
+objectives:
+- Solve 2x2 linear systems by elimination and spot dependent or inconsistent systems.
+- Factor quadratics, use the special products and Vieta's sum and product of roots.
+- Solve inequalities, flipping the sign when multiplying by a negative, and combine ranges.
+- Solve absolute value equations and inequalities by cases or as distances on the number line.
+- Find the value of a combined expression (x + y, x/y) directly.
+question_types:
+- 'Problem solving: solve, find an expression, find a range'
+- Data Sufficiency on equations and inequalities (heavy overlap with gd1)
+traps:
+- Dividing by a variable that could be zero or negative
+- Forgetting the second root or the negative case of an absolute value
+- Assuming two equations always give a unique solution
+- Squaring both sides and keeping an extraneous root
+gmat_ninja:
+- series: Quant 2
+  title: Linear Algebra
+  duration: '1:15:55'
+  url: https://www.youtube.com/watch?v=TqaVOzwUQGk
+- series: Quant 3
+  title: Quadratics
+  duration: '1:10:06'
+  url: https://www.youtube.com/watch?v=cmpDVLHzT3w
+- series: Quant 5
+  title: Inequalities & Absolute Values
+  duration: '59:53'
+  url: https://www.youtube.com/watch?v=RWJC_cV4Mlw

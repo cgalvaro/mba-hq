@@ -1,0 +1,54 @@
+# GMAT (current edition, formerly Focus Edition) as a study-icai subject.
+# Exam facts from gmat/overview.md (mba.com, checked 2026-12-17): three sections of 45 minutes,
+# Quant 21, Verbal 23, Data Insights 20 questions, 64 in total, 2 h 15 min, one optional 10-minute break,
+# question-adaptive, up to three answer changes per section, no penalty beyond unanswered questions.
+# Topic ids: gq1-gq8 Quant, gv1-gv5 Verbal, gd1-gd4 Data Insights, gs1 strategy (docs/GMAT-STUDY.md).
+id: gmat
+slug: gmat
+title: GMAT
+lang: en
+year: "2027"
+order: 1
+parts:
+  - {id: quant, title: "Quantitative Reasoning (21 questions, 45 minutes, problem solving only)", topics: [gq1, gq2, gq3, gq4, gq5, gq6, gq7, gq8]}
+  - {id: verbal, title: "Verbal Reasoning (23 questions, 45 minutes, Critical Reasoning and Reading Comprehension)", topics: [gv1, gv2, gv3, gv4, gv5]}
+  - {id: di, title: "Data Insights (20 questions, 45 minutes, calculator available)", topics: [gd1, gd2, gd3, gd4]}
+  - {id: strategy, title: Exam strategy, topics: [gs1]}
+# The mock exam draws from these assessments. The engine's buildExam spreads `questions` across `topics`
+# in proportion to `emphasis` (default 1). Emphasis values are estimates of how often each topic appears;
+# GMAC does not publish a per-type split. Penalty 0: the real exam penalises unanswered questions, not wrong ones.
+# Options are 5 for every multiple-choice item on the exam (Data Sufficiency uses its five fixed choices).
+assessments:
+  - id: quant-section
+    type: exam
+    title: Quantitative Reasoning section
+    topics: [gq1, gq2, gq3, gq4, gq5, gq6, gq7, gq8]
+    emphasis: {gq1: 1.2, gq2: 1.3, gq3: 1.3, gq4: 0.8, gq5: 1.3, gq6: 0.9, gq7: 0.8, gq8: 0.6}
+    format: {questions: 21, options: 5, penalty: 0, minutes: 45}
+  - id: verbal-section
+    type: exam
+    title: Verbal Reasoning section
+    topics: [gv1, gv2, gv3, gv4, gv5]
+    # about 9 to 10 Critical Reasoning and 13 to 14 Reading Comprehension questions (estimate)
+    emphasis: {gv1: 0.7, gv2: 0.8, gv3: 0.6, gv4: 1.4, gv5: 1.6}
+    format: {questions: 23, options: 5, penalty: 0, minutes: 45}
+  - id: di-section
+    type: exam
+    title: Data Insights section
+    topics: [gd1, gd2, gd3, gd4]
+    # about 5 Data Sufficiency, 7 table and graph, 4 Multi-Source Reasoning, 4 Two-Part Analysis (estimate)
+    emphasis: {gd1: 1.0, gd2: 1.4, gd3: 0.8, gd4: 0.8}
+    format: {questions: 20, options: 5, penalty: 0, minutes: 45}
+  - id: full-exam
+    type: exam
+    sitting: final
+    title: "Full GMAT: three sections of 45 minutes, 64 questions"
+    # The schema has one timer per assessment, so this runs as one 135-minute block. The real exam times
+    # each section separately, in an order the candidate chooses, with an optional 10-minute break.
+    topics: [gq1, gq2, gq3, gq4, gq5, gq6, gq7, gq8, gv1, gv2, gv3, gv4, gv5, gd1, gd2, gd3, gd4]
+    emphasis: {gq1: 1.2, gq2: 1.3, gq3: 1.3, gq4: 0.8, gq5: 1.3, gq6: 0.9, gq7: 0.8, gq8: 0.6, gv1: 1.5, gv2: 1.7, gv3: 1.3, gv4: 3.0, gv5: 3.4, gd1: 2.0, gd2: 2.8, gd3: 1.6, gd4: 1.6}
+    format: {questions: 64, options: 5, penalty: 0, minutes: 135}
+bibliography:
+  - GMAT Official Guide 2026-2027 and its online question bank (GMAC)
+  - GMAT Official Practice Exams 1 to 6 (GMAC)
+  - GMAT Ninja free course, https://www.gmatninja.com/free-gmat-course/ (lesson map in gmat/gmat-ninja-course.md)

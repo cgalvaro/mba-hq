@@ -1,0 +1,37 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gq1
+section: quant
+status: pilot
+study_hours: 4
+objectives:
+- Factor integers to primes in seconds and count all, odd or restricted divisors.
+- Find GCD and LCM and recognise which one a word problem needs.
+- 'Work with remainders: lists, remainder arithmetic, negative remainders, decimal quotients, two simultaneous conditions.'
+- Find units digits of large powers with cycles.
+- Settle must-be and could-be questions on parity and sign with two test cases or one factorization.
+- Count multiples in a range, trailing zeros and prime powers in factorials.
+question_types:
+- 'Problem solving: must be true / could be true'
+- 'Problem solving: compute a count or a remainder'
+- Data Sufficiency statements on integers (see gd1)
+traps:
+- Adding exponents instead of multiplying (a+1)(b+1)
+- Forgetting 1, 0, negatives or 2 as the even prime
+- Answering the quotient instead of the remainder
+- Remainder on a small divisor does not fix the remainder on a larger one
+- Off-by-one when counting inclusive ranges
+- Treating 'n squared divisible by k' as 'n divisible by k'
+gmat_ninja:
+- series: Quant 0
+  title: How to Approach GMAT Quant
+  duration: '33:39'
+  url: https://www.youtube.com/watch?v=CeZ45a2fucI
+- series: Quant 9
+  title: Number Properties I
+  duration: '1:02:20'
+  url: https://www.youtube.com/watch?v=bEm8yjQEU0Q
+- series: Quant 10
+  title: Number Properties II
+  duration: '58:58'
+  url: https://www.youtube.com/watch?v=sFIf2ow4mJw

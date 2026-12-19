@@ -1,0 +1,296 @@
+- id: gv.conclusion
+  title: Main conclusion
+  kind: concept
+  core: true
+  definition: The claim the whole argument is trying to establish. Every other sentence either supports it, gives background, or states a view the author answers.
+  key_points:
+  - Test a candidate with "why should I believe that?" If another sentence answers, it is a conclusion.
+  - 'Opinions, predictions and recommendations are the usual forms: "should", "will", "therefore", "is the best explanation".'
+  misconceptions:
+  - id: intermediate-as-main
+    text: Choosing an intermediate conclusion as the main one.
+    fix: Ask which of the two supports the other. The one supported last is the main conclusion.
+  - id: premise-as-conclusion
+    text: Choosing a premise because it is the most striking fact.
+    fix: A fact the author offers as evidence is a premise, however surprising.
+  example: '"Critics say the zone hurt shops. But the closures do not show this: all three closures were announced before the zone was approved." Conclusion: the closures do not show the zone hurt shops.'
+  status: draft
+- id: gv.premise
+  title: Premise
+  kind: concept
+  core: true
+  definition: A statement offered as evidence for the conclusion. On the GMAT, premises are accepted as true; you never attack a premise.
+  misconceptions:
+  - id: restates-premise
+    text: Picking an option that repeats a premise as if it were the assumption.
+    fix: An assumption is unstated. If the argument already says it, it cannot be the missing piece.
+  example: '"Electricity for a day''s route costs a third of the diesel" is a premise for the claim that switching to electric vans will save money.'
+  status: draft
+- id: gv.intermediate-conclusion
+  title: Intermediate conclusion
+  kind: concept
+  definition: A claim that is supported by a premise and in turn supports the main conclusion.
+  relations:
+    requires:
+    - gv.conclusion
+    - gv.premise
+  example: '"Demand for river cruises will rise (intermediate), because tourists are avoiding flights; so the operator should buy a second boat (main)."'
+  tip: 'Indicator pairs help: "since X, Y; therefore Z" usually makes Y intermediate and Z main.'
+  status: draft
+- id: gv.counterpoint
+  title: Background and opposing view
+  kind: concept
+  definition: Sentences that set the scene or state a position the author rejects. They are neither premise nor conclusion of the author's argument.
+  key_points:
+  - '"Some argue", "critics claim", "it is often said" introduce a view the author will answer.'
+  - '"But", "however", "yet" right after an opposing view usually introduce the author''s conclusion.'
+  misconceptions:
+  - id: counterpoint-as-conclusion
+    text: Taking the view the author rejects as the conclusion.
+    fix: Find the contrast word and read what comes after it.
+  relations:
+    requires:
+    - gv.conclusion
+  example: '"Critics say the new zone hurt local shops. But..." The critics'' claim is the opposing view.'
+  status: draft
+- id: gv.indicator-words
+  title: Indicator words
+  kind: concept
+  definition: 'Words that mark the role of a clause. Conclusion: therefore, thus, so, hence, consequently, clearly, it follows that. Premise: because, since, for, given that, as shown by.'
+  misconceptions:
+  - id: indicator-blind
+    text: Trusting indicators over meaning.
+    fix: Some arguments have no indicators and some put the conclusion first. Check the support relation, not the word.
+  example: '"The council should fund the bridge, since the ferry will close." "Since" marks the ferry closing as a premise.'
+  status: draft
+- id: gv.gap
+  title: The gap
+  kind: concept
+  core: true
+  definition: The distance between what the premises establish and what the conclusion claims. Every assumption, strengthener, weakener and flaw question is about this gap.
+  key_points:
+  - Compare the terms in the conclusion with the terms in the premises; a new term in the conclusion marks the gap.
+  - 'Common gaps: correlation to cause, plan to success, sample to population, past to future, one case to another, percent to number, ability to action.'
+  relations:
+    requires:
+    - gv.conclusion
+    - gv.premise
+  example: 'Premise: the lending program''s heavy users read more than average. Conclusion: the program makes members read more. Gap: maybe heavy readers are the ones who join.'
+  status: draft
+- id: gv.prephrase
+  title: Predict before reading the options
+  kind: steps
+  core: true
+  definition: State the gap, and the kind of statement that would close it, in your own words before reading the five options.
+  key_points:
+  - A prediction is a direction, not a sentence to match word for word.
+  - If no option fits the prediction, go back to the argument rather than to the options.
+  misconceptions:
+  - id: word-match
+    text: Picking the option that repeats the argument's words.
+    fix: Matching words is not matching logic. The right option often paraphrases.
+  relations:
+    requires:
+    - gv.gap
+  example: 'For "the switch to electric vans will cut total fleet costs", predict: "other costs of electric vans do not rise by more than the fuel saved".'
+  status: draft
+- id: gv.scope
+  title: Scope
+  kind: concept
+  core: true
+  definition: The exact subject, group, time and measure that the conclusion is about. An option outside that scope cannot be required by the argument and cannot close its gap.
+  misconceptions:
+  - id: out-of-scope
+    text: Choosing an option about a different group, time or measure.
+    fix: 'Check the option against the conclusion''s exact terms: which group, which outcome, which period.'
+  - id: irrelevant-comparison
+    text: Choosing an option that compares the subject with something the argument never compares it to.
+    fix: A comparison matters only if the conclusion is comparative in that way.
+  example: An argument about total fleet costs is not about what competitors do; an option about competitors is out of scope.
+  status: draft
+- id: gv.assumption
+  title: Assumption
+  kind: concept
+  core: true
+  definition: 'An unstated premise the argument needs or uses to reach its conclusion. It is always on the argument''s side: it never weakens it.'
+  misconceptions:
+  - id: weakens-instead
+    text: Choosing an option that hurts the argument.
+    fix: An assumption helps the argument. If an option makes the conclusion less likely, it is a weakener.
+  relations:
+    requires:
+    - gv.gap
+  example: '"Velta''s switch will cut total fleet costs" assumes that the non-fuel costs of electric vans do not wipe out the fuel savings.'
+  status: draft
+- id: gv.necessary-assumption
+  title: Necessary assumption
+  kind: concept
+  core: true
+  definition: A statement that must be true for the argument to work. If it is false, the argument falls apart. Question stems say "depends on", "relies on", "requires", "assumes".
+  key_points:
+  - 'Necessary assumptions are often modest: "at least some", "not all", "does not entirely".'
+  - 'Many are defenders: they rule out one way the conclusion could fail.'
+  misconceptions:
+  - id: helps-not-required
+    text: Choosing an option that strengthens but is not required.
+    fix: Run the negation test. If the negated option leaves the argument standing, it is not necessary.
+  - id: too-strong
+    text: Choosing an extreme option (all, always, only, the most).
+    fix: 'The argument rarely needs that much. Negate it: "not all" usually does not hurt.'
+  relations:
+    requires:
+    - gv.assumption
+    confused_with:
+    - gv.sufficient-assumption
+  example: '"Electric vans can be charged overnight at the depot" helps the plan but is not needed; they could be charged elsewhere.'
+  status: draft
+- id: gv.sufficient-assumption
+  title: Sufficient assumption
+  kind: concept
+  definition: A statement that, added to the premises, makes the conclusion follow with certainty. Stems say "the conclusion follows logically if which of the following is assumed?"
+  key_points:
+  - 'Sufficient assumptions are often strong and link the premise term to the conclusion term in a rule: "every X is Y".'
+  misconceptions:
+  - id: necessary-not-sufficient
+    text: Choosing a modest statement the argument needs but that does not guarantee the conclusion.
+    fix: 'For "follows logically", ask: with this option, is the conclusion certain?'
+  relations:
+    requires:
+    - gv.assumption
+    confused_with:
+    - gv.necessary-assumption
+  example: 'Premise: every bid was above the budget. Conclusion: no bid can be accepted. Sufficient: any bid above the budget cannot be accepted.'
+  status: draft
+- id: gv.negation-test
+  title: Negation test
+  kind: steps
+  core: true
+  definition: To check a necessary assumption, negate the option and see whether the argument collapses. If it does, the option is necessary.
+  key_points:
+  - 'Negate logically, not to the opposite extreme: the negation of "all" is "not all", of "some" is "none", of "will increase" is "will not increase".'
+  - Use it to decide between two finalists, not on all five options.
+  misconceptions:
+  - id: negate-to-extreme
+    text: Negating "most" as "none" or "always" as "never".
+    fix: The logical negation is the smallest change that makes the statement false.
+  relations:
+    requires:
+    - gv.necessary-assumption
+  example: '"At least some drivers will use the new lane." Negated: "No driver will use it." A plan that depends on the lane collapses, so the option is necessary.'
+  status: draft
+- id: gv.defender-assumption
+  title: Defender assumption
+  kind: concept
+  core: true
+  definition: A necessary assumption that rules out one specific way the conclusion could fail, such as an alternative cause or a hidden cost.
+  relations:
+    requires:
+    - gv.necessary-assumption
+  example: '"The fall in complaints was not caused by the new hotline being harder to reach" defends the claim that the new software reduced problems.'
+  tip: Brainstorm two or three ways the conclusion could be wrong. The right answer often denies one of them.
+  status: draft
+- id: gv.linking-assumption
+  title: Linking assumption
+  kind: concept
+  definition: An assumption that connects a term in the premises to a different term in the conclusion.
+  key_points:
+  - Look for the word that appears only in the conclusion; the link connects it to the premise's word.
+  relations:
+    requires:
+    - gv.gap
+  example: 'Premise: the course raises test scores. Conclusion: the course improves job readiness. Link: higher test scores mean better job readiness, at least in part.'
+  status: draft
+- id: gv.causal-gap
+  title: Causal arguments
+  kind: concept
+  core: true
+  definition: An argument that concludes X causes Y from a correlation or a before-and-after change. It assumes no other cause, no reverse causation and no coincidence.
+  key_points:
+  - 'Alternative cause: something else produced Y.'
+  - 'Reverse causation: Y produced X.'
+  - 'Coincidence or selection: the groups differed from the start.'
+  relations:
+    requires:
+    - gv.gap
+  example: 'Heavy library borrowers read more than average, so the library makes people read more. Reverse: people who read a lot borrow a lot.'
+  status: draft
+- id: gv.plan-gap
+  title: Plans and predictions
+  kind: concept
+  core: true
+  definition: An argument that concludes a plan will achieve a goal. It assumes the plan can be carried out, that it will have the intended effect, and that side effects will not cancel the gain.
+  relations:
+    requires:
+    - gv.gap
+  example: A city adds a toll to reduce traffic. It assumes drivers will not simply switch to untolled side streets that are part of the same traffic count.
+  status: draft
+- id: gv.sample-gap
+  title: Samples and surveys
+  kind: concept
+  definition: An argument that generalises from a sample assumes the sample is representative and the responses are accurate.
+  relations:
+    requires:
+    - gv.gap
+  example: A survey of members who attend the annual meeting is used to describe all members. It assumes attendees resemble members who stay home.
+  status: draft
+- id: gv.analogy-gap
+  title: Analogies and past to future
+  kind: concept
+  definition: An argument that applies a result from one case, place or time to another assumes the two do not differ in a way that matters.
+  relations:
+    requires:
+    - gv.gap
+  example: '"The tram worked in Lyon, so it will work here" assumes the two cities do not differ in density or commuting patterns that drive ridership.'
+  status: draft
+- id: gv.term-shift
+  title: Term shift
+  kind: concept
+  core: true
+  definition: The conclusion uses a different or broader term than the premises (sales for profit, visits for satisfaction, ability for willingness). The argument assumes the two terms go together.
+  relations:
+    requires:
+    - gv.linking-assumption
+  example: 'Premise: the app increased the number of bookings. Conclusion: the app increased revenue. Assumption: the extra bookings were not offset by lower prices or cancellations.'
+  status: draft
+- id: gv.numbers-vs-percents
+  title: Numbers versus percentages
+  kind: compare
+  definition: A rise in a share does not mean a rise in a number, and the reverse. Arguments that move between counts, rates and shares assume the base did not change in a way that matters.
+  relations:
+    requires:
+    - gv.gap
+  example: The share of accidents involving cyclists fell, so fewer cyclists were hurt. Not if total accidents rose.
+  status: draft
+- id: gv.flaw-question
+  title: Flaw questions
+  kind: concept
+  core: true
+  definition: 'Questions that ask why the reasoning is vulnerable to criticism. The right answer names the gap in abstract terms: it "fails to consider", "presumes without justification", "treats X as Y".'
+  misconceptions:
+  - id: real-but-other-flaw
+    text: Choosing a criticism that sounds fair but does not describe what this argument does.
+    fix: 'Check the option against the text: does the argument actually do this?'
+  relations:
+    requires:
+    - gv.gap
+  example: '"The argument presumes without justification that the members who borrow the most were not already heavy readers."'
+  status: draft
+- id: gv.complete-the-argument
+  title: Complete the argument
+  kind: concept
+  definition: The passage ends with a blank after "because" or "since"; the right option is the premise that best supports the stated conclusion, usually by closing its gap.
+  relations:
+    requires:
+    - gv.gap
+  example: '"The new valve will not reduce leaks at the plant, since ___": a fact showing that most leaks happen somewhere the valve does not touch.'
+  status: draft
+- id: gv.answer-strength
+  title: Strength of language in options
+  kind: concept
+  definition: Words such as all, only, never, always, must and the most make an option strong; some, not all, at least one, may make it weak. Necessary assumptions and inferences favour weak language; sufficient assumptions can be strong.
+  misconceptions:
+  - id: extreme-language
+    text: Choosing a strong option because it sounds decisive.
+    fix: Ask whether the argument really needs that much.
+  example: '"Electric vans are cheaper to buy than diesel vans" is stronger than the argument needs; it only needs the extra costs not to exceed the fuel saving.'
+  status: draft

@@ -1,0 +1,981 @@
+- id: gq1.q01
+  concepts:
+  - gq.odd-even
+  - gq.test-cases
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $n$ is an odd integer, which of the following must be even?
+  options:
+  - text: $n + 2$
+    why: Odd plus even is odd. With $n = 1$ it is 3.
+    misconception: gq.divisibility#must-vs-could
+  - text: $3n$
+    why: Odd times odd is odd. With $n = 1$ it is 3.
+    misconception: gq.divisibility#must-vs-could
+  - text: $n^2 + n$
+    why: Correct. $n^2 + n = n(n+1)$, a product of two consecutive integers, and one of them is even.
+    correct: true
+  - text: $n^2 + 2$
+    why: $n^2$ is odd, and odd plus even is odd. With $n = 1$ it is 3.
+  - text: $2n + 1$
+    why: $2n$ is even, so $2n + 1$ is odd for every integer $n$.
+  why: Write $n^2 + n = n(n+1)$. Two consecutive integers always include an even one, so the product is even.
+  status: draft
+- id: gq1.q02
+  concepts:
+  - gq.factor-count
+  - gq.prime-factorization
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many positive divisors does 72 have?
+  options:
+  - text: '2'
+    why: 2 is the number of distinct primes (2 and 3), not the number of divisors.
+    misconception: gq.factor-count#distinct-primes-only
+  - text: '5'
+    why: 5 is the sum of the exponents in $2^3 \cdot 3^2$. You must multiply exponent plus one.
+    misconception: gq.factor-count#sum-exponents
+  - text: '6'
+    why: 6 is $3 \times 2$, the product of the exponents without adding 1 to each.
+    misconception: gq.factor-count#sum-exponents
+  - text: '11'
+    why: A list that misses 1 or 72 gives 11. Both endpoints are divisors.
+    misconception: gq.factor-count#forgot-endpoints
+  - text: '12'
+    why: Correct. $72 = 2^3 \cdot 3^2$, so it has $(3+1)(2+1) = 12$ divisors.
+    correct: true
+  why: '$72 = 2^3 \cdot 3^2$ gives $(3+1)(2+1) = 12$: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72.'
+  status: draft
+- id: gq1.q03
+  concepts:
+  - gq.remainders
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the remainder when 1,000 is divided by 7?
+  options:
+  - text: '1'
+    why: $7 \times 143 = 1{,}001$ overshoots; the remainder is not 1. A remainder comes from the multiple just below.
+  - text: '2'
+    why: $1{,}000 - 2 = 998$, which is not a multiple of 7.
+  - text: '4'
+    why: $1{,}000 - 4 = 996$, which is not a multiple of 7.
+  - text: '6'
+    why: Correct. $7 \times 142 = 994$ and $1{,}000 - 994 = 6$.
+    correct: true
+  - text: '142'
+    why: 142 is the quotient, not the remainder.
+    misconception: gq.remainders#quotient-for-remainder
+  why: $1{,}000 = 7 \times 142 + 6$.
+  status: draft
+- id: gq1.q04
+  concepts:
+  - gq.primes
+  - gq.divisibility
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following is a prime number?
+  options:
+  - text: '51'
+    why: 'Digit sum 6, so it is divisible by 3: $51 = 3 \times 17$.'
+  - text: '57'
+    why: 'Digit sum 12, so it is divisible by 3: $57 = 3 \times 19$.'
+  - text: '87'
+    why: 'Digit sum 15, so it is divisible by 3: $87 = 3 \times 29$.'
+  - text: '89'
+    why: Correct. It is not divisible by 2, 3, 5 or 7, and $\sqrt{89} < 10$, so no other test is needed.
+    correct: true
+  - text: '91'
+    why: $91 = 7 \times 13$. It is the classic number that looks prime.
+  why: Test primes up to $\sqrt{n}$. Only 89 survives 2, 3, 5 and 7.
+  status: draft
+- id: gq1.q05
+  concepts:
+  - gq.gcd-lcm
+  - gq.prime-factorization
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the greatest common divisor of 84 and 120?
+  options:
+  - text: '4'
+    why: 4 is a common divisor but 3 also divides both, so the GCD is larger.
+  - text: '6'
+    why: 6 divides both, but so does 12.
+  - text: '12'
+    why: Correct. $84 = 2^2 \cdot 3 \cdot 7$ and $120 = 2^3 \cdot 3 \cdot 5$ share $2^2 \cdot 3 = 12$.
+    correct: true
+  - text: '24'
+    why: 24 does not divide 84 ($84 = 24 \times 3.5$).
+  - text: '840'
+    why: 840 is the least common multiple, not the greatest common divisor.
+    misconception: gq.gcd-lcm#gcd-lcm-swap
+  why: 'Take each shared prime to its lower exponent: $2^2 \cdot 3 = 12$.'
+  status: draft
+- id: gq1.q06
+  concepts:
+  - gq.units-digit-cycles
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the units digit of $7^{23}$?
+  options:
+  - text: '1'
+    why: 1 is the 4th term of the cycle, which needs an exponent that is a multiple of 4.
+    misconception: gq.units-digit-cycles#cycle-offset
+  - text: '3'
+    why: Correct. The cycle is 7, 9, 3, 1 and $23 = 4 \times 5 + 3$, so take the 3rd term.
+    correct: true
+  - text: '7'
+    why: 7 is the 1st term, for exponents that leave remainder 1 on division by 4.
+    misconception: gq.units-digit-cycles#cycle-offset
+  - text: '9'
+    why: 9 is the 2nd term, for exponents that leave remainder 2.
+    misconception: gq.units-digit-cycles#cycle-offset
+  - text: '0'
+    why: A power of 7 is never a multiple of 10, so it cannot end in 0.
+  why: Units digits of powers of 7 repeat 7, 9, 3, 1. The remainder of 23 on division by 4 is 3.
+  status: draft
+- id: gq1.q07
+  concepts:
+  - gq.odd-even
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x$ and $y$ are integers and $xy$ is odd, which of the following must be true?
+  options:
+  - text: $x + y$ is odd
+    why: Both numbers are odd, and odd plus odd is even.
+  - text: $x + y$ is even
+    why: Correct. A product is odd only when both factors are odd, and the sum of two odd numbers is even.
+    correct: true
+  - text: $x - y$ is odd
+    why: $x - y$ has the same parity as $x + y$, which is even.
+  - text: $x$ is even
+    why: If $x$ were even, $xy$ would be even.
+  - text: $x^2 + y$ is odd
+    why: $x^2$ is odd and $y$ is odd, so the sum is even.
+  why: $xy$ odd forces $x$ and $y$ both odd; then $x + y$ is even.
+  status: draft
+- id: gq1.q08
+  concepts:
+  - gq.counting-multiples
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many integers from 30 to 90, inclusive, are multiples of 6?
+  options:
+  - text: '9'
+    why: This drops both endpoints, but 30 and 90 are themselves multiples of 6 and are included.
+    misconception: gq.counting-multiples#fencepost
+  - text: '10'
+    why: $(90 - 30)/6 = 10$ counts the gaps, not the numbers. Add 1.
+    misconception: gq.counting-multiples#fencepost
+  - text: '11'
+    why: Correct. The multiples are $6 \times 5$ to $6 \times 15$, which is $15 - 5 + 1 = 11$ numbers.
+    correct: true
+  - text: '12'
+    why: This adds one too many; there are exactly 11 values from $6 \times 5$ to $6 \times 15$.
+  - text: '15'
+    why: 15 is the number of multiples of 6 from 6 to 90, ignoring the lower bound.
+  why: '$30 = 6 \cdot 5$ and $90 = 6 \cdot 15$: multipliers 5 to 15 give 11 numbers.'
+  status: draft
+- id: gq1.q09
+  concepts:
+  - gq.zero-and-one
+  kind: direct
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following statements about the number 0 is true?
+  options:
+  - text: 0 is neither even nor odd
+    why: 0 is even, because $0 = 2 \times 0$.
+    misconception: gq.zero-and-one#zero-not-even
+  - text: 0 is even
+    why: 'Correct. It is a multiple of 2: $0 = 2 \times 0$.'
+    correct: true
+  - text: 0 is positive
+    why: 0 is neither positive nor negative.
+    misconception: gq.zero-and-one#zero-positive
+  - text: 0 is not divisible by 7
+    why: $0 = 7 \times 0$, so 7 divides 0. In fact every nonzero integer does.
+  - text: 0 is a prime number
+    why: A prime is greater than 1. 0 has infinitely many divisors.
+  why: 0 is even, neither positive nor negative, and a multiple of every integer.
+  status: draft
+- id: gq1.q10
+  concepts:
+  - gq.primes
+  - gq.odd-even
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $p$ is a prime number greater than 2, which of the following must be odd?
+  options:
+  - text: $p + 1$
+    why: $p$ is odd, so $p + 1$ is even.
+  - text: $p^2$
+    why: Correct. Every prime above 2 is odd, and an odd number squared is odd.
+    correct: true
+  - text: $2p$
+    why: Any integer times 2 is even.
+  - text: $p + 3$
+    why: Odd plus odd is even.
+  - text: $p - 1$
+    why: Odd minus odd is even.
+  why: Primes above 2 are odd, and a power keeps the parity of its base.
+  status: draft
+- id: gq1.q11
+  concepts:
+  - gq.consecutive-integers
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The sum of three consecutive integers is 102. What is the largest of the three?
+  options:
+  - text: '33'
+    why: 33 is the smallest of the three.
+  - text: '34'
+    why: 34 is the middle one, the average.
+  - text: '35'
+    why: Correct. The middle integer is $102/3 = 34$, so the three are 33, 34 and 35.
+    correct: true
+  - text: '36'
+    why: $34 + 35 + 36 = 105$, too large.
+  - text: '37'
+    why: $35 + 36 + 37 = 108$, too large.
+  why: 'For an odd count of consecutive integers, the sum is the count times the middle term: $102 = 3 \times 34$.'
+  status: draft
+- id: gq1.q12
+  concepts:
+  - gq.remainder-arithmetic
+  - gq.remainders
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: When the positive integer $n$ is divided by 8, the remainder is 3. What is the remainder when $3n$ is divided by 8?
+  options:
+  - text: '1'
+    why: Correct. $3n$ leaves $3 \times 3 = 9$, and 9 reduces to 1 on division by 8.
+    correct: true
+  - text: '3'
+    why: 'Multiplying $n$ by 3 changes the remainder too: the remainder is multiplied by 3 and reduced.'
+  - text: '6'
+    why: 6 is $3 + 3$; the remainder of $3n$ is three times 3, not twice.
+  - text: '9'
+    why: 9 is not a valid remainder on division by 8; reduce it to 1.
+    misconception: gq.remainders#remainder-too-big
+  - text: '0'
+    why: 'Test $n = 3$: $3n = 9$, which is not a multiple of 8.'
+  why: 'Remainders multiply: $3 \times 3 = 9 \equiv 1 \pmod 8$. Check with $n = 11$: $33 = 4 \times 8 + 1$.'
+  status: draft
+- id: gq1.q13
+  concepts:
+  - gq.remainders
+  - gq.divisibility
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: When the positive integer $n$ is divided by 12, the remainder is 7. What is the remainder when $n$ is divided by 6?
+  options:
+  - text: '1'
+    why: Correct. $n = 12q + 7 = 6(2q + 1) + 1$, so the remainder is 1 for every such $n$.
+    correct: true
+  - text: '7'
+    why: 7 cannot be a remainder on division by 6.
+    misconception: gq.remainders#remainder-too-big
+  - text: '5'
+    why: 'Test $n = 7$: $7 = 6 + 1$, remainder 1, not 5.'
+  - text: '3'
+    why: 'Test $n = 19$: $19 = 18 + 1$, remainder 1.'
+  - text: It cannot be determined from the information given
+    why: Because 6 divides 12, the remainder on 12 fixes the remainder on 6.
+    misconception: gq.remainders#remainder-unknown
+  why: $n$ is 7, 19, 31, ... Each leaves 1 on division by 6, because 6 divides 12.
+  status: draft
+- id: gq1.q14
+  concepts:
+  - gq.remainders
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: When the positive integer $n$ is divided by 6, the remainder is 4. Which of the following could be the remainder when $n$ is divided by 12?
+  options:
+  - text: '2'
+    why: A remainder of 2 on 12 means $n = 12q + 2$, which leaves 2 on division by 6, not 4.
+  - text: '5'
+    why: $n$ is even ($6q + 4$), and an even number cannot leave an odd remainder on 12.
+  - text: '6'
+    why: Then $n = 12q + 6$, which is a multiple of 6, remainder 0.
+  - text: '8'
+    why: Then $n = 12q + 8$, which leaves 2 on division by 6.
+  - text: '10'
+    why: Correct. $n = 10$ leaves 4 on division by 6 and 10 on division by 12.
+    correct: true
+  why: $n$ is 4, 10, 16, 22, ... The remainders on 12 alternate between 4 and 10, so only 10 is possible among the options.
+  status: draft
+- id: gq1.q15
+  concepts:
+  - gq.counting-multiples
+  - gq.gcd-lcm
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many positive integers less than 200 are divisible by 4 or by 6?
+  options:
+  - text: '16'
+    why: 16 is only the overlap, the multiples of 12.
+  - text: '49'
+    why: 49 counts only the multiples of 4.
+  - text: '74'
+    why: $49 + 33 - 8 = 74$ removes the multiples of 24 instead of 12. The overlap of 4 and 6 is the multiples of their LCM, 12.
+    misconception: gq.counting-multiples#overlap-product
+  - text: '66'
+    why: Correct. $49 + 33 - 16 = 66$.
+    correct: true
+  - text: '82'
+    why: $49 + 33 = 82$ counts the multiples of 12 twice.
+    misconception: gq.counting-multiples#union-double-count
+  why: 'Multiples of 4 below 200: 49. Of 6: 33. Of both, which means of 12: 16. Union: $49 + 33 - 16 = 66$.'
+  status: draft
+- id: gq1.q16
+  concepts:
+  - gq.gcd-lcm
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: For a positive integer $a$, the greatest common divisor of $a$ and 18 is 6, and their least common multiple is 72. What is $a$?
+  options:
+  - text: '12'
+    why: $\mathrm{lcm}(12, 18) = 36$, not 72.
+  - text: '24'
+    why: Correct. $a \cdot 18 = 6 \cdot 72$, so $a = 24$; check $\gcd(24,18) = 6$ and $\mathrm{lcm}(24,18) = 72$.
+    correct: true
+  - text: '36'
+    why: $\gcd(36, 18) = 18$, not 6.
+  - text: '72'
+    why: $\gcd(72, 18) = 18$. 72 is the LCM, not $a$.
+  - text: '432'
+    why: 432 is $6 \times 72$, the product $a \cdot 18$, before dividing by 18.
+  why: $\gcd \cdot \mathrm{lcm} = a \cdot 18$, so $a = 432/18 = 24$.
+  status: draft
+- id: gq1.q17
+  concepts:
+  - gq.factorial-powers
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many zeros are at the end of $50!$ when it is written out in full?
+  options:
+  - text: '5'
+    why: 5 counts only the multiples of 10 up to 50.
+  - text: '10'
+    why: 10 counts each multiple of 5 once but misses the extra 5 in 25 and 50.
+    misconception: gq.factorial-powers#single-division
+  - text: '11'
+    why: This adds only one extra 5, but both 25 and 50 contribute an extra one.
+    misconception: gq.factorial-powers#single-division
+  - text: '12'
+    why: Correct. $\lfloor 50/5 \rfloor + \lfloor 50/25 \rfloor = 10 + 2 = 12$.
+    correct: true
+  - text: '15'
+    why: There are not enough factors of 5 for 15 zeros.
+  why: 'Each trailing zero needs a 5 (2s are plentiful): $10 + 2 = 12$.'
+  status: draft
+- id: gq1.q18
+  concepts:
+  - gq.factor-count
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x = 2^4 \cdot 3^2 \cdot 5$, how many positive divisors of $x$ are odd?
+  options:
+  - text: '3'
+    why: 3 counts the divisors of $3^2$ only; the factor 5 doubles them.
+  - text: '4'
+    why: '4 is $2 \times 2$, which treats the exponent of 3 as 1. It is 2: $(2+1)(1+1) = 6$.'
+  - text: '6'
+    why: 'Correct. Odd divisors are the divisors of $3^2 \cdot 5$: $(2+1)(1+1) = 6$.'
+    correct: true
+  - text: '12'
+    why: 12 would count the divisors of $3^2 \cdot 5$ twice; there are 6.
+  - text: '30'
+    why: 30 is the total number of divisors, $(4+1)(2+1)(1+1)$, odd and even.
+  why: 'An odd divisor takes no factor 2, so count the divisors of $3^2 \cdot 5$: 1, 3, 5, 9, 15, 45.'
+  status: draft
+- id: gq1.q19
+  concepts:
+  - gq.consecutive-integers
+  - gq.divisibility
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The product of any four consecutive positive integers must be divisible by which of the following?
+  options:
+  - text: '16'
+    why: $1 \cdot 2 \cdot 3 \cdot 4 = 24$ is not divisible by 16.
+    misconception: gq.divisibility#must-vs-could
+  - text: '24'
+    why: Correct. Four consecutive integers contain a multiple of 4, another even number and a multiple of 3, so the product is divisible by $4! = 24$.
+    correct: true
+  - text: '36'
+    why: $24$ is not divisible by 36.
+    misconception: gq.divisibility#must-vs-could
+  - text: '48'
+    why: $24$ is not divisible by 48.
+    misconception: gq.divisibility#must-vs-could
+  - text: '120'
+    why: $24$ is not divisible by 120; that needs five consecutive integers.
+    misconception: gq.divisibility#must-vs-could
+  why: $1 \cdot 2 \cdot 3 \cdot 4 = 24$ rules out every larger candidate, and $k$ consecutive integers always give a multiple of $k!$.
+  status: draft
+- id: gq1.q20
+  concepts:
+  - gq.perfect-squares
+  - gq.prime-factorization
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $n$ is a positive integer and $n^2$ is divisible by 72, what is the largest positive integer that must divide $n$?
+  options:
+  - text: '6'
+    why: 6 must divide $n$, but so must 12, which is larger.
+  - text: '8'
+    why: $n = 12$ gives $n^2 = 144 = 2 \times 72$, and 8 does not divide 12.
+    misconception: gq.perfect-squares#square-divisor-shortcut
+  - text: '12'
+    why: Correct. $n^2$ needs $2^3 \cdot 3^2$, so $n$ needs $2^2 \cdot 3$. The case $n = 12$ shows nothing larger is forced.
+    correct: true
+  - text: '24'
+    why: $n = 12$ works and is not a multiple of 24.
+  - text: '72'
+    why: $n^2$ divisible by 72 does not make $n$ divisible by 72; $n = 12$ works.
+    misconception: gq.perfect-squares#square-divisor-shortcut
+  why: In $n^2$ every exponent is even, so $2^3$ forces $2^4$ in $n^2$, which means $2^2$ in $n$; $3^2$ means $3^1$ in $n$. So $12 \mid n$, and $n = 12$ shows that is all.
+  status: draft
+- id: gq1.q21
+  concepts:
+  - gq.units-digit-cycles
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the units digit of $3^{47} + 7^{29}$?
+  options:
+  - text: '0'
+    why: 0 needs units digits such as 7 and 3, but $7^{29}$ ends in 7, not 3, because $29 \equiv 1 \pmod 4$.
+    misconception: gq.units-digit-cycles#cycle-offset
+  - text: '2'
+    why: 2 needs units digits such as 3 and 9, but the two terms end in 7 and 7.
+    misconception: gq.units-digit-cycles#cycle-offset
+  - text: '4'
+    why: Correct. $47 \equiv 3 \pmod 4$ gives 7 from the cycle 3, 9, 7, 1, and $29 \equiv 1$ gives 7 from 7, 9, 3, 1; $7 + 7 = 14$.
+    correct: true
+  - text: '6'
+    why: 6 comes from $9 + 7$, taking the 2nd term for $3^{47}$. $47 \equiv 3 \pmod 4$ points to the 3rd term, 7.
+    misconception: gq.units-digit-cycles#cycle-offset
+  - text: '8'
+    why: 8 comes from $1 + 7$, taking the 4th term for $3^{47}$; remainder 3 means the 3rd term.
+    misconception: gq.units-digit-cycles#cycle-offset
+  why: 'Units digits: $3^{47} \to 7$ and $7^{29} \to 7$, so the sum ends in 4.'
+  status: draft
+- id: gq1.q22
+  concepts:
+  - gq.odd-even
+  - gq.test-cases
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $a$, $b$ and $c$ are integers, $a + b$ is odd and $b + c$ is even, which of the following must be odd?
+  options:
+  - text: $a + c$
+    why: Correct. $(a + b) + (b + c) = a + c + 2b$ is odd plus even, which is odd, and $2b$ is even, so $a + c$ is odd.
+    correct: true
+  - text: $ac$
+    why: $a$ and $c$ have opposite parity, so one is even and $ac$ is even.
+  - text: $bc$
+    why: $b$ and $c$ have the same parity; with both even, $bc$ is even.
+  - text: $a + b + c$
+    why: 'Odd plus $c$: odd if $c$ is even, even if $c$ is odd. Not forced.'
+  - text: $2a + b$
+    why: This has the parity of $b$, which is not fixed.
+  why: $b$ and $c$ share a parity; $a$ has the other one. So $a + c$ is odd.
+  status: draft
+- id: gq1.q23
+  concepts:
+  - gq.terminating-decimals
+  - gq.prime-factorization
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following fractions has a terminating decimal representation?
+  options:
+  - text: $\dfrac{7}{120}$
+    why: $120 = 2^3 \cdot 3 \cdot 5$ and the 3 does not cancel, so the decimal repeats. Nothing cancels here.
+  - text: $\dfrac{21}{240}$
+    why: 'Correct. It reduces to $\dfrac{7}{80}$, and $80 = 2^4 \cdot 5$, so it terminates: $0.0875$.'
+    correct: true
+  - text: $\dfrac{5}{6}$
+    why: The denominator keeps a factor 3.
+  - text: $\dfrac{11}{72}$
+    why: $72 = 2^3 \cdot 3^2$ and 11 cancels nothing.
+  - text: $\dfrac{13}{300}$
+    why: $300 = 2^2 \cdot 3 \cdot 5^2$, and the 3 stays because 13 cannot cancel it.
+  why: Reduce first, then the denominator must have only 2s and 5s. $21/240 = 7/80$ is the only one.
+  status: draft
+- id: gq1.q24
+  concepts:
+  - gq.factor-count
+  - gq.primes
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $p$ and $q$ are different prime numbers, how many positive divisors does $(p^3 q)^2$ have?
+  options:
+  - text: '8'
+    why: 8 is the number of divisors of $p^3 q$ itself; the square changes the exponents.
+  - text: '12'
+    why: '12 squares only $q$: $p^3 q^2$ has $(3+1)(2+1) = 12$ divisors. Square both: $p^6 q^2$.'
+  - text: '16'
+    why: 16 is $8 \times 2$; squaring a number does not double its divisor count.
+  - text: '21'
+    why: Correct. $(p^3 q)^2 = p^6 q^2$, which has $(6+1)(2+1) = 21$ divisors.
+    correct: true
+  - text: '14'
+    why: '14 squares only $p$: $p^6 q$ has $7 \times 2 = 14$ divisors. Square both.'
+  why: 'Square the factorization first, then multiply exponent plus one: $7 \times 3 = 21$.'
+  status: draft
+- id: gq1.q25
+  concepts:
+  - gq.digits
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A two-digit positive integer has digits that add to 9. When its digits are reversed, the new number is 27 greater than the original. What is the original number?
+  options:
+  - text: '18'
+    why: Reversed it is 81, which is 63 greater.
+  - text: '27'
+    why: Reversed it is 72, which is 45 greater.
+  - text: '36'
+    why: Correct. $10b + a - (10a + b) = 9(b - a) = 27$ gives $b - a = 3$, and $a + b = 9$ gives $a = 3$, $b = 6$.
+    correct: true
+  - text: '45'
+    why: Reversed it is 54, only 9 greater.
+  - text: '63'
+    why: Reversed it is 36, which is 27 smaller, not greater.
+  why: The reversal changes the number by $9(b - a)$. $b - a = 3$ and $a + b = 9$ give 36.
+  status: draft
+- id: gq1.q26
+  concepts:
+  - gq.remainders
+  - gq.remainder-arithmetic
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: When the positive integer $n$ is divided by 5, the remainder is 3, and when $n$ is divided by 7, the remainder is 4. What is the smallest such $n$ greater than 100?
+  options:
+  - text: '88'
+    why: 88 fits both conditions but is less than 100.
+  - text: '118'
+    why: $118 = 7 \times 16 + 6$, so the remainder on 7 is 6.
+  - text: '123'
+    why: 'Correct. The smallest solution is 18 and the pattern repeats every $\mathrm{lcm}(5,7) = 35$: 18, 53, 88, 123.'
+    correct: true
+  - text: '128'
+    why: $128 = 7 \times 18 + 2$, remainder 2 on 7.
+  - text: '158'
+    why: 158 fits both conditions but 123 is smaller.
+  why: 'List $n \equiv 4 \pmod 7$: 4, 11, 18. 18 leaves 3 on division by 5. Add 35 until you pass 100: 123.'
+  status: draft
+- id: gq1.q27
+  concepts:
+  - gq.perfect-squares
+  - gq.factor-count
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many of the integers from 1 to 1,000, inclusive, have an odd number of positive divisors?
+  options:
+  - text: '15'
+    why: 15 is roughly half the count; every perfect square counts, not only the even ones.
+  - text: '30'
+    why: $30^2 = 900$ but $31^2 = 961$ is also at most 1,000.
+  - text: '31'
+    why: Correct. Only perfect squares have an odd number of divisors, and $31^2 = 961 \le 1{,}000 < 1{,}024 = 32^2$.
+    correct: true
+  - text: '32'
+    why: $32^2 = 1{,}024$ exceeds 1,000.
+  - text: '500'
+    why: Having an odd number of divisors has nothing to do with being odd.
+  why: 'Divisors pair up as $d$ and $n/d$, except when $d = \sqrt{n}$. So the count is odd exactly for perfect squares: $1^2$ to $31^2$.'
+  status: draft
+- id: gq1.q28
+  concepts:
+  - gq.factor-count
+  - gq.prime-factorization
+  - gq.integer-constraints
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The positive integer $x$ equals $2^a \cdot 3^b$, where $a$ and $b$ are positive integers. If $x$ has exactly 12 positive divisors and is divisible by 16, what is $x$?
+  options:
+  - text: '48'
+    why: $48 = 2^4 \cdot 3$ has $5 \times 2 = 10$ divisors.
+  - text: '72'
+    why: $72 = 2^3 \cdot 3^2$ has 12 divisors but is not divisible by 16.
+  - text: '96'
+    why: 'Correct. $(a+1)(b+1) = 12$ with $a \ge 4$ and $b \ge 1$ leaves only $a = 5$, $b = 1$: $x = 2^5 \cdot 3 = 96$.'
+    correct: true
+  - text: '144'
+    why: $144 = 2^4 \cdot 3^2$ has $5 \times 3 = 15$ divisors.
+  - text: '192'
+    why: $192 = 2^6 \cdot 3$ has $7 \times 2 = 14$ divisors.
+  why: 'Divisible by 16 means $a \ge 4$, so $a + 1 \ge 5$ must divide 12 with $b + 1 \ge 2$: only $6 \times 2$ works.'
+  status: draft
+- id: gq1.q29
+  concepts:
+  - gq.remainder-arithmetic
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the remainder when $17^{43}$ is divided by 9?
+  options:
+  - text: '0'
+    why: 17 and 9 share no factor, so no power of 17 is a multiple of 9.
+  - text: '1'
+    why: '1 would be right for an even exponent: $(-1)^{\text{even}} = 1$.'
+  - text: '2'
+    why: 2 is not reached; the remainders of powers of 17 alternate between 8 and 1.
+  - text: $-1$
+    why: A remainder cannot be negative; $-1$ means $9 - 1 = 8$.
+    misconception: gq.remainder-arithmetic#negative-remainder
+  - text: '8'
+    why: Correct. $17 \equiv -1 \pmod 9$, so $17^{43} \equiv (-1)^{43} = -1 \equiv 8$.
+    correct: true
+  why: $17 = 18 - 1$. Odd powers of $-1$ give $-1$, which is a remainder of 8.
+  status: draft
+- id: gq1.q30
+  concepts:
+  - gq.remainders
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: When the positive integer $x$ is divided by the positive integer $y$, the result is 12.15. If the remainder is 6, what is $y$?
+  options:
+  - text: '15'
+    why: 15 is read off the decimal part, but the remainder is $0.15y$, and $0.15 \times 15$ is not 6.
+  - text: '24'
+    why: $0.15 \times 24 = 3.6$, not 6.
+  - text: '40'
+    why: 'Correct. The decimal part times the divisor is the remainder: $0.15y = 6$, so $y = 40$ and $x = 486$.'
+    correct: true
+  - text: '60'
+    why: $0.15 \times 60 = 9$, not 6.
+  - text: '81'
+    why: 81 is $486/6$, a mix-up of the quantities.
+  why: $x/y = 12 + r/y$, so $r/y = 0.15$ and $y = 6/0.15 = 40$.
+  status: draft
+- id: gq1.q31
+  concepts:
+  - gq.factorial-powers
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the largest integer $k$ such that $6^k$ divides $30!$?
+  options:
+  - text: '5'
+    why: 5 is $\lfloor 30/6 \rfloor$; it counts multiples of 6, not factors of 2 and 3.
+    misconception: gq.factorial-powers#single-division
+  - text: '10'
+    why: 10 is $\lfloor 30/3 \rfloor$, missing the extra 3s in 9, 18 and 27.
+    misconception: gq.factorial-powers#single-division
+  - text: '14'
+    why: 'Correct. Threes: $10 + 3 + 1 = 14$. Twos: $15 + 7 + 3 + 1 = 26$. Each 6 needs one of each, so threes limit $k$ to 14.'
+    correct: true
+  - text: '15'
+    why: 15 is $\lfloor 30/2 \rfloor$, the first term of the count of 2s.
+  - text: '26'
+    why: 26 is the number of 2s; the 3s run out first.
+  why: $6 = 2 \cdot 3$. The scarce prime is 3, with $\lfloor 30/3 \rfloor + \lfloor 30/9 \rfloor + \lfloor 30/27 \rfloor = 14$.
+  status: draft
+- id: gq1.q32
+  concepts:
+  - gq.consecutive-integers
+  - gq.test-cases
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $n$ is a positive integer, which of the following must be divisible by 6?
+  options:
+  - text: $n^3 - n$
+    why: Correct. $n^3 - n = (n-1)n(n+1)$, three consecutive integers, so it contains a multiple of 2 and a multiple of 3.
+    correct: true
+  - text: $n^2 + n$
+    why: '$n(n+1)$ is always even but not always a multiple of 3: $n = 1$ gives 2.'
+  - text: $n^3 + n$
+    why: $n = 1$ gives 2.
+  - text: $n^2 - 1$
+    why: $n = 2$ gives 3.
+  - text: $n^3 + 2n$
+    why: $n = 1$ gives 3, which is odd. It is always a multiple of 3 but not of 2.
+  why: 'Factor: $n^3 - n = (n-1)n(n+1)$, a product of three consecutive integers, divisible by $3! = 6$.'
+  status: draft
+- id: gq1.q33
+  concepts:
+  - gq.difference-of-squares
+  - gq.primes
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many distinct prime factors does $2^{12} - 1$ have?
+  options:
+  - text: '2'
+    why: $63 = 3^2 \cdot 7$ alone gives two; the other factor 65 adds 5 and 13.
+  - text: '3'
+    why: 'Counting 3 twice and missing one prime gives 3; list them: 3, 5, 7, 13.'
+  - text: '4'
+    why: Correct. $2^{12} - 1 = (2^6 - 1)(2^6 + 1) = 63 \cdot 65 = 3^2 \cdot 7 \cdot 5 \cdot 13$.
+    correct: true
+  - text: '5'
+    why: 3 appears twice but is one distinct prime.
+  - text: '6'
+    why: Distinct primes are counted once each; there are only 4.
+  why: 'Difference of squares: $4{,}095 = 63 \times 65 = 3^2 \cdot 5 \cdot 7 \cdot 13$.'
+  status: draft
+- id: gq1.q34
+  concepts:
+  - gq.factor-count
+  - gq.perfect-squares
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The positive integer $n$ has exactly 3 positive divisors. How many positive divisors does $n^2$ have?
+  options:
+  - text: '3'
+    why: 'Squaring changes the factorization: $n^2 = p^4$.'
+  - text: '4'
+    why: 4 would be right for $p^3$.
+  - text: '5'
+    why: Correct. Only $n = p^2$ with $p$ prime has 3 divisors, so $n^2 = p^4$ has 5.
+    correct: true
+  - text: '6'
+    why: Squaring does not double the divisor count.
+  - text: '9'
+    why: $3^2 = 9$ squares the count instead of the number.
+  why: 3 divisors means $(a+1) = 3$, so $n = p^2$. Then $n^2 = p^4$ has $4 + 1 = 5$ divisors.
+  status: draft
+- id: gq1.q35
+  concepts:
+  - gq.units-digit-cycles
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: For a positive integer $n$, the units digit of $2^n$ is 6. Which of the following could be $n$?
+  options:
+  - text: '22'
+    why: $22 \equiv 2 \pmod 4$, which gives 4, the 2nd term of 2, 4, 8, 6.
+  - text: '30'
+    why: $30 \equiv 2 \pmod 4$, units digit 4.
+  - text: '41'
+    why: $41 \equiv 1 \pmod 4$, units digit 2.
+  - text: '44'
+    why: Correct. 6 is the 4th term of the cycle 2, 4, 8, 6, so $n$ must be a multiple of 4, and 44 is.
+    correct: true
+  - text: '50'
+    why: $50 \equiv 2 \pmod 4$, units digit 4.
+    misconception: gq.units-digit-cycles#cycle-offset
+  why: Powers of 2 end in 2, 4, 8, 6 in turn; 6 needs $n$ divisible by 4.
+  status: draft
+- id: gq1.q36
+  concepts:
+  - gq.remainders
+  - gq.gcd-lcm
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: When the positive integer $n$ is divided by 3, 4 and 5, the remainders are 2, 3 and 4, respectively. What is the smallest possible value of $n$?
+  options:
+  - text: '29'
+    why: $29 = 4 \times 7 + 1$, remainder 1 on 4.
+  - text: '47'
+    why: $47 = 5 \times 9 + 2$, remainder 2 on 5.
+  - text: '59'
+    why: Correct. Each remainder is one less than the divisor, so $n + 1$ is a multiple of 3, 4 and 5, which is 60.
+    correct: true
+  - text: '61'
+    why: 61 is one more than 60; it leaves remainder 1 each time.
+  - text: '119'
+    why: 119 works too, but 59 is smaller.
+  why: $n + 1$ is divisible by $\mathrm{lcm}(3,4,5) = 60$, so $n = 59$.
+  status: draft
+- id: gq1.q37
+  concepts:
+  - gq.difference-of-squares
+  - gq.odd-even
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many ordered pairs of positive integers $(x, y)$ satisfy $x^2 - y^2 = 45$?
+  options:
+  - text: '1'
+    why: $(23, 22)$ is one, but 45 has more factor pairs.
+  - text: '2'
+    why: 'Check all factor pairs: $1 \cdot 45$, $3 \cdot 15$ and $5 \cdot 9$ all work.'
+  - text: '3'
+    why: 'Correct. $(x - y)(x + y) = 45$ with both factors odd: (1, 45), (3, 15), (5, 9) give (23, 22), (9, 6), (7, 2).'
+    correct: true
+  - text: '4'
+    why: There are only three factor pairs with $x - y < x + y$; $9 \cdot 5$ repeats $5 \cdot 9$.
+  - text: '6'
+    why: Reversing a pair gives $x - y > x + y$, which needs $y < 0$.
+  why: 'Factor pairs of 45 with the smaller factor first: (1, 45), (3, 15), (5, 9). All are odd-odd, so each gives one solution.'
+  status: draft
+- id: gq1.q38
+  concepts:
+  - gq.primes
+  - gq.odd-even
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following CANNOT be written as the sum of two prime numbers?
+  options:
+  - text: '19'
+    why: $19 = 2 + 17$.
+  - text: '23'
+    why: Correct. An odd sum of two primes must use 2, and $23 - 2 = 21$ is not prime.
+    correct: true
+  - text: '25'
+    why: $25 = 2 + 23$.
+  - text: '33'
+    why: $33 = 2 + 31$.
+  - text: '45'
+    why: $45 = 2 + 43$.
+  why: Odd = even + odd, and the only even prime is 2. So an odd number is a sum of two primes only if it is 2 more than a prime.
+  status: draft
+- id: gq1.q39
+  concepts:
+  - gq.integer-constraints
+  - gq.perfect-squares
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $m$ and $n$ are positive integers and $12m = n^3$, what is the smallest possible value of $m + n$?
+  options:
+  - text: '12'
+    why: $n$ must be a multiple of 6, and $n = 6$ already gives $m + n = 24$.
+  - text: '18'
+    why: 18 is $m$ alone, for $n = 6$.
+  - text: '24'
+    why: Correct. $n^3$ must contain $2^2 \cdot 3$, so $n$ contains $2 \cdot 3$. The smallest $n$ is 6, with $m = 216/12 = 18$.
+    correct: true
+  - text: '222'
+    why: 222 is $216 + 6$, which adds $n^3$ instead of $m$.
+  - text: '42'
+    why: $n = 12$ gives $m = 144$; that is not the smallest.
+  why: 'A cube that is a multiple of 4 and 3 must be a multiple of $6^3$. Smallest: $n = 6$, $m = 18$.'
+  status: draft
+- id: gq1.q40
+  concepts:
+  - gq.gcd-lcm
+  - gq.counting-multiples
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many positive integers $n$ less than 100 satisfy $\gcd(n, 30) = 6$?
+  options:
+  - text: '3'
+    why: 3 counts only the multiples of 30 below 100, the ones to exclude.
+  - text: '11'
+    why: 11 removes too many values. Only $k = 5, 10, 15$ must go.
+  - text: '12'
+    why: 'Check the count: $k$ from 1 to 16 minus three multiples of 5 is 13.'
+  - text: '13'
+    why: 'Correct. $n = 6k$ with $6k < 100$, so $k \le 16$, and $\gcd(6k, 30) = 6\gcd(k, 5)$ forces $k$ not a multiple of 5: $16 - 3 = 13$.'
+    correct: true
+  - text: '16'
+    why: 16 counts every multiple of 6, including 30, 60 and 90, whose GCD with 30 is 30.
+  why: '$n$ must be a multiple of 6 but not of 30. Multiples of 6 below 100: 16. Remove 30, 60, 90: 13.'
+  status: draft

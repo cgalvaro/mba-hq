@@ -1,0 +1,943 @@
+- id: gq8.q01
+  concepts:
+  - gq.function-evaluation
+  kind: calc
+  level: easy
+  source: &id001
+    type: gen
+    note: Original question written for this subject
+  q: If $f(x) = 3x^2 - 5x + 2$, what is $f(-2)$?
+  options:
+  - text: '0'
+    why: 'That squares $-2$ as $-4$: $3(-4) + 10 + 2 = 0$. With the parentheses, $(-2)^2 = 4$.'
+    misconception: gq.function-evaluation#negative-input-square
+  - text: '4'
+    why: That is $f(2) = 12 - 10 + 2$. The input is $-2$, so $-5x$ becomes $+10$.
+    misconception: gq.function-evaluation#wrong-input
+  - text: '22'
+    why: 'The constant term is missing: $12 + 10 = 22$, and the $+2$ still has to be added.'
+  - text: '24'
+    why: Correct. $3 \cdot 4 + 10 + 2 = 24$.
+    correct: true
+  - text: '48'
+    why: 'That squares $3 \cdot (-2)$ instead of $-2$: $36 + 10 + 2$. The exponent applies to $x$ only.'
+  why: 'Substitute with parentheses: $3(-2)^2 - 5(-2) + 2 = 12 + 10 + 2 = 24$.'
+  status: draft
+- id: gq8.q02
+  concepts:
+  - gq.custom-operations
+  kind: calc
+  level: easy
+  source: *id001
+  q: For all numbers $a$ and $b$, $a \diamond b = ab - a + b$. What is $(3 \diamond 5) - (5 \diamond 3)$?
+  options:
+  - text: $-4$
+    why: That is $(5 \diamond 3) - (3 \diamond 5)$, the difference taken the other way round.
+  - text: '0'
+    why: That assumes the order of $a$ and $b$ does not matter. The $-a + b$ part changes sign when they swap.
+    misconception: gq.custom-operations#assumed-arithmetic-rules
+  - text: '4'
+    why: Correct. $3 \diamond 5 = 15 - 3 + 5 = 17$ and $5 \diamond 3 = 15 - 5 + 3 = 13$; the difference is 4.
+    correct: true
+  - text: '17'
+    why: That is $3 \diamond 5$ alone; the second value was never subtracted.
+  - text: '30'
+    why: That adds the two results, $17 + 13$, instead of subtracting them.
+  why: 'Apply the rule to each pair in the order written: $17 - 13 = 4$. In general $(a \diamond b) - (b \diamond a) = 2(b - a)$.'
+  status: draft
+- id: gq8.q03
+  concepts:
+  - gq.arithmetic-sequences
+  kind: calc
+  level: easy
+  source: *id001
+  q: An arithmetic sequence has first term 7 and common difference 4. What is its 25th term?
+  options:
+  - text: '96'
+    why: $24 \times 4$ is the distance from the first term; the first term itself was not added.
+  - text: '100'
+    why: $25 \times 4$ ignores the first term and also takes one step too many.
+  - text: '103'
+    why: Correct. $a_{25} = 7 + 24 \times 4 = 103$.
+    correct: true
+  - text: '107'
+    why: $7 + 25 \times 4$ takes 25 steps. From the 1st term to the 25th there are 24.
+    misconception: gq.arithmetic-sequences#n-not-n-minus-1
+  - text: '175'
+    why: $7 \times 25$ multiplies the first term by the position; the sequence adds 4 at each step.
+  why: $a_n = a_1 + (n - 1)d = 7 + 24 \cdot 4 = 103$.
+  status: draft
+- id: gq8.q04
+  concepts:
+  - gq.counting-terms
+  kind: calc
+  level: easy
+  source: *id001
+  q: How many multiples of 7 are there from 30 to 300, inclusive?
+  options:
+  - text: '37'
+    why: $(294 - 35)/7 = 37$ counts the gaps between the first and last multiple. The number of terms is one more.
+    misconception: gq.counting-terms#forgot-plus-one
+  - text: '38'
+    why: Correct. The multiples run from $35 = 7 \cdot 5$ to $294 = 7 \cdot 42$, so there are $42 - 5 + 1 = 38$.
+    correct: true
+  - text: '39'
+    why: That is $270/7 \approx 38.6$ rounded up. Dividing the length of the range only estimates the count; count from the first multiple to the last.
+    misconception: gq.counting-terms#rounded-count
+  - text: '42'
+    why: $\lfloor 300/7 \rfloor = 42$ counts every multiple up to 300, including the four below 30 (7, 14, 21, 28).
+    misconception: gq.counting-terms#ignored-lower-bound
+  - text: '271'
+    why: That counts every integer from 30 to 300.
+  why: $\lfloor 300/7 \rfloor - \lfloor 29/7 \rfloor = 42 - 4 = 38$.
+  status: draft
+- id: gq8.q05
+  concepts:
+  - gq.geometric-sequences
+  kind: calc
+  level: easy
+  source: *id001
+  q: A geometric sequence has first term 3 and common ratio 2. What is its 8th term?
+  options:
+  - text: '17'
+    why: $3 + 7 \times 2$ treats the ratio as a common difference. A geometric sequence multiplies at each step.
+  - text: '192'
+    why: $3 \cdot 2^6$ is the 7th term.
+  - text: '384'
+    why: Correct. $3 \cdot 2^7 = 3 \cdot 128 = 384$.
+    correct: true
+  - text: '768'
+    why: $3 \cdot 2^8$ uses 8 multiplications; from the 1st term to the 8th there are 7.
+    misconception: gq.geometric-sequences#exponent-off-by-one
+  - text: 279,936
+    why: 'That is $6^7 = (3 \cdot 2)^7$, which raises the first term to the power as well. Only the ratio is raised: $3 \cdot 2^7$.'
+    misconception: gq.geometric-sequences#power-of-product
+  why: $g_n = g_1 r^{n-1} = 3 \cdot 2^7 = 384$.
+  status: draft
+- id: gq8.q06
+  concepts:
+  - gq.composite-functions
+  kind: calc
+  level: easy
+  source: *id001
+  q: If $f(x) = 2x + 1$ and $g(x) = x^2 - 3$, what is $f(g(2))$?
+  options:
+  - text: '1'
+    why: $g(2) = 1$ is only the inner step; $f$ still has to act on it.
+  - text: '3'
+    why: Correct. $g(2) = 4 - 3 = 1$, then $f(1) = 2 + 1 = 3$.
+    correct: true
+  - text: '5'
+    why: That is $f(2)$; $g$ was skipped.
+  - text: '6'
+    why: That is $f(2) + g(2) = 5 + 1$, adding the functions instead of feeding one into the other.
+    misconception: gq.composite-functions#combined-not-composed
+  - text: '22'
+    why: That is $g(f(2)) = g(5) = 22$, the functions in the wrong order. In $f(g(2))$ the inner function $g$ acts first.
+    misconception: gq.composite-functions#order-reversed
+  why: 'Work from the inside out: $g(2) = 1$, then $f(1) = 3$.'
+  status: draft
+- id: gq8.q07
+  concepts:
+  - gq.arithmetic-series
+  - gq.arithmetic-sequences
+  kind: calc
+  level: easy
+  source: *id001
+  q: What is the sum of the first 30 terms of the arithmetic sequence 4, 9, 14, 19, ...?
+  options:
+  - text: '149'
+    why: 149 is the 30th term, not the sum.
+  - text: 2,146
+    why: $29 \times \frac{4 + 144}{2}$ adds only 29 terms.
+    misconception: gq.arithmetic-series#wrong-term-count
+  - text: 2,295
+    why: Correct. The 30th term is $4 + 29 \cdot 5 = 149$, so the sum is $30 \times \frac{4 + 149}{2} = 15 \times 153 = 2{,}295$.
+    correct: true
+  - text: 2,370
+    why: 'That uses $4 + 30 \cdot 5 = 154$ as the last term, one step too many: $15 \times 158$.'
+    misconception: gq.arithmetic-sequences#n-not-n-minus-1
+  - text: 4,590
+    why: $30 \times 153$ forgets to halve. The average term is $\frac{4 + 149}{2}$, not $4 + 149$.
+    misconception: gq.arithmetic-series#forgot-halve
+  why: 'Sum = number of terms $\times$ average of first and last: $30 \times 76.5 = 2{,}295$.'
+  status: draft
+- id: gq8.q08
+  concepts:
+  - gq.estimation-rounding
+  kind: calc
+  level: easy
+  source: *id001
+  q: Which of the following is closest to $\dfrac{397 \times 0.0498}{19.6}$?
+  options:
+  - text: '0.01'
+    why: Two powers of ten too small, as if 0.0498 were 0.0005. With $0.0498 \approx 0.05$, $400 \times 0.05 = 20$.
+    misconception: gq.estimation-rounding#power-of-ten-slip
+  - text: '0.1'
+    why: One power of ten too small, as if 0.0498 were 0.005.
+    misconception: gq.estimation-rounding#power-of-ten-slip
+  - text: '1'
+    why: Correct. $\frac{400 \times 0.05}{20} = \frac{20}{20} = 1$. The exact value is about 1.009.
+    correct: true
+  - text: '10'
+    why: 'That reads 0.0498 as 0.498: $400 \times 0.5 / 20 = 10$.'
+    misconception: gq.estimation-rounding#power-of-ten-slip
+  - text: '100'
+    why: 'That reads 0.0498 as 4.98: $400 \times 5 / 20 = 100$.'
+    misconception: gq.estimation-rounding#power-of-ten-slip
+  why: 'Round to friendly numbers: $397 \approx 400$, $0.0498 \approx 0.05$, $19.6 \approx 20$. The options are powers of ten apart, so rough rounding is enough.'
+  status: draft
+- id: gq8.q09
+  concepts:
+  - gq.solving-for-input
+  - gq.function-evaluation
+  kind: calc
+  level: easy
+  source: *id001
+  q: If $f(x) = 5x - 3$ and $f(a) = 22$, what is $a$?
+  options:
+  - text: '3.8'
+    why: $(22 - 3)/5$ moves the 3 with the wrong sign. From $5a - 3 = 22$, add 3 first.
+  - text: '5'
+    why: Correct. $5a - 3 = 22$ gives $5a = 25$ and $a = 5$.
+    correct: true
+  - text: '19'
+    why: '$22 - 3$: the sign of the 3 is wrong and the division by 5 is missing.'
+  - text: '25'
+    why: $22 + 3 = 25$ is $5a$; it still has to be divided by 5.
+  - text: '107'
+    why: That is $f(22) = 110 - 3$, using 22 as the input. 22 is the output.
+    misconception: gq.solving-for-input#output-as-input
+  why: 'Set the rule equal to the output: $5a - 3 = 22$, so $a = 5$. Check: $f(5) = 22$.'
+  status: draft
+- id: gq8.q10
+  concepts:
+  - gq.recursive-sequences
+  kind: calc
+  level: easy
+  source: *id001
+  q: A sequence has $a_1 = 2$ and $a_n = 3a_{n-1} - 1$ for $n \ge 2$. What is $a_4$?
+  options:
+  - text: '14'
+    why: That is $a_3$. The terms are 2, 5, 14, 41.
+    misconception: gq.recursive-sequences#stopped-early
+  - text: '15'
+    why: 'That applies $3(a_{n-1} - 1)$, subtracting before multiplying: 2, 3, 6, 15.'
+    misconception: gq.recursive-sequences#rule-order
+  - text: '41'
+    why: Correct. $a_2 = 5$, $a_3 = 14$, $a_4 = 3 \cdot 14 - 1 = 41$.
+    correct: true
+  - text: '54'
+    why: $2 \cdot 3^3$ drops the $-1$ at every step.
+  - text: '122'
+    why: That is $a_5 = 3 \cdot 41 - 1$, one step too far.
+  why: 'Write the terms: 2, then $3 \cdot 2 - 1 = 5$, then $14$, then $41$.'
+  status: draft
+- id: gq8.q11
+  concepts:
+  - gq.estimation-rounding
+  - gq.option-spread
+  kind: calc
+  level: easy
+  source: *id001
+  q: Which of the following is closest to $\sqrt{0.0089 \times 4{,}050}$?
+  options:
+  - text: '0.6'
+    why: That is $\sqrt{0.36}$, from a product two powers of ten too small. $0.0089 \times 4{,}050 \approx 0.009 \times 4{,}000 = 36$.
+    misconception: gq.estimation-rounding#power-of-ten-slip
+  - text: '1.9'
+    why: That is about $\sqrt{3.6}$; the product is 36, not 3.6.
+    misconception: gq.estimation-rounding#power-of-ten-slip
+  - text: '6'
+    why: Correct. $0.009 \times 4{,}000 = 36$ and $\sqrt{36} = 6$. The exact value is about 6.004.
+    correct: true
+  - text: '19'
+    why: That is about $\sqrt{360}$; the product is 36, not 360.
+    misconception: gq.estimation-rounding#power-of-ten-slip
+  - text: '60'
+    why: That is $\sqrt{3{,}600}$; the product is 36, not 3,600.
+    misconception: gq.estimation-rounding#power-of-ten-slip
+  why: 'Round, multiply, then take the root: $\sqrt{0.009 \times 4{,}000} = \sqrt{36} = 6$. Options a factor of about 3 apart need only rough rounding.'
+  status: draft
+- id: gq8.q12
+  concepts:
+  - gq.quadratic-symmetry
+  - gq.function-evaluation
+  kind: calc
+  level: medium
+  source: *id001
+  q: If $f(x) = x^2 - 4x$ and $f(k) = f(k + 2)$, what is $k$?
+  options:
+  - text: $-1$
+    why: $f(-1) = 5$ but $f(1) = -3$.
+  - text: '0'
+    why: $f(0) = 0$ but $f(2) = -4$.
+  - text: '1'
+    why: 'Correct. Equal outputs sit symmetrically around the vertex at $x = 2$, so $k$ and $k + 2$ average 2 and $k = 1$. Check: $f(1) = f(3) = -3$.'
+    correct: true
+  - text: '2'
+    why: 2 is the vertex, the midpoint of $k$ and $k + 2$, not $k$ itself. $f(2) = -4$ but $f(4) = 0$.
+    misconception: gq.quadratic-symmetry#vertex-as-answer
+  - text: '3'
+    why: 3 is $k + 2$. $f(3) = -3$ but $f(5) = 5$.
+  why: 'Algebra gives the same: $k^2 - 4k = (k + 2)^2 - 4(k + 2) = k^2 - 4$, so $-4k = -4$ and $k = 1$.'
+  status: draft
+- id: gq8.q13
+  concepts:
+  - gq.custom-operations
+  - gq.solving-for-input
+  kind: calc
+  level: medium
+  source: *id001
+  q: For all numbers $a$ and $b$, $a \nabla b = a^2 - 2ab$. If $x \nabla 3 = 16$, what is the sum of all possible values of $x$?
+  options:
+  - text: $-6$
+    why: Sign slip. The roots of $x^2 - 6x - 16 = 0$ add up to $+6$.
+  - text: $-2$
+    why: '$-2$ is one root only; 8 also works: $64 - 48 = 16$.'
+    misconception: gq.solving-for-input#one-root-only
+  - text: '6'
+    why: Correct. $x^2 - 6x = 16$ gives $(x - 8)(x + 2) = 0$, so $x = 8$ or $x = -2$, and the sum is 6.
+    correct: true
+  - text: '8'
+    why: '8 is one root only; $-2$ also works: $4 + 12 = 16$.'
+    misconception: gq.solving-for-input#one-root-only
+  - text: '10'
+    why: That is $8 - (-2)$, the difference of the roots, not their sum.
+  why: Translate the operation, $x^2 - 6x = 16$, and use the sum of the roots, $-\frac{b}{a} = 6$.
+  status: draft
+- id: gq8.q14
+  concepts:
+  - gq.arithmetic-sequences
+  kind: calc
+  level: medium
+  source: *id001
+  q: In an arithmetic sequence, the 6th term is 23 and the 15th term is 59. What is the 30th term?
+  options:
+  - text: '109.4'
+    why: That takes 10 steps from the 6th term to the 15th, so $d = 3.6$. There are $15 - 6 = 9$ steps.
+    misconception: gq.arithmetic-sequences#steps-between-terms
+  - text: '115'
+    why: That is the 29th term.
+  - text: '118'
+    why: '$2 \times 59$ assumes the terms are proportional to their positions. They are not: the terms are $4n - 1$.'
+  - text: '119'
+    why: Correct. $d = \frac{59 - 23}{9} = 4$, and $a_{30} = 59 + 15 \times 4 = 119$.
+    correct: true
+  - text: '123'
+    why: That is $3 + 30 \times 4$, using 30 steps from the first term instead of 29.
+    misconception: gq.arithmetic-sequences#n-not-n-minus-1
+  why: 'Steps between two terms = difference of positions: $d = 36/9 = 4$. Then go 15 more steps from the 15th term: $59 + 60 = 119$.'
+  status: draft
+- id: gq8.q15
+  concepts:
+  - gq.arithmetic-series
+  - gq.counting-terms
+  kind: calc
+  level: medium
+  source: *id001
+  q: What is the sum of all even integers from 102 to 250, inclusive?
+  options:
+  - text: 6,600
+    why: 'That halves twice: $75 \times 176 / 2$. The average of first and last, 176, is already halved.'
+  - text: 13,024
+    why: $74 \times 176$ uses 74 terms. The count is $(250 - 102)/2 + 1 = 75$.
+    misconception: gq.counting-terms#forgot-plus-one
+  - text: 13,112
+    why: That is half the sum of all integers from 102 to 250, $149 \times 176 / 2$. Halving does not pick out the even terms; there are 75 of them, not 74.5.
+    misconception: gq.arithmetic-series#wrong-term-count
+  - text: 13,200
+    why: 'Correct. 75 terms with average $\frac{102 + 250}{2} = 176$: $75 \times 176 = 13{,}200$.'
+    correct: true
+  - text: 26,400
+    why: $75 \times 352$ multiplies by first plus last instead of their average.
+    misconception: gq.arithmetic-series#forgot-halve
+  why: 'Count: $(250 - 102)/2 + 1 = 75$. Average: 176. Sum: $75 \times 176 = 13{,}200$.'
+  status: draft
+- id: gq8.q16
+  concepts:
+  - gq.geometric-sequences
+  kind: calc
+  level: medium
+  source: *id001
+  q: A geometric sequence has positive terms. Its 3rd term is 12 and its 7th term is 192. What is its 5th term?
+  options:
+  - text: '3'
+    why: That is the first term, $12 / 2^2$.
+  - text: '24'
+    why: That is the 4th term.
+  - text: '48'
+    why: Correct. $r^4 = 192/12 = 16$, so $r = 2$ and $g_5 = 12 \cdot 2^2 = 48$.
+    correct: true
+  - text: '96'
+    why: That is the 6th term.
+  - text: '102'
+    why: $(12 + 192)/2$ is the arithmetic mean. In a geometric sequence the term halfway between two positions is their geometric mean.
+    misconception: gq.geometric-sequences#arithmetic-mean-for-geometric
+  why: 'The 5th term is halfway between the 3rd and the 7th, so it is their geometric mean: $\sqrt{12 \times 192} = \sqrt{2{,}304} = 48$.'
+  status: draft
+- id: gq8.q17
+  concepts:
+  - gq.periodic-sequences
+  - gq.recursive-sequences
+  kind: calc
+  level: medium
+  source: *id001
+  q: A sequence has $a_1 = 2$, $a_2 = 5$ and $a_n = a_{n-1} - a_{n-2}$ for $n \ge 3$. What is $a_{100}$?
+  options:
+  - text: $-5$
+    why: That is $a_5$, as if 100 left remainder 5. $100 = 6 \times 16 + 4$.
+    misconception: gq.periodic-sequences#remainder-misread
+  - text: $-3$
+    why: That is $a_6$, as if 100 were a multiple of 6.
+    misconception: gq.periodic-sequences#remainder-misread
+  - text: $-2$
+    why: Correct. The cycle has length 6 and $100 = 6 \times 16 + 4$, so $a_{100} = a_4 = -2$.
+    correct: true
+  - text: '3'
+    why: That is $a_3$; the remainder of 100 divided by 6 is 4, not 3.
+  - text: '5'
+    why: That is $a_2$; the remainder of 100 divided by 6 is 4, not 2.
+  why: 'Write terms until they repeat: 2, 5, 3, $-2$, $-5$, $-3$, then 2, 5 again. Period 6, remainder 4, so the 4th term.'
+  status: draft
+- id: gq8.q18
+  concepts:
+  - gq.function-domain
+  kind: calc
+  level: medium
+  source: *id001
+  q: For how many integers $x$ from 1 to 15, inclusive, is $f(x) = \dfrac{\sqrt{x - 3}}{x - 7}$ defined?
+  options:
+  - text: '11'
+    why: That also removes $x = 3$, but $\sqrt{0} = 0$ is defined and $f(3) = 0$.
+  - text: '12'
+    why: 'Correct. The root needs $x \ge 3$ (13 integers from 3 to 15) and the denominator needs $x \ne 7$: $13 - 1 = 12$.'
+    correct: true
+  - text: '13'
+    why: That misses that $x = 7$ makes the denominator zero.
+    misconception: gq.function-domain#missed-restriction
+  - text: '14'
+    why: That removes only $x = 7$. The square root also rules out $x = 1$ and $x = 2$.
+    misconception: gq.function-domain#missed-restriction
+  - text: '15'
+    why: That ignores both restrictions.
+  why: 'List the restrictions: even root needs $x - 3 \ge 0$, denominator needs $x \ne 7$. Integers 3 to 15 except 7: 12.'
+  status: draft
+- id: gq8.q19
+  concepts:
+  - gq.estimation-rounding
+  - gq.option-spread
+  kind: calc
+  level: medium
+  source: *id001
+  q: Which of the following is closest to $\sqrt{10^{11} + 10^{10}}$?
+  options:
+  - text: $1.0 \times 10^{5}$
+    why: That is $\sqrt{10^{10}}$, the root of the smaller term only.
+  - text: $3.2 \times 10^{5}$
+    why: That is $\sqrt{10^{11}} \approx 3.16 \times 10^5$, dropping the $10^{10}$. The smaller term is a tenth of the larger, which moves the root by about 5%, enough to change the closest option.
+    misconception: gq.estimation-rounding#drop-smaller-term
+  - text: $3.3 \times 10^{5}$
+    why: Correct. $10^{11} + 10^{10} = 11 \times 10^{10}$, and $\sqrt{11} \approx 3.32$, so the root is about $3.32 \times 10^5$.
+    correct: true
+  - text: $4.2 \times 10^{5}$
+    why: That is $\sqrt{10^{11}} + \sqrt{10^{10}}$. The root of a sum is not the sum of the roots.
+    misconception: gq.estimation-rounding#sum-of-roots
+  - text: $1.1 \times 10^{11}$
+    why: That is $10^{11} + 10^{10}$ itself; the square root was never taken.
+  why: 'Factor out the smaller power: $\sqrt{11 \times 10^{10}} = \sqrt{11} \times 10^5 \approx 3.32 \times 10^5$.'
+  status: draft
+- id: gq8.q20
+  concepts:
+  - gq.linear-functions
+  kind: calc
+  level: medium
+  source: *id001
+  q: A linear function $f$ has $f(2) = 11$ and $f(5) = 20$. What is $f(10)$?
+  options:
+  - text: '30'
+    why: That is $3 \times 10$, the slope times the input with the intercept dropped.
+    misconception: gq.linear-functions#dropped-intercept
+  - text: '35'
+    why: Correct. The slope is $\frac{20 - 11}{5 - 2} = 3$, and $f(10) = 20 + 5 \times 3 = 35$.
+    correct: true
+  - text: '38'
+    why: 'That is $f(11)$: from $x = 5$ to $x = 10$ is 5 steps of 3, not 6.'
+  - text: '40'
+    why: $2 \times f(5)$ assumes $f$ is proportional. With an intercept of 5, doubling the input does not double the output.
+    misconception: gq.linear-functions#proportional-assumption
+  - text: '55'
+    why: $5 \times f(2)$ makes the same proportionality assumption.
+    misconception: gq.linear-functions#proportional-assumption
+  why: '$f(x) = 3x + 5$: slope from the two points, intercept from $11 = 3 \cdot 2 + b$. So $f(10) = 35$.'
+  status: draft
+- id: gq8.q21
+  concepts:
+  - gq.counting-terms
+  - gq.arithmetic-sequences
+  kind: calc
+  level: medium
+  source: *id001
+  q: The sequence 7, 11, 15, 19, ... continues by adding 4 each time. How many of its terms are less than 1,000 and divisible by 3?
+  options:
+  - text: '82'
+    why: $(999 - 15)/12 = 82$ counts the gaps between the first and last qualifying term; the count of terms is one more.
+    misconception: gq.counting-terms#forgot-plus-one
+  - text: '83'
+    why: 'Correct. The terms leave remainder 3 on division by 4; those divisible by 3 leave remainder 3 on division by 12: 15, 27, ..., 999. That is $(999 - 15)/12 + 1 = 83$.'
+    correct: true
+  - text: '84'
+    why: That counts 3 as well, but the sequence starts at 7.
+    misconception: gq.counting-terms#ignored-lower-bound
+  - text: '166'
+    why: That is the number of terms below 1,000 that are not divisible by 3.
+  - text: '249'
+    why: That is the number of all terms below 1,000, from 7 to 999.
+  why: 'Every third term is divisible by 3, starting with 15: the qualifying terms form their own sequence with difference 12, from 15 to 999.'
+  status: draft
+- id: gq8.q22
+  concepts:
+  - gq.geometric-series
+  kind: calc
+  level: medium
+  source: *id001
+  q: What is $3 + 6 + 12 + 24 + \cdots + 1{,}536$?
+  options:
+  - text: 1,533
+    why: That is the sum of the first 9 terms, stopping before 1,536.
+  - text: 1,536
+    why: That is the last term, not the sum.
+    misconception: gq.geometric-series#last-term-for-sum
+  - text: 3,069
+    why: Correct. $1{,}536 = 3 \cdot 2^9$, so there are 10 terms and the sum is $3(2^{10} - 1) = 3{,}069$.
+    correct: true
+  - text: 3,072
+    why: That is $3 \cdot 2^{10}$; the $-1$ in $2^{10} - 1$ is missing.
+    misconception: gq.geometric-series#forgot-minus-one
+  - text: 6,141
+    why: That is $3(2^{11} - 1)$, the sum of 11 terms.
+  why: 'With ratio 2, the sum of all terms is twice the last term minus the first: $2 \times 1{,}536 - 3 = 3{,}069$.'
+  status: draft
+- id: gq8.q23
+  concepts:
+  - gq.symmetric-terms
+  - gq.arithmetic-sequences
+  - gd.rephrase
+  kind: calc
+  level: medium
+  source: *id001
+  q: In the arithmetic sequence $a_1, a_2, a_3, \ldots$, what is the value of $a_{10}$?<br>(1) $a_4 + a_{16} = 50$<br>(2) $a_3 = 7$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: 'Correct. Positions 4 and 16 are symmetric around 10, so $a_4 + a_{16} = 2a_{10}$ and $a_{10} = 25$. (2) alone leaves the difference free: $a_{10} = 7 + 7d$.'
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(2) fixes one term only: $d = 0$ gives $a_{10} = 7$, $d = 1$ gives 14.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (1) is already sufficient. It looks like two unknowns, but $a_4 + a_{16} = 2a_1 + 18d = 2a_{10}$.
+    misconception: gq.symmetric-terms#need-first-term-and-difference
+  - text: EACH statement ALONE is sufficient.
+    why: '(2) alone fails: $a_{10} = 7 + 7d$ depends on $d$.'
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (1) alone fixes $a_{10} = 25$.
+  why: 'Rephrase: $a_{10} = a_1 + 9d$. (1) is $2(a_1 + 9d) = 50$, exactly what is asked. (2) is one term with $d$ unknown.'
+  status: draft
+- id: gq8.q24
+  concepts:
+  - gq.function-evaluation
+  - gd.rephrase
+  kind: calc
+  level: medium
+  source: *id001
+  q: $f(x) = ax^2 + bx$ for constants $a$ and $b$. What is the value of $f(3)$?<br>(1) $f(1) = 5$<br>(2) $f(2) = 14$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) gives $a + b = 5$: $a = 1, b = 4$ gives $f(3) = 21$; $a = 2, b = 3$ gives $f(3) = 27$.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(2) gives $4a + 2b = 14$: $a = 1, b = 5$ gives $f(3) = 24$; $a = 2, b = 3$ gives $f(3) = 27$.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Correct. Together $a + b = 5$ and $2a + b = 7$, so $a = 2$, $b = 3$ and $f(3) = 18 + 9 = 27$.
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Each statement is one equation in two unknowns, and $f(3) = 3(3a + b)$ is not a multiple of $a + b$ or of $2a + b$.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: The two equations are independent, so together they fix $a$ and $b$.
+  why: $f(3) = 9a + 3b$ needs $3a + b$. Neither $a + b$ nor $2a + b$ gives it alone; both together fix $a = 2$, $b = 3$.
+  status: draft
+- id: gq8.q25
+  concepts:
+  - gq.bounding-sums
+  - gq.counting-terms
+  kind: calc
+  level: medium
+  source: *id001
+  q: $S = \dfrac{1}{31} + \dfrac{1}{32} + \dfrac{1}{33} + \cdots + \dfrac{1}{40}$. Which of the following is true?
+  options:
+  - text: $S < 0.2$
+    why: Each of the 10 terms is at least $\frac{1}{40}$, so $S \ge 0.25$.
+  - text: $0.2 < S < 0.25$
+    why: Nine of the 10 terms are larger than $\frac{1}{40}$, so $S > 10 \times \frac{1}{40} = 0.25$.
+  - text: $0.25 < S < 0.33$
+    why: Correct. There are 10 terms, each between $\frac{1}{40}$ and $\frac{1}{31}$, so $0.25 < S < \frac{10}{31} \approx 0.323$.
+    correct: true
+  - text: $0.33 < S < 0.5$
+    why: That needs an average term above $\frac{1}{30}$, but every term is at most $\frac{1}{31}$.
+  - text: $S > 0.5$
+    why: That needs an average term of $\frac{1}{20}$; every term is at most $\frac{1}{31}$.
+  why: 'Bound a sum of $n$ terms by $n$ times its smallest and $n$ times its largest term: $\frac{10}{40} < S < \frac{10}{31}$.'
+  status: draft
+- id: gq8.q26
+  concepts:
+  - gq.periodic-sequences
+  - gq.recursive-sequences
+  kind: calc
+  level: hard
+  source: *id001
+  q: A sequence has $b_1 = 2$, $b_2 = 6$ and $b_n = \dfrac{b_{n-1}}{b_{n-2}}$ for $n \ge 3$. What is the product of the first 50 terms?
+  options:
+  - text: '1'
+    why: That assumes 50 terms make whole cycles. The cycle has 6 terms and $50 = 6 \times 8 + 2$.
+    misconception: gq.periodic-sequences#full-cycles-assumed
+  - text: '2'
+    why: That uses only one leftover term. After 8 cycles two terms remain, $b_{49} = 2$ and $b_{50} = 6$.
+  - text: '6'
+    why: That is $b_{50}$, the 50th term, not the product of 50 terms.
+    misconception: gq.periodic-sequences#term-for-sum
+  - text: '12'
+    why: Correct. The terms are 2, 6, 3, $\frac12$, $\frac16$, $\frac13$, then repeat. Each cycle multiplies to 1, and the two leftover terms give $2 \times 6 = 12$.
+    correct: true
+  - text: '18'
+    why: That is the product of the first four terms. After 8 full cycles of 6, two terms remain, not four.
+    misconception: gq.periodic-sequences#remainder-misread
+  why: 'Write terms until they repeat (period 6), find the product of one cycle (1), then handle the remainder: $50 = 48 + 2$, so the product is $b_1 b_2 = 12$.'
+  status: draft
+- id: gq8.q27
+  concepts:
+  - gq.sum-formula-sequences
+  kind: calc
+  level: hard
+  source: *id001
+  q: For every positive integer $n$, the sum of the first $n$ terms of a sequence is $3n^2 + 5n$. What is the 12th term of the sequence?
+  options:
+  - text: '41'
+    why: That is $492 / 12$, the average of the first 12 terms, not the 12th term.
+    misconception: gq.sum-formula-sequences#average-for-term
+  - text: '68'
+    why: That is the 11th term, $S_{11} - S_{10} = 418 - 350$.
+  - text: '74'
+    why: Correct. $a_{12} = S_{12} - S_{11} = 492 - 418 = 74$.
+    correct: true
+  - text: '80'
+    why: That is the 13th term, $S_{13} - S_{12}$.
+  - text: '492'
+    why: That is $S_{12}$, the sum of the first 12 terms.
+    misconception: gq.sum-formula-sequences#sum-for-term
+  why: 'A term is the difference of consecutive sums: $a_n = S_n - S_{n-1} = 6n + 2$, so $a_{12} = 74$.'
+  status: draft
+- id: gq8.q28
+  concepts:
+  - gq.functional-equations
+  kind: calc
+  level: hard
+  source: *id001
+  q: A function $f$ satisfies $f(x + y) = f(x) + f(y) + xy$ for all real numbers $x$ and $y$, and $f(1) = 3$. What is $f(4)$?
+  options:
+  - text: '12'
+    why: $4 \times f(1)$ treats $f$ as linear and drops the $xy$ term.
+    misconception: gq.functional-equations#dropped-extra-term
+  - text: '14'
+    why: 'That is $f(2) + f(2)$ with $f(2) = 7$, but the $xy$ term is dropped in the second step: $x = y = 2$ adds 4.'
+    misconception: gq.functional-equations#dropped-extra-term
+  - text: '15'
+    why: That is $f(3) + f(1) = 12 + 3$ without the $xy$ term, which adds $3 \times 1 = 3$.
+    misconception: gq.functional-equations#dropped-extra-term
+  - text: '18'
+    why: Correct. $f(2) = 3 + 3 + 1 = 7$, then $f(4) = 7 + 7 + 2 \cdot 2 = 18$.
+    correct: true
+  - text: '24'
+    why: 'That is $4 f(1) + 12$, adding $xy = 1$ for each ordered pair of the four unit steps. Each unordered pair adds 1 once: $12 + 6 = 18$.'
+  why: 'Build up from $f(1)$ with the rule: $f(2) = f(1) + f(1) + 1 = 7$, $f(4) = f(2) + f(2) + 4 = 18$. Check another route: $f(3) = 7 + 3 + 2 = 12$, $f(4) = 12 + 3 + 3 = 18$.'
+  status: draft
+- id: gq8.q29
+  concepts:
+  - gq.composite-functions
+  - gq.solving-for-input
+  kind: calc
+  level: hard
+  source: *id001
+  q: If $f(x) = 2x - 3$ and $g(x) = x^2 + 1$, what is the sum of all values of $x$ for which $f(g(x)) = g(f(x))$?
+  options:
+  - text: $-6$
+    why: Sign slip. The roots of $2x^2 - 12x + 11 = 0$ add up to $+\frac{12}{2}$.
+  - text: '3'
+    why: 3 is the average of the two roots (the axis of the parabola); the question asks for their sum.
+  - text: '5.5'
+    why: $\frac{11}{2}$ is the product of the roots, not the sum.
+  - text: '6'
+    why: Correct. $f(g(x)) = 2x^2 - 1$ and $g(f(x)) = 4x^2 - 12x + 10$. They are equal when $2x^2 - 12x + 11 = 0$; the discriminant $144 - 88$ is positive, so there are two real roots with sum $6$.
+    correct: true
+  - text: '12'
+    why: That is $-b$ without dividing by $a = 2$.
+  why: Compose both ways, set them equal and use $-\frac{b}{a}$, after checking the discriminant so that both roots are real.
+  status: draft
+- id: gq8.q30
+  concepts:
+  - gq.quadratic-symmetry
+  - gd.rephrase
+  kind: calc
+  level: hard
+  source: *id001
+  q: $f(x) = x^2 + bx + c$, where $b$ and $c$ are constants. What is the value of $b$?<br>(1) $f(1) = f(7)$<br>(2) $f(x) = f(8 - x)$ for every $x$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(2) is also sufficient: it says the graph is symmetric about $x = 4$, so $-\frac{b}{2} = 4$.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(1) is sufficient: $1 + b + c = 49 + 7b + c$ gives $b = -8$, and $c$ cancels.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Each statement alone fixes $b$. Neither needs $c$, which cancels whenever two outputs are compared.
+    misconception: gq.quadratic-symmetry#needs-every-coefficient
+  - text: EACH statement ALONE is sufficient.
+    why: Correct. Equal outputs at 1 and 7, or at $x$ and $8 - x$, put the axis at $x = 4$. For $x^2 + bx + c$ the axis is $-\frac{b}{2}$, so $b = -8$ either way.
+    correct: true
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Each statement alone gives $b = -8$; the unknown $c$ does not affect $b$.
+    misconception: gq.quadratic-symmetry#needs-every-coefficient
+  why: Equal outputs of a quadratic are symmetric about its axis. Both statements put the axis at 4, so $b = -8$ from each.
+  status: draft
+- id: gq8.q31
+  concepts:
+  - gq.option-spread
+  - gq.estimation-rounding
+  - gq.geometric-sequences
+  kind: calc
+  level: hard
+  source: *id001
+  q: A machine loses 2% of its value every year, each time on its value at the start of that year. After 10 years, its value is closest to what fraction of its original value?
+  options:
+  - text: '0.78'
+    why: Too low. Compounding makes the total loss smaller than the simple $10 \times 2\% = 20\%$, not larger.
+  - text: '0.80'
+    why: '$1 - 10 \times 0.02$ ignores compounding: each year''s 2% is taken on a smaller value. The correction is about $+\binom{10}{2}(0.02)^2 = +0.018$.'
+    misconception: gq.option-spread#first-order-only
+  - text: '0.82'
+    why: Correct. $0.98^{10} \approx 1 - 0.2 + 45 \times 0.0004 = 0.818$, and the next term is below 0.001. The exact value is about 0.817.
+    correct: true
+  - text: '0.84'
+    why: Too high. With the second-order correction the value is 0.818, and the remaining terms change it by less than 0.001.
+  - text: '0.86'
+    why: Too high. $0.98^2 = 0.9604$, so the value is $0.9604^5$, which is below $0.97^5 \approx 0.859$.
+  why: 'Options 0.02 apart need the second-order term: $(1 - x)^n \approx 1 - nx + \binom{n}{2}x^2 = 0.818$.'
+  status: draft
+- id: gq8.q32
+  concepts:
+  - gq.bounding-sums
+  - gq.option-spread
+  kind: calc
+  level: hard
+  source: *id001
+  q: $S = \dfrac{1}{51} + \dfrac{1}{52} + \dfrac{1}{53} + \cdots + \dfrac{1}{150}$. Which of the following is true?
+  options:
+  - text: $S < 0.5$
+    why: Each of the 100 terms is above $\frac{1}{150}$, so $S > \frac{100}{150} \approx 0.67$.
+  - text: $0.5 < S < 0.8$
+    why: 'That trusts the crude lower bound $\frac{100}{150} \approx 0.67$. Split the sum: the first 50 terms exceed $\frac{50}{100}$ and the last 50 exceed $\frac{50}{150}$, so $S > 0.83$.'
+    misconception: gq.bounding-sums#bound-too-wide
+  - text: $0.8 < S < 1.5$
+    why: 'Correct. Split at 100. Lower: $\frac{50}{100} + \frac{50}{150} \approx 0.83$. Upper: $\frac{50}{51} + \frac{50}{101} \approx 0.98 + 0.50 = 1.48$. The exact value is about 1.09.'
+    correct: true
+  - text: $1.5 < S < 2$
+    why: The crude upper bound $\frac{100}{51} \approx 1.96$ allows it, but the split upper bound is $\frac{50}{51} + \frac{50}{101} < 1.48$.
+    misconception: gq.bounding-sums#bound-too-wide
+  - text: $S > 2$
+    why: Every term is below $\frac{1}{50}$, so $S < \frac{100}{50} = 2$.
+  why: One bound for all 100 terms gives $0.67 < S < 1.96$, which straddles three options. Split the terms into two groups of 50 and bound each group.
+  status: draft
+- id: gq8.q33
+  concepts:
+  - gq.custom-operations
+  - gq.test-cases
+  kind: calc
+  level: hard
+  source: *id001
+  q: For all numbers $x$ and $y$, $x \star y = x + y - xy$. Which of the following must be true for all numbers $x$, $y$ and $z$?<br>I. $x \star y = y \star x$<br>II. $(x \star y) \star z = x \star (y \star z)$<br>III. $x \star (y + z) = (x \star y) + (x \star z)$
+  options:
+  - text: I only
+    why: 'II also holds: $1 - (x \star y) = (1 - x)(1 - y)$, so both sides of II equal $1 - (1 - x)(1 - y)(1 - z)$.'
+  - text: I and II only
+    why: 'Correct. I holds because $x + y - xy$ is symmetric. II holds because $1 - (x \star y) = (1 - x)(1 - y)$, so both groupings give $1 - (1 - x)(1 - y)(1 - z)$. III fails: with $x = 1$ and $y = z = 0$ the left side is 1 and the right side is 2.'
+    correct: true
+  - text: I and III only
+    why: 'III fails: with $x = 1$ and $y = z = 0$, $1 \star 0 = 1$ but $(1 \star 0) + (1 \star 0) = 2$. And II holds.'
+  - text: II and III only
+    why: I holds, since $x + y - xy$ does not change when $x$ and $y$ swap, and III fails for $x = 1$, $y = z = 0$.
+  - text: I, II and III
+    why: 'III fails: the left side is $x + y + z - xy - xz$ and the right side is the same plus $x$. With $x = 1$, $y = z = 0$: 1 against 2.'
+    misconception: gq.custom-operations#assumed-arithmetic-rules
+  why: Test each property with simple values and confirm the survivors algebraically. The identity $1 - (x \star y) = (1 - x)(1 - y)$ shows the operation is ordinary multiplication in disguise, which explains I and II.
+  status: draft
+- id: gq8.q34
+  concepts:
+  - gq.telescoping
+  kind: calc
+  level: hard
+  source: *id001
+  q: What is the value of $\left(1 - \dfrac{1}{2^2}\right)\left(1 - \dfrac{1}{3^2}\right)\left(1 - \dfrac{1}{4^2}\right) \cdots \left(1 - \dfrac{1}{40^2}\right)$?
+  options:
+  - text: $\dfrac{1}{40}$
+    why: That keeps only the $\frac{n - 1}{n}$ factors, which telescope to $\frac{1}{40}$. The $\frac{n + 1}{n}$ factors are missing.
+    misconception: gq.telescoping#partial-cancel
+  - text: $\dfrac{1}{2}$
+    why: That is the limit of the infinite product. The product stops at 40, which leaves a factor $\frac{41}{40}$.
+    misconception: gq.telescoping#limit-for-finite
+  - text: $\dfrac{41}{80}$
+    why: Correct. $1 - \frac{1}{n^2} = \frac{n - 1}{n} \cdot \frac{n + 1}{n}$. The first factors telescope to $\frac{1}{40}$, the second to $\frac{41}{2}$, and the product is $\frac{41}{80}$.
+    correct: true
+  - text: $\dfrac{1{,}599}{1{,}600}$
+    why: That is the last factor only.
+  - text: $\dfrac{41}{2}$
+    why: That keeps only the $\frac{n + 1}{n}$ factors, which telescope to $\frac{41}{2}$. The $\frac{n - 1}{n}$ factors are missing.
+    misconception: gq.telescoping#partial-cancel
+  why: 'Factor each term as a difference of squares and write a few factors: $\frac{1 \cdot 3}{2 \cdot 2} \cdot \frac{2 \cdot 4}{3 \cdot 3} \cdot \frac{3 \cdot 5}{4 \cdot 4} \cdots$. Only $\frac{1}{2}$ and $\frac{41}{40}$ survive.'
+  status: draft
+- id: gq8.q35
+  concepts:
+  - gq.growth-comparison
+  - gq.arithmetic-series
+  - gq.geometric-series
+  kind: calc
+  level: hard
+  source: *id001
+  q: Plan A pays 1,000 units in month 1 and 150 units more each month than in the month before. Plan B pays 10 units in month 1 and doubles its payment each month. At the end of which month does the total paid by Plan B since month 1 first exceed the total paid by Plan A?
+  options:
+  - text: '9'
+    why: Month 9 is when Plan B's monthly payment first exceeds Plan A's (2,560 against 2,200). The totals are still 14,400 for A and 5,110 for B.
+    misconception: gq.growth-comparison#per-period-vs-total
+  - text: '10'
+    why: At the end of month 10 the totals are 16,750 for A and 10,230 for B; B is still behind.
+  - text: '11'
+    why: Correct. After 11 months A has paid $11 \times 1{,}000 + 150 \times 55 = 19{,}250$ and B has paid $10(2^{11} - 1) = 20{,}470$. After 10 months B was still behind.
+    correct: true
+  - text: '12'
+    why: B already leads at the end of month 11.
+  - text: '13'
+    why: B already leads at the end of month 11.
+  why: 'Total for A after $n$ months: $1{,}000n + 75n(n - 1)$. Total for B: $10(2^n - 1)$. B''s total roughly doubles each month, so test months near the monthly crossing.'
+  status: draft
+- id: gq8.q36
+  concepts:
+  - gq.symmetric-terms
+  - gq.arithmetic-series
+  - gd.rephrase
+  kind: calc
+  level: hard
+  source: *id001
+  q: The sequence $a_1, a_2, a_3, \ldots$ is arithmetic. Is the sum of its first 21 terms positive?<br>(1) $a_1 > 0$<br>(2) $a_5 + a_{17} > 0$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) fails: $a_1 = 1$, $d = 1$ gives a positive sum, but $a_1 = 1$, $d = -1$ gives $21 \times (1 - 10) < 0$.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: 'Correct. The sum is $21 \times a_{11}$. Positions 5 and 17 are symmetric around 11, so (2) says $2a_{11} > 0$: yes. (1) fails because $d$ can be negative and large.'
+    correct: true
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (2) alone is sufficient; it is the middle term in disguise.
+    misconception: gq.symmetric-terms#need-first-term-and-difference
+  - text: EACH statement ALONE is sufficient.
+    why: '(1) fails: with $a_1 = 1$ the sum is positive for $d = 1$ and negative for $d = -1$.'
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: '(2) alone answers the question: $a_5 + a_{17} = 2a_{11}$, and the sum is $21a_{11}$.'
+  why: 'Rephrase: the sum of an odd number of terms is the count times the middle term, so the question is whether $a_{11} > 0$.'
+  status: draft
+- id: gq8.q37
+  concepts:
+  - gq.recursive-sequences
+  - gq.solving-for-input
+  - gd.rephrase
+  kind: calc
+  level: hard
+  source: *id001
+  q: A sequence has $s_1 = k$ and $s_{n+1} = s_n^2 - 2$ for $n \ge 1$. What is the value of $k$?<br>(1) $s_2 = 7$<br>(2) $s_3 = 47$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) gives $k^2 - 2 = 7$, so $k^2 = 9$: $k = 3$ or $k = -3$.'
+    misconception: gq.solving-for-input#one-root-only
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: (2) gives $s_2^2 = 49$. Since $s_2 = k^2 - 2 \ge -2$, $s_2 = 7$, and again $k = 3$ or $k = -3$.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: 'Together nothing new: both statements lead to $k^2 = 9$, and both 3 and $-3$ fit.'
+    misconception: gq.solving-for-input#one-root-only
+  - text: EACH statement ALONE is sufficient.
+    why: Neither statement alone separates 3 from $-3$.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Correct. $k = 3$ and $k = -3$ both give $s_2 = 7$ and $s_3 = 47$. Squaring erases the sign, so no statement about later terms can fix it.
+    correct: true
+  why: Every later term depends on $k^2$ only, so later terms can never decide the sign of $k$.
+  status: draft
+- id: gq8.q38
+  concepts:
+  - gq.custom-operations
+  - gq.counting-terms
+  kind: calc
+  level: hard
+  source: *id001
+  q: For any real number $x$, $\lfloor x \rfloor$ is the greatest integer less than or equal to $x$. What is $\lfloor \sqrt{1} \rfloor + \lfloor \sqrt{2} \rfloor + \lfloor \sqrt{3} \rfloor + \cdots + \lfloor \sqrt{50} \rfloor$?
+  options:
+  - text: '203'
+    why: That stops at 48 and drops the terms for 49 and 50, each equal to 7.
+  - text: '210'
+    why: That counts only $n = 49$ in the last block; $\lfloor \sqrt{50} \rfloor = 7$ as well.
+  - text: '217'
+    why: Correct. The value $k$ appears for $n$ from $k^2$ to $(k + 1)^2 - 1$, that is $2k + 1$ times. $1 \cdot 3 + 2 \cdot 5 + 3 \cdot 7 + 4 \cdot 9 + 5 \cdot 11 + 6 \cdot 13 = 203$, plus $7 + 7$ for 49 and 50.
+    correct: true
+  - text: '239'
+    why: That is about the sum of the square roots without the floor, about 239.0. The floor drops the fractional part of 43 of the 50 terms.
+  - text: '308'
+    why: That runs the block of 7s through 63 (15 terms) instead of stopping at 50.
+  why: 'Group equal values in blocks: value $k$ for $2k + 1$ consecutive $n$, and a partial last block. Count the partial block exactly.'
+  status: draft
+- id: gq8.q39
+  concepts:
+  - gq.counting-terms
+  - gq.arithmetic-series
+  kind: calc
+  level: hard
+  source: *id001
+  q: In the sequence 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, ..., each positive integer $k$ appears exactly $k$ times in a row. What is the sum of the first 100 terms?
+  options:
+  - text: '819'
+    why: That adds only the complete blocks 1 to 13, which fill 91 places. Nine more terms, each 14, are needed.
+  - text: '945'
+    why: 'Correct. Blocks 1 to 13 fill $\frac{13 \times 14}{2} = 91$ places and add $1^2 + 2^2 + \cdots + 13^2 = 819$. Places 92 to 100 hold nine 14s: $819 + 126 = 945$.'
+    correct: true
+  - text: '959'
+    why: That adds ten 14s. From place 92 to place 100 there are $100 - 91 = 9$ places.
+    misconception: gq.counting-terms#extra-term
+  - text: 1,015
+    why: That adds the complete block of 14, $1^2 + \cdots + 14^2$, which is 105 terms.
+  - text: 5,050
+    why: That is $1 + 2 + \cdots + 100$, the sum of the positions, not of the terms.
+  why: Find where the blocks end with triangular numbers ($91 \le 100 < 105$), sum the full blocks as $k \times k$, then add the partial block.
+  status: draft
+- id: gq8.q40
+  concepts:
+  - gq.steady-state
+  - gq.recursive-sequences
+  kind: calc
+  level: hard
+  source: *id001
+  q: A tank holds 1,000 litres. At the end of each day, 10% of the water in the tank is drawn off, and then 300 litres are added. After many days, the amount in the tank just after the 300 litres are added gets closer and closer to which value?
+  options:
+  - text: 2,700
+    why: That is the level just before the 300 litres are added, 90% of 3,000.
+    misconception: gq.steady-state#before-vs-after-step
+  - text: 3,000
+    why: 'Correct. At the limit a day changes nothing: $L = 0.9L + 300$, so $L = 3{,}000$. The gap to 3,000 shrinks by 10% a day: 2,000, then 1,800, then 1,620.'
+    correct: true
+  - text: 3,300
+    why: That adds 300 to the limit, but 3,000 is already the level just after the inflow.
+  - text: 4,000
+    why: 'That adds the starting 1,000 to $300 / 0.1$. The start does not persist: its effect shrinks by a factor of 0.9 every day.'
+    misconception: gq.steady-state#start-persists
+  - text: It grows without limit
+    why: The amount drawn off grows with the level. Above 3,000 it exceeds 300, so the level falls back.
+  why: For $x_{n+1} = rx_n + c$ with $0 < r < 1$, the level approaches the fixed point $\frac{c}{1 - r} = \frac{300}{0.1} = 3{,}000$.
+  status: draft

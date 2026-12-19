@@ -1,0 +1,27 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gd4
+section: di
+status: planned
+study_hours: 5
+objectives:
+- Find which column is easier to fix first and use it to constrain the other.
+- Solve quant versions with equations or by testing the options.
+- Solve verbal versions as two mini Critical Reasoning questions.
+- Accept that the same option can answer both columns.
+question_types:
+- 'Two-Part Analysis: quant'
+- 'Two-Part Analysis: verbal and logic'
+traps:
+- Assuming the two answers must differ
+- Solving both columns independently when one constrains the other
+- Choosing an option that fits one column but breaks the joint condition
+gmat_ninja:
+- series: DI 5
+  title: Two-Part Analysis -- Verbal-Based Questions
+  duration: '31:27'
+  url: https://www.youtube.com/watch?v=cdynISFDfVo
+- series: DI 6
+  title: Two-Part Analysis -- Quant-based Questions
+  duration: '45:16'
+  url: https://www.youtube.com/watch?v=OrVL8Zle3Jc

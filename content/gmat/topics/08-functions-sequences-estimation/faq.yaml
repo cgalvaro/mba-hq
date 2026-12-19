@@ -1,0 +1,12 @@
+- q: How often do functions and sequences appear on the GMAT?
+  a: Expect one or two Quant questions, sometimes as Data Sufficiency in Data Insights. They are rarely hard because of the mathematics. They are hard because of a misread definition, an off-by-one count or a stem that looks longer than it is.
+- q: Should I memorise the sequence formulas?
+  a: 'Yes, but only four: $a_1 + (n - 1)d$, count $\times$ average for arithmetic sums, $g_1 r^{n-1}$, and $g_1 \frac{r^n - 1}{r - 1}$. Everything else is faster by writing the first terms.'
+- q: What do I do with a strange symbol or a function I have never seen?
+  a: Rewrite the definition with the actual numbers in place of the letters and compute slowly once. Do not assume the operation is commutative or distributive. If the question asks what must be true, test 0, 1 and a negative value.
+- q: How do I avoid off-by-one errors?
+  a: Check every formula on a tiny case. From 1 to 3 is 2 steps and 3 terms; the first term of a sequence is $a_1 = a_1 + 0 \cdot d$. If the count matters, write the first and last positions explicitly.
+- q: When is estimation enough, and when must I compute exactly?
+  a: Look at the options first. If they differ by a factor of 2 or more, round hard. If they are a few percent apart, keep a second-order term or bound the value from both sides. Never estimate before you know how close the options are.
+- q: Is there a calculator for these questions?
+  a: No. The calculator is only available in Data Insights. Quant estimation questions are built so that rounding, factoring out a power of ten or a binomial approximation does the work.

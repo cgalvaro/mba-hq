@@ -1,0 +1,501 @@
+- id: gq.exponent-rules
+  title: Product and quotient rules
+  kind: formula
+  core: true
+  definition: With the same base, multiplying powers adds exponents and dividing subtracts them. With the same exponent, multiplying powers multiplies the bases.
+  key_points:
+  - '$a^m a^n = a^{m+n}$ and $\frac{a^m}{a^n} = a^{m-n}$. Same base only.'
+  - '$a^n b^n = (ab)^n$ and $\frac{a^n}{b^n} = \left(\frac{a}{b}\right)^n$. Same exponent only.'
+  - 'A power of a product or quotient applies to every factor: $(2x)^3 = 8x^3$.'
+  - '$a^{m+n}$ is $a^m \cdot a^n$, never $a^m + a^n$.'
+  misconceptions:
+  - id: base-times-exponent
+    text: Computing $a^n$ as $a \times n$.
+    fix: '$3^2 = 9$, not 6. Say "three squared is three times three".'
+  - id: multiply-exponents
+    text: Multiplying exponents when two powers are multiplied.
+    fix: 'A product adds exponents: $x^{3/2} \cdot x^{2/3} = x^{13/6}$. Multiplication of exponents is for a power of a power.'
+  - id: multiply-bases
+    text: Combining different bases and exponents at once, such as $2^3 \cdot 3^4 = 6^7$, or adding exponents across different bases.
+    fix: Exponents add only with equal bases; bases multiply only with equal exponents. Otherwise rewrite in primes first.
+  - id: partial-power
+    text: Applying a power to only part of a product or quotient.
+    fix: '$\left(\frac{5}{2}\right)^2 = \frac{25}{4}$. Every factor inside the bracket gets the exponent.'
+  - id: quotient-direction
+    text: Subtracting the exponents the wrong way, or adding the denominator exponent.
+    fix: Top minus bottom. A negative result means the factor stays in the denominator.
+  - id: exponent-sum-as-sum
+    text: Splitting $a^{m+n}$ into $a^m + a^n$.
+    fix: '$9^{x+1} = 9^x \cdot 9$. A sum in the exponent is a product of powers.'
+  example: '$\frac{2^7 \cdot 2^5}{2^9} = 2^3 = 8$; $2^5 \cdot 5^5 = 10^5$.'
+  blocks:
+  - type: formula
+    tex:
+    - a^m a^n = a^{m+n} \qquad \frac{a^m}{a^n} = a^{m-n} \qquad a^n b^n = (ab)^n
+  status: draft
+- id: gq.power-of-power
+  title: Power of a power
+  kind: formula
+  core: true
+  definition: Raising a power to a power multiplies the exponents, $(a^m)^n = a^{mn}$. A stacked exponent $a^{m^n}$ is different and evaluates the top first.
+  misconceptions:
+  - id: add-instead-of-multiply
+    text: Adding the exponents in $(a^m)^n$, for example $4^5 = (2^2)^5 = 2^7$.
+    fix: '$(2^2)^5 = 2^{10}$. Write the inner power out once if in doubt: five copies of $2^2$.'
+  - id: stacked-exponent
+    text: Reading $(3^4)^2$ as $3^{4^2} = 3^{16}$.
+    fix: The bracket means $3^{4 \cdot 2} = 3^8$. Without brackets, $3^{4^2}$ means $3^{16}$.
+  - id: dropped-outer-power
+    text: Forgetting the outer exponent of a bracket.
+    fix: Rewrite each bracket as a single power before combining terms.
+  relations:
+    requires:
+    - gq.exponent-rules
+  example: '$(5^3)^4 = 5^{12}$; $8^{x} = (2^3)^x = 2^{3x}$.'
+  status: draft
+- id: gq.negative-exponents
+  title: Zero and negative exponents
+  kind: formula
+  core: true
+  definition: For $a \ne 0$, $a^0 = 1$ and $a^{-n} = \frac{1}{a^n}$. A negative exponent means a reciprocal, not a negative number.
+  key_points:
+  - '$\left(\frac{a}{b}\right)^{-n} = \left(\frac{b}{a}\right)^n$.'
+  - 'A negative exponent in the denominator moves the factor to the numerator: $\frac{1}{x^{-2}} = x^2$.'
+  - '$0^0$ and $0^{-n}$ are undefined; the GMAT avoids them.'
+  misconceptions:
+  - id: negative-result
+    text: '$a^{-n}$ is negative.'
+    fix: The sign of the exponent never changes the sign of a positive base. $2^{-3} = \frac{1}{8}$.
+  - id: ignore-sign
+    text: Treating a negative exponent as positive.
+    fix: Circle every minus sign in an exponent before you compute.
+  - id: flip-whole
+    text: Taking the reciprocal of a whole sum when only some terms have negative exponents.
+    fix: '$x^{-1} + y^{-1} = \frac{1}{x} + \frac{1}{y} = \frac{x + y}{xy}$, not $\frac{1}{x + y}$ or $\frac{xy}{x + y}$.'
+  example: '$\left(\frac{3}{4}\right)^{-2} = \frac{16}{9}$; $\frac{a^{-1} + b^{-1}}{(ab)^{-1}} = a + b$.'
+  status: draft
+- id: gq.fractional-exponents
+  title: Fractional exponents and roots
+  kind: formula
+  core: true
+  definition: '$a^{p/q} = (\sqrt[q]{a})^p = \sqrt[q]{a^p}$ for $a > 0$. The denominator is the root, the numerator the power.'
+  key_points:
+  - 'Take the root first to keep numbers small: $32^{3/5} = 2^3 = 8$.'
+  - To solve $x^{p/q} = c$ with $x > 0$, raise both sides to $\frac{q}{p}$.
+  - 'Nested roots add exponents from the outside in: $\sqrt{a\sqrt{a}} = a^{1/2 + 1/4}$.'
+  misconceptions:
+  - id: multiply-base
+    text: Multiplying or dividing the base by the exponent.
+    fix: '$64^{2/3}$ is a cube root then a square, 16. It is not $64 \times \frac{2}{3}$.'
+  - id: root-power-confusion
+    text: Doing only the root or only the power.
+    fix: Say both parts aloud, "cube root, then square", and do both.
+  - id: inverse-exponent
+    text: Undoing $x^{3/2}$ by raising to $\frac{3}{2}$ again.
+    fix: Undo a power with its reciprocal power, $\frac{2}{3}$.
+  - id: nested-multiply
+    text: Multiplying the exponents of nested roots that each have a factor outside.
+    fix: Work from the inside, one root at a time, adding the exponents of equal bases.
+  - id: nested-add
+    text: Giving every factor in a nest the same exponent $\frac{1}{2}$.
+    fix: Each deeper level sits under one more root, so its exponent halves again.
+  - id: divide-base
+    text: Reading $27^{x/3}$ as $9^x$.
+    fix: The exponent is divided, not the base. $27^{x/3} = (3^3)^{x/3} = 3^x$.
+  relations:
+    requires:
+    - gq.power-of-power
+  example: '$16^{3/4} = (\sqrt[4]{16})^3 = 8$; $x^{3/2} = 27 \Rightarrow x = 27^{2/3} = 9$.'
+  blocks:
+  - type: formula
+    tex:
+    - a^{p/q} = \left(\sqrt[q]{a}\right)^p
+  status: draft
+- id: gq.powers-of-ten
+  title: Powers of ten and scientific notation
+  kind: steps
+  core: false
+  definition: Write each number as a small coefficient times a power of 10, then handle the coefficients and the powers separately.
+  key_points:
+  - '$0.0036 = 36 \times 10^{-4}$; move the decimal point and count.'
+  - Dividing by $10^{-k}$ multiplies by $10^k$.
+  - 'For roots of decimals, make the exponent of 10 divisible by the index: $\sqrt{0.0009} = \sqrt{9 \times 10^{-4}} = 0.03$.'
+  misconceptions:
+  - id: wrong-direction
+    text: Subtracting exponents in the wrong order, especially with a negative power in the denominator.
+    fix: 'Top minus bottom: $\frac{10^{2}}{10^{-2}} = 10^{2 - (-2)} = 10^4$.'
+  - id: drop-minus
+    text: Losing the minus signs of negative powers of 10.
+    fix: Rewrite every term with its sign in brackets before adding exponents.
+  - id: ignore-denominator
+    text: Forgetting the power of 10 in the denominator.
+    fix: Collect all powers of 10 in one line, $10^{a + b - c}$, before computing.
+  example: '$\frac{(3 \times 10^{-4})(8 \times 10^{6})}{6 \times 10^{-1}} = 4 \times 10^{3}$.'
+  status: draft
+- id: gq.common-base
+  title: Rewriting with a common base
+  kind: steps
+  core: true
+  definition: To compare or solve, write every power with the same base (usually a prime), then compare exponents. With equal bases above 1, $a^m = a^n$ exactly when $m = n$.
+  key_points:
+  - Know the powers of 2 to $2^{10}$, of 3 to $3^6$, of 5 to $5^4$.
+  - 'Decimals and fractions convert too: $0.25 = 2^{-2}$, $0.04 = 5^{-2}$, $\frac{1}{27} = 3^{-3}$.'
+  - 'The whole exponent is multiplied by the inner power: $8^{x - 1} = 2^{3x - 3}$.'
+  misconceptions:
+  - id: partial-rewrite
+    text: Multiplying only part of the exponent when changing base, as in $4^{x+1} = 2^{2x + 1}$.
+    fix: Put brackets first, $2^{2(x + 1)}$, then expand.
+  - id: wrong-power
+    text: Using a wrong power for a base, such as $8 = 2^4$ or $27^{1/3} = 3^3$.
+    fix: Write the small table of powers at the start of the exam if needed and check each rewrite.
+  - id: equate-different-bases
+    text: Comparing or equating exponents while the bases still differ.
+    fix: Exponents can be compared only once the bases are equal.
+  relations:
+    requires:
+    - gq.power-of-power
+  example: '$9^{x} = 27^{x - 1}$: $3^{2x} = 3^{3x - 3}$, so $x = 3$.'
+  tip: If two bases share no prime, such as 2 and 3, a common base is impossible; look for a common exponent or a chain of substitutions instead.
+  status: draft
+- id: gq.prime-base-rewrite
+  title: Splitting composite bases into primes
+  kind: steps
+  core: true
+  definition: Write every base as a product of primes ($6 = 2 \cdot 3$, $15 = 3 \cdot 5$, $12 = 2^2 \cdot 3$), then count the exponent of each prime across the whole expression.
+  key_points:
+  - Keep one running total per prime; numerator adds, denominator subtracts.
+  - The leftover exponents give the answer at once and show whether it is an integer.
+  relations:
+    requires:
+    - gq.common-base
+    - gq.prime-factorization
+  example: '$\frac{12^3 \cdot 5^2}{6^4} = \frac{2^6 3^3 5^2}{2^4 3^4} = \frac{2^2 \cdot 5^2}{3} = \frac{100}{3}$.'
+  status: draft
+- id: gq.sum-of-powers
+  title: Factoring sums and differences of powers
+  kind: steps
+  core: true
+  definition: Exponent rules do not apply to sums. Factor out the smallest power, $a^m + a^n = a^m(1 + a^{n - m})$ for $n > m$, and the rest becomes a small number.
+  key_points:
+  - '$k$ equal terms: $a^n + \cdots + a^n = k \cdot a^n$. With $k = a$, this is $a^{n+1}$.'
+  - The bracket holds $a$ raised to the gaps, here $1 + a^{n - m}$.
+  - In fractions, factor numerator and denominator separately before cancelling.
+  misconceptions:
+  - id: add-exponents
+    text: '$a^m + a^n = a^{m+n}$.'
+    fix: '$2^3 + 2^3 = 16$, while $2^6 = 64$. Exponents add only in products.'
+  - id: add-bases
+    text: '$3^8 + 3^8 = 6^8$ or $3^8 + 3^8 + 3^8 = 9^8$.'
+    fix: Equal terms add as a count. $3 \cdot 3^8 = 3^9$.
+  - id: count-into-exponent
+    text: Adding the number of terms to the exponent.
+    fix: Three equal terms multiply by 3, which adds 1 to the exponent of 3 and nothing to the exponent of 2.
+  - id: sum-as-product
+    text: Treating a sum of equal powers as their product.
+    fix: '$x + x + x = 3x$, not $x^3$.'
+  - id: lost-factor
+    text: Factoring correctly, then dropping the bracket or the leftover power when cancelling.
+    fix: Write the factored form in full, $\frac{3^{13} \cdot 8}{3^{11} \cdot 4}$, before simplifying.
+  - id: wrong-bracket
+    text: Using the wrong gap inside the bracket, such as $3^{15} - 3^{13} = 3^{13}(3 - 1)$.
+    fix: The bracket holds $3^{15 - 13} = 3^2$, so $3^{13}(9 - 1)$.
+  - id: cancel-termwise
+    text: Cancelling or keeping only the leading terms of a sum.
+    fix: Only factors cancel. When terms are within a factor of 100 of each other, none is negligible.
+  example: '$5^{10} - 5^8 = 5^8(25 - 1) = 24 \cdot 5^8$.'
+  tip: Hard questions ask for the greatest prime factor of such a sum. The answer hides in the bracket.
+  status: draft
+- id: gq.negative-base-parity
+  title: Negative bases and parity of the exponent
+  kind: concept
+  core: true
+  definition: 'A negative number raised to an even integer power is positive; to an odd power it stays negative. Brackets matter: $(-2)^4 = 16$ but $-2^4 = -16$.'
+  misconceptions:
+  - id: even-power-negative
+    text: '$(-a)^{\text{even}}$ is negative.'
+    fix: An even number of negative factors gives a positive product.
+  - id: double-negative
+    text: Losing the sign when subtracting a negative power.
+    fix: '$-(-2)^3 = -(-8) = +8$. Evaluate the power in brackets first, then apply the outside sign.'
+  - id: parity-swapped
+    text: Making odd powers positive and even powers negative.
+    fix: Check with $(-1)^2 = 1$ and $(-1)^3 = -1$.
+  - id: sign-ignored
+    text: Dropping the sign of a negative base, or allowing a negative base with an odd exponent to give a positive result.
+    fix: Odd exponents keep the sign of the base. A positive target with an odd exponent needs a positive base.
+  relations:
+    requires:
+    - gq.positive-negative
+  example: '$(-3)^3 + (-3)^2 = -27 + 9 = -18$.'
+  status: draft
+- id: gq.even-and-odd-roots
+  title: Even and odd roots
+  kind: concept
+  core: true
+  definition: An even root of a non-negative number is the non-negative value, so $\sqrt{x^2} = |x|$. An odd root keeps the sign, $\sqrt[3]{x^3} = x$. The equation $x^{2k} = c > 0$ has two real solutions, $\pm \sqrt[2k]{c}$.
+  key_points:
+  - '"$\sqrt{16}$" is 4 only; "$x^2 = 16$" gives $x = \pm 4$.'
+  - Even roots of negative numbers are not real; odd roots of negatives are fine.
+  misconceptions:
+  - id: missing-negative
+    text: Keeping only the positive solution of an even-power equation.
+    fix: '$x^2 = 4096$ gives $x = 64$ and $x = -64$. Then apply any sign condition in the stem.'
+  - id: odd-root-abs
+    text: Treating an odd root like an even root and returning $|x|$.
+    fix: '$\sqrt[3]{-343} = -7$.'
+  relations:
+    requires:
+    - gq.sqrt-of-square
+  example: '$\sqrt[3]{x^2} = 9$ means $x^2 = 729$, so $x = \pm 27$.'
+  status: draft
+- id: gq.simplifying-radicals
+  title: Simplifying radicals
+  kind: steps
+  core: true
+  definition: Pull the largest perfect square out of a square root, $\sqrt{a^2 b} = a\sqrt{b}$, so that like radicals can be added.
+  key_points:
+  - Learn the squares to $20^2$ and the cubes to $10^3$.
+  - 'Only like radicals add: $3\sqrt{5} + 2\sqrt{5} = 5\sqrt{5}$.'
+  misconceptions:
+  - id: unrooted-factor
+    text: Taking a square factor out of the root without rooting it, as in $\sqrt{50} = 25\sqrt{2}$.
+    fix: The factor that leaves is $\sqrt{25} = 5$. Check by squaring back.
+  relations:
+    requires:
+    - gq.perfect-squares
+  example: '$\sqrt{108} = \sqrt{36 \cdot 3} = 6\sqrt{3}$.'
+  status: draft
+- id: gq.radical-arithmetic
+  title: Multiplying and adding radicals
+  kind: formula
+  core: true
+  definition: Roots multiply and divide freely, $\sqrt{a}\sqrt{b} = \sqrt{ab}$ and $\frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}}$ for $a, b \ge 0$, but they do not add or subtract under one root.
+  misconceptions:
+  - id: sqrt-of-sum
+    text: '$\sqrt{a} + \sqrt{b} = \sqrt{a + b}$ (or the same with a minus).'
+    fix: '$\sqrt{9} + \sqrt{16} = 7$ but $\sqrt{25} = 5$.'
+  - id: root-times-root
+    text: '$\sqrt{6} \cdot \sqrt{6} = 36$.'
+    fix: '$\sqrt{6} \cdot \sqrt{6} = 6$. A root times itself returns the radicand.'
+  example: '$\sqrt{12} \cdot \sqrt{27} = \sqrt{324} = 18$.'
+  status: draft
+- id: gq.rationalising
+  title: Rationalising denominators and conjugates
+  kind: steps
+  core: true
+  definition: Remove a root from a denominator by multiplying top and bottom by the root, or by the conjugate $a - \sqrt{b}$ of $a + \sqrt{b}$, since $(a + \sqrt{b})(a - \sqrt{b}) = a^2 - b$.
+  key_points:
+  - '$\frac{k}{\sqrt{n}} = \frac{k\sqrt{n}}{n}$.'
+  - '$\sqrt{n + 1} - \sqrt{n} = \frac{1}{\sqrt{n + 1} + \sqrt{n}}$, so gaps between consecutive roots shrink as $n$ grows.'
+  - 'Three terms need two rounds: group two terms, then clear the root that remains.'
+  misconceptions:
+  - id: forget-divide
+    text: Multiplying the numerator by the conjugate and forgetting the new denominator.
+    fix: Write the full fraction after multiplying; the denominator is $a^2 - b$, rarely 1.
+  - id: lost-root
+    text: Dividing the numbers and dropping the root.
+    fix: Check the size. $\frac{18}{\sqrt{6}}$ must be about $18 / 2.45 \approx 7.3$.
+  - id: root-everything
+    text: Putting the whole fraction under the root.
+    fix: '$\frac{18}{\sqrt{6}} \ne \sqrt{\frac{18}{6}}$; only the denominator is a root.'
+  - id: conjugate-sign
+    text: Keeping the original sign instead of the conjugate sign, or losing a sign in the second round.
+    fix: The conjugate flips exactly one sign. Recompute each sign after multiplying.
+  - id: denominator-squared
+    text: Squaring the conjugate product again.
+    fix: '$(\sqrt{7} - \sqrt{3})(\sqrt{7} + \sqrt{3}) = 7 - 3 = 4$, already root-free.'
+  - id: gap-grows
+    text: Believing the difference between consecutive square roots grows with $n$.
+    fix: Rationalise it, $\frac{1}{\sqrt{n + 1} + \sqrt{n}}$; the denominator grows, so the gap shrinks.
+  relations:
+    requires:
+    - gq.special-products
+    - gq.radical-arithmetic
+  example: '$\frac{2}{\sqrt{5} - 1} = \frac{2(\sqrt{5} + 1)}{4} = \frac{\sqrt{5} + 1}{2}$.'
+  status: draft
+- id: gq.powers-between-0-and-1
+  title: Size of powers and roots by region
+  kind: compare
+  core: true
+  definition: For $x > 1$ higher powers are larger and roots smaller; for $0 < x < 1$ it is the reverse. For $-1 < x < 0$, even powers are positive and odd powers move toward 0 while keeping the sign.
+  key_points:
+  - 'For $0 < x < 1$: $x^3 < x^2 < x < \sqrt{x} < \sqrt[3]{x} < 1 < \frac{1}{x}$.'
+  - 'For $-1 < x < 0$: $\frac{1}{x} < x < x^3 < 0 < x^2$.'
+  - Test one number per region, such as $-2$, $-\frac{1}{2}$, $\frac{1}{2}$ and 2.
+  misconceptions:
+  - id: powers-always-grow
+    text: Squaring or cubing always makes a number larger.
+    fix: Between 0 and 1, powers shrink. $0.5^2 = 0.25$.
+  - id: root-smaller
+    text: A root is always smaller than the number, or a square root is the largest root.
+    fix: Between 0 and 1, roots are larger, and a higher index sits closer to 1.
+  - id: positive-only
+    text: Testing only positive values, or applying the $0 < x < 1$ ordering to negative numbers.
+    fix: Unless the stem says positive, test a negative fraction and a number below $-1$.
+  - id: negative-fraction-order
+    text: Believing $x^3 < x$ for $-1 < x < 0$.
+    fix: '$|x^3| < |x|$, so $x^3$ is closer to 0: $(-0.5)^3 = -0.125 > -0.5$.'
+  relations:
+    requires:
+    - gq.fraction-behaviour
+  example: 'For $x = 0.81$: $x^2 \approx 0.66$, $\sqrt{x} = 0.9$, and $\frac{1}{x} \approx 1.23$.'
+  status: draft
+- id: gq.comparing-powers
+  title: Comparing powers
+  kind: steps
+  core: true
+  definition: Compare powers by making either the bases or the exponents equal. With a common exponent, compare the bases; with roots, raise everything to the LCM of the indices.
+  key_points:
+  - '$2^{60}$ against $3^{40}$: common exponent 20 gives $8^{20}$ against $9^{20}$.'
+  - 'Roots: raise $\sqrt{3}$ and $\sqrt[3]{5}$ to the 6th power, 27 against 25.'
+  - Raising positive numbers to the same positive power keeps their order.
+  misconceptions:
+  - id: bigger-base-wins
+    text: The power with the largest base is the largest.
+    fix: The exponent can outweigh the base. Bring them to a common exponent.
+  - id: bigger-exponent-wins
+    text: The power with the largest exponent is the largest.
+    fix: Same fix. $2^{60} = 4096^5 < 3^{40} = 6561^5$.
+  - id: index-only
+    text: The root with the smallest index is the largest.
+    fix: The radicand matters too. Compare at the LCM of the indices.
+  example: '$5^{30}$ against $2^{70}$: common exponent 10, $125^{10}$ against $128^{10}$, so $2^{70}$ is larger.'
+  status: draft
+- id: gq.exponent-substitution
+  title: Exponential equations as quadratics
+  kind: steps
+  core: true
+  definition: An equation in $a^{2x}$ and $a^x$, or in $x$ and $\sqrt{x}$, becomes a quadratic with $u = a^x$ or $u = \sqrt{x}$. Solve for $u$, keep only allowed values ($u > 0$ or $u \ge 0$), then return to $x$.
+  key_points:
+  - '$9^x = (3^x)^2$, $3^{x + 1} = 3 \cdot 3^x$, $2^{2x + 1} = 2(2^x)^2$.'
+  - A negative $u$ gives no real solution for $u = a^x$.
+  misconceptions:
+  - id: answer-u
+    text: Giving the values of $u$ (or their sum or product) instead of $x$.
+    fix: Write "back to $x$" as the last line of the setup before you solve.
+  - id: one-root-only
+    text: Keeping one root of the quadratic in $u$ and losing the other.
+    fix: Factor fully and check both roots against $u > 0$.
+  relations:
+    requires:
+    - gq.common-base
+    - gq.quadratic-form-substitution
+  example: '$4^x - 6 \cdot 2^x + 8 = 0$: $u^2 - 6u + 8 = 0$, $u = 2$ or 4, $x = 1$ or 2.'
+  status: draft
+- id: gq.exponent-inequalities
+  title: Inequalities with powers and roots
+  kind: steps
+  core: false
+  definition: With a common base above 1, $a^m < a^n$ exactly when $m < n$. Squaring both sides of an inequality between non-negative numbers keeps its direction.
+  key_points:
+  - Rewrite $\left(\frac{1}{8}\right)^n$ as $2^{-3n}$ so the base is above 1.
+  - For "how many integers", find the exact boundary and test the integers on each side.
+  misconceptions:
+  - id: boundary
+    text: Rounding a boundary and including or excluding the wrong integer.
+    fix: Test the integer at the boundary in the original inequality.
+  relations:
+    requires:
+    - gq.common-base
+  example: '$3^{n} > 500$: $3^5 = 243$, $3^6 = 729$, so the smallest integer is 6.'
+  status: draft
+- id: gq.digits-of-powers
+  title: Digits of products of powers of 2 and 5
+  kind: steps
+  core: false
+  definition: Pair each 2 with a 5 to make a 10. The scarcer prime sets the number of trailing zeros, and the leftover power gives the leading digits.
+  key_points:
+  - '$2^a 5^b$ with $a > b$ is $2^{a - b} \times 10^b$.'
+  - '$k \times 10^n - 1$ for a one-digit $k$ is $(k - 1)$ followed by $n$ nines.'
+  misconceptions:
+  - id: count-exponents
+    text: Taking the number of digits from the sum of the exponents.
+    fix: Count the tens formed plus the digits of the leftover factor.
+  - id: count-zeros-only
+    text: Counting only the zeros, or treating the leftover as a single digit.
+    fix: '$16 \times 10^{20}$ has $2 + 20 = 22$ digits.'
+  - id: nines-count
+    text: Miscounting the nines in $k \times 10^n - 1$, or forgetting the leading digit.
+    fix: Try a small case, $8 \times 10^2 - 1 = 799$, then scale.
+  relations:
+    requires:
+    - gq.prime-base-rewrite
+  example: '$4^5 \cdot 5^8 = 2^{10} 5^8 = 4 \times 10^8$: 9 digits.'
+  status: draft
+- id: gq.nested-radicals
+  title: Nested radicals and conjugate powers
+  kind: steps
+  core: false
+  definition: '$\sqrt{a \pm 2\sqrt{b}}$ denests to $\sqrt{m} \pm \sqrt{n}$ when $m + n = a$ and $mn = b$ (larger root first for the minus sign). Conjugate pairs multiply to a rational number, so $(p + \sqrt{q})^k (p - \sqrt{q})^k = (p^2 - q)^k$.'
+  key_points:
+  - If denesting is not obvious, square the whole expression; the cross term is $2\sqrt{(\cdot)(\cdot)}$.
+  - 'Split unequal powers so that the equal parts pair: $u^{10} v^8 = (uv)^8 u^2$.'
+  misconceptions:
+  - id: drop-cross-term
+    text: Squaring a sum or difference of roots without the cross term.
+    fix: '$(\sqrt{p} - \sqrt{q})^2 = p + q - 2\sqrt{pq}$.'
+  - id: sum-for-difference
+    text: Computing the sum of the two denested roots when the difference is asked.
+    fix: Write the sign of each term before cancelling.
+  relations:
+    requires:
+    - gq.special-products
+    - gq.rationalising
+  example: '$\sqrt{8 + 2\sqrt{15}} = \sqrt{5} + \sqrt{3}$, since $5 + 3 = 8$ and $5 \cdot 3 = 15$.'
+  status: draft
+- id: gq.reciprocal-power-sums
+  title: Sums of a power and its reciprocal
+  kind: formula
+  core: false
+  definition: If $s = t + t^{-1}$, then $t^2 + t^{-2} = s^2 - 2$, because the cross term is $2 \cdot t \cdot t^{-1} = 2$. With $t = x^{1/2}$, this links $x^{1/2} + x^{-1/2}$, $x + x^{-1}$ and $x^2 + x^{-2}$.
+  misconceptions:
+  - id: stop-early
+    text: Stopping after one squaring when the question needs two.
+    fix: Mark the levels before you start, $x^{1/2} \to x \to x^2$, and count the squarings.
+  - id: forget-minus-two
+    text: Squaring without subtracting the cross term 2.
+    fix: Every squaring step subtracts 2; every step down adds 2 and takes the root.
+  relations:
+    requires:
+    - gq.special-products
+    - gq.negative-exponents
+  example: '$x + x^{-1} = 4 \Rightarrow x^2 + x^{-2} = 14$.'
+  blocks:
+  - type: formula
+    tex:
+    - t^2 + t^{-2} = (t + t^{-1})^2 - 2
+  status: draft
+- id: gq.linked-exponents
+  title: Chaining exponent equations
+  kind: steps
+  core: false
+  definition: When unknown exponents connect different bases ($2^a = 3$, $3^b = 16$), substitute one power into another with the power-of-a-power rule instead of solving for each exponent.
+  misconceptions:
+  - id: answer-the-power
+    text: Giving the value of the power ($2^{ab} = 16$) instead of the exponent ($ab = 4$).
+    fix: Finish by matching bases, $2^{ab} = 2^4$, and read off the exponent.
+  relations:
+    requires:
+    - gq.power-of-power
+  example: '$5^m = 2$ and $2^n = 125$: $5^{mn} = 2^n = 125 = 5^3$, so $mn = 3$.'
+  status: draft
+- id: gq.perfect-powers
+  title: Perfect powers and integer roots
+  kind: concept
+  core: false
+  definition: An integer is a perfect $k$th power exactly when every prime exponent is a multiple of $k$. The integer solutions of $x^y = p^n$ come from the divisors $y$ of $n$, with a negative $x$ also allowed when $y$ is even.
+  key_points:
+  - '$\sqrt{2x}$ is an integer exactly when $2x$ is a perfect square, so $x = 2k^2$.'
+  - The number of ways to write $p^n$ as a perfect power is the number of divisors of $n$.
+  misconceptions:
+  - id: forget-negative-base
+    text: Counting only positive bases for $x^y = N$ with $x$ an integer.
+    fix: For even $y$, $(-x)^y = x^y$. Add one pair for each even divisor.
+  - id: count-divisors
+    text: Counting the divisors of $N$ instead of the divisors of its exponent.
+    fix: '$x^y = 2^{12}$ needs $y$ to divide 12, not $x$ to divide 4096 in any way.'
+  relations:
+    requires:
+    - gq.perfect-squares
+  example: '$x^y = 3^6$ with integers, $y > 0$: $y \in \{1, 2, 3, 6\}$ gives 4 positive bases and 2 negative ones.'
+  status: draft

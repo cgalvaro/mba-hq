@@ -1,0 +1,34 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gq2
+section: quant
+status: planned
+study_hours: 4
+objectives:
+- Convert common fractions and percents from memory (1/8 = 12.5 percent, 1/6, 1/7 to two decimals).
+- Apply successive percent changes with multipliers and find the original from the final value.
+- Tell percent change from percentage-point change.
+- Combine and scale ratios with a common term; switch between part-to-part and part-to-whole.
+- Estimate and compare fractions by benchmarks and cross-multiplication.
+question_types:
+- 'Problem solving: percent change, original value, mixtures of ratios'
+- Data Sufficiency on ratios versus absolute values
+traps:
+- Adding successive percent changes
+- Using the new value as the base of a percent decrease
+- Percent versus percentage points
+- Part-to-part ratio read as part-to-whole
+- A ratio does not give the actual numbers
+gmat_ninja:
+- series: Quant 1
+  title: Arithmetic
+  duration: '48:57'
+  url: https://www.youtube.com/watch?v=DfoK59HOI2s
+- series: Quant 7
+  title: Ratios
+  duration: '1:01:35'
+  url: https://www.youtube.com/watch?v=Y7GOAuc9Kp8
+- series: Quant 8
+  title: Percentages
+  duration: '57:51'
+  url: https://www.youtube.com/watch?v=3ikJ9r6j1uI

@@ -1,0 +1,2 @@
+- { id: rdp-call, track: scholarships, group: Rafael del Pino, label: 2027 call, start: 2027-01-11, end: 2027-02-15, kind: application, certainty: estimated, scope: plan }
+- { id: work, track: life, group: Work, label: Work years, start: 2027-09-01, end: 2029-08-31, kind: work, certainty: estimated, scope: plan }

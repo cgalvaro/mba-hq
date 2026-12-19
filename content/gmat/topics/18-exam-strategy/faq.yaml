@@ -1,0 +1,16 @@
+- q: Does a wrong answer early in a section hurt more than one later?
+  a: GMAC lists that belief as a myth. The section score depends on which questions you got right and wrong, their difficulty, and how many you left unanswered. What an early struggle really costs is time, which comes out of the end of the section. Give early questions normal care, not unlimited time.
+- q: Is it better to leave a question blank than to guess?
+  a: No. GMAC says unanswered questions are penalised. A guess after a short elimination has a chance of being right; a blank does not. If time is about to run out, switch from solving to answering.
+- q: How many strategic guesses should I plan for?
+  a: There is no official number. Common coaching advice for a high target is to aim for zero panic guesses and at most one or two strategic guesses per section, and to calibrate with your own mock timing data. If you finish with more than about 3 minutes left, you are cutting too early.
+- q: Should I use all three answer changes?
+  a: Only if you find three named errors. The cap is three changes per section (official). Edits are a limit, not a quota. A change without a named error risks turning a right answer into a wrong one, and GMAC says a changed answer does not count more than the first.
+- q: Which section order is best?
+  a: No published evidence favours one order. Try two orders in your mocks, compare the section scores and how you felt in the third section, and fix the order about two weeks before the exam. Common reasons are weakest first while fresh, or strongest first for confidence.
+- q: How long should a mock review take?
+  a: '`gmat/plan.md` budgets two days per full mock. The review should take longer than the mock: re-solve every wrong and guessed question untimed, read the timing, log each error with a cause and a rule, and finish with three lines of actions.'
+- q: Can I cancel a score at the test centre?
+  a: 'The cancellation rules were not checked on mba.com for this topic, so they are not stated here. What is confirmed: canceled scores are excluded from the Superscore and count toward the five attempts in 12 months. Read the current policy on mba.com before test day.'
+- q: Test centre or online?
+  a: Same exam, same score, same attempt limit. Online needs a physical or digital whiteboard, no work computer, VPN or second monitor, and proctoring only in English. `gmat/overview.md` recommends the test centre for a candidate who cannot afford a technical failure.

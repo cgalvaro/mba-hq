@@ -1,0 +1,1160 @@
+- id: gv2.q01
+  concepts:
+  - gv.strengthen
+  - gv.control-group
+  - gv.alternative-cause
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In March the city of Telmar replaced the old orange streetlights in its northern district with brighter LED lights. Over the following six months, reported burglaries in the northern district were 22 percent lower than in the same six months of the previous year. Telmar's police chief concludes that the brighter lighting deterred burglars.<br>Which of the following, if true, most strengthens the argument?
+  options:
+  - text: LED lights use less electricity than the lights they replaced.
+    why: Energy use is outside a claim about burglaries.
+    misconception: gv.scope#out-of-scope
+  - text: During the six months, the police doubled their patrols in the northern district after a series of break-ins.
+    why: This is an alternative cause for the fall, so it weakens the claim about the lighting.
+    misconception: gv.strengthen#wrong-direction
+  - text: Most residents of the northern district said they preferred the new lighting.
+    why: Residents liking the lights is a different claim from the lights deterring burglars.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: Over the same six months, reported burglaries in Telmar's other districts, where the lighting was not changed, were about the same as a year earlier.
+    why: Correct. The other districts act as a control group. They show no citywide fall, so a general trend cannot explain the drop in the relit district.
+    correct: true
+  - text: Other cities that installed LED streetlights have reported mixed results on crime.
+    why: Mixed results elsewhere do not show what happened in Telmar, and if anything they cut against the claim.
+    misconception: gv.scope#out-of-scope
+  why: A before-and-after fall needs a reason to believe nothing else caused it. A comparable district with no change and no fall supplies that reason.
+  status: draft
+- id: gv2.q02
+  concepts:
+  - gv.weaken
+  - gv.plan-feasibility
+  - gv.plan-side-effect
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Ferrovia, a regional rail company, has lost many passengers on its Lund to Hessby line to a bus company whose tickets cost 30 percent less. Ferrovia plans to win these passengers back by cutting its fares on the line to match the bus company's prices.<br>Which of the following, if true, most seriously weakens the plan's prospects of success?
+  options:
+  - text: Ferrovia's trains on the line are faster than the buses.
+    why: Speed is an extra reason for passengers to return once prices match, so this strengthens the plan.
+    misconception: gv.weaken#wrong-direction
+  - text: The bus company's costs per passenger are less than half of Ferrovia's, and in the past it has cut its fares whenever a rival matched them.
+    why: Correct. The bus company can and probably will cut again, so Ferrovia's fares will still be higher and the passengers will stay on the bus.
+    correct: true
+  - text: Ferrovia raised its fares on several other lines last year.
+    why: Other lines are outside a plan about the Lund to Hessby line.
+    misconception: gv.scope#out-of-scope
+  - text: Some bus passengers live closer to the bus station than to the train station.
+    why: A few passengers with a location preference would not stop the plan winning back many others.
+    misconception: gv.answer-impact#marginal
+  - text: The bus company carries more passengers in total than Ferrovia does.
+    why: Total size across all routes does not affect whether matching fares on this line wins passengers back.
+    misconception: gv.scope#irrelevant-comparison
+  why: Plans assume the other side does not react in a way that cancels the move. A rival that can and does undercut again defeats a price-matching plan.
+  status: draft
+- id: gv2.q03
+  concepts:
+  - gv.evaluate
+  - gv.pre-existing-difference
+  - gv.causal-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Two years ago a company let employees in its Valencia office choose their own working hours, while its Bilbao office kept fixed hours. This year, Valencia employees took an average of 4 days of sick leave and Bilbao employees an average of 7. The company's managers concluded that flexible hours reduce sick leave.<br>Which of the following would it be most useful to know in order to evaluate the argument?
+  options:
+  - text: Whether employees in both offices would prefer flexible hours
+    why: Preferences do not show whether flexible hours reduce sick leave.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: Whether the company's other offices have fixed hours
+    why: Other offices are not part of the comparison.
+    misconception: gv.scope#out-of-scope
+  - text: How many employees work in each office
+    why: The figures are averages per employee, so office size does not change the comparison either way.
+    misconception: gv.base-size#count-not-rate
+  - text: Whether flexible hours cost the company more to administer
+    why: Cost is outside a claim about sick leave.
+    misconception: gv.scope#out-of-scope
+  - text: Whether Valencia employees were already taking fewer sick days than Bilbao employees before flexible hours were introduced
+    why: Correct. If Valencia was already lower, the gap existed before the change and flexible hours explain nothing. If the offices were similar before, the case for flexible hours is much stronger.
+    correct: true
+  why: Two groups compared after a change may have differed before it. The useful question checks the starting point.
+  status: draft
+- id: gv2.q04
+  concepts:
+  - gv.strengthen
+  - gv.mechanism
+  - gv.causal-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Grape growers in the Sil valley who began planting clover between their rows of vines reported higher yields in the three seasons after planting than in the three seasons before. An agronomist concludes that the clover raised the yields.<br>Which of the following, if true, most strengthens the argument?
+  options:
+  - text: The weather in the valley during the three later seasons was unusually good for grapes.
+    why: Good weather is another cause of higher yields, so this weakens the conclusion.
+    misconception: gv.strengthen#wrong-direction
+  - text: Clover seed is cheap and easy to obtain.
+    why: Cost says nothing about whether clover raised yields.
+    misconception: gv.scope#out-of-scope
+  - text: Clover adds nitrogen to the soil, and soil tests had shown that the valley's vineyards were short of nitrogen before the clover was planted.
+    why: 'Correct. It gives a mechanism that fits these vineyards: clover supplies what the soil lacked, so the yield rise is plausibly caused by it.'
+    correct: true
+  - text: Grapes from the Sil valley sell at higher prices than grapes from neighbouring regions.
+    why: Prices compared with other regions are unrelated to whether clover raised yields.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Many vineyards in other countries plant grass rather than clover between their rows.
+    why: Practices elsewhere do not bear on the cause of the yield rise here.
+    misconception: gv.scope#out-of-scope
+  why: A before-and-after rise is more convincing when a specific mechanism links the cause to the effect in this case.
+  status: draft
+- id: gv2.q05
+  concepts:
+  - gv.weaken
+  - gv.reverse-causation
+  - gv.causal-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A study of 3,000 adults found that those who owned a dog walked on average 40 minutes more per week than those who did not. The study's authors concluded that owning a dog leads people to walk more.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: People who already enjoy walking are much more likely than others to decide to get a dog.
+    why: 'Correct. The link may run the other way: walking habits lead to dog ownership, which produces the same correlation without the dog causing anything.'
+    correct: true
+  - text: The dog owners in the study came from every region of the country.
+    why: A broad sample makes the finding more general, so if anything it helps.
+    misconception: gv.weaken#wrong-direction
+  - text: Walking with a dog is often slower than walking alone.
+    why: Pace is not the issue; the conclusion is about how much people walk.
+    misconception: gv.scope#out-of-scope
+  - text: Some dog owners in the study paid someone else to walk their dog.
+    why: A few owners who outsource walks do not explain why owners as a group walk more.
+    misconception: gv.answer-impact#marginal
+  - text: Cat owners in the study walked no more than people without pets.
+    why: Cat owners are a different group, and the comparison does not explain the dog owners' extra walking.
+    misconception: gv.scope#irrelevant-comparison
+  why: When people choose the supposed cause, check whether the outcome drove the choice.
+  status: draft
+- id: gv2.q06
+  concepts:
+  - gv.evaluate
+  - gv.plan-target
+  - gv.plan-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: To cut the time patients wait in its emergency department, Corlan Hospital plans to station a nurse at the entrance who will send patients with minor problems to the walk-in clinic next door. Hospital managers expect waiting times in the emergency department to fall substantially.<br>Which of the following would it be most useful to know in order to evaluate the argument?
+  options:
+  - text: Whether the walk-in clinic was built more recently than the emergency department
+    why: The age of the building does not affect whether diverting patients shortens waits.
+    misconception: gv.evaluate#same-either-way
+  - text: Whether patients prefer being treated by doctors rather than nurses
+    why: The nurse only sorts patients; patient preferences between doctors and nurses do not bear on the waiting time.
+    misconception: gv.scope#out-of-scope
+  - text: How long patients waited in the emergency department ten years ago
+    why: Past waits do not tell whether this plan will reduce current waits.
+    misconception: gv.evaluate#same-either-way
+  - text: What proportion of patients arriving at the emergency department have problems minor enough to be treated at the walk-in clinic
+    why: Correct. If the proportion is large, diverting them frees a lot of capacity and waits fall. If it is tiny, the plan barely changes the workload.
+    correct: true
+  - text: Whether other hospitals in the region have emergency departments
+    why: Other hospitals are outside a plan about Corlan's own department.
+    misconception: gv.scope#out-of-scope
+  why: A plan that removes one kind of case helps only as much as that kind of case contributes to the problem.
+  status: draft
+- id: gv2.q07
+  concepts:
+  - gv.weaken
+  - gv.survey-bias
+  - gv.sample-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: An online clothing retailer emails a short satisfaction survey to customers one week after their order is delivered. Of the 2,000 customers who replied last quarter, 92 percent rated their purchase as good or excellent. The retailer's marketing director concludes that more than 90 percent of the retailer's customers are satisfied with their purchases.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: The survey asked about delivery speed as well as the clothes themselves.
+    why: Extra questions do not change the rating of purchases that the conclusion relies on.
+    misconception: gv.scope#out-of-scope
+  - text: Customers who send back a purchase within the first week are taken off the survey list and are not sent the survey.
+    why: Correct. The least satisfied customers are excluded by design, so the 92 percent overstates satisfaction among all customers.
+    correct: true
+  - text: The survey is sent to every customer, including first-time buyers.
+    why: Wider coverage makes the sample more representative, which helps the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: Customers of a rival retailer gave similar ratings in a similar survey.
+    why: Another retailer's customers do not show whether this retailer's sample is representative.
+    misconception: gv.scope#irrelevant-comparison
+  - text: The retailer sells more women's clothing than men's clothing.
+    why: The product mix does not bear on whether the respondents represent all customers.
+    misconception: gv.scope#out-of-scope
+  why: A survey supports a claim about all customers only if the respondents resemble them. Excluding the unhappy ones breaks that.
+  status: draft
+- id: gv2.q08
+  concepts:
+  - gv.strengthen
+  - gv.comparison-argument
+  - gv.pre-existing-difference
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A call centre trains new agents with one of two programs. Agents trained with Program A resolve 78 percent of their calls without passing them to a supervisor, while agents trained with Program B resolve 70 percent. The centre's manager concludes that Program A trains agents more effectively.<br>Which of the following, if true, most strengthens the argument?
+  options:
+  - text: Program A takes two weeks longer to complete than Program B.
+    why: Length of training is a cost question, not a question of which program produces better agents.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: Agents trained with Program A are assigned mainly to simple billing calls.
+    why: Easier calls would explain the higher resolution rate, so this weakens the conclusion.
+    misconception: gv.strengthen#wrong-direction
+  - text: Program B was designed by an outside consulting firm.
+    why: Who designed Program B says nothing about its results.
+    misconception: gv.scope#out-of-scope
+  - text: Most agents trained with Program A said they enjoyed the training.
+    why: Enjoyment is not effectiveness.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: New hires were assigned to the two programs at random, and agents from both programs handle the same mix of call types.
+    why: Correct. Random assignment rules out a difference in the agents themselves, and the same call mix rules out a difference in workload. What remains is the training.
+    correct: true
+  why: A comparison of two groups is only as good as the claim that the groups were alike apart from the thing compared.
+  status: draft
+- id: gv2.q09
+  concepts:
+  - gv.weaken
+  - gv.analogy-similarity
+  - gv.alternative-cause
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Within three years of opening a 10-kilometre coastal cycle path, the beach town of Portela doubled its number of summer visitors. The council of Valdomar, an inland town in the same region, argues that a similar cycle path along its river would also bring a large rise in visitors.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: Portela's cycle path cost less to build than the path Valdomar proposes.
+    why: Cost does not bear on whether the path would attract visitors.
+    misconception: gv.scope#out-of-scope
+  - text: Valdomar's river valley already attracts some visitors to its historic monasteries.
+    why: Existing attractions could make a path more appealing, so this does not weaken the analogy.
+    misconception: gv.weaken#wrong-direction
+  - text: Surveys in Portela found that most of the extra visitors came for the town's newly cleaned beaches and used the path, if at all, only to move between them.
+    why: Correct. It shows the path did not drive Portela's growth, and Valdomar, being inland, cannot copy the beaches that did.
+    correct: true
+  - text: Many residents of Portela use the cycle path to commute to work.
+    why: Residents' commuting is outside a claim about visitors.
+    misconception: gv.scope#out-of-scope
+  - text: Valdomar has a larger population than Portela.
+    why: Population size is not shown to affect how many visitors a path attracts.
+    misconception: gv.scope#irrelevant-comparison
+  why: An analogy fails if the result in the first case had another cause that the second case cannot share.
+  status: draft
+- id: gv2.q10
+  concepts:
+  - gv.evaluate
+  - gv.base-size
+  - gv.numbers-vs-percents
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The number of cyclists injured in road accidents in the city of Brenna rose from 120 in 2023 to 150 in 2025. A local newspaper concluded that cycling in Brenna has become more dangerous.<br>Which of the following would it be most useful to know in order to evaluate the argument?
+  options:
+  - text: How the number of cycling trips made in Brenna changed between 2023 and 2025
+    why: Correct. Danger is injuries per trip. If trips rose by more than 25 percent, the risk per trip fell; if trips were flat, the risk rose.
+    correct: true
+  - text: How many car drivers were injured in Brenna in the same years
+    why: Injuries to drivers do not tell whether cycling became riskier.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Whether Brenna plans to build new cycle lanes next year
+    why: Future plans do not bear on whether cycling became more dangerous over the past two years.
+    misconception: gv.scope#out-of-scope
+  - text: Whether the newspaper has campaigned for cycle lanes in the past
+    why: The paper's motives do not change what the numbers show.
+    misconception: gv.evaluate#same-either-way
+  - text: In which month of 2025 the most cycling injuries occurred
+    why: The monthly pattern says nothing about the rate of injury per trip compared with 2023.
+    misconception: gv.evaluate#same-either-way
+  why: A count of injuries becomes a measure of danger only when divided by exposure. The useful question asks for the denominator.
+  status: draft
+- id: gv2.q11
+  concepts:
+  - gv.weaken
+  - gv.plan-target
+  - gv.plan-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: To reduce litter from single-use coffee cups, Arden University will charge 50 cents for every disposable cup sold at its campus cafés. The administration predicts that the charge will substantially reduce the number of disposable cups thrown away on campus.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: Reusable cups are on sale at every campus café.
+    why: Easy access to reusable cups helps students avoid the charge without disposables, which supports the plan.
+    misconception: gv.weaken#wrong-direction
+  - text: Some students already bring reusable cups to the cafés.
+    why: A few students who already avoid disposables do not show the charge will fail with the rest.
+    misconception: gv.answer-impact#marginal
+  - text: The campus cafés also sell tea and sandwiches.
+    why: The rest of the menu has no bearing on cup litter.
+    misconception: gv.scope#out-of-scope
+  - text: Most of the disposable cups thrown away on campus come from coffee bought at shops just off campus, which will not charge for cups.
+    why: Correct. The charge does not reach the main source of the cups, so even a large fall in café sales leaves most of the litter in place.
+    correct: true
+  - text: The money raised by the charge will pay for new recycling bins.
+    why: How the money is spent is a different question from whether the charge cuts cup use.
+    misconception: gv.conclusion-target#different-conclusion
+  why: A plan aimed at one source fails if the problem mostly comes from another.
+  status: draft
+- id: gv2.q12
+  concepts:
+  - gv.strengthen
+  - gv.control-group
+  - gv.alternative-cause
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In January 2024 the country of Rellia banned television advertising for sugary drinks before 9 p.m. In 2024, sales of sugary drinks to Rellian households with children were 8 percent lower than in 2023. Health officials argue that the ban caused the fall.<br>Which of the following, if true, most strengthens the argument?
+  options:
+  - text: Rellian children questioned at the end of 2024 could name fewer sugary drink brands than children questioned at the start of the year.
+    why: This shows the ban changed what children remember, a step on the way, but it does nothing to exclude a rival cause of the sales fall. It supports the argument far more weakly than evidence that rules rivals out.
+    misconception: gv.answer-impact#marginal
+  - text: Sales of sugary drinks to Rellian households without children, who watch television mostly after 9 p.m., were about the same in 2024 as in 2023.
+    why: Correct. Households the ban barely reached show no fall, so a cause that would hit every household, such as a price rise or a health scare, is unlikely. What sets households with children apart is the advertising they stopped seeing.
+    correct: true
+  - text: The ban did not cover advertising on websites and social media, where Rellian children now spend more of their time than in front of a television.
+    why: If children see most advertising online, the television ban removed little of what they see, which makes the ban a less likely cause.
+    misconception: gv.strengthen#wrong-direction
+  - text: Households with children buy most of the sugary drinks sold in Rellia.
+    why: This says the fall matters for total sales, not what caused it.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Most of the advertising removed by the ban had been for drinks made by Rellia's two largest producers.
+    why: Which producers lost their advertising does not show whether losing it cut household purchases.
+    misconception: gv.scope#out-of-scope
+  why: A fall in the group a change reached, with no fall in a similar group it did not reach, is strong support for a cause. Evidence that the change had some effect along the way is weaker because it leaves rival causes standing.
+  status: draft
+- id: gv2.q13
+  concepts:
+  - gv.weaken
+  - gv.measure-validity
+  - gv.causal-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Two years ago the clothing chain Marlo installed self-checkout machines in all its stores. Since then, the value of goods it records as lost to shoplifting has fallen by 15 percent. Marlo's head of security concludes that self-checkout machines discourage shoplifting.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: The stores in which Marlo installed the most self-checkout machines are the ones that recorded the largest falls in shoplifting losses.
+    why: A fall that grows with the number of machines is a dose-response pattern, which supports the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: Over the same two years, Marlo's losses from theft by its own employees, which it records in a separate category from shoplifting, did not change.
+    why: Staff theft is a separate category; its staying flat neither explains nor challenges the fall in shoplifting.
+    misconception: gv.scope#out-of-scope
+  - text: In a survey, most Marlo customers said they found the machines quicker than staffed tills for small purchases and wanted more of them.
+    why: Customer convenience is a different claim from deterring theft.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: Shoplifting losses across the clothing sector as a whole rose slightly over the same two years, according to an industry survey.
+    why: A rise across the sector makes Marlo's fall stand out, so if anything this supports the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: Marlo counts a loss as shoplifting only if staff see the theft or find a removed tag, and items taken unscanned through a self-checkout leave no tag behind.
+    why: Correct. Theft at the machines would not appear in the shoplifting figures at all. The recorded fall may reflect theft moving to a channel Marlo does not count, not less theft.
+    correct: true
+  why: When the evidence is a recorded number, check what gets recorded. A change can move a loss into a column nobody counts.
+  status: draft
+- id: gv2.q14
+  concepts:
+  - gv.evaluate
+  - gv.pre-existing-difference
+  - gv.plan-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Heart surgery patients at Saint Jordi clinic who chose to attend a weekly group exercise class after discharge were readmitted to hospital within a year at half the rate of patients who did not attend. The clinic's director plans to make the class compulsory for all heart surgery patients, expecting this to cut readmissions sharply.<br>Which of the following would it be most useful to know in order to evaluate the argument?
+  options:
+  - text: Whether the class is taught by a physiotherapist or by a nurse
+    why: Who teaches it does not decide whether the class caused the lower readmissions.
+    misconception: gv.evaluate#same-either-way
+  - text: How many heart operations the clinic performs each year
+    why: The rates are proportions, so the number of operations does not change the comparison.
+    misconception: gv.base-size#count-not-rate
+  - text: Whether the patients who chose to attend the class were in better health at discharge than those who did not
+    why: Correct. If attenders were healthier from the start, the lower readmission rate reflects who chose the class, and forcing everyone to attend may change little. If they were similar, the class itself is the likely cause.
+    correct: true
+  - text: Whether readmission rates at other clinics have fallen in recent years
+    why: Other clinics do not bear on the comparison between attenders and non-attenders here.
+    misconception: gv.scope#out-of-scope
+  - text: Whether the class costs more to run than the clinic's other rehabilitation services
+    why: Relative cost is not relevant to whether the class reduces readmissions.
+    misconception: gv.scope#irrelevant-comparison
+  why: Voluntary participation creates self-selection. The useful question checks whether the groups differed before the class.
+  status: draft
+- id: gv2.q15
+  concepts:
+  - gv.strengthen
+  - gv.base-size
+  - gv.numbers-vs-percents
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The share of Kesland's electricity generated from coal fell from 40 percent in 2015 to 25 percent in 2025. An energy analyst concludes that Kesland generated less electricity from coal in 2025 than in 2015.<br>Which of the following, if true, most strengthens the argument?
+  options:
+  - text: Kesland's generation from sources other than coal grew by less than 80 percent between 2015 and 2025.
+    why: Correct. Other sources went from 60 to 75 percent of the total. If they grew by less than 80 percent, the 2025 total is less than 1.8 × 60 / 75 = 1.44 times the 2015 total, so coal is less than 25 percent of 1.44, that is 36 percent of the 2015 total, below the old 40 percent. The conclusion follows.
+    correct: true
+  - text: Kesland's generation from sources other than coal grew by more than 80 percent between 2015 and 2025.
+    why: Then the 2025 total is more than 1.44 times the old one and coal is more than 36 percent of the old total, so it may be above or below the old 40 percent. This opens the door to a rise in coal and does not strengthen.
+    misconception: gv.strengthen#wrong-direction
+  - text: Kesland's generation from natural gas more than doubled over the decade.
+    why: This only adds detail to the shift in shares the premise already gives; without the total it cannot show coal output fell, and fast growth elsewhere hints the total grew.
+    misconception: gv.conclusion-target#premise-only
+  - text: Kesland's coal-fired plants emit more carbon per unit of electricity than its gas-fired plants.
+    why: Emissions are outside a claim about the amount generated from coal.
+    misconception: gv.scope#out-of-scope
+  - text: Neighbouring Ostland cut the share of its electricity from coal by even more over the decade.
+    why: Another country's share says nothing about Kesland's total.
+    misconception: gv.scope#irrelevant-comparison
+  why: A falling share means a falling amount only if the total did not grow enough to offset it. Turn each option into a limit on the total and test it.
+  status: draft
+- id: gv2.q16
+  concepts:
+  - gv.except-variant
+  - gv.weaken
+  - gv.pre-existing-difference
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Customers of a supermarket chain who hold its loyalty card spend on average 35 percent more per visit than customers who do not. The chain''s marketing team concludes that the loyalty card causes customers to spend more per visit.<br>Each of the following, if true, weakens the marketing team''s conclusion EXCEPT:'
+  options:
+  - text: Customers who do their main weekly shop at the chain are much more likely to sign up for the card than customers who drop in for a few items.
+    why: 'This weakens: big-basket shoppers select themselves into the card, so the gap may reflect who holds it.'
+    misconception: gv.except-variant#does-the-job
+  - text: The card was first offered only to customers whose past spending was already above average.
+    why: 'This weakens: the card holders were heavy spenders before they had the card.'
+    misconception: gv.except-variant#does-the-job
+  - text: Checkout staff offer the card only to customers whose purchase that day exceeds 50 euros.
+    why: 'This weakens: the offer filters for large baskets, which creates the gap without any effect from the card.'
+    misconception: gv.except-variant#does-the-job
+  - text: Card holders receive discount vouchers that can be used only on their next visit.
+    why: Correct. This gives card holders a reason to come back, which is neutral or mildly supportive. It does not suggest the spending gap has another source.
+    correct: true
+  - text: Card holders spent about the same per visit in the year after getting the card as in the year before.
+    why: 'This weakens directly: the card did not change their spending.'
+    misconception: gv.except-variant#does-the-job
+  why: Four options show selection or no change in behaviour. The one that does not weaken is the answer.
+  status: draft
+- id: gv2.q17
+  concepts:
+  - gv.strengthen
+  - gv.plan-feasibility
+  - gv.plan-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Traffic on the bridge into the centre of Moraz is jammed every weekday between 7 and 9 a.m. The town plans to charge a toll on the bridge during those two hours only. Its planners predict that the toll will substantially reduce congestion on the bridge between 7 and 9 a.m.<br>Which of the following, if true, most strengthens the argument?
+  options:
+  - text: Congestion on the bridge in the evening rush, which the toll will not cover, is worse than in the morning rush.
+    why: The evening is outside both the plan and the prediction.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Most employers in Moraz's centre already let their staff start work at any time between 7 and 10 a.m.
+    why: Correct. A toll limited to two hours works only if drivers can move their trips out of the window. Flexible start times mean many commuters can cross after 9 without cost to them, so the toll is likely to shift a large share of trips.
+    correct: true
+  - text: Many of the vehicles crossing in the morning rush are vans whose tolls would be paid by the firms that own them.
+    why: Drivers who do not pay the toll themselves have little reason to change their trips, so this weakens the prediction.
+    misconception: gv.strengthen#wrong-direction
+  - text: Time-limited tolls on bridges in other towns have raised more revenue than their planners forecast.
+    why: Revenue above forecast means more drivers than expected paid rather than avoiding the toll, which if anything cuts against the prediction.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: The bridge was built when Moraz had half its present population.
+    why: Why the bridge is too small explains the jam, not whether the toll will relieve it.
+    misconception: gv.scope#out-of-scope
+  why: A plan that relies on behaviour change needs evidence that people can change. Options about money or other times of day miss that step.
+  status: draft
+- id: gv2.q18
+  concepts:
+  - gv.weaken
+  - gv.survey-bias
+  - gv.sample-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In an online survey of 800 employees at Tessera Bank, 85 percent said they never use their work computers for personal purposes. The bank's IT director concluded that personal use of work computers is rare at the bank.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: The bank's rules allow employees to use their work computers for personal purposes during lunch breaks, and the rule is well known among staff.
+    why: If personal use at lunch is allowed, employees have less reason to hide it, which makes the answers more believable. This supports the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: In similar surveys at two other banks, about 60 percent of employees said they never used work computers for personal purposes.
+    why: Other banks have their own rules and staff; their figures do not show that Tessera's employees answered falsely.
+    misconception: gv.scope#irrelevant-comparison
+  - text: The IT department's network records show that personal websites account for under 2 percent of all the traffic generated by work computers at the bank.
+    why: Independent records that point to little personal use support the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: The IT director had argued for a ban on personal use before the survey was run.
+    why: The director's earlier position does not affect whether the answers were truthful.
+    misconception: gv.weaken#attacks-source
+  - text: To take part, employees had to enter their staff number, which the survey page said would let the IT department follow up on any security concerns.
+    why: Correct. Respondents knew their answers could be linked to them by the department that polices computer use, so many who do use their computers for personal purposes had a reason to deny it. The 85 percent likely overstates how rare personal use is.
+    correct: true
+  why: A survey on a behaviour people might hide is only as good as their willingness to admit it. Look for what made admitting it costly.
+  status: draft
+- id: gv2.q19
+  concepts:
+  - gv.evaluate
+  - gv.plan-side-effect
+  - gv.plan-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A grocery chain plans to raise its profits by moving its own-brand pasta to the eye-level shelves where name-brand pasta now sits, and moving the name brands to lower shelves. Each packet of own-brand pasta earns the chain a higher margin than a packet of a name brand.<br>Which of the following would it be most useful to establish in order to evaluate whether the plan is likely to raise the chain's profits?
+  options:
+  - text: Whether the own-brand pasta is made in the same factories as some of the name brands
+    why: Where it is made does not change the margins or the sales the plan depends on.
+    misconception: gv.evaluate#same-either-way
+  - text: Whether other grocery chains place their own brands at eye level
+    why: What competitors do does not show whether the plan will pay off for this chain.
+    misconception: gv.scope#out-of-scope
+  - text: Whether name-brand pasta makers currently pay the chain for placing their products at eye level
+    why: Correct. If they pay for the space, moving them may cost the chain fees that could cancel the extra margin. If they pay nothing, there is no such offset.
+    correct: true
+  - text: Whether pasta is among the chain's best-selling products
+    why: This affects the size of any gain, not whether the plan raises or lowers profit.
+    misconception: gv.evaluate#same-either-way
+  - text: Whether own-brand pasta earns more per packet than the name brands
+    why: The argument already states this, so establishing it adds nothing.
+    misconception: gv.conclusion-target#premise-only
+  why: A plan can work as intended and still lose money through a side effect. The useful question asks about the most likely offset.
+  status: draft
+- id: gv2.q20
+  concepts:
+  - gv.strengthen
+  - gv.analogy-similarity
+  - gv.analogy-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: After the city of Grünfeld made rides on its trams free, the number of cars entering its centre each day fell by 20 percent. The transport authority of Lissel, a city of similar size, argues that making Lissel's trams free would also substantially reduce car traffic into its centre.<br>Which of the following, if true, most strengthens the argument?
+  options:
+  - text: In Grünfeld most of the vanished car trips were short trips from tram-line neighbourhoods, and such trips are as large a share of car traffic into Lissel's centre.
+    why: Correct. It identifies who switched in Grünfeld and shows that Lissel has as many drivers of that kind. That is the link the analogy needs.
+    correct: true
+  - text: Since Grünfeld's trams became free, the number of passengers riding them each day has more than doubled, and most say they ride more often than before.
+    why: This confirms that more people rode trams in Grünfeld, but the new riders may have been former walkers or cyclists, and it says nothing about Lissel's drivers.
+    misconception: gv.conclusion-target#premise-only
+  - text: Grünfeld raised parking charges in its centre in the same month its trams became free, and has kept them at the higher level since.
+    why: This gives another cause for Grünfeld's fall in traffic, which weakens the analogy.
+    misconception: gv.strengthen#wrong-direction
+  - text: Lissel could pay for free trams without raising local taxes.
+    why: Affordability is a different question from whether free trams would reduce traffic.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: Lissel's trams are older than Grünfeld's.
+    why: The age of the trams is a difference with no stated bearing on whether drivers would switch.
+    misconception: gv.scope#irrelevant-comparison
+  why: An analogy is strengthened by a shared feature that explains the result in the first case. More success in the first case alone does not carry it over.
+  status: draft
+- id: gv2.q21
+  concepts:
+  - gv.weaken
+  - gv.conclusion-target
+  - gv.comparison-argument
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Seed company Agrova reports that farms in the Llano region that planted its new drought-tolerant maize last season harvested 12 percent more grain per hectare than farms in the region that planted conventional maize. Agrova concludes that its maize gives higher yields than conventional maize in dry conditions.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: Conventional maize yields in Llano last season were also well above the region's average.
+    why: Both groups did well; this does not explain the gap between them.
+    misconception: gv.comparison-argument#does-not-separate
+  - text: Agrova's maize grows deeper roots than conventional maize, which lets it reach water stored lower in the soil when the surface dries out.
+    why: A mechanism suited to dry conditions supports the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: In past dry seasons, Llano farms that planted conventional maize lost about a third of their usual harvest.
+    why: This shows drought hurts conventional maize, not how Agrova's maize does by comparison.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Last season Llano's reservoirs were full, and its farmers could irrigate without limits for the first time in a decade.
+    why: Correct. The crops were grown with ample water, so the comparison is no evidence about dry conditions, which is exactly what the conclusion claims.
+    correct: true
+  - text: Agrova's seed costs about 20 percent more per hectare than conventional seed.
+    why: Cost is not yield.
+    misconception: gv.scope#out-of-scope
+  why: Check the conditions in the conclusion. Evidence gathered under other conditions does not support it, however large the gap.
+  status: draft
+- id: gv2.q22
+  concepts:
+  - gv.evaluate
+  - gv.measure-validity
+  - gv.base-size
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Court records from the medieval town of Haverby show that in the thirty years after the town completed a stone wall in 1320, recorded thefts from merchants fell by half compared with the previous thirty years, even though more merchants traded in the town. A historian concludes that the wall made trading in Haverby safer for merchants.<br>Which of the following would it be most useful to know in order to evaluate the argument?
+  options:
+  - text: Whether merchants had to pay a toll at the town gates for each cart of goods they brought in to sell
+    why: A toll affects the cost of trading, not the risk of theft; neither answer changes the verdict.
+    misconception: gv.evaluate#same-either-way
+  - text: Whether most trading moved after 1320 to a market outside the gates, where thefts went to a court whose records are lost
+    why: Correct. If so, thefts may simply have left the surviving records along with the trade, and the fall says nothing about safety. If not, the records cover the same trade in both periods and the fall points to greater safety.
+    correct: true
+  - text: Whether the wall could have withstood a siege by an army
+    why: Safety from armies is a different kind of safety from protection against theft.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: Whether the number of merchants trading in Haverby grew faster than the number of people living there
+    why: The premise already says thefts fell while merchants grew; how merchants compared with the population changes neither answer.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Whether other towns in the region built walls in the same century
+    why: Other towns' building does not reveal whether risk fell in Haverby.
+    misconception: gv.scope#out-of-scope
+  why: A count of recorded events measures safety only if the recording covers the same ground before and after.
+  status: draft
+- id: gv2.q23
+  concepts:
+  - gv.weaken
+  - gv.plan-target
+  - gv.plan-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: To reduce the number of employees who leave within their first year, a software firm will pay every new hire a bonus equal to two months' salary on the first anniversary of their start date. The firm's managers expect first-year departures to fall sharply.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: The firm's competitors pay salaries similar to the firm's own.
+    why: With similar salaries elsewhere, the bonus gives the firm an edge, which supports the plan.
+    misconception: gv.weaken#wrong-direction
+  - text: The bonus will be taxed as ordinary income.
+    why: Tax reduces the bonus somewhat but does not remove the incentive to stay.
+    misconception: gv.answer-impact#marginal
+  - text: Employees who stay longer than one year usually stay for at least five.
+    why: Later tenure is outside a prediction about first-year departures.
+    misconception: gv.scope#out-of-scope
+  - text: The bonus will raise the firm's total salary costs.
+    why: Cost is a different conclusion from whether departures fall.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: Most employees who leave the firm in their first year are dismissed by the firm for poor performance rather than leaving by choice.
+    why: Correct. A bonus can only keep people who would otherwise choose to leave. Dismissals, the main source of departures, are untouched.
+    correct: true
+  why: An incentive changes only the choices it reaches. Check what share of the problem those choices are.
+  status: draft
+- id: gv2.q24
+  concepts:
+  - gv.strengthen
+  - gv.trend-baseline
+  - gv.pre-existing-difference
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Over the past decade, neighbourhoods in the city of Calvo where a new public library branch opened saw larger increases in average household income than neighbourhoods that did not get a new branch. A city councillor argues that new library branches raise the incomes of the neighbourhoods they serve.<br>Which of the following, if true, most strengthens the argument?
+  options:
+  - text: Within the neighbourhoods that got a new branch, households with a library card earn more on average than households without one.
+    why: This repeats the same kind of correlation at the household level, with the same doubt about which way it runs, so it adds little.
+    misconception: gv.answer-impact#marginal
+  - text: The city tends to open new branches in neighbourhoods where housing for higher-income families is being built.
+    why: This gives another explanation for the income rise, so it weakens the argument.
+    misconception: gv.strengthen#wrong-direction
+  - text: Before the branches opened, incomes in the neighbourhoods that later got one had been growing no faster than incomes elsewhere.
+    why: Correct. It removes the main rival explanation, that the city chose neighbourhoods already on the rise. Faster growth that starts only after a branch opens points to the branch.
+    correct: true
+  - text: Average household income in Calvo as a whole rose over the decade.
+    why: A citywide rise applies to both groups and does not explain why branch neighbourhoods rose more.
+    misconception: gv.comparison-argument#does-not-separate
+  - text: Libraries in Calvo lend more children's books than books for adults.
+    why: The mix of books lent has no bearing on household income.
+    misconception: gv.scope#out-of-scope
+  why: Where a city puts a facility is a choice. Evidence that the chosen places were not already pulling ahead is what separates the facility from the choice.
+  status: draft
+- id: gv2.q25
+  concepts:
+  - gv.weaken
+  - gv.base-size
+  - gv.numbers-vs-percents
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In 2020, 12 percent of the applicants to Orvane University's engineering school were women; in 2025, the figure was 18 percent. The school's dean concludes that more women applied to the engineering school in 2025 than in 2020.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: The number of men applying to the engineering school fell by more than 40 percent between 2020 and 2025.
+    why: Correct. Men were 88 percent of applicants in 2020 and 82 percent in 2025. If their number fell by more than 40 percent, the 2025 total is below 0.6 × 88 / 82, about 0.64 of the 2020 total, so women number less than 18 percent of 0.64, about 11.6 percent of the 2020 total. That is fewer than the 12 percent of 2020.
+    correct: true
+  - text: The total number of applicants to the engineering school fell by 20 percent between 2020 and 2025, the first fall in two decades.
+    why: Women would then be 18 percent of 0.8 of the old total, 14.4 percent of it, more than the 12 percent of 2020. Despite the falling total, this confirms the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: The share of women among applicants to the university's law school also rose.
+    why: The law school is a different group.
+    misconception: gv.scope#irrelevant-comparison
+  - text: The engineering school admitted the same number of students in both years.
+    why: Admissions are not applications; this does not give the number of applicants.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: The number of applicants to the university as a whole rose over the period.
+    why: University-wide numbers do not reveal the engineering school's total.
+    misconception: gv.scope#out-of-scope
+  why: A higher share means a higher count only if the total did not shrink enough. Do the arithmetic before judging an option's direction.
+  status: draft
+- id: gv2.q26
+  concepts:
+  - gv.strengthen
+  - gv.conclusion-target
+  - gv.numbers-vs-percents
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: After Trelborg began charging households 3 euros for each bag of rubbish collected, while collection of recycling stayed free, the weight of rubbish the city collected fell by 28 percent and the weight of recycling it collected rose by 10 percent. Before the fee, the city collected about four times as much rubbish as recycling by weight. The council argues that the fee has led households to produce less waste, not merely to get rid of it in other ways.<br>Which of the following, if true, most strengthens the council's argument?
+  options:
+  - text: Most of the extra recycling was cardboard and plastic packaging that households had previously thrown away in their rubbish bags.
+    why: This confirms some waste moved into recycling, but that rise is about 0.1 parts against a fall of about 1.1 parts in rubbish. It explains little of the fall and, if anything, weakens slightly.
+    misconception: gv.strengthen#wrong-direction
+  - text: Trelborg's largest supermarket reports that its sales of goods sold loose, without packaging, rose slightly in the months after the fee began.
+    why: One shop and a slight rise is a faint sign of households producing less, and it leaves the main rival, waste dumped or taken elsewhere, fully open.
+    misconception: gv.answer-impact#marginal
+  - text: The fee raised less revenue than the council had forecast.
+    why: Low revenue only reflects fewer bags, which the premise already implies; it does not tell where the waste went.
+    misconception: gv.conclusion-target#premise-only
+  - text: Illegal dumping in Trelborg, which city crews clear and weigh, has not risen since the fee began, nor has the rubbish left in neighbouring towns' public bins.
+    why: 'Correct. The figures already show the extra recycling is small: 10 percent of one part against a fall of 28 percent of four parts, so total collected waste fell by about a fifth. The remaining doubt is that the missing waste left by routes the city does not collect, and this option closes the main ones.'
+    correct: true
+  - text: The number of rubbish bags collected fell by more than the weight collected, because households filled each bag more fully.
+    why: Heavier bags show households packing more into each bag to save on the fee. That explains the bag count, not how much waste is produced.
+    misconception: gv.scope#out-of-scope
+  why: 'Do the arithmetic first: the recycling rise is a fraction of the fall. Then the strengthener must close the disposal routes the figures do not cover.'
+  status: draft
+- id: gv2.q27
+  concepts:
+  - gv.weaken
+  - gv.measure-validity
+  - gv.control-group
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In 2023 the regional health service of Altamar replaced paper prescriptions with electronic prescriptions sent directly from doctors to pharmacies. In 2024 the number of reported dispensing errors in Altamar's pharmacies was 40 percent lower than in 2022. The health service concludes that electronic prescriptions reduced dispensing errors.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: Electronic prescriptions have caused a new kind of dispensing error, in which a pharmacist selects the wrong patient's prescription from an on-screen list.
+    why: Such errors are already inside the total that fell by 40 percent. They show the new system is imperfect, not that it failed to reduce errors overall.
+    misconception: gv.answer-impact#marginal
+  - text: Since 2023, Altamar has inspected a pharmacy less often in any year in which it reports fewer dispensing errors than it did the year before.
+    why: Correct. From 2023 pharmacies gained a reward for reporting fewer errors each year, at the same time as the system changed. The fall in reported errors may come from less reporting rather than fewer errors, so the evidence no longer points to electronic prescriptions.
+    correct: true
+  - text: Dispensing errors also fell in a neighbouring region that kept paper prescriptions, but only by 5 percent.
+    why: A small fall elsewhere shows a weak background trend and leaves most of Altamar's 40 percent unexplained by it, so this supports the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: In late 2022 Altamar hired extra pharmacy assistants to double-check prescriptions, but most of them had left by the end of 2023.
+    why: This looks like a rival cause, but the assistants were in place in late 2022 and mostly gone in 2024, so they would have pushed 2024 errors up relative to 2022. The fall happened despite them, which supports the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: Installing the electronic system cost more than the health service had budgeted.
+    why: Cost is outside a claim about errors.
+    misconception: gv.scope#out-of-scope
+  why: A recorded count can fall because people stop reporting. Check the timing of a rival cause before deciding its direction, and read the numbers in a control-group option.
+  status: draft
+- id: gv2.q28
+  concepts:
+  - gv.evaluate
+  - gv.measure-validity
+  - gv.comparison-argument
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Last year 4 percent of Brightmoor Hospital's knee replacement patients came back to Brightmoor within a year for a second operation on the same knee, compared with 7 percent of St Ansel's Hospital's knee replacement patients. A health columnist concluded that a patient needing a knee replacement in the city would be less likely to need a second operation if treated at Brightmoor.<br>Which of the following would it be most useful to know in order to evaluate the argument?
+  options:
+  - text: Whether Brightmoor sends its knee patients home sooner after surgery than St Ansel's does
+    why: Length of stay is a difference in practice, but the outcome figures already capture whatever effect it has; neither answer changes what the rates show.
+    misconception: gv.evaluate#same-either-way
+  - text: Whether Brightmoor performs more knee replacements in total than St Ansel's
+    why: The figures are rates, so the number of operations does not change the comparison either way.
+    misconception: gv.base-size#count-not-rate
+  - text: Whether the rate of second operations has fallen at both hospitals over the past decade
+    why: A shared trend does not explain the gap between the two hospitals.
+    misconception: gv.comparison-argument#does-not-separate
+  - text: Whether the national rate of second operations after knee replacement is closer to 4 percent or to 7 percent
+    why: Which hospital is nearer the national average does not tell which is better for a given patient.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Whether Brightmoor, unlike St Ansel's, lacks the specialist equipment needed for repeat knee surgery
+    why: Correct. Brightmoor's figure counts only patients who came back to Brightmoor. If it cannot do repeat surgery, its patients who need a second operation must have it elsewhere, so the 4 percent leaves them out and the comparison means little. If it can, there is no such gap in its figure.
+    correct: true
+  why: Read exactly what each figure counts. A hospital's own record of repeat operations misses patients who go elsewhere for them, and an inability to operate forces them elsewhere.
+  status: draft
+- id: gv2.q29
+  concepts:
+  - gv.strengthen
+  - gv.analogy-similarity
+  - gv.mechanism
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In a laboratory experiment, mice fed a diet supplemented with compound K lived on average 18 percent longer than mice fed the same diet without it. A pet food company argues that adding compound K to the diets of pet dogs would also lengthen their lives.<br>Which of the following, if true, most strengthens the company's argument?
+  options:
+  - text: Compound K also lengthened the lives of a second, unrelated strain of mice.
+    why: This shows the result is not a quirk of one strain, but it stays within mice and gives no reason to think it carries over to dogs.
+    misconception: gv.answer-impact#marginal
+  - text: Mice given compound K ate about a fifth less food than the other mice because the compound made the food taste bitter, and eating less lengthens the lives of mice.
+    why: This gives another cause of the longer lives, which weakens the argument.
+    misconception: gv.strengthen#wrong-direction
+  - text: In the mice the compound delayed only kidney failure, which is the commonest cause of death in old pet dogs and develops in them as it does in mice.
+    why: Correct. What the compound did in mice targets the main thing that ends dogs' lives, by the same process. That gives the result a reason to carry over from one species to the other.
+    correct: true
+  - text: In a three-month safety trial, dogs fed compound K showed no harmful effects.
+    why: It is about dogs, but safety is a different claim from a longer life.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: Pet dogs live longer on average than they did thirty years ago.
+    why: A general rise in dogs' lifespans says nothing about this compound.
+    misconception: gv.scope#out-of-scope
+  why: Moving a result from one species to another needs a reason to think the cause works the same way in both. Wider evidence within the first species does not supply it.
+  status: draft
+- id: gv2.q30
+  concepts:
+  - gv.weaken
+  - gv.plan-feasibility
+  - gv.answer-impact
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Ostmark's national rail company plans to cut its electricity costs by fitting its trains with regenerative brakes, which feed electricity back into the overhead lines whenever a train slows down. In tests, a train fitted with these brakes fed back about 15 percent of the electricity it drew. The company expects its electricity bill to fall by roughly 15 percent once all its trains are fitted.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: The line used for the tests was chosen because its trains stop more often than those on any other line in Ostmark's network.
+    why: Correct. The brakes recover energy only when a train slows down. The test line has more stops per kilometre than anywhere else, so it shows the best case; across the network trains slow down less often, and the saving would be well below 15 percent.
+    correct: true
+  - text: Regenerative brakes add weight to each train, and carrying that weight raises a fitted train's electricity use by about 1 percent of what it draws.
+    why: This trims the saving from about 15 to about 14 percent; it weakens only slightly.
+    misconception: gv.answer-impact#marginal
+  - text: The tests were carried out over several months on the model of electric train that makes up most of Ostmark's fleet.
+    why: Testing the main type of train makes the 15 percent figure look more representative, which supports the expectation.
+    misconception: gv.weaken#wrong-direction
+  - text: On most of Ostmark's network trains run faster than on the test line, and a train braking from a higher speed has more energy to recover.
+    why: More energy recovered at each stop would push the saving up, so on its own this supports the expectation.
+    misconception: gv.weaken#wrong-direction
+  - text: Regenerative brakes wear out more slowly than conventional brakes.
+    why: Brake wear is a maintenance cost, outside a prediction about the electricity bill.
+    misconception: gv.scope#out-of-scope
+  why: Several options touch the plan. The one that shows the test was a best case for the mechanism weakens it most; an option that adds energy per stop pulls the other way.
+  status: draft
+- id: gv2.q31
+  concepts:
+  - gv.evaluate
+  - gv.plan-side-effect
+  - gv.plan-gap
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: To reduce the number of pedestrians hit by cars outside its central station, the city of Rosk plans to remove the signal-controlled street crossing there and build a footbridge over the road in its place. City engineers expect the number of pedestrians hit by cars at that spot to fall.<br>Which of the following would it be most useful to know in order to evaluate the argument?
+  options:
+  - text: Whether drivers would go noticeably faster past the station once the signal and its waiting traffic are gone
+    why: Faster traffic matters only for pedestrians who still cross at street level. Until you know how many do, neither answer tells you whether fewer people will be hit.
+    misconception: gv.evaluate#same-either-way
+  - text: Whether the footbridge would cost more to build than adding a second set of signals
+    why: Cost compared with another option does not decide whether this plan reduces accidents.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Whether other cities have replaced street crossings with footbridges
+    why: Other cities' choices do not show the effect here.
+    misconception: gv.scope#out-of-scope
+  - text: Whether using the footbridge would take most pedestrians noticeably longer than crossing at street level
+    why: Correct. If it would, many pedestrians are likely to skip the bridge and cross at street level with no signal to protect them, and the number hit could rise. If it would not, most will use the bridge and the expectation holds.
+    correct: true
+  - text: Whether more pedestrians are hit by cars at this crossing than at any other crossing in the city
+    why: The argument already treats this crossing as a problem; its rank does not tell whether a footbridge would solve it.
+    misconception: gv.conclusion-target#premise-only
+  why: Safety plans that ask people to take a harder route depend on whether they take it. The question that decides that comes before any question about what happens to those who do not.
+  status: draft
+- id: gv2.q32
+  concepts:
+  - gv.strengthen
+  - gv.pre-existing-difference
+  - gv.comparison-argument
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A study of 600 runners who finished a city marathon found that those who had trained with a heart-rate monitor finished on average 14 minutes faster than those who had not. The study's authors concluded that training with a heart-rate monitor improves marathon performance.<br>Which of the following, if true, most strengthens the argument?
+  options:
+  - text: Runners who trained with monitors spent no more hours per week training, on average, than the runners who trained without them.
+    why: This rules out one rival cause, training volume, but leaves the main one, that the monitor users were stronger runners to begin with.
+    misconception: gv.answer-impact#marginal
+  - text: In the year before training for this race, the runners who went on to use monitors had run slower half marathons, on average, than the others.
+    why: Correct. It reads like a point against the monitor users, but it removes the main rival explanation, that faster runners are the ones who choose monitors. Runners who started slower and finished faster improved more, which points to the training.
+    correct: true
+  - text: Almost all of the country's elite marathon runners, including the winners of this marathon, train with heart-rate monitors.
+    why: This suggests that faster runners are the ones who adopt monitors, which is the rival explanation, so it weakens rather than strengthens.
+    misconception: gv.strengthen#wrong-direction
+  - text: The marathon was run on an unusually hot day.
+    why: Heat affected both groups and does not explain the gap between them.
+    misconception: gv.comparison-argument#does-not-separate
+  - text: Heart-rate monitors have become much cheaper in recent years.
+    why: Price does not bear on whether monitors improve performance.
+    misconception: gv.scope#out-of-scope
+  why: The obvious rival to a training aid is that better athletes adopt it. A fact that looks bad for the users can be the best strengthener when it removes that rival.
+  status: draft
+- id: gv2.q33
+  concepts:
+  - gv.except-variant
+  - gv.weaken
+  - gv.plan-side-effect
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Volaris Airlines plans to shorten the time its planes spend at the gate between flights by charging passengers a fee for each bag they bring into the cabin, while checked bags remain free. Management reasons that with fewer cabin bags, boarding will be faster and planes will be able to leave the gate sooner.<br>Each of the following, if true, weakens management''s reasoning EXCEPT:'
+  options:
+  - text: When more bags are checked, loading the hold takes longer than boarding the passengers, and the plane cannot leave until the hold is loaded.
+    why: 'This weakens: the bags move to the hold and the delay moves with them.'
+    misconception: gv.except-variant#does-the-job
+  - text: Most passengers who now bring a cabin bag on Volaris fly on tickets paid for by their employers, who would also pay the fee.
+    why: 'This weakens: people whose employer pays have little reason to leave the bag behind, so the number of cabin bags barely falls.'
+    misconception: gv.except-variant#does-the-job
+  - text: Gate staff would have to collect the fee at the aircraft door from passengers who had not paid it in advance.
+    why: 'This weakens: collecting payments at the door adds time to boarding.'
+    misconception: gv.except-variant#does-the-job
+  - text: Many passengers would avoid the fee by packing more into handbags and other personal items, which remain free and are also stored in the overhead lockers.
+    why: 'This weakens: locker use shifts to free items instead of falling.'
+    misconception: gv.except-variant#does-the-job
+  - text: Now, when the overhead lockers are full, staff must tag the remaining cabin bags at the door and send them to the hold, which often delays departure.
+    why: 'Correct. It describes a delay the plan would shrink: with fewer cabin bags, lockers fill less often and fewer bags are checked at the door. It sounds like a problem, but it supports management''s reasoning, so it is the exception.'
+    correct: true
+  why: 'Four options defeat the plan in different ways: a side effect, low uptake, a new delay, a substitute. The odd one out describes a problem the plan would solve.'
+  status: draft
+- id: gv2.q34
+  concepts:
+  - gv.strengthen
+  - gv.control-group
+  - gv.measure-validity
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A language-learning app reports that users who completed its 30-day Spanish course scored, on average, 25 points higher on a standard Spanish test taken at the end of the course than on the same test taken at the start. The company concludes that its course improves users' Spanish.<br>Which of the following, if true, most strengthens the argument?
+  options:
+  - text: Users who completed the course also took a second, different Spanish test at the start and at the end, and their scores on it rose by a similar amount.
+    why: A similar rise on another test shows the gain is not just familiarity with one set of questions, but it does not rule out practice at test-taking in general or a month of other study and exposure; it supports the conclusion only part of the way.
+    misconception: gv.answer-impact#marginal
+  - text: Most users who start the course drop out before the 30 days are up, and the company's figures include only those who completed it.
+    why: If only the most motivated users finish, the 25-point average describes people who may have improved by other means, so this weakens rather than strengthens.
+    misconception: gv.strengthen#wrong-direction
+  - text: Users made to wait 30 days for a place took the test when they signed up and again when they started, and scored on average 2 points higher.
+    why: Correct. These users took the same test twice, 30 days apart, without the course. Their 2-point gain measures what practice on the test and a month of ordinary exposure produce, which leaves about 23 of the 25 points to the course.
+    correct: true
+  - text: The app's French course produced similar gains on a French test.
+    why: A similar pattern in another course does not separate the course's effect from practice or time.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Users rated the Spanish course 4.6 out of 5 on average.
+    why: Ratings measure satisfaction, not learning.
+    misconception: gv.scope#out-of-scope
+  why: A test-retest gain may come from practice or time alone. A group that took the same test twice without the course rules out both at once; a second test rules out only one.
+  status: draft
+- id: gv2.q35
+  concepts:
+  - gv.weaken
+  - gv.pre-existing-difference
+  - gv.sample-gap
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Last year, 2 percent of Halden's insured drivers who had its telematics box, which records speed and braking, fitted for the whole year made a claim, compared with 5 percent of Halden's other drivers. Halden concludes that having the box fitted makes drivers more careful.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: Drivers can have the box removed at any time, and most who did so last year had just been recorded speeding or braking harshly.
+    why: Correct. Drivers who drive badly tend to leave the box group, and they then count among the other drivers. The gap in claim rates can come from who stays with the box for the whole year, not from the box changing anyone's driving.
+    correct: true
+  - text: Before the box was fitted, the drivers who went on to keep it all year had made claims at about the same rate as Halden's other drivers.
+    why: Equal claim rates before the box rule out a difference that existed from the start, which supports the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: Drivers with the box are on average slightly older than Halden's other drivers, and claim rates fall slightly with age.
+    why: Two slight differences explain little of a gap between 2 and 5 percent.
+    misconception: gv.answer-impact#marginal
+  - text: Drivers with the box make up only 10 percent of Halden's customers.
+    why: Group size does not affect a comparison of claim rates.
+    misconception: gv.base-size#count-not-rate
+  - text: In a survey, most drivers with the box said they had become more careful drivers since it was fitted to their car.
+    why: Self-reports of more care support the conclusion.
+    misconception: gv.weaken#wrong-direction
+  why: When people can leave a group, the group that remains is selected. Read who is counted in each figure.
+  status: draft
+- id: gv2.q36
+  concepts:
+  - gv.evaluate
+  - gv.alternative-cause
+  - gv.control-group
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Pollen preserved in the sediment of a lake beside the ancient settlement of Kerros shows that the oak forest around the lake largely gave way to grassland between 900 and 800 BCE. Excavations show that Kerros grew from a village into a town during the same century. A researcher concludes that the town's inhabitants cleared the forest for farmland and fuel.<br>Which of the following would it be most useful to know in order to evaluate the argument?
+  options:
+  - text: Whether oak pollen is carried further by the wind than grass pollen, so that it reaches lakes from more distant forests
+    why: This affects how much of the pollen came from near the lake, but it was equally true before and after 900 BCE; the shift from oak to grass needs explaining either way.
+    misconception: gv.evaluate#same-either-way
+  - text: Whether Kerros was abandoned in a later century
+    why: What happened later does not bear on the cause of the change between 900 and 800 BCE.
+    misconception: gv.scope#out-of-scope
+  - text: Whether Kerros was larger than other towns in the region by 800 BCE
+    why: Size relative to other towns does not test whether Kerros caused the clearance.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Whether lake sediments sixty kilometres away, where no one settled until much later, show the same shift from oak to grass in that century
+    why: Correct. If they do, a regional cause such as a drier climate probably drove both changes, and the town's growth is a coincidence. If they do not, the change was local to Kerros and the town is the likely cause.
+    correct: true
+  - text: Whether the sediment layers containing the pollen were dated by more than one laboratory
+    why: The dating is part of the evidence, which is taken as given; questioning it does not test the step to the conclusion.
+    misconception: gv.conclusion-target#premise-only
+  why: Two things changing in the same century may share an outside cause. A comparable place without the town is the test.
+  status: draft
+- id: gv2.q37
+  concepts:
+  - gv.except-variant
+  - gv.strengthen
+  - gv.pre-existing-difference
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'A chain of gyms found that members who booked at least one session with a personal trainer in their first month were far more likely to still be members a year later than members who did not. The chain concludes that encouraging new members to book a trainer session would raise the share of members who renew.<br>Each of the following, if true, strengthens the chain''s conclusion EXCEPT:'
+  options:
+  - text: At the time they joined, members who went on to book a session reported fitness goals and exercise histories similar to those of members who did not.
+    why: 'This strengthens: it rules out a difference between the groups at the start.'
+    misconception: gv.except-variant#does-the-job
+  - text: Most members who book a trainer session in their first month joined on a twelve-month contract, while most of those who do not joined on a monthly plan they can cancel at any time.
+    why: Correct. Members on a twelve-month contract are still members a year later almost by definition, and people who commit to a year are also the ones who book sessions. The contract, not the session, can explain the link, so this weakens the conclusion; it is the exception.
+    correct: true
+  - text: New members who were given a free trainer session at random in a promotion renewed at a higher rate than similar members who were not.
+    why: 'This strengthens: random assignment shows the session itself raises renewal.'
+    misconception: gv.except-variant#does-the-job
+  - text: Members who tried to book a session in their first month but could not, only because every trainer was fully booked, renewed at about the same rate as members who never tried.
+    why: 'This strengthens: these members were as keen as the bookers, yet without a session they renewed like non-bookers, so the session rather than keenness makes the difference.'
+    misconception: gv.except-variant#does-the-job
+  - text: At gyms in the chain where staff phoned new members to offer a session, first-year renewal rose after the calls began.
+    why: 'This strengthens: encouraging bookings, the exact plan, was followed by higher renewal.'
+    misconception: gv.except-variant#does-the-job
+  why: Four options support the causal link or the plan in different ways. The answer explains the correlation by a third factor that drives both booking and staying.
+  status: draft
+- id: gv2.q38
+  concepts:
+  - gv.weaken
+  - gv.intent-vs-action
+  - gv.survey-bias
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In a survey of a random sample of residents of the town of Pellham, 70 percent said they would use a new indoor swimming pool at least once a week if the town built one. Pellham has 4,000 residents. The town's sports department concludes that a new pool would be used enough to cover its running costs, which would require about 1,500 visits a week.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: In towns that have built pools after similar surveys, actual use has averaged only about 60 percent of the use that residents said they intended.
+    why: 60 percent of the 2,800 stated weekly visits is about 1,680, still above the 1,500 needed. The shortfall is real but too small to defeat the conclusion.
+    misconception: gv.answer-impact#marginal
+  - text: Half of the residents surveyed said they would swim more than once a week.
+    why: Residents who swim more than once a week add visits beyond the 2,800, so this supports the conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: The town has not yet chosen a site for the pool.
+    why: The site question does not affect how much the pool would be used.
+    misconception: gv.scope#out-of-scope
+  - text: The pool's running costs would be lower than those of the pool in a larger neighbouring town.
+    why: The required number of visits is already given; a comparison with another town adds nothing.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Last summer, 75 percent of Pellham residents surveyed said they used its outdoor pool weekly, but its turnstiles counted about 1,000 visits a week.
+    why: Correct. Stated use there was at least 3,000 visits a week (75 percent of 4,000) against about 1,000 actual, so residents did about a third of what they said. Applied to the new pool, 2,800 stated visits become about 930, well below the 1,500 needed.
+    correct: true
+  why: Intentions overstate behaviour, but only a shortfall of more than about 46 percent (1,500 out of 2,800) breaks this conclusion. Compute before choosing.
+  status: draft
+- id: gv2.q39
+  concepts:
+  - gv.evaluate
+  - gv.alternative-cause
+  - gv.causal-gap
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In 2025 the haulage firm Varga lowered the speed limit for its lorries from 90 to 80 kilometres per hour. Its lorries drove about the same total distance with about the same loads as in 2024, and the price of diesel was unchanged, yet its fuel bill for 2025 was 6 percent lower. The firm's managers conclude that the lower speed limit reduced the fuel its lorries use per kilometre.<br>Which of the following would it be most useful to know in order to evaluate the argument?
+  options:
+  - text: Whether haulage firms that kept a 90 kilometre limit also had lower fuel bills in 2025
+    why: Other firms' bills depend on how far they drove and how much they carried, which may have changed, so either answer leaves fuel per kilometre untested.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Whether the fuel saved was worth more than the cost of the extra hours drivers spent on the road
+    why: This decides whether the policy pays, not whether it reduced fuel per kilometre.
+    misconception: gv.conclusion-target#different-conclusion
+  - text: Whether Varga replaced a large part of its fleet with new lorries during 2025
+    why: Correct. If it did, newer and more efficient engines could explain the lower fuel use without any help from the speed limit. If it did not, the fleet was the same and the speed limit is the most plausible cause.
+    correct: true
+  - text: Whether Varga's drivers were consulted before the lower limit was introduced
+    why: Consultation does not change how much fuel was used per kilometre.
+    misconception: gv.evaluate#same-either-way
+  - text: Whether the price of diesel is expected to rise in 2026
+    why: A future price does not explain the 2025 bill.
+    misconception: gv.scope#out-of-scope
+  why: Once distance, load and price are fixed by the premise, the useful question is whether anything else about the lorries changed.
+  status: draft
+- id: gv2.q40
+  concepts:
+  - gv.weaken
+  - gv.control-group
+  - gv.counterpoint
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Some economists argue that the four-day week adopted by Lindqvist Engineering last year caused the 9 percent rise in output per employee that the firm recorded. But the rise is better explained by the new design software Lindqvist introduced at the same time, since output per employee rose by a similar amount at its sister company, which introduced the same software but kept a five-day week.<br>Which of the following, if true, most seriously weakens the argument?
+  options:
+  - text: Early in the year, the sister company sold the division that had the lowest output per employee of all its divisions.
+    why: Correct. Removing the weakest division raises the average output per employee with no one producing more. Part or all of the sister company's rise may be this change in mix, so it no longer shows what the software did, and the author's key evidence falls away.
+    correct: true
+  - text: Several other engineering firms that adopted a four-day week last year saw no change in their output per employee.
+    why: This undercuts the economists' view, which helps the author's conclusion.
+    misconception: gv.weaken#wrong-direction
+  - text: At Lindqvist, output per employee rose most in the departments that made the heaviest use of the new design software.
+    why: A rise that tracks software use supports the author's explanation.
+    misconception: gv.weaken#wrong-direction
+  - text: Lindqvist introduced the four-day week partly to reduce the number of staff leaving the firm, which had been rising.
+    why: The motive for the policy does not show which change raised output.
+    misconception: gv.scope#out-of-scope
+  - text: The sister company is about twice the size of Lindqvist.
+    why: Output per employee is already a rate, so a difference in size does not stop the two firms being compared.
+    misconception: gv.base-size#count-not-rate
+  why: The author's conclusion is the one after "But". Options that hurt the economists help the author; the weakener shows the control case may reflect a change in mix, not the software.
+  status: draft

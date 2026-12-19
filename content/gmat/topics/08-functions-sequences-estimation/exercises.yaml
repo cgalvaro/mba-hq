@@ -1,0 +1,193 @@
+- id: gq8.x01
+  concepts:
+  - gq.counting-terms
+  - gq.arithmetic-series
+  type: solved
+  level: basic
+  source: &id001
+    type: gen
+    note: Original exercise written for this subject
+  title: Count, then sum
+  statement: How many multiples of 9 lie between 100 and 500, and what is their sum?
+  hints:
+  - Find the first and the last multiple inside the range.
+  steps:
+  - 'Safe method, step 1: the first multiple above 100 is $108 = 9 \cdot 12$; the last below 500 is $495 = 9 \cdot 55$.'
+  - 'Step 2: count: $\frac{495 - 108}{9} + 1 = 43 + 1 = 44$.'
+  - 'Step 3: average of first and last: $\frac{108 + 495}{2} = 301.5$.'
+  - 'Step 4: sum: $44 \times 301.5 = 13{,}266$.'
+  result: 44 multiples; their sum is 13,266.
+  alternatives: 'Fast method: the multiples are $9 \times 12$ to $9 \times 55$, so there are $55 - 12 + 1 = 44$ of them and the sum is $9 \times (12 + \cdots + 55) = 9 \times 44 \times 33.5 = 13{,}266$. Check: the sum must be near $44 \times 300$.'
+  status: draft
+- id: gq8.x02
+  concepts:
+  - gq.composite-functions
+  - gq.solving-for-input
+  type: solved
+  level: basic
+  source: *id001
+  title: Composition both ways
+  statement: Let $f(x) = x^2 + 2x$ and $g(x) = x - 3$. Find $f(g(5))$ and $g(f(5))$, then find every $x$ with $f(g(x)) = 0$.
+  hints:
+  - 'Inside out: the function written last acts first.'
+  - For the equation, write $f(g(x))$ as one polynomial.
+  steps:
+  - 'Safe method, step 1: $g(5) = 2$, so $f(g(5)) = f(2) = 4 + 4 = 8$.'
+  - 'Step 2: $f(5) = 35$, so $g(f(5)) = 32$. The two orders differ.'
+  - 'Step 3: $f(g(x)) = (x - 3)^2 + 2(x - 3) = x^2 - 4x + 3$.'
+  - 'Step 4: $x^2 - 4x + 3 = (x - 1)(x - 3) = 0$, so $x = 1$ or $x = 3$.'
+  result: $f(g(5)) = 8$, $g(f(5)) = 32$; $f(g(x)) = 0$ for $x = 1$ and $x = 3$.
+  alternatives: 'Fast method: $f(u) = u(u + 2) = 0$ when $u = 0$ or $u = -2$. So $g(x) = 0$ or $g(x) = -2$, giving $x = 3$ or $x = 1$ without expanding. Check: $f(g(1)) = f(-2) = 0$.'
+  status: draft
+- id: gq8.x03
+  concepts:
+  - gq.geometric-sequences
+  - gq.geometric-series
+  type: solved
+  level: basic
+  source: *id001
+  title: Ratio from two terms
+  statement: A geometric sequence has 2nd term 6 and 5th term 162. Find the first term, the ratio and the sum of the first six terms.
+  hints:
+  - From the 2nd to the 5th term there are three multiplications.
+  steps:
+  - 'Safe method, step 1: $r^3 = \frac{162}{6} = 27$, so $r = 3$.'
+  - 'Step 2: $g_1 = \frac{6}{3} = 2$.'
+  - 'Step 3: $S_6 = 2 \cdot \frac{3^6 - 1}{3 - 1} = 3^6 - 1 = 728$.'
+  result: First term 2, ratio 3, sum of six terms 728.
+  alternatives: 'Fast method: list the terms, 2, 6, 18, 54, 162, 486, and add: 728. Check with the formula: $2 \times \frac{728}{2} = 728$.'
+  status: draft
+- id: gq8.x04
+  concepts:
+  - gq.periodic-sequences
+  - gq.recursive-sequences
+  type: solved
+  level: exam
+  source: *id001
+  title: A cycle and its sum
+  statement: A sequence has $c_1 = 1$, $c_2 = 4$ and $c_n = c_{n-1} - c_{n-2}$ for $n \ge 3$. Find $c_{75}$ and the sum of the first 75 terms.
+  hints:
+  - Write terms until the first two values come back.
+  - Find the sum of one full cycle.
+  steps:
+  - 'Safe method, step 1: 1, 4, 3, $-1$, $-4$, $-3$, then 1, 4 again. Period 6.'
+  - 'Step 2: $75 = 6 \times 12 + 3$, so $c_{75} = c_3 = 3$.'
+  - 'Step 3: one cycle sums to $1 + 4 + 3 - 1 - 4 - 3 = 0$.'
+  - 'Step 4: 12 full cycles add 0; the three leftover terms add $1 + 4 + 3 = 8$.'
+  result: $c_{75} = 3$; the sum of the first 75 terms is 8.
+  alternatives: 'Fast method: every rule of the form $c_n = c_{n-1} - c_{n-2}$ has period 6 and cycle sum 0, so only the remainder matters. Check the remainder by writing $75 = 72 + 3$.'
+  status: draft
+- id: gq8.x05
+  concepts:
+  - gq.sum-formula-sequences
+  - gq.arithmetic-sequences
+  type: solved
+  level: exam
+  source: *id001
+  title: Terms from a sum formula
+  statement: For every positive integer $n$, the sum of the first $n$ terms of a sequence is $S_n = 2n^2 - n$. Find the 20th term, show that the sequence is arithmetic, and find the sum of terms 11 to 20.
+  hints:
+  - $a_n = S_n - S_{n-1}$.
+  steps:
+  - 'Safe method, step 1: $a_n = (2n^2 - n) - (2(n - 1)^2 - (n - 1)) = 4n - 3$.'
+  - 'Step 2: check $n = 1$: $a_1 = 1 = S_1$. Consecutive terms differ by 4, so the sequence is arithmetic.'
+  - 'Step 3: $a_{20} = 77$.'
+  - 'Step 4: terms 11 to 20 add to $S_{20} - S_{10} = 780 - 190 = 590$.'
+  result: $a_{20} = 77$; $a_n = 4n - 3$; terms 11 to 20 sum to 590.
+  alternatives: 'Fast method: $a_{20} = S_{20} - S_{19} = 780 - 703 = 77$ directly. A quadratic $S_n$ with no constant term always gives an arithmetic sequence. Check: terms 11 to 20 are 41 to 77, so $10 \times \frac{41 + 77}{2} = 590$.'
+  status: draft
+- id: gq8.x06
+  concepts:
+  - gq.functional-equations
+  type: solved
+  level: exam
+  source: *id001
+  title: A rule for all inputs
+  statement: A function $g$ satisfies $g(x + y) = g(x) \cdot g(y)$ for all real $x$ and $y$, and $g(1) = 3$. Find $g(0)$, $g(3)$ and $g(-1)$.
+  hints:
+  - Try $x = y = 0$.
+  - Then use $y = -x$.
+  steps:
+  - 'Safe method, step 1: $x = y = 0$ gives $g(0) = g(0)^2$, so $g(0) = 0$ or $1$.'
+  - 'Step 2: if $g(0) = 0$, then $g(1) = g(1)g(0) = 0$, which contradicts $g(1) = 3$. So $g(0) = 1$.'
+  - 'Step 3: $g(2) = g(1)^2 = 9$ and $g(3) = g(2)g(1) = 27$.'
+  - 'Step 4: $g(1)g(-1) = g(0) = 1$, so $g(-1) = \frac13$.'
+  result: $g(0) = 1$, $g(3) = 27$, $g(-1) = \frac13$.
+  alternatives: 'Fast method: the rule turns sums into products, which is what $3^x$ does, so $g(x) = 3^x$ on these inputs. Check every value against $3^x$ and confirm the step that rules out $g(0) = 0$.'
+  status: draft
+- id: gq8.x07
+  concepts:
+  - gq.option-spread
+  - gq.estimation-rounding
+  type: solved
+  level: exam
+  source: *id001
+  title: Compounding without a calculator
+  statement: Estimate $1.01^{50}$ to two decimal places, and decide whether 1.5 or 1.65 is closer.
+  hints:
+  - Use $(1 + x)^n \approx 1 + nx + \binom{n}{2}x^2 + \binom{n}{3}x^3$.
+  steps:
+  - 'Safe method, step 1: first order: $1 + 50 \times 0.01 = 1.5$.'
+  - 'Step 2: second order: $\binom{50}{2}(0.01)^2 = 1{,}225 \times 0.0001 = 0.1225$.'
+  - 'Step 3: third order: $\binom{50}{3}(0.01)^3 = 19{,}600 \times 0.000001 = 0.0196$.'
+  - 'Step 4: $1.5 + 0.1225 + 0.0196 \approx 1.642$; the next term adds about 0.002. So about 1.64, much closer to 1.65 than to 1.5.'
+  result: About 1.64 (exact 1.6446); 1.65 is closer.
+  alternatives: 'Fast method: $1.01^{50}$ is a little below $e^{0.5} \approx 1.65$, because $1.01 < e^{0.01}$. Check: the first-order value 1.5 is always too low for growth, so it can never be the closest when options are a few hundredths apart.'
+  status: draft
+- id: gq8.x08
+  concepts:
+  - gq.bounding-sums
+  type: solved
+  level: exam
+  source: *id001
+  title: Split, then bound
+  statement: Let $S = \frac{1}{21} + \frac{1}{22} + \cdots + \frac{1}{60}$. Show that $0.9 < S < 1.25$.
+  hints:
+  - One bound for all 40 terms is too wide. Split into blocks of ten.
+  steps:
+  - 'Safe method, step 1: crude bounds for 40 terms: $\frac{40}{60} \approx 0.67 < S < \frac{40}{21} \approx 1.90$. Too wide.'
+  - 'Step 2: blocks 21 to 30, 31 to 40, 41 to 50, 51 to 60. Each block of ten lies between ten times its smallest and ten times its largest term.'
+  - 'Step 3: lower bound: $\frac{10}{30} + \frac{10}{40} + \frac{10}{50} + \frac{10}{60} = 0.333 + 0.25 + 0.2 + 0.167 = 0.95$.'
+  - 'Step 4: upper bound: $\frac{10}{21} + \frac{10}{31} + \frac{10}{41} + \frac{10}{51} \approx 0.476 + 0.323 + 0.244 + 0.196 = 1.239$.'
+  result: $0.95 < S < 1.24$, so $0.9 < S < 1.25$. The exact value is about 1.08.
+  alternatives: 'Fast method: the midpoint of the block bounds, $\frac{0.95 + 1.24}{2} \approx 1.09$, is a good point estimate (exact 1.08). Use it to guess quickly, and the bounds themselves when options are close. Check: every block bound uses ten terms, and $4 \times 10 = 40$ terms in all.'
+  status: draft
+- id: gq8.x09
+  concepts:
+  - gq.steady-state
+  - gq.recursive-sequences
+  type: solved
+  level: exam
+  source: *id001
+  title: Harvest and restock
+  statement: A lake holds 1,200 tonnes of fish. Each year 20% of the fish are harvested, then 400 tonnes are restocked. Find the stock after one and two years (after restocking) and the long-run level.
+  hints:
+  - Write $x_{n+1} = 0.8x_n + 400$.
+  - Track the gap to the long-run level.
+  steps:
+  - 'Safe method, step 1: year 1: $0.8 \times 1{,}200 + 400 = 1{,}360$.'
+  - 'Step 2: year 2: $0.8 \times 1{,}360 + 400 = 1{,}488$.'
+  - 'Step 3: long run: $L = 0.8L + 400$, so $L = 2{,}000$.'
+  result: 1,360 tonnes after one year, 1,488 after two; the stock approaches 2,000 tonnes.
+  alternatives: 'Fast method: find $L = \frac{400}{0.2} = 2{,}000$ first. The gap to $L$ shrinks by the factor 0.8 each year: 800, 640, 512, so the stock is $2{,}000 - 640 = 1{,}360$, then $2{,}000 - 512 = 1{,}488$. Both methods agree.'
+  status: draft
+- id: gq8.x10
+  concepts:
+  - gq.symmetric-terms
+  - gq.arithmetic-series
+  - gd.rephrase
+  type: solved
+  level: exam
+  source: *id001
+  title: Data Sufficiency on a sum
+  statement: In an arithmetic sequence, what is the sum of the first 15 terms? (1) $a_8 = 12$. (2) $a_3 + a_{13} = 24$. Decide which statements are sufficient.
+  hints:
+  - The sum of an odd number of terms is the count times the middle term.
+  steps:
+  - 'Safe method, step 1: $S_{15} = 15 \times \frac{a_1 + a_{15}}{2} = 15 a_8$, because $a_1 + a_{15} = 2a_8$.'
+  - 'Step 2: (1) gives $a_8 = 12$, so $S_{15} = 180$. Sufficient.'
+  - 'Step 3: (2): positions 3 and 13 average to 8, so $a_3 + a_{13} = 2a_8 = 24$ and $a_8 = 12$. Sufficient.'
+  - 'Step 4: each statement alone is sufficient.'
+  result: EACH statement ALONE is sufficient; the sum is 180.
+  alternatives: 'Fast method: rephrase the question as what is $a_8$, then read each statement as a statement about $a_8$. Check with two different sequences that satisfy (2), such as $d = 0$ and $d = 1$: both give 180.'
+  status: draft

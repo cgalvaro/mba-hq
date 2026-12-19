@@ -1,0 +1,409 @@
+- id: gq.function-evaluation
+  title: Evaluating a function
+  kind: concept
+  core: true
+  definition: A function is a rule that turns an input into one output. To evaluate it, replace every $x$ with the input inside parentheses, then follow the order of operations.
+  key_points:
+  - $f(a + 1)$ means replace $x$ by $a + 1$, not add 1 to $f(a)$.
+  - An expression such as $f(2x)$ is a new function of $x$; substitute $2x$ everywhere.
+  misconceptions:
+  - id: negative-input-square
+    text: Squaring a negative input without parentheses, so $-2$ squared becomes $-4$.
+    fix: 'Write the input in parentheses every time: $3(-2)^2 = 12$.'
+  - id: wrong-input
+    text: Evaluating at a nearby input, such as 2 instead of $-2$, or at the output given in the stem.
+    fix: Copy the input from the question into the rule before you compute.
+  example: '$f(x) = 3x^2 - 5x + 2$: $f(-2) = 3(-2)^2 - 5(-2) + 2 = 24$.'
+  tip: Write the substituted line once in full. The time it costs is less than one sign error.
+  status: draft
+- id: gq.composite-functions
+  title: Composite functions
+  kind: concept
+  core: true
+  definition: $f(g(x))$ feeds the output of $g$ into $f$. Work from the inside out. In general $f(g(x)) \ne g(f(x))$.
+  misconceptions:
+  - id: order-reversed
+    text: Applying the outer function first, so $f(g(2))$ is computed as $g(f(2))$.
+    fix: 'Start with the innermost parentheses: the function written last acts first.'
+  - id: combined-not-composed
+    text: Adding or multiplying $f$ and $g$ instead of feeding one into the other.
+    fix: $f(g(x))$ has one input and passes it through two rules in turn; there is no sum or product.
+  example: '$f(x) = 2x + 1$, $g(x) = x^2 - 3$: $f(g(2)) = f(1) = 3$ but $g(f(2)) = g(5) = 22$.'
+  tip: For an equation such as $f(g(x)) = g(f(x))$, write both compositions as polynomials before comparing.
+  status: draft
+- id: gq.custom-operations
+  title: Custom operations and symbols
+  kind: concept
+  core: true
+  definition: The exam defines a new symbol, such as $a \diamond b = ab - a + b$, or a bracket such as $\lfloor x \rfloor$. Apply the definition literally, in the order of the inputs, and assume none of the usual arithmetic rules.
+  key_points:
+  - '$\lfloor x \rfloor$ is the greatest integer at most $x$: $\lfloor 2.7 \rfloor = 2$, $\lfloor -2.7 \rfloor = -3$.'
+  - Nested operations are evaluated from the innermost bracket out.
+  misconceptions:
+  - id: assumed-arithmetic-rules
+    text: Assuming the new operation is commutative, associative or distributive like ordinary arithmetic.
+    fix: Test the property with two or three simple values (0, 1, a negative) before relying on it.
+  - id: misread-rule
+    text: Swapping the roles of the two inputs or dropping a term of the definition.
+    fix: Rewrite the definition with the actual inputs in place of the letters, then compute.
+  example: '$a \diamond b = ab - a + b$: $3 \diamond 5 = 17$ but $5 \diamond 3 = 13$.'
+  tip: If the definition looks strange, rewrite it. $x + y - xy = 1 - (1 - x)(1 - y)$ shows at once why the operation is commutative and associative.
+  status: draft
+- id: gq.solving-for-input
+  title: Solving for the input
+  kind: steps
+  core: true
+  definition: When the stem gives an output, such as $f(a) = 22$, set the rule equal to it and solve for the input. Quadratic rules can give two inputs.
+  misconceptions:
+  - id: output-as-input
+    text: Plugging the given output into the function, so $f(a) = 22$ becomes $f(22)$.
+    fix: Ask which side of the rule the number belongs to. A value of $f$ is an output.
+  - id: one-root-only
+    text: Keeping one root of a quadratic, usually the positive one, when both satisfy the condition.
+    fix: Solve fully and check every root in the original condition. $k^2 = 9$ means $k = 3$ or $k = -3$.
+  example: '$f(x) = 5x - 3$ and $f(a) = 22$: $5a - 3 = 22$, so $a = 5$.'
+  tip: For a sum of all solutions of a quadratic, use $-\frac{b}{a}$, but check the discriminant first so that both roots are real.
+  status: draft
+- id: gq.function-domain
+  title: Domain restrictions
+  kind: concept
+  core: true
+  definition: An expression is defined only where no denominator is zero and no even root has a negative argument. Questions about where a function is defined list these restrictions.
+  misconceptions:
+  - id: missed-restriction
+    text: Applying one restriction and forgetting the other, or treating $\sqrt{0}$ as undefined.
+    fix: List every denominator and every even root before counting. $\sqrt{0} = 0$ is allowed; a zero denominator is not.
+  example: $\frac{\sqrt{x - 3}}{x - 7}$ needs $x \ge 3$ and $x \ne 7$.
+  status: draft
+- id: gq.linear-functions
+  title: Linear functions
+  kind: formula
+  core: true
+  definition: 'A linear function has the form $f(x) = mx + b$. Two points fix it: the slope is the change in output over the change in input, and equal input steps give equal output steps.'
+  misconceptions:
+  - id: proportional-assumption
+    text: Assuming that doubling the input doubles the output, so $f(10) = 2f(5)$.
+    fix: 'That holds only when the intercept is 0. Use equal steps: from 5 to 10 is 5 steps of the slope.'
+  - id: dropped-intercept
+    text: Computing $mx$ and forgetting $+b$.
+    fix: Find $b$ from one known point before evaluating.
+  example: '$f(2) = 11$ and $f(5) = 20$: slope 3, $f(x) = 3x + 5$, $f(10) = 35$.'
+  blocks:
+  - type: formula
+    tex:
+    - m = \frac{f(x_2) - f(x_1)}{x_2 - x_1}
+  status: draft
+- id: gq.quadratic-symmetry
+  title: Symmetry of a quadratic
+  kind: concept
+  core: true
+  definition: The graph of $ax^2 + bx + c$ is symmetric about $x = -\frac{b}{2a}$. Two inputs with equal outputs are equally far from that axis, so their average is $-\frac{b}{2a}$.
+  misconceptions:
+  - id: vertex-as-answer
+    text: Giving the vertex when the question asks for one of the two symmetric inputs.
+    fix: 'The vertex is the midpoint. Read the question again: which input does it want?'
+  - id: needs-every-coefficient
+    text: Believing $b$ cannot be found without $c$.
+    fix: When two outputs are compared, $c$ cancels. Equal outputs fix the axis, and the axis fixes $\frac{b}{a}$.
+  example: $f(x) = x^2 - 4x$ has axis $x = 2$, so $f(1) = f(3)$ and $f(0) = f(4)$.
+  blocks:
+  - type: formula
+    tex:
+    - f(p) = f(q),\ p \ne q \iff \frac{p + q}{2} = -\frac{b}{2a}
+  status: draft
+- id: gq.functional-equations
+  title: Rules that hold for all inputs
+  kind: steps
+  core: true
+  definition: A stem such as $f(x + y) = f(x) + f(y) + xy$ for all $x$ and $y$ defines a function through a property. Plug in convenient values (0, 1, equal values) to build up the outputs you need.
+  key_points:
+  - Set $x = y = 0$ to find $f(0)$.
+  - Set $y = x$ to double the input.
+  - Reach the target by two different routes; they must agree.
+  misconceptions:
+  - id: dropped-extra-term
+    text: Treating the rule as $f(x + y) = f(x) + f(y)$ and ignoring the extra term at some step.
+    fix: Write the full rule with the actual $x$ and $y$ at every step, and check the result by a second route.
+  - id: ordered-pairs
+    text: Counting a pairwise term once per ordered pair when building up from unit steps.
+    fix: Build in explicit steps, such as $f(2)$ then $f(4)$, instead of counting pairs in your head.
+  example: '$f(x + y) = f(x) + f(y) + xy$, $f(1) = 3$: $f(2) = 7$, $f(4) = 7 + 7 + 4 = 18$.'
+  status: draft
+- id: gq.arithmetic-sequences
+  title: Arithmetic sequences
+  kind: formula
+  core: true
+  definition: Each term adds the same difference $d$. The $n$-th term is $a_1 + (n - 1)d$, and the difference between terms at positions $p$ and $q$ is $(q - p)d$.
+  misconceptions:
+  - id: n-not-n-minus-1
+    text: Using $a_1 + nd$ for the $n$-th term.
+    fix: 'From the 1st term to the $n$-th there are $n - 1$ steps. Check with $n = 1$: the formula must give $a_1$.'
+  - id: steps-between-terms
+    text: Counting terms instead of gaps between two given terms, so from the 6th to the 15th term becomes 10 steps.
+    fix: 'The number of steps is the difference of the positions: $15 - 6 = 9$.'
+  example: '7, 11, 15, ...: $a_{25} = 7 + 24 \times 4 = 103$.'
+  blocks:
+  - type: formula
+    tex:
+    - a_n = a_1 + (n - 1)d
+  status: draft
+- id: gq.counting-terms
+  title: Counting terms in a range
+  kind: formula
+  core: true
+  definition: The number of terms from $a$ to $b$ in steps of $d$, both ends included, is $\frac{b - a}{d} + 1$. For multiples of $k$ in a range, find the first and last multiple first.
+  misconceptions:
+  - id: forgot-plus-one
+    text: Counting the gaps, $\frac{b - a}{d}$, instead of the terms.
+    fix: 'Test a tiny case: from 1 to 3 in steps of 1 is 2 gaps and 3 terms.'
+  - id: extra-term
+    text: Adding one term too many, often by counting both ends of a range that already includes one of them.
+    fix: 'Check the end positions explicitly: places 92 to 100 are $100 - 92 + 1 = 9$ places.'
+  - id: ignored-lower-bound
+    text: Counting from the start of the number line, or including a value below where the sequence or range begins.
+    fix: 'Subtract the count below the range: $\lfloor 300/7 \rfloor - \lfloor 29/7 \rfloor$.'
+  - id: rounded-count
+    text: Dividing the length of the range by the step and rounding.
+    fix: Find the first and last terms exactly, then count.
+  example: 'Multiples of 7 from 30 to 300: 35 to 294, so $\frac{294 - 35}{7} + 1 = 38$.'
+  blocks:
+  - type: formula
+    tex:
+    - \text{terms} = \frac{\text{last} - \text{first}}{\text{step}} + 1
+  status: draft
+- id: gq.arithmetic-series
+  title: Sum of an arithmetic sequence
+  kind: formula
+  core: true
+  definition: The sum of an arithmetic sequence is the number of terms times the average of the first and last term.
+  misconceptions:
+  - id: forgot-halve
+    text: Multiplying the count by first plus last instead of their average.
+    fix: 'The average of first and last is $\frac{a_1 + a_n}{2}$. Sanity check: the sum is about count times a middle term.'
+  - id: wrong-term-count
+    text: Getting the number of terms wrong, so the right average multiplies the wrong count.
+    fix: Count with $\frac{\text{last} - \text{first}}{\text{step}} + 1$ before summing.
+  relations:
+    requires:
+    - gq.counting-terms
+  example: 'Even integers 102 to 250: 75 terms, average 176, sum 13,200.'
+  blocks:
+  - type: formula
+    tex:
+    - S_n = n \cdot \frac{a_1 + a_n}{2}
+  status: draft
+- id: gq.symmetric-terms
+  title: Symmetric terms of an arithmetic sequence
+  kind: concept
+  core: true
+  definition: 'In an arithmetic sequence, terms at positions equally far from a middle position average to the middle term: $a_p + a_q = 2a_m$ when $p + q = 2m$. The sum of an odd number of terms is the count times the middle term.'
+  misconceptions:
+  - id: need-first-term-and-difference
+    text: Believing a question about one term or a sum needs both $a_1$ and $d$.
+    fix: Rephrase in terms of the middle term. Often one statement fixes exactly that combination.
+  relations:
+    requires:
+    - gq.arithmetic-sequences
+  example: $a_4 + a_{16} = 2a_{10}$; the sum of the first 21 terms is $21 a_{11}$.
+  tip: In Data Sufficiency, rewrite both the question and each statement as $a_1 + kd$. Matching combinations are sufficient.
+  status: draft
+- id: gq.geometric-sequences
+  title: Geometric sequences
+  kind: formula
+  core: true
+  definition: Each term multiplies by the same ratio $r$. The $n$-th term is $g_1 r^{n - 1}$. The term halfway between two positions is the geometric mean of those terms.
+  misconceptions:
+  - id: exponent-off-by-one
+    text: Using $r^n$ instead of $r^{n - 1}$.
+    fix: 'Check with $n = 1$: the formula must give $g_1$.'
+  - id: arithmetic-mean-for-geometric
+    text: Taking the average of two terms as the term between them.
+    fix: Between positions the terms multiply, so the middle term is the geometric mean.
+  - id: power-of-product
+    text: Raising the first term to the power as well, $(g_1 r)^{n - 1}$.
+    fix: 'Only the ratio is raised: $g_1 \cdot r^{n - 1}$.'
+  example: '3, 6, 12, ...: $g_8 = 3 \cdot 2^7 = 384$. If $g_3 = 12$ and $g_7 = 192$, then $g_5 = \sqrt{12 \times 192} = 48$.'
+  blocks:
+  - type: formula
+    tex:
+    - g_n = g_1 r^{n - 1}
+  status: draft
+- id: gq.geometric-series
+  title: Sum of a geometric sequence
+  kind: formula
+  core: true
+  definition: The sum of the first $n$ terms is $g_1 \frac{r^n - 1}{r - 1}$. With ratio 2, the sum of all terms equals twice the last term minus the first.
+  misconceptions:
+  - id: forgot-minus-one
+    text: Writing $g_1 r^n$ for the sum, without the $-1$.
+    fix: 'Test on two terms: $3 + 6 = 9 = 3(2^2 - 1)$, not $3 \cdot 2^2$.'
+  - id: last-term-for-sum
+    text: Answering with the last term when the question asks for the sum.
+    fix: Reread what is asked. With ratio 2 the sum is about twice the last term.
+  relations:
+    requires:
+    - gq.geometric-sequences
+  example: $3 + 6 + \cdots + 1{,}536 = 3(2^{10} - 1) = 3{,}069 = 2 \times 1{,}536 - 3$.
+  blocks:
+  - type: formula
+    tex:
+    - S_n = g_1 \frac{r^n - 1}{r - 1}
+  status: draft
+- id: gq.recursive-sequences
+  title: Recursive sequences
+  kind: steps
+  core: true
+  definition: A recursive rule gives each term from earlier ones, such as $a_n = 3a_{n-1} - 1$. Write out the first terms; the answer, a cycle or a pattern usually appears within five or six terms.
+  misconceptions:
+  - id: rule-order
+    text: Applying the operations of the rule in the wrong order, such as $3(a_{n-1} - 1)$ for $3a_{n-1} - 1$.
+    fix: Substitute the previous term in parentheses and follow the order of operations.
+  - id: stopped-early
+    text: Answering with an earlier term, or going one step too far.
+    fix: 'Label each term with its index as you write it: $a_1 = 2$, $a_2 = 5$, and so on.'
+  example: '$a_1 = 2$, $a_n = 3a_{n-1} - 1$: 2, 5, 14, 41.'
+  tip: If the rule refers to two earlier terms, write at least eight terms before deciding there is no cycle.
+  status: draft
+- id: gq.periodic-sequences
+  title: Periodic sequences
+  kind: concept
+  core: true
+  definition: Some recursive sequences repeat with a fixed period $p$. Then $a_n = a_r$, where $r$ is the remainder of $n$ divided by $p$ (with remainder 0 meaning $a_p$). Sums and products split into full cycles plus a remainder.
+  misconceptions:
+  - id: remainder-misread
+    text: Mapping the position to the wrong place in the cycle, for example using the quotient or a wrong remainder.
+    fix: Write $n = pq + r$ explicitly, then take the $r$-th term.
+  - id: full-cycles-assumed
+    text: Assuming the number of terms is a whole number of cycles.
+    fix: Divide first. The leftover terms usually decide the answer.
+  - id: term-for-sum
+    text: Giving the $n$-th term when the question asks for the sum or product of the first $n$ terms.
+    fix: Underline whether the question asks for a term, a sum or a product.
+  relations:
+    requires:
+    - gq.recursive-sequences
+    - gq.remainders
+  example: 2, 5, 3, $-2$, $-5$, $-3$ repeats with period 6, so $a_{100} = a_4 = -2$.
+  status: draft
+- id: gq.sum-formula-sequences
+  title: Terms from a sum formula
+  kind: formula
+  core: true
+  definition: 'If the stem gives the sum of the first $n$ terms, $S_n$, then each term is a difference of consecutive sums: $a_n = S_n - S_{n-1}$, and $a_1 = S_1$.'
+  misconceptions:
+  - id: average-for-term
+    text: Dividing $S_n$ by $n$ and calling it the $n$-th term.
+    fix: $\frac{S_n}{n}$ is the average of the first $n$ terms. The $n$-th term is $S_n - S_{n-1}$.
+  - id: sum-for-term
+    text: Answering with $S_n$ itself.
+    fix: The $n$-th term is one term; subtract the sum before it.
+  example: '$S_n = 3n^2 + 5n$: $a_{12} = 492 - 418 = 74$.'
+  blocks:
+  - type: formula
+    tex:
+    - a_n = S_n - S_{n-1}
+  status: draft
+- id: gq.telescoping
+  title: Telescoping sums and products
+  kind: steps
+  core: true
+  definition: When each factor or term splits into pieces that cancel with neighbours, a long product or sum collapses to its first and last pieces. Write three factors and the last one to see what survives.
+  key_points:
+  - $\frac{1}{n(n + 1)} = \frac{1}{n} - \frac{1}{n + 1}$.
+  - $1 - \frac{1}{n^2} = \frac{(n - 1)(n + 1)}{n^2}$.
+  misconceptions:
+  - id: partial-cancel
+    text: Telescoping one family of factors and forgetting the other.
+    fix: After splitting, track each family separately to its end.
+  - id: limit-for-finite
+    text: Giving the value of the infinite version when the product or sum stops at a given term.
+    fix: The last factor leaves a correction such as $\frac{51}{50}$. Keep it.
+  example: $\prod_{n=2}^{50} \left(1 - \frac{1}{n^2}\right) = \prod \frac{n - 1}{n} \cdot \prod \frac{n + 1}{n} = \frac{1}{50} \cdot \frac{51}{2} = \frac{51}{100}$.
+  status: draft
+- id: gq.growth-comparison
+  title: Linear against exponential growth
+  kind: concept
+  core: true
+  definition: A quantity that adds a fixed amount grows linearly; one that multiplies by a fixed ratio grows exponentially and eventually overtakes any linear one. Running totals overtake later than per-period amounts.
+  misconceptions:
+  - id: per-period-vs-total
+    text: Answering with the period in which the per-period amounts cross when the question asks about totals, or the reverse.
+    fix: Write separate formulas for the per-period amount and the total, and test the one the question names.
+  relations:
+    requires:
+    - gq.arithmetic-series
+    - gq.geometric-series
+  example: 'Payments $1{,}000 + 150(n - 1)$ against $10 \cdot 2^{n-1}$: the monthly payment crosses in month 9, the running total in month 11.'
+  tip: Exponential totals roughly double each period when the ratio is 2, so the crossing is a few periods after the per-period crossing. Tabulate two or three months.
+  status: draft
+- id: gq.estimation-rounding
+  title: Estimation by rounding
+  kind: steps
+  core: true
+  definition: Round each number to one or two significant figures, keep track of powers of ten, and compute the rough value. Choose how rough by the spread of the options.
+  misconceptions:
+  - id: power-of-ten-slip
+    text: Losing or gaining a factor of 10 while rounding decimals.
+    fix: Write each number as digits times a power of ten before rounding.
+  - id: drop-smaller-term
+    text: Dropping a smaller term of a sum when it is large enough to move the answer.
+    fix: 'Factor out the larger term: $10^{11} + 10^{10} = 11 \times 10^{10}$. A term below 1% of the other can usually go; a tenth cannot.'
+  - id: sum-of-roots
+    text: Taking the root of a sum as the sum of the roots.
+    fix: $\sqrt{a + b} \ne \sqrt{a} + \sqrt{b}$. Add first, then take the root.
+  example: $\frac{397 \times 0.0498}{19.6} \approx \frac{400 \times 0.05}{20} = 1$.
+  tip: Round up some numbers and down others so the errors cancel, and know the direction of the net error.
+  status: draft
+- id: gq.bounding-sums
+  title: Bounding a sum
+  kind: steps
+  core: true
+  definition: A sum of $n$ terms lies between $n$ times its smallest term and $n$ times its largest. If the bounds straddle several options, split the terms into groups and bound each group.
+  misconceptions:
+  - id: bound-too-wide
+    text: Choosing an option because a crude bound allows it, when a tighter bound rules it out.
+    fix: If the bounds include more than one option, split into more groups until only one remains.
+  relations:
+    requires:
+    - gq.counting-terms
+  example: '$\frac{1}{51} + \cdots + \frac{1}{150}$: one group gives $0.67$ to $1.96$; two groups of 50 give $0.83$ to $1.48$.'
+  status: draft
+- id: gq.option-spread
+  title: Using the spread of the options
+  kind: concept
+  core: true
+  definition: The gap between the options sets the precision you need. Options a factor of ten apart need only the power of ten; options a few percent apart need a second-order term or a careful bound.
+  key_points:
+  - $(1 + x)^n \approx 1 + nx + \binom{n}{2}x^2$ for small $x$.
+  - Look at the options before computing, and decide on the precision first.
+  misconceptions:
+  - id: first-order-only
+    text: Using $1 - nx$ for $(1 - x)^n$ when the options are close enough for the next term to matter.
+    fix: Add $\binom{n}{2}x^2$. It is the size of the compounding effect.
+  example: '$0.98^{10}$ with options 0.78, 0.80, 0.82, 0.84, 0.86: the first-order $1 - 0.2 = 0.80$ is not enough; adding $\binom{10}{2}(0.02)^2 = 0.018$ gives 0.818.'
+  blocks:
+  - type: formula
+    tex:
+    - (1 + x)^n \approx 1 + nx + \frac{n(n - 1)}{2}x^2
+  status: draft
+- id: gq.steady-state
+  title: Steady state of a repeated process
+  kind: formula
+  core: true
+  definition: A process $x_{n+1} = rx_n + c$ with $0 < r < 1$ approaches the level $L = \frac{c}{1 - r}$, where one more step changes nothing. The gap to $L$ shrinks by the factor $r$ each step.
+  misconceptions:
+  - id: before-vs-after-step
+    text: Reporting the level at the wrong point of the cycle, such as before the inflow instead of after it.
+    fix: Write the equation for the point the question names. Before the inflow the level is $rL$.
+  - id: start-persists
+    text: Believing the starting value stays in the long-run level.
+    fix: The start's effect shrinks by $r$ each step. Only $r$ and $c$ decide the limit.
+  relations:
+    requires:
+    - gq.recursive-sequences
+  example: 'Lose 10% then add 300 each day: $L = 0.9L + 300$, so $L = 3{,}000$.'
+  blocks:
+  - type: formula
+    tex:
+    - L = \frac{c}{1 - r}
+  status: draft

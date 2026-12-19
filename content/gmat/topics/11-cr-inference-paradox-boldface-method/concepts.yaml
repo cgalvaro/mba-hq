@@ -1,0 +1,355 @@
+- id: gv.inference
+  title: Inference (must be true)
+  kind: concept
+  core: true
+  definition: A statement that the passage forces to be true. The passage has no conclusion of its own; you draw one, and it must hold in every situation consistent with the facts.
+  key_points:
+  - The stem reads "must be true", "can properly be inferred", "most strongly supported" or "if the statements above are true".
+  - Wrong options are usually likely, reasonable and still unforced.
+  - The right answer often sounds dull. Dull and certain beats interesting and probable.
+  misconceptions:
+  - id: plausible-not-proven
+    text: Choosing an option that is likely or reasonable given the passage but could still be false.
+    fix: Build one situation consistent with the facts in which the option is false. If you can, eliminate it.
+  - id: outside-knowledge
+    text: Choosing an option that is true in the real world but needs facts the passage does not give.
+    fix: Use only the passage. Ask which sentence proves the option; general knowledge is not a sentence.
+  - id: contradicts-passage
+    text: Choosing an option that the passage, worked through, actually rules out.
+    fix: Do the arithmetic or the chain of conditions before reading the options; contradicted options then look wrong at once.
+  - id: shifts-term
+    text: 'Choosing an option that swaps one term for a near neighbour: performing for passing, patents for engineers, weight for revenue.'
+    fix: Check every noun in the option against the passage. A neighbouring term is a different claim.
+  relations:
+    requires:
+    - gv.premise
+  example: '"Every ticket sold online carries a booking fee. Anna bought her ticket online." Inference: Anna paid a booking fee. Not an inference: Anna prefers buying online.'
+  status: draft
+- id: gv.proof-test
+  title: The proof test
+  kind: steps
+  core: true
+  definition: For each option, point to the sentence or combination of sentences that proves it. If you cannot point, the option is not an inference.
+  key_points:
+  - 'Step 1: restate each fact in short form, with its exact quantifier.'
+  - 'Step 2: look for facts that share a term; that is where inferences come from.'
+  - 'Step 3: for each option, find the proof or build a counterexample.'
+  - 'Step 4: stop when one option passes; check one finalist with a counterexample if two seem to pass.'
+  relations:
+    requires:
+    - gv.inference
+  example: 'Option: "No bowl in the exhibition was fired above 1,250 degrees." Proof: sentence 1 (fired above 1,250 cracks) plus sentence 2 (none cracked). It passes.'
+  tip: 'The proof test is the negation test of inference questions: one finds what an argument needs, the other what the facts force.'
+  status: draft
+- id: gv.inference-strength
+  title: Strength of an inference
+  kind: concept
+  definition: An inference can be no stronger than its facts. "Some" facts support "some" conclusions, two data points do not support a trend, and "can" is not "will".
+  misconceptions:
+  - id: too-strong
+    text: 'Choosing an option that pushes a fact further than it goes: some to most, one year to a trend, possible to certain.'
+    fix: Match the strength of the option to the weakest fact it needs. Prefer "some", "at least", "not all", "can".
+  relations:
+    requires:
+    - gv.inference
+    confused_with:
+    - gv.answer-strength
+  example: 'Facts: four of eleven violins have maple backs. "At least four" is safe; "most" is too strong.'
+  status: draft
+- id: gv.most-supported
+  title: '"Most strongly supported"'
+  kind: concept
+  definition: A softer stem that still rewards the option closest to certain. The credited answer is almost always provable or nearly so; a story that explains the facts is not support.
+  misconceptions:
+  - id: speculative-leap
+    text: Choosing an option that offers an explanation, cause or motive for the facts.
+    fix: Inference never asks why. An option that explains the facts adds a new claim; reject it unless the passage states it.
+  relations:
+    requires:
+    - gv.inference
+  example: 'Coins in a hoard all name two rulers. Supported: none was struck after the second ruler''s reign. Not supported: the hoard was buried during that reign.'
+  status: draft
+- id: gv.could-be-true
+  title: Could be true and cannot be true
+  kind: concept
+  definition: Variants that ask which option is possible, or which is impossible ("each of the following could be true EXCEPT"). The answer to the EXCEPT form is the one option the facts rule out.
+  misconceptions:
+  - id: picks-unlikely
+    text: Choosing an option because it seems unlikely or unsupported, though nothing rules it out.
+    fix: In could-be-true EXCEPT, unsupported is not impossible. Look for the option that contradicts a proven fact.
+  - id: picks-must
+    text: Choosing an option that must be true, as if "must" and "could" were opposites.
+    fix: Anything that must be true could be true. It is never the exception.
+  relations:
+    requires:
+    - gv.inference
+  example: 'Prices unchanged, more season passes, lower total revenue. Cannot be true: more day passes were sold.'
+  status: draft
+- id: gv.conditional-logic
+  title: Conditional statements
+  kind: concept
+  definition: '"If A then B", "every A is B", "A only if B" and "no A unless B" all mean that A guarantees B. The only safe moves are A therefore B, and not B therefore not A (the contrapositive).'
+  key_points:
+  - '"A only if B": A → B.'
+  - '"A unless B": if not B, then A. Equivalently, not A requires B.'
+  - '"Only A are B": B → A.'
+  - 'Chains: A → B and B → C give A → C and not C → not A.'
+  misconceptions:
+  - id: reverses-conditional
+    text: Reading A → B as B → A.
+    fix: Ask whether the passage says B guarantees A. It almost never does.
+  - id: negates-conditional
+    text: Reading A → B as not A → not B.
+    fix: A is one way to get B, not the only way. B can happen without A.
+  - id: misreads-unless
+    text: Misreading "X only if Y, unless Z" or ignoring the exception it creates.
+    fix: 'Translate: X requires Y or Z. Rule out one and the other is forced.'
+  relations:
+    requires:
+    - gv.inference
+  example: '"A painting goes to the evening sale only if its estimate exceeds one million." Evening sale means estimate above one million. Estimate above one million does not mean evening sale.'
+  status: draft
+- id: gv.quantifier-logic
+  title: Quantifiers and overlaps
+  kind: concept
+  definition: '"Some" means at least one and allows all; "most" means more than half. Two groups inside a total must overlap by at least the amount their sizes exceed the total.'
+  misconceptions:
+  - id: some-not-all
+    text: Reading "some" as "some but not all".
+    fix: '"Some" is consistent with "all". An option that needs "not all" needs its own proof.'
+  - id: bound-reversed
+    text: Turning a guaranteed minimum into a maximum, or the reverse.
+    fix: Find both bounds. Only the one that holds in every case is an inference.
+  relations:
+    requires:
+    - gv.inference
+  example: '120 delegates, 70 speakers, 80 at dinner: at least 30 did both. The overlap could be anything from 30 to 70.'
+  status: draft
+- id: gv.inference-numbers
+  title: Numbers in inference passages
+  kind: concept
+  definition: Shares, totals, counts and averages produce certain inferences once you compute them. Set a convenient total (100) and turn every share into a quantity.
+  misconceptions:
+  - id: rate-as-count
+    text: Treating a change in a share as a change in a count, or ignoring how the total moved.
+    fix: Count = share × total. Compute both years before comparing.
+  - id: mean-as-median
+    text: Assuming that because the average is X, most values lie above (or below) X.
+    fix: A few extreme values can move a mean. Build a lopsided example before accepting any claim about how many values sit above the average.
+  relations:
+    requires:
+    - gv.inference
+    confused_with:
+    - gv.numbers-vs-percents
+  example: 'Green tea was 30 percent of 100 units, then 36 percent of 90 units: 30 to 32.4. The weight rose although the total fell.'
+  status: draft
+- id: gv.paradox
+  title: Paradox (explain the discrepancy)
+  kind: concept
+  core: true
+  definition: Two facts in the passage seem to conflict. The right option is a new fact that, if true, lets both original facts be true together.
+  key_points:
+  - 'Stems: "explain", "resolve", "reconcile", "account for" the discrepancy, paradox or surprising result.'
+  - Accept both facts as true. Never pick an option that denies one of them.
+  - 'Outside information is welcome here, unlike inference: the option is a new fact.'
+  misconceptions:
+  - id: one-side-only
+    text: Choosing an option that explains one fact but not why the other also holds.
+    fix: Test the option against both facts. If it explains only one side, it leaves the paradox in place.
+  - id: deepens
+    text: Choosing a fact that makes the discrepancy sharper or rules out a way out of it.
+    fix: Ask whether the option makes the two facts easier or harder to hold together.
+  - id: restates-paradox
+    text: Choosing an option that repeats one of the facts in other words.
+    fix: A resolution adds information. If the option is already in the passage, it cannot resolve anything.
+  relations:
+    confused_with:
+    - gv.inference
+  example: 'Matinee prices halved; matinee attendance fell. Resolution: the matinees moved to a time when the usual audience is in class.'
+  status: draft
+- id: gv.two-facts
+  title: State the two facts
+  kind: steps
+  definition: Before the options, write the discrepancy as "X, yet Y" in under fifteen words, and name what you expected Y to be.
+  key_points:
+  - 'Step 1: find the contrast word (yet, but, however, surprisingly).'
+  - 'Step 2: write fact one and fact two.'
+  - 'Step 3: name the assumption that makes them clash.'
+  - 'Step 4: the answer breaks that assumption.'
+  relations:
+    requires:
+    - gv.paradox
+  example: '"Pizza outsold every rival, yet Gelda lost money on it." Expected: high sales means profit. Look for price, one-time costs or cost per unit.'
+  status: draft
+- id: gv.resolver
+  title: What a resolution must do
+  kind: concept
+  definition: A resolution breaks the hidden assumption that made the two facts clash, usually by showing that the groups, times, measures or conditions behind the two facts differ.
+  misconceptions:
+  - id: irrelevant-difference
+    text: Choosing a fact that is true of both sides, or a difference that did not change, or one with no bearing on the outcome.
+    fix: A constant cannot explain a change. Ask what is different between the two facts and whether the option touches it.
+  relations:
+    requires:
+    - gv.paradox
+    - gv.two-facts
+  example: 'Monitor users improve less at Selby, yet studies say monitors help. Hidden assumption: Selby''s users and non-users are alike. Resolution: users are the most experienced rowers.'
+  status: draft
+- id: gv.resolver-patterns
+  title: Common resolution patterns
+  kind: concept
+  definition: 'Most paradoxes on the GMAT resolve in one of a few ways: different groups, a change in who is counted or reporting, a change in size or mix, a hidden cost or benefit, or the same change helping the other side too.'
+  key_points:
+  - 'Different groups: the people in fact one are not the people in fact two.'
+  - 'Counting: more reporters, a new test, a changed definition.'
+  - 'Size or mix: total = rate × size; overall = weighted parts.'
+  - 'Hidden cost or benefit: one-time fees, waste avoided, capacity limits.'
+  - 'Symmetry: a change that helps one side also helps its opponent.'
+  relations:
+    requires:
+    - gv.resolver
+  example: 'Every section''s average falls but the overall average rises: students shifted toward the high-marking sections (a change in mix).'
+  status: draft
+- id: gv.paradox-except
+  title: Paradox EXCEPT questions
+  kind: concept
+  definition: '"Each of the following helps explain the discrepancy EXCEPT": four options resolve it, and the answer is the one that does not. It is often an option that explains a fact already given, or only one side.'
+  misconceptions:
+  - id: explains-anyway
+    text: Choosing an option that does explain the discrepancy, because its mechanism is indirect or unexpected.
+    fix: Run each option through both facts. Mark each as explains or does not; the single "does not" is the answer.
+  relations:
+    requires:
+    - gv.paradox
+  example: 'Price cut and more subscribers, yet higher revenue. Not an explanation: fewer cancellations, which only explains the subscriber count the passage already gives.'
+  status: draft
+- id: gv.boldface
+  title: Boldface questions
+  kind: concept
+  core: true
+  definition: Two parts of an argument are in bold. You name the role each plays (conclusion, premise, opposing view, evidence for either side) and how they relate.
+  key_points:
+  - 'Map the whole argument before reading the options: whose side, and which claim is supported last.'
+  - 'Then describe each bold part in your own words: "author''s evidence", "other side''s conclusion".'
+  - Eliminate options using the first half only, then the second half.
+  misconceptions:
+  - id: role-reversed
+    text: Calling a premise a conclusion or a conclusion a premise.
+    fix: Ask whether the bold part is supported by anything. A fact taken from records or a survey is almost always a premise.
+  - id: wrong-relation
+    text: Saying a bold part supports a claim it works against, or the reverse.
+    fix: Label each bold part with a side (author or opponent) before reading the options.
+  relations:
+    requires:
+    - gv.conclusion
+    - gv.premise
+    - gv.counterpoint
+  example: '"Some say X. **Fact A.** Therefore **not X.**" First: evidence for the main conclusion. Second: the main conclusion.'
+  status: draft
+- id: gv.boldface-roles
+  title: Role vocabulary
+  kind: concept
+  definition: 'The answer choices use a small set of labels: main conclusion; intermediate conclusion; premise or evidence for the conclusion; a position or prediction the argument opposes; evidence for that position; a consideration that weighs against the conclusion; a fact the argument explains.'
+  misconceptions:
+  - id: whose-position
+    text: Attributing the opponent's view to the author, or the author's to the opponent.
+    fix: Find "some argue", "critics claim", "analysts predict" and the contrast word after them. What precedes the contrast belongs to the other side.
+  relations:
+    requires:
+    - gv.boldface
+    confused_with:
+    - gv.intermediate-conclusion
+  example: '"A consideration that weighs against the conclusion" is a point the author concedes ("It is true that ...") and then outweighs.'
+  status: draft
+- id: gv.boldface-relation
+  title: Relation between the bold parts
+  kind: concept
+  definition: 'Beyond each role, the options state how the parts relate: the second supports the first, opposes it, explains its evidence another way, or is the conclusion it serves.'
+  misconceptions:
+  - id: accepts-vs-rejects
+    text: Saying the argument rejects or disputes a fact it actually accepts and outweighs.
+    fix: Look for concession markers (it is true that, admittedly, although). A conceded fact is accepted; the author argues around it.
+  relations:
+    requires:
+    - gv.boldface
+    - gv.boldface-roles
+  example: Opponents conclude demand is recovering from falling vacancies; the author notes empty offices were converted. The second explains the first's evidence another way.
+  status: draft
+- id: gv.method
+  title: Method of reasoning
+  kind: concept
+  core: true
+  definition: Questions that ask how an argument, or a reply to someone, works. The answer describes the logical move in abstract terms, not the topic.
+  key_points:
+  - 'Stems: "proceeds by", "responds by", "uses which technique", "the method of the argument".'
+  - 'Describe the move before reading options: what is attacked or supported, and how.'
+  - Check every word of an option against the passage; one wrong verb (proves, rejects, denies) kills it.
+  misconceptions:
+  - id: wrong-move
+    text: Choosing a description of a move the argument does not make, often a common move from other questions.
+    fix: For each verb in the option, find the sentence that does it. If none does, eliminate.
+  - id: half-right
+    text: Choosing an option whose first half fits and whose second half does not.
+    fix: Read options to the end. Method options often fail on the last clause.
+  - id: overstates-move
+    text: Choosing an option that says the argument proves, refutes or shows impossible what it only makes less likely.
+    fix: 'Match the strength: a precedent or counterexample casts doubt; it rarely proves.'
+  relations:
+    requires:
+    - gv.conclusion
+    - gv.gap
+    confused_with:
+    - gv.flaw-question
+  example: '"By the same reasoning, we would have to ban all cars": showing that a proposal''s reasoning would justify something clearly unacceptable.'
+  status: draft
+- id: gv.argument-moves
+  title: Catalogue of argument moves
+  kind: concept
+  definition: 'The moves that recur in method answers: counterexample, precedent, analogy and disanalogy, alternative explanation, elimination of possibilities, parallel absurdity, applying or reinterpreting a principle, questioning evidence, distinguishing evidence from conclusion.'
+  key_points:
+  - 'Counterexample: one case against an "always" or "never".'
+  - 'Disanalogy: "that case was different in the way that matters".'
+  - 'Alternative explanation: the same evidence fits another cause.'
+  - 'Parallel absurdity: the same reasoning gives a ridiculous result elsewhere.'
+  - 'Principle: apply a rule to a case, or argue a term in it covers the case.'
+  relations:
+    requires:
+    - gv.method
+  example: 'Either iron-gall or carbon; not iron; not carbon. Move: ruling out each possibility that would make the conclusion false.'
+  status: draft
+- id: gv.dialogue-reply
+  title: Replies in dialogues
+  kind: concept
+  definition: 'When a second speaker answers a first, ask what the reply targets: a premise, the step from premise to conclusion, or the conclusion itself. Most GMAT replies accept the premise and attack the step.'
+  misconceptions:
+  - id: misreads-target
+    text: Saying the reply denies a premise or fact that it actually accepts.
+    fix: Check whether the reply is consistent with the first speaker's facts. If both can be true, the reply attacks the inference, not the fact.
+  relations:
+    requires:
+    - gv.method
+  example: 'Hadley: most student buyers attend once, so discounts create no subscribers. Mireya: half the subscribers started on student tickets. The premise survives; the step fails.'
+  status: draft
+- id: gv.counterexample
+  title: Counterexample
+  kind: concept
+  definition: A single case that is inconsistent with a general claim. It refutes "all", "never" and "always" claims, and weakens "most" claims only slightly.
+  relations:
+    requires:
+    - gv.argument-moves
+  example: '"A translation is never both faithful and elegant" is refuted by one translation praised for both, if the praise is deserved.'
+  status: draft
+- id: gv.abstract-language
+  title: Abstract description
+  kind: concept
+  definition: 'Method and boldface answers translate the passage into general terms: "a past case", "a relevant difference", "a principle", "a consideration". Match the logic, not the nouns.'
+  key_points:
+  - Translate each sentence into a role before reading the options.
+  - An option that repeats the passage's nouns is not more likely to be right; it is often the trap.
+  relations:
+    requires:
+    - gv.method
+    confused_with:
+    - gv.prephrase
+  example: 'Beaver flooding on one river cited against reintroduction on another; reply: the rivers differ. Abstract: undermining a comparison by identifying a relevant difference.'
+  status: draft

@@ -1,0 +1,288 @@
+- id: gv.strengthen
+  title: Strengthen questions
+  kind: concept
+  core: true
+  definition: 'Questions that ask which new fact, if true, makes the conclusion more likely. The right answer narrows the gap: it rules out a way the conclusion could fail or adds support for the step from evidence to claim.'
+  key_points:
+  - 'Stems: "most strengthens", "most strongly supports the conclusion", "provides the most support for".'
+  - The answer need not prove the conclusion. It only has to make it more likely than before, and more than the other four.
+  - The best strengtheners usually deny the most obvious way the argument fails.
+  misconceptions:
+  - id: wrong-direction
+    text: Choosing an option that weakens the argument, often because it is about the same topic.
+    fix: Before choosing, say out loud whether the option makes the conclusion more or less likely.
+  relations:
+    requires:
+    - gv.gap
+    confused_with:
+    - gv.necessary-assumption
+  example: 'Argument: new lighting cut burglaries in one district. Strengthener: burglaries in the districts where lighting did not change stayed flat.'
+  tip: A strengthener is a sufficient-looking fact, not a required one. "Helps but is not required" is a trap on assumption questions and the right answer here.
+  status: draft
+- id: gv.weaken
+  title: Weaken questions
+  kind: concept
+  core: true
+  definition: 'Questions that ask which new fact, if true, makes the conclusion less likely. The right answer widens the gap: it shows another explanation, a reason the plan fails, or a reason the evidence does not show what it claims.'
+  key_points:
+  - 'Stems: "most seriously weakens", "casts the most doubt on", "most seriously undermines".'
+  - The answer does not have to disprove the conclusion. It only has to make it less likely.
+  - Premises stay true. The weakener attacks the link from premise to conclusion, never the premise itself.
+  misconceptions:
+  - id: wrong-direction
+    text: Choosing an option that strengthens the argument or weakens the view the author argues against.
+    fix: Identify whose conclusion you are attacking. Options that hurt the opposing view help the author.
+  - id: attacks-source
+    text: Choosing an option that discredits the person making the argument.
+    fix: A motive or past position of the arguer says nothing about whether the reasoning holds.
+  relations:
+    requires:
+    - gv.gap
+  example: 'Argument: card holders spend more, so the card makes people spend more. Weakener: the card is offered only to customers who already spend a lot.'
+  status: draft
+- id: gv.evaluate
+  title: Evaluate questions
+  kind: steps
+  core: true
+  definition: Questions that ask which piece of information would be most useful in judging the argument. The right answer is a question whose two possible answers push the conclusion in opposite directions.
+  key_points:
+  - 'Stems: "most useful to know", "most useful to establish", "would be most important in evaluating".'
+  - Answer the option both ways. If one answer strengthens and the other weakens, keep it. If both answers leave the argument where it was, cut it.
+  - The right answer is usually the gap turned into a question.
+  misconceptions:
+  - id: same-either-way
+    text: Choosing a question whose answer, whatever it is, does not change how good the argument is.
+    fix: Run the yes and no test on every finalist and keep only the one where the answers point opposite ways.
+  relations:
+    requires:
+    - gv.gap
+  example: 'Argument: cycling injuries rose, so cycling became more dangerous. Useful question: how did the number of cycling trips change? A large rise in trips means risk per trip may have fallen.'
+  status: draft
+- id: gv.except-variant
+  title: EXCEPT questions
+  kind: steps
+  definition: '"Each of the following strengthens (or weakens) the argument EXCEPT" means four options do the job and one does not. The right answer is the one that fails to do the job: it is neutral or does the opposite.'
+  key_points:
+  - Rewrite the stem before reading the options, for example "which one does NOT weaken?"
+  - Label every option S, W or N, then pick the one that does not carry the label the stem asked for.
+  misconceptions:
+  - id: does-the-job
+    text: Choosing an option that does what the stem describes, because the EXCEPT was lost while reading.
+    fix: The four options that do the job are the wrong answers. Mark each one before you choose.
+  relations:
+    requires:
+    - gv.strengthen
+    - gv.weaken
+  example: 'Stem: "each weakens the plan EXCEPT". Four options show the plan failing; the answer is the option that is neutral or supports it.'
+  status: draft
+- id: gv.new-information
+  title: Options bring new facts
+  kind: concept
+  definition: In strengthen, weaken and evaluate questions the options add information the argument does not contain. Treat each option as true and ask how it changes the argument.
+  misconceptions:
+  - id: rejects-new-info
+    text: Rejecting the right option because the argument never mentioned that fact.
+    fix: New information is the point of these questions. Judge the option by its effect on the gap, not by whether it appeared in the text.
+  relations:
+    confused_with:
+    - gv.assumption
+  example: An argument about a bridge toll never mentions when drivers start work. An option saying a third of them could cross before 7 a.m. is new and is exactly what strengthens the plan.
+  status: draft
+- id: gv.conclusion-target
+  title: Hit the conclusion, not the topic
+  kind: concept
+  core: true
+  definition: The right option changes the likelihood of the exact conclusion. Options that only confirm a premise, or that bear on a nearby claim (cost, popularity, fairness, timing), change nothing.
+  key_points:
+  - Write the conclusion in a few words and check each option against those words.
+  - A fact consistent with the premises is not support for the conclusion.
+  misconceptions:
+  - id: premise-only
+    text: Choosing an option that restates or is already implied by the evidence.
+    fix: The evidence is given. Ask what the option adds about the step from evidence to conclusion.
+  - id: different-conclusion
+    text: Choosing an option that supports or attacks a different claim, such as cost, popularity or speed, instead of the one argued.
+    fix: Check the measure in the conclusion. "Reduces waste" is not "raises money"; "works" is not "is liked".
+  relations:
+    requires:
+    - gv.scope
+  example: 'Conclusion: the course improves users'' Spanish. "Users rated the course 4.6 out of 5" is about satisfaction, a different conclusion.'
+  status: draft
+- id: gv.answer-impact
+  title: Size of the effect
+  kind: concept
+  definition: '"Most strengthens" and "most seriously weakens" rank options. Several options can move the argument a little; the right one moves it most, usually by hitting the central gap rather than a side detail.'
+  misconceptions:
+  - id: marginal
+    text: Choosing an option that touches the argument but is too small, too partial or too vague to change the verdict.
+    fix: Ask how much the conclusion moves. "Some", "a few" and "slightly" usually signal a marginal effect when another option hits the gap directly.
+  relations:
+    requires:
+    - gv.strengthen
+    - gv.weaken
+  example: 'Plan: regenerative brakes will cut the power bill by 15 percent. "The brakes add 1 percent to energy use" weakens slightly; "the returned power is wasted on most lines" weakens decisively.'
+  status: draft
+- id: gv.alternative-cause
+  title: Alternative cause
+  kind: concept
+  core: true
+  definition: Something other than the cited cause could have produced the effect. Showing one weakens a causal conclusion; ruling one out strengthens it.
+  key_points:
+  - The alternative must be able to produce the same effect in the same place and period.
+  - A change that happened at the same time as the cited cause is the classic weakener.
+  relations:
+    requires:
+    - gv.causal-gap
+  example: Burglaries fell after new lights were installed; police patrols doubled at the same time.
+  status: draft
+- id: gv.reverse-causation
+  title: Reverse causation
+  kind: concept
+  definition: The supposed effect may cause the supposed cause. Common when the data are a correlation between people's choices and their outcomes.
+  relations:
+    requires:
+    - gv.causal-gap
+  example: Dog owners walk more. Perhaps people who like walking are the ones who get dogs.
+  tip: Ask "who chose the cause?" If people chose it, check whether the outcome drove the choice.
+  status: draft
+- id: gv.pre-existing-difference
+  title: Pre-existing difference (selection)
+  kind: concept
+  core: true
+  definition: Two groups compared after a treatment may have differed before it, because of how they were chosen or chose themselves. Evidence that they were similar beforehand strengthens; evidence that they differed weakens.
+  key_points:
+  - Voluntary programs, offers to selected customers and early adopters are the usual sources.
+  - Random assignment is the strongest possible strengthener against selection.
+  relations:
+    requires:
+    - gv.causal-gap
+    confused_with:
+    - gv.reverse-causation
+  example: Insured drivers with a telematics box claim less; the box is offered only to drivers with clean records.
+  status: draft
+- id: gv.control-group
+  title: Control group
+  kind: concept
+  definition: A comparable group that did not get the cause. If it changed as much as the treated group, the cause did nothing; if it did not change, the cause looks real.
+  relations:
+    requires:
+    - gv.alternative-cause
+  example: Districts where the lighting did not change saw no fall in burglaries, so a citywide trend does not explain the fall in the relit district.
+  tip: 'Read the numbers: a control group that improved a little shows a small background trend and leaves most of the effect to the cause.'
+  status: draft
+- id: gv.trend-baseline
+  title: Trend before the change
+  kind: concept
+  definition: A before-and-after comparison assumes the measure would have stayed level without the change. If it was already falling or rising at the same pace, the change explains nothing.
+  relations:
+    requires:
+    - gv.alternative-cause
+  example: Sugary drink sales fell 8 percent after an advertising ban. Strengthener, they had been flat or rising for five years before it.
+  status: draft
+- id: gv.mechanism
+  title: Mechanism
+  kind: concept
+  definition: A fact that explains how the cause would produce the effect. It strengthens a causal claim, though usually less than evidence that rules out a competing explanation.
+  relations:
+    requires:
+    - gv.causal-gap
+  example: Clover adds nitrogen to soil, and the vineyards were short of nitrogen, so clover between the vines plausibly raised yields.
+  status: draft
+- id: gv.measure-validity
+  title: Does the measure track the claim?
+  kind: concept
+  definition: The evidence is a recorded number (reported errors, recorded thefts, test scores). If the way it is recorded or what it counts changed, the number can move with no change in the thing the conclusion is about.
+  key_points:
+  - Look for a change in reporting rules, definitions or who does the counting at the same time as the cause.
+  relations:
+    requires:
+    - gv.term-shift
+  example: Recorded shoplifting fell after self-checkouts were added, because unpaid items at self-checkout are logged as scanning errors.
+  status: draft
+- id: gv.plan-feasibility
+  title: Plan feasibility and uptake
+  kind: concept
+  core: true
+  definition: A plan works only if it can be carried out and the people it relies on respond as intended. Evidence that they can and will respond strengthens; evidence that they cannot or will not weakens.
+  relations:
+    requires:
+    - gv.plan-gap
+  example: A rush-hour toll reduces congestion only if enough drivers can move their trips outside the toll hours.
+  status: draft
+- id: gv.plan-side-effect
+  title: Offsetting side effects
+  kind: concept
+  definition: 'A plan can work as designed and still miss its goal because of what it triggers: substitution (the behaviour moves elsewhere), rebound (savings are spent), lost revenue or new delays.'
+  relations:
+    requires:
+    - gv.plan-gap
+  example: A fee on cabin bags pushes more bags into the hold, and slow hold loading delays departure.
+  status: draft
+- id: gv.plan-target
+  title: Does the plan hit the real source?
+  kind: concept
+  definition: A plan aimed at one part of a problem fails if most of the problem comes from somewhere the plan does not reach.
+  relations:
+    requires:
+    - gv.plan-gap
+  example: Charging for cups at campus cafés does little if most cups thrown away on campus are bought off campus.
+  status: draft
+- id: gv.comparison-argument
+  title: Comparison arguments
+  kind: compare
+  definition: 'Arguments that rank two things (programs, hospitals, products) from a difference in outcomes. They assume the two groups were alike in everything else that affects the outcome: case mix, conditions, starting level.'
+  key_points:
+  - A strengthener shows the groups were comparable; a weakener shows they were not.
+  - Information about one side only, or about both sides equally, rarely changes a comparison.
+  misconceptions:
+  - id: does-not-separate
+    text: Choosing an option that applies equally to both groups, or describes only one, so it cannot explain the difference between them.
+    fix: Ask whether the option affects the two sides differently. If not, it cannot move the comparison.
+  relations:
+    requires:
+    - gv.pre-existing-difference
+  example: One hospital has a lower rate of repeat operations. Weakener, the other hospital treats more severe cases.
+  status: draft
+- id: gv.survey-bias
+  title: Survey and sample bias
+  kind: concept
+  definition: 'A survey supports a conclusion about a population only if the people who answered resemble the population and answered truthfully. Who was asked, who replied, and how safe it felt to answer are the three checks.'
+  relations:
+    requires:
+    - gv.sample-gap
+  example: A satisfaction survey that is never sent to customers who returned their purchase overstates satisfaction.
+  status: draft
+- id: gv.analogy-similarity
+  title: Analogy strength
+  kind: concept
+  definition: An argument from one case to another is strengthened by a fact showing the two cases share what produced the result, and weakened by a relevant difference or by showing the result had another cause in the first case.
+  relations:
+    requires:
+    - gv.analogy-gap
+  example: Free trams cut car traffic in one city. Strengthener, in the second city too, most drivers into the centre live near a tram stop.
+  status: draft
+- id: gv.base-size
+  title: Rates, counts and bases
+  kind: compare
+  definition: A change in a count says nothing about a rate unless the base is known, and a comparison of rates is not affected by how big each group is. Strengtheners and weakeners often supply the missing base.
+  key_points:
+  - 'Count to rate: more injuries can mean less danger if trips grew faster.'
+  - 'Rate to count: a higher share can mean a lower number if the total shrank enough.'
+  misconceptions:
+  - id: count-not-rate
+    text: Treating the size of a group as relevant to a comparison of rates, or a change in a rate as a change in a count.
+    fix: Write the quantity in the conclusion as a fraction and check which part the option changes.
+  relations:
+    requires:
+    - gv.numbers-vs-percents
+  example: 'Women''s share of applicants rose from 12 to 18 percent while applicants fell from 3,000 to 1,800: 360 women before, 324 after.'
+  status: draft
+- id: gv.intent-vs-action
+  title: Stated intentions versus behaviour
+  kind: concept
+  definition: A survey of what people say they will do supports a prediction about what they will do only if stated intentions translate into action at about the stated rate.
+  relations:
+    requires:
+    - gv.survey-bias
+  example: Most residents say they would swim weekly in a new pool; where similar pools opened, real use was a third of the stated use.
+  status: draft

@@ -1,0 +1,1010 @@
+- id: gd1.q01
+  concepts:
+  - gd.equations-count
+  - gd.answer-choices
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $x$?<br>(1) $3x + 2 = 17$<br>(2) $x^2 = 25$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: Correct. (1) gives $x = 5$. (2) allows $x = 5$ or $x = -5$.
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(2) is not sufficient: $x^2 = 25$ has two solutions, 5 and $-5$.'
+    misconception: gd.equations-count#nonlinear-two-roots
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: 'No need to combine: (1) alone fixes $x$.'
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (2) alone leaves two values.
+    misconception: gd.equations-count#nonlinear-two-roots
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (1) alone gives $x = 5$.
+  why: A linear equation fixes $x$; a square leaves the sign open.
+  status: draft
+- id: gd1.q02
+  concepts:
+  - gd.value-vs-yes-no
+  - gd.number-properties-ds
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $n$ is an integer, is $n$ even?<br>(1) $n + 3$ is odd.<br>(2) $3n$ is even.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(2) is also sufficient: $3n$ is even only if $n$ is even.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(1) is also sufficient: $n + 3$ odd means $n$ is even.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Each statement works alone; no need to combine.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: 'Correct. (1): odd minus 3 is even. (2): 3 is odd, so $3n$ even forces $n$ even. Each alone answers yes.'
+    correct: true
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Each statement alone gives a definite yes.
+  why: Both statements force $n$ to be even, though neither gives its value. A yes/no question needs a definite answer, not a value.
+  status: draft
+- id: gd1.q03
+  concepts:
+  - gd.equations-count
+  - gd.word-ds
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: At a stationery shop every notebook has the same price and every pen has the same price. What is the price of one notebook?<br>(1) 4 notebooks and 2 pens cost \$10 in total.<br>(2) 2 notebooks and 1 pen cost \$5 in total.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) is one equation in two unknowns: a notebook could cost \$2 (pens \$1) or \$1.50 (pens \$2).'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: (2) is one equation in two unknowns.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: 'Together they are the same equation: (1) is (2) multiplied by 2.'
+    misconception: gd.equations-count#same-equation
+  - text: EACH statement ALONE is sufficient.
+    why: Neither statement alone fixes the price.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Correct. (1) is twice (2), so together there is still one equation, $2n + p = 5$, with many solutions.
+    correct: true
+  why: Two statements are not two equations if one is a multiple of the other.
+  status: draft
+- id: gd1.q04
+  concepts:
+  - gd.inequalities-ds
+  - gd.value-vs-yes-no
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Is $x > 0$?<br>(1) $x^2 > 0$<br>(2) $x^3 > 0$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) only says $x \ne 0$: $x = -1$ gives no, $x = 1$ gives yes.'
+    misconception: gd.inequalities-ds#squares-keep-sign
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: Correct. A cube keeps the sign, so $x^3 > 0$ means $x > 0$. (1) only rules out zero.
+    correct: true
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (2) alone is enough.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (1) alone allows negative $x$.
+    misconception: gd.inequalities-ds#squares-keep-sign
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (2) alone answers yes.
+  why: Even powers hide the sign; odd powers keep it.
+  status: draft
+- id: gd1.q05
+  concepts:
+  - gd.combined-expressions
+  - gd.equations-count
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $a + b$?<br>(1) $a = 2b$<br>(2) $3a + 3b = 21$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) relates $a$ and $b$ but fixes neither: $a + b = 3b$ for any $b$.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: 'Correct. Divide (2) by 3: $a + b = 7$.'
+    correct: true
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (2) alone gives the sum; solving for $a$ and $b$ separately is not needed.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (1) alone does not fix the sum.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (2) alone gives $a + b = 7$.
+  why: The question asks for an expression. (2) gives it directly even though $a$ and $b$ stay unknown.
+  status: draft
+- id: gd1.q06
+  concepts:
+  - gd.word-ds
+  - gd.answer-choices
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many students are in Ms. Rivas's class?<br>(1) The class has 15 girls.<br>(2) If 3 more students joined the class, it would have 30 students.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: (1) does not give the number of boys.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: 'Correct. (2): the class has $30 - 3 = 27$ students.'
+    correct: true
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (2) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (1) alone leaves the total open.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (2) alone fixes the total.
+  why: Only the second statement gives the total.
+  status: draft
+- id: gd1.q07
+  concepts:
+  - gd.number-properties-ds
+  - gd.c-trap
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $k$ is an integer, is $k$ divisible by 6?<br>(1) $k$ is divisible by 2.<br>(2) $k$ is divisible by 3.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $k = 2$ gives no and $k = 6$ gives yes.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $k = 3$ gives no and $k = 6$ gives yes.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Correct. Together $k$ is divisible by 2 and by 3, which are coprime, so by 6.
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither statement alone settles it.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Together they give a definite yes.
+  why: Divisibility by 6 needs both prime factors.
+  status: draft
+- id: gd1.q08
+  concepts:
+  - gd.inequalities-ds
+  - gd.independence
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Is $y = 4$?<br>(1) $y^2 = 16$<br>(2) $y > 0$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: (1) allows $y = -4$.
+    misconception: gd.equations-count#nonlinear-two-roots
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: (2) allows any positive $y$.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Correct. Together $y^2 = 16$ and $y > 0$ give $y = 4$.
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone settles it.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Together they force $y = 4$.
+  why: Each statement removes half the doubt; together they remove all of it.
+  status: draft
+- id: gd1.q09
+  concepts:
+  - gd.word-ds
+  - gd.equations-count
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What was a shop's revenue in March? (Profit equals revenue minus costs.)<br>(1) The shop's costs in March were \$30,000.<br>(2) The shop's profit in March was 25 percent of its revenue.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: Costs alone do not give revenue.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(2) only links profit to revenue: revenue could be \$40,000 with costs \$30,000 or \$80,000 with costs \$60,000.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Correct. $R - 30{,}000 = 0.25R$ gives $R = 40{,}000$.
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither statement alone fixes revenue.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Together they give one equation in one unknown.
+  why: (2) is a relation and (1) supplies the number it needs.
+  status: draft
+- id: gd1.q10
+  concepts:
+  - gd.number-properties-ds
+  - gd.e-trap
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Is the positive integer $p$ prime?<br>(1) $p$ is odd.<br>(2) $20 < p < 24$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $p = 9$ gives no and $p = 7$ gives yes.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $p$ could be 21, 22 or 23; only 23 is prime.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: 'Together $p$ is 21 or 23: 21 is not prime and 23 is.'
+    misconception: gd.e-trap#false-c
+  - text: EACH statement ALONE is sufficient.
+    why: Neither statement alone settles it.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Correct. Together $p$ can be 21 (not prime) or 23 (prime).
+    correct: true
+  why: Combining leaves two cases with different answers.
+  status: draft
+- id: gd1.q11
+  concepts:
+  - gd.combined-expressions
+  - gd.rephrase
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x$ and $y$ are positive, what is the value of $\dfrac{x}{y}$?<br>(1) $2x = 5y$<br>(2) $x + y = 14$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: Correct. (1) gives $\dfrac{x}{y} = \dfrac{5}{2}$, without the separate values.
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: (2) allows $x = 7$, $y = 7$ (ratio 1) or $x = 10$, $y = 4$ (ratio 2.5).
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (1) alone gives the ratio.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (2) alone does not fix the ratio.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (1) alone is sufficient.
+  why: A ratio question needs a ratio, not the two values.
+  status: draft
+- id: gd1.q12
+  concepts:
+  - gd.number-properties-ds
+  - gd.rephrase
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x$ is a positive integer, what is the remainder when $x$ is divided by 6?<br>(1) When $x$ is divided by 3, the remainder is 2.<br>(2) When $x$ is divided by 2, the remainder is 1.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $x$ could be 2 (remainder 2 on 6) or 5 (remainder 5).
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $x$ could be 1, 3 or 5 on division by 6.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: 'Correct. Odd and leaving 2 on 3 means $x$ is 5, 11, 17, ...: always remainder 5 on 6.'
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone fixes the remainder.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Together the remainder is always 5.
+  why: A remainder on 6 is fixed by the remainders on 2 and on 3.
+  status: draft
+- id: gd1.q13
+  concepts:
+  - gd.inequalities-ds
+  - gd.test-cases
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Is $|a| > |b|$?<br>(1) $a > b$<br>(2) $a + b > 0$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $a = 5$, $b = 1$ gives yes; $a = 1$, $b = -5$ gives no.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $a = 5$, $b = -1$ gives yes; $a = -1$, $b = 5$ gives no.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Correct. $a > b$ and $a > -b$ mean $a > |b| \ge 0$, so $|a| = a > |b|$.
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone is sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Together they force yes.
+    misconception: gd.test-cases#one-case
+  why: Together $a$ is greater than both $b$ and $-b$.
+  status: draft
+- id: gd1.q14
+  concepts:
+  - gd.combined-expressions
+  - gd.word-ds
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: At a consulting firm every employee is either an engineer or not. What fraction of the firm's employees are engineers?<br>(1) There are 3 engineers for every 5 employees who are not engineers.<br>(2) The firm has 24 engineers.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: 'Correct. 3 engineers per 8 employees: the fraction is $\tfrac38$.'
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: 24 engineers out of an unknown total.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (1) alone gives the fraction; the count is not needed.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (2) alone does not give the total.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (1) alone is sufficient.
+  why: A part-to-part ratio gives the part-to-whole fraction.
+  status: draft
+- id: gd1.q15
+  concepts:
+  - gd.statistics-ds
+  - gd.test-cases
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the median of the five numbers $x$, 3, 7, 9 and 12?<br>(1) $x > 9$<br>(2) $x < 7$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(2) is also sufficient: for any $x < 7$ the middle value is 7.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(1) is also sufficient: for any $x > 9$ the middle value is 9.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Each alone fixes the median.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: 'Correct. If $x > 9$, the order is 3, 7, 9, then $x$ and 12 in some order: median 9. If $x < 7$, 7 is the third value: median 7.'
+    correct: true
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Each statement alone gives one median.
+  why: The median depends only on where $x$ falls relative to 7 and 9.
+  status: draft
+- id: gd1.q16
+  concepts:
+  - gd.rephrase
+  - gd.yes-no-strategy
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Is $xy > 0$?<br>(1) $x + y > 0$<br>(2) $\dfrac{x}{y} > 0$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $x = 2$, $y = 1$ gives yes; $x = 2$, $y = -1$ gives no.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: Correct. $\dfrac{x}{y} > 0$ means $x$ and $y$ are nonzero with the same sign, so $xy > 0$.
+    correct: true
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (2) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (1) alone does not fix the signs.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (2) alone answers yes.
+  why: Quotient and product of two nonzero numbers have the same sign.
+  status: draft
+- id: gd1.q17
+  concepts:
+  - gd.number-properties-ds
+  - gd.test-cases
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $n$ is a positive integer, is $n^2 - 1$ divisible by 8?<br>(1) $n$ is odd.<br>(2) $n$ is prime.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: 'Correct. For odd $n$, $(n-1)(n+1)$ is a product of consecutive even numbers, one a multiple of 4: always divisible by 8.'
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $n = 2$ gives 3 (no); $n = 3$ gives 8 (yes).
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (1) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (2) fails because of $n = 2$.
+    misconception: gd.test-cases#one-case
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (1) alone answers yes.
+  why: The only even prime breaks (2).
+  status: draft
+- id: gd1.q18
+  concepts:
+  - gd.combined-expressions
+  - gd.statistics-ds
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the average (arithmetic mean) of $a$, $b$ and $c$?<br>(1) $a + b + 2c = 30$<br>(2) $c = 6$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) alone: $a + b + c = 30 - c$, which depends on $c$.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $c$ alone says nothing about $a + b$.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Correct. Together $a + b + c = 30 - 6 = 24$, so the mean is 8.
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone fixes the sum.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Together they fix the sum.
+  why: The mean needs the sum, and the sum needs both statements.
+  status: draft
+- id: gd1.q19
+  concepts:
+  - gd.c-trap
+  - gd.word-ds
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Working together at their constant rates, machines A and B fill an order in 6 hours. How many hours would machine A alone take to fill the order?<br>(1) Machine B alone would take 10 hours.<br>(2) Machine A works twice as fast as machine B.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(2) is also sufficient: $3r_B = \tfrac16$ gives $r_B = \tfrac{1}{18}$ and A takes 9 hours.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(1) is also sufficient: $\tfrac16 - \tfrac1{10} = \tfrac1{15}$, so A takes 15 hours.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Each statement alone works with the combined time in the stem.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: Correct. (1) gives 15 hours; (2) gives 9 hours. Each alone is sufficient.
+    correct: true
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Each alone gives A's time.
+  why: The stem already gives one equation; each statement adds a second one.
+  status: draft
+- id: gd1.q20
+  concepts:
+  - gd.inequalities-ds
+  - gd.test-cases
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Is $x > y$?<br>(1) $x^2 > y^2$<br>(2) $x > 0$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $x = 3$, $y = 1$ gives yes; $x = -3$, $y = 1$ gives no.
+    misconception: gd.inequalities-ds#squares-keep-sign
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $x = 1$, $y = 5$ gives no; $x = 5$, $y = 1$ gives yes.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Correct. Together $x = |x| > |y| \ge y$.
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone is sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Together the answer is always yes.
+  why: $x^2 > y^2$ means $|x| > |y|$; with $x$ positive that gives $x > y$.
+  status: draft
+- id: gd1.q21
+  concepts:
+  - gd.word-ds
+  - gd.value-vs-yes-no
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A store raised the price of a jacket by $p$ percent and later lowered the new price by $q$ percent, where $p$ and $q$ are positive. Is the final price higher than the original price?<br>(1) $p = q$<br>(2) $p = 20$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: 'Correct. $(1 + \tfrac{p}{100})(1 - \tfrac{p}{100}) = 1 - \tfrac{p^2}{10{,}000} < 1$: always no.'
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: With $p = 20$, $q = 10$ gives yes and $q = 30$ gives no.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (1) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (2) alone leaves $q$ open.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (1) alone gives a definite no.
+    misconception: gd.sufficiency#no-is-insufficient
+  why: Equal percent rise and fall always end below the start. A definite "no" is sufficient.
+  status: draft
+- id: gd1.q22
+  concepts:
+  - gd.number-properties-ds
+  - gd.answer-choices
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $n$ is a positive integer, what is the units digit of $3^n$?<br>(1) $n$ is divisible by 2.<br>(2) $n$ is divisible by 4.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $n = 2$ gives 9 and $n = 4$ gives 1.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: Correct. The cycle is 3, 9, 7, 1, and a multiple of 4 lands on 1.
+    correct: true
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (2) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (1) leaves 9 or 1.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (2) alone fixes the digit.
+  why: Units digits of powers of 3 repeat every 4.
+  status: draft
+- id: gd1.q23
+  concepts:
+  - gd.word-ds
+  - gd.equations-count
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Yesterday a bakery sold only croissants and muffins, 200 items in total. How many croissants did it sell?<br>(1) Each croissant sold for \$3 and each muffin for \$2.<br>(2) The bakery's revenue from these sales was \$520.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: Prices alone do not give quantities.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: Revenue alone fits many price and quantity combinations.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Correct. $3c + 2(200 - c) = 520$ gives $c = 120$.
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone is sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Together they give one equation in $c$.
+  why: Total items, prices and revenue together give one linear equation.
+  status: draft
+- id: gd1.q24
+  concepts:
+  - gd.number-properties-ds
+  - gd.test-cases
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $m$ is an integer, is $m$ odd?<br>(1) $m^2 + m$ is even.<br>(2) $m^2 - 2m$ is odd.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $m^2 + m = m(m+1)$ is even for every integer, so (1) says nothing.
+    misconception: gd.test-cases#one-case
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: Correct. $m^2 - 2m$ has the parity of $m^2$, which has the parity of $m$; odd means $m$ is odd.
+    correct: true
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (2) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (1) is true for every integer.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (2) alone answers yes.
+  why: A statement that is always true adds no information.
+  status: draft
+- id: gd1.q25
+  concepts:
+  - gd.equations-count
+  - gd.e-trap
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x$ and $y$ are integers, what is the value of $x + y$?<br>(1) $x - y = 4$<br>(2) $xy = 0$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $x - y = 4$ allows $x = 4$, $y = 0$ and $x = 5$, $y = 1$.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $xy = 0$ allows any pair with a zero.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Together $(4, 0)$ and $(0, -4)$ both work, with sums 4 and $-4$.
+    misconception: gd.equations-count#nonlinear-two-roots
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone is sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: 'Correct. Together $x = 4$, $y = 0$ or $x = 0$, $y = -4$: two sums.'
+    correct: true
+  why: A product equal to zero splits into cases.
+  status: draft
+- id: gd1.q26
+  concepts:
+  - gd.statistics-ds
+  - gd.sufficiency
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Is the standard deviation of the numbers $a$, $b$ and $c$ greater than 0?<br>(1) $a = b$<br>(2) $b = c$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $a = b$ but $c$ may differ.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $b = c$ but $a$ may differ.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: 'Correct. Together all three are equal, so the standard deviation is 0: a definite no.'
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone is sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Together the answer is a definite no.
+    misconception: gd.sufficiency#no-is-insufficient
+  why: Standard deviation is zero exactly when all values are equal.
+  status: draft
+- id: gd1.q27
+  concepts:
+  - gd.rephrase
+  - gd.inequalities-ds
+  - gd.test-cases
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Is $x^2 > x$?<br>(1) $x > \dfrac12$<br>(2) $x < 0$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $x = 2$ gives yes; $x = \tfrac34$ gives no.
+    misconception: gd.test-cases#one-case
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: 'Correct. A negative number has a positive square, so $x^2 > x$: always yes.'
+    correct: true
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (2) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (1) fails for $x$ between $\tfrac12$ and 1.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (2) alone answers yes.
+  why: 'Rephrase: $x^2 > x$ exactly when $x < 0$ or $x > 1$.'
+  status: draft
+- id: gd1.q28
+  concepts:
+  - gd.number-properties-ds
+  - gd.hidden-constraints
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $n$ is a positive integer, is $n$ a multiple of 12?<br>(1) $n^2$ is a multiple of 72.<br>(2) $n$ is a multiple of 6 and $\dfrac{n}{6}$ is even.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(2) is also sufficient: $n = 6 \cdot 2k = 12k$.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(1) is also sufficient: $n^2$ needs $2^3 3^2$, so $n$ needs $2^2 \cdot 3 = 12$.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Each alone gives yes.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: 'Correct. (1): squares have even exponents, so $2^3 \mid n^2$ forces $2^4 \mid n^2$ and $2^2 \mid n$; $3^2$ forces $3 \mid n$. (2): $n = 12k$.'
+    correct: true
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Each alone gives a definite yes.
+  why: Turn each statement into prime factors.
+  status: draft
+- id: gd1.q29
+  concepts:
+  - gd.hidden-constraints
+  - gd.number-properties-ds
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $k$ is a positive integer, how many positive divisors does $k$ have?<br>(1) $k = p^2$ for some prime $p$.<br>(2) $k$ is a perfect square less than 10.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: 'Correct. $p^2$ has exactly 3 divisors: 1, $p$ and $p^2$.'
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $k$ could be 1 (one divisor), 4 or 9 (three divisors).
+    misconception: gd.hidden-constraints#ignored-constraint
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (1) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (2) fails because 1 is a perfect square.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (1) alone fixes the count.
+  why: 1 is a perfect square with a single divisor, which breaks (2).
+  status: draft
+- id: gd1.q30
+  concepts:
+  - gd.hidden-constraints
+  - gd.equations-count
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x$ and $y$ are positive integers and $x > y$, what is the value of $x$?<br>(1) $x^2 - y^2 = 13$<br>(2) $xy = 42$ and $x - y < 5$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(2) is also sufficient: of the pairs (42, 1), (21, 2), (14, 3), (7, 6), only (7, 6) has a difference below 5.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(1) is also sufficient: 13 is prime, so $x - y = 1$ and $x + y = 13$.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Each alone gives $x = 7$.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: 'Correct. (1): $(x - y)(x + y) = 13$ forces $x = 7$, $y = 6$. (2): only (7, 6) fits.'
+    correct: true
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Each statement alone fixes $x$.
+  why: Integer constraints turn one equation into a single solution.
+  status: draft
+- id: gd1.q31
+  concepts:
+  - gd.statistics-ds
+  - gd.e-trap
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The list $S$ contains five integers. Is the average (arithmetic mean) of $S$ greater than its median?<br>(1) The largest number in $S$ is 20.<br>(2) The smallest number in $S$ is 1.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: 'The other numbers are free: the answer can be yes or no.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: The other numbers are free.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: $\{1, 2, 3, 4, 20\}$ has mean 6 and median 3 (yes); $\{1, 17, 18, 19, 20\}$ has mean 15 and median 18 (no).
+    misconception: gd.e-trap#false-c
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone is sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: 'Correct. With both ends fixed, the middle three values still decide: $\{1, 2, 3, 4, 20\}$ gives yes and $\{1, 17, 18, 19, 20\}$ gives no.'
+    correct: true
+  why: The extremes do not fix how the middle values sit.
+  status: draft
+- id: gd1.q32
+  concepts:
+  - gd.word-ds
+  - gd.e-trap
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Did the profit of Holvik Ltd. increase from 2024 to 2025? (Profit equals revenue minus costs.)<br>(1) Holvik's revenue was 10 percent higher in 2025 than in 2024.<br>(2) Holvik's costs were 10 percent higher in 2025 than in 2024.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: Costs could have risen by more or less than revenue.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: Revenue could have risen by more or less than costs.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Together profit becomes $1.1(R - C)$. That is higher if $R > C$ but lower if there was a loss.
+    misconception: gd.word-ds#profit-sign
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone is sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: 'Correct. Together profit is multiplied by 1.1: up if 2024 profit was positive, down if it was a loss.'
+    correct: true
+  why: The trap is to assume profit is positive. A loss grows when both lines grow by 10 percent.
+  status: draft
+- id: gd1.q33
+  concepts:
+  - gd.combined-expressions
+  - gd.equations-count
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $x + y$?<br>(1) $x$ and $y$ are positive and $(x + y)^2 = 25$.<br>(2) $2x + 2y = 10$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(2) is also sufficient: divide by 2.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(1) is also sufficient: $x + y$ is positive, so it is 5.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Each alone gives 5.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: 'Correct. (1): $x + y = \pm 5$ and positivity leaves 5. (2): $x + y = 5$.'
+    correct: true
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Each alone fixes the sum.
+  why: The square leaves a sign that positivity removes.
+  status: draft
+- id: gd1.q34
+  concepts:
+  - gd.inequalities-ds
+  - gd.rephrase
+  - gd.e-trap
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Is $x < 0$?<br>(1) $x^3 < x$<br>(2) $x^3 < x^2$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) means $x < -1$ or $0 < x < 1$: $x = -2$ gives yes, $x = \tfrac12$ gives no.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(2) means $x < 1$ and $x \ne 0$: $x = -2$ gives yes, $x = \tfrac12$ gives no.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: 'Together $x < -1$ or $0 < x < 1$ still: $x = -2$ and $x = \tfrac12$ satisfy both.'
+    misconception: gd.e-trap#false-c
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone is sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Correct. Both $x = -2$ and $x = \tfrac12$ satisfy both statements and give different answers.
+    correct: true
+  why: 'Draw the regions: their overlap contains both negative and positive values.'
+  status: draft
+- id: gd1.q35
+  concepts:
+  - gd.number-properties-ds
+  - gd.test-cases
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $n$ is a positive integer, what is the remainder when $n$ is divided by 5?<br>(1) When $n^2$ is divided by 5, the remainder is 4.<br>(2) When $2n$ is divided by 5, the remainder is 1.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $n = 2$ and $n = 3$ both give $n^2$ remainder 4 on 5.
+    misconception: gd.equations-count#nonlinear-two-roots
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: Correct. Remainders 0 to 4 for $n$ give $2n$ remainders 0, 2, 4, 1, 3; only $n \equiv 3$ gives 1.
+    correct: true
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (2) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (1) leaves remainders 2 and 3.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (2) alone fixes the remainder.
+  why: Test the five possible remainders.
+  status: draft
+- id: gd1.q36
+  concepts:
+  - gd.statistics-ds
+  - gd.hidden-constraints
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The set $S$ consists of consecutive integers. How many integers are in $S$?<br>(1) The sum of the integers in $S$ is 0, and the largest integer in $S$ is 7.<br>(2) The average of the integers in $S$ is 0, and the smallest integer in $S$ is $-7$.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(2) is also sufficient: a mean of 0 puts the middle at 0, so the set runs from $-7$ to 7.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(1) is also sufficient: a sum of 0 with largest 7 forces the set $-7$ to 7.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Each alone gives 15.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: 'Correct. Each statement forces $S = \{-7, \ldots, 7\}$: 15 integers.'
+    correct: true
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Each alone fixes the count.
+  why: Consecutive integers are symmetric about their mean.
+  status: draft
+- id: gd1.q37
+  concepts:
+  - gd.hidden-constraints
+  - gd.test-cases
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Is $z$ an integer?<br>(1) $2z$ and $3z$ are both integers.<br>(2) $z^2$ is an integer.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: Correct. $z = 3z - 2z$ is a difference of integers.
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $z = \sqrt{2}$ gives $z^2 = 2$ but $z$ is not an integer.
+    misconception: gd.hidden-constraints#invented-constraint
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (1) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (2) fails for $z = \sqrt{2}$.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (1) alone answers yes.
+  why: Do not assume $z$ is rational.
+  status: draft
+- id: gd1.q38
+  concepts:
+  - gd.number-properties-ds
+  - gd.e-trap
+  - gd.test-cases
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x$ and $y$ are positive integers, is $\dfrac{x}{y}$ an integer?<br>(1) $x^2$ is divisible by $y$.<br>(2) $y$ is a perfect square greater than 1.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: $x = 2$, $y = 4$ gives no; $x = 4$, $y = 4$ gives yes.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: $y = 4$ with $x = 2$ or $x = 4$.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: The same pair of cases satisfies both statements.
+    misconception: gd.e-trap#false-c
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone is sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: 'Correct. $x = 2$, $y = 4$: $x^2 = 4$ is divisible by 4 but $\tfrac24$ is not an integer. $x = 4$, $y = 4$ gives yes.'
+    correct: true
+  why: $y \mid x^2$ does not give $y \mid x$ when $y$ has a squared prime.
+  status: draft
+- id: gd1.q39
+  concepts:
+  - gd.word-ds
+  - gd.e-trap
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Each of the 100 employees of a firm was asked whether they use the company gym and whether they use the company canteen. How many employees use both?<br>(1) 60 employees use the gym.<br>(2) 70 employees use the canteen.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: The overlap is unknown.
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: The overlap is unknown.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: That assumes everyone uses at least one, which is not given; the overlap can be anything from 30 to 60.
+    misconception: gd.hidden-constraints#invented-constraint
+  - text: EACH statement ALONE is sufficient.
+    why: Neither alone is sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Correct. Both $= 60 + 70 - (\text{at least one})$, and "at least one" can be anything from 70 to 100.
+    correct: true
+  why: Without the number who use neither, two overlapping sets do not fix their intersection.
+  status: draft
+- id: gd1.q40
+  concepts:
+  - gd.word-ds
+  - gd.value-vs-yes-no
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A car drove from town P to town Q and back along the same road. Was its average speed for the round trip greater than 50 kilometres per hour?<br>(1) It averaged 40 kilometres per hour from P to Q and 60 kilometres per hour from Q to P.<br>(2) The round trip took 2 hours.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: 'Correct. The average is $\dfrac{2}{\frac{1}{40} + \frac{1}{60}} = 48$: a definite no.'
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: Time alone does not give the distance.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (1) alone is sufficient.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: (2) alone does not fix the speed.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (1) alone gives a definite no.
+    misconception: gd.sufficiency#no-is-insufficient
+  why: Average speed over equal distances is the harmonic mean, below the simple average of 50.
+  status: draft

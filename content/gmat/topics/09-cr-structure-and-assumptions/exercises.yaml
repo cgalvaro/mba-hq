@@ -1,0 +1,224 @@
+- id: gv1.x01
+  concepts:
+  - gv.conclusion
+  - gv.premise
+  - gv.intermediate-conclusion
+  - gv.counterpoint
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Map an argument with four kinds of sentence
+  statement: Label each sentence as background, opposing view, premise, intermediate conclusion or main conclusion. (1) The port of Salvi handles most of the region's container traffic. (2) Some planners say a second port is needed within ten years. (3) But container volumes at Salvi have been flat for six years. (4) And the new automated cranes will raise Salvi's capacity by a third. (5) So Salvi will have spare capacity for at least a decade, (6) and building a second port now would waste public money.
+  hints:
+  - Find the contrast word first. What comes after it is usually the author's side.
+  - For each claim, ask "why should I believe it?" If another sentence answers, the claim is a conclusion of some level.
+  steps:
+  - 'Safe method, step 1: (1) sets the scene and is not used as support: background.'
+  - 'Step 2: (2) is introduced by "some planners say" and is answered by "But": opposing view.'
+  - 'Step 3: (3) and (4) are facts offered as reasons: premises.'
+  - 'Step 4: (5) follows from (3) and (4) ("So") and supports (6): intermediate conclusion.'
+  - 'Step 5: (6) is the recommendation everything builds to: main conclusion.'
+  result: (1) background, (2) opposing view, (3) and (4) premises, (5) intermediate conclusion, (6) main conclusion.
+  alternatives: 'Fast method: read the whole argument once, then write the conclusion in five words ("second port now wastes money") before labelling anything. Everything else is support or context for that sentence. With a map this short, you know what an assumption question will be about before you see the options.'
+  status: draft
+- id: gv1.x02
+  concepts:
+  - gv.gap
+  - gv.prephrase
+  - gv.necessary-assumption
+  - gv.plan-gap
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Predict the assumption of a plan
+  statement: A hotel chain plans to raise guest satisfaction scores by replacing all mattresses in its rooms with a premium model. The chain's survey shows that guests who rate their sleep quality highly give higher overall satisfaction scores. Predict the assumption, then choose between these two options. (A) The premium mattresses will improve the sleep quality of at least some guests. (B) Guests value sleep quality more than any other feature of a hotel stay.
+  hints:
+  - The plan changes mattresses; the premise is about sleep quality; the goal is satisfaction. Where are the two links?
+  steps:
+  - 'Safe method, step 1: conclusion: replacing mattresses will raise satisfaction scores.'
+  - 'Step 2: premise: guests with good sleep give higher scores.'
+  - 'Step 3: gaps: mattresses to sleep quality, and sleep quality to satisfaction as a cause rather than a correlation.'
+  - 'Step 4: prediction: the new mattresses improve sleep for some guests (and better sleep raises satisfaction).'
+  - 'Step 5: negation test. (A) negated: the mattresses improve no guest''s sleep. Then the plan cannot work. Necessary. (B) negated: some other feature matters as much. The plan can still raise scores. Not necessary, and too strong.'
+  result: (A) is the assumption; (B) is too strong.
+  alternatives: 'Fast method: plans rest on "the action changes the thing that matters". Look for the option that says the action works, phrased weakly ("at least some"), and discard superlatives such as "more than any other".'
+  status: draft
+- id: gv1.x03
+  concepts:
+  - gv.causal-gap
+  - gv.defender-assumption
+  - gv.negation-test
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Three ways a causal claim fails
+  statement: Schools in Lirra that adopted a four-day week had higher attendance than schools that kept five days. The education board concluded that the four-day week raises attendance. List the three standard ways this conclusion could fail, write an assumption that defends against each, and use the negation test on one.
+  hints:
+  - Think about other causes, reversed direction, and how the schools came to be in each group.
+  steps:
+  - 'Step 1: alternative cause. Assumption: the four-day schools did not differ in another way that raises attendance, such as better transport.'
+  - 'Step 2: reverse causation. Assumption: schools with already high attendance were not the ones that chose the four-day week.'
+  - 'Step 3: selection or coincidence. Assumption: the difference did not exist before the change; for example attendance at the four-day schools rose after the switch.'
+  - 'Step 4: negation test on the second: "Schools with already high attendance were the ones that chose the four-day week." Then the pattern could exist with no effect from the four-day week. The argument collapses, so the assumption is necessary.'
+  result: Defenders against an alternative cause, against reverse causation and against pre-existing differences.
+  alternatives: 'Fast method: before reading options in any causal question, say "other cause, reverse, already different". The right answer is almost always one of the three, phrased as a denial.'
+  status: draft
+- id: gv1.x04
+  concepts:
+  - gv.necessary-assumption
+  - gv.negation-test
+  - gv.answer-strength
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Negate correctly
+  statement: Write the logical negation of each statement, then decide which statements an argument that "the new route will attract some commuters from the old route" requires. (a) All commuters will switch to the new route. (b) Some commuters find the new route at least as convenient as the old one. (c) The new route is the fastest route in the city. (d) Not every commuter on the old route is unable to use the new one.
+  hints:
+  - The negation of "all" is "not all"; of "some" is "none"; of a superlative is "not the most".
+  steps:
+  - 'Step 1: (a) negated: not all commuters will switch. The argument survives, since it only claims some will. Not required.'
+  - 'Step 2: (b) negated: no commuter finds the new route at least as convenient. Then it is hard to see why any would switch. Required.'
+  - 'Step 3: (c) negated: the new route is not the fastest in the city. It can still attract some commuters. Not required.'
+  - 'Step 4: (d) negated: every commuter on the old route is unable to use the new one. Then none can switch. Required.'
+  result: The argument requires (b) and (d); (a) and (c) are too strong.
+  alternatives: 'Fast method: a modest conclusion ("some") needs only modest assumptions. Strong options usually fail the negation test, so negate the weakest-sounding finalist first.'
+  status: draft
+- id: gv1.x05
+  concepts:
+  - gv.term-shift
+  - gv.linking-assumption
+  - gv.prephrase
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Spot a term shift and predict the link
+  statement: Since the city of Ostra put its permit applications online, the average time to get a building permit has fallen from 60 days to 35. The mayor says the change has made the city friendlier to small businesses. Identify the shift and predict the assumption.
+  hints:
+  - Underline the words in the conclusion that do not appear in the premise.
+  steps:
+  - 'Step 1: premise term: average time to get a building permit.'
+  - 'Step 2: conclusion term: friendlier to small businesses.'
+  - 'Step 3: two shifts: from all applicants to small businesses, and from permit speed to friendliness.'
+  - 'Step 4: prediction: small businesses are among those who benefit from faster permits, and faster permits make the city better for them (the time saved is not offset, for example by new online fees).'
+  result: 'Assumption: faster permits benefit small businesses at least somewhat, and the average fall is not driven only by large developers.'
+  alternatives: 'Fast method: circle the noun and the verb of the conclusion and look for them in the premises. The one that is missing is the gap. Here "small businesses" and "friendlier" are both missing.'
+  status: draft
+- id: gv1.x06
+  concepts:
+  - gv.numbers-vs-percents
+  - gv.necessary-assumption
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Rates and counts
+  statement: In 2025 the share of Brinmark's online orders that were returned fell from 20 percent to 15 percent. A manager concluded that the company processed fewer returns in 2025 than in 2024. Find the assumption, and give numbers that break the argument.
+  hints:
+  - Returns = share times orders.
+  steps:
+  - 'Step 1: let $N_{24}$ and $N_{25}$ be the orders. Returns were $0.20 N_{24}$ and $0.15 N_{25}$.'
+  - 'Step 2: fewer returns means $0.15 N_{25} < 0.20 N_{24}$, that is, $N_{25} < \tfrac{4}{3} N_{24}$.'
+  - 'Step 3: assumption: online orders did not grow by a third or more.'
+  - 'Step 4: counterexample: 100,000 orders in 2024 give 20,000 returns; 150,000 orders in 2025 give 22,500 returns, more than before.'
+  result: The argument assumes orders grew by less than a third; with 50 percent growth, returns rise.
+  alternatives: 'Fast method: when an argument moves from a rate to a count, the assumption is always "the base did not grow enough to offset". Find the break-even growth with a ratio: $20/15 = 4/3$.'
+  status: draft
+- id: gv1.x07
+  concepts:
+  - gv.sufficient-assumption
+  - gv.necessary-assumption
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Necessary versus sufficient on one argument
+  statement: Every contractor on the approved list has passed the safety inspection. Lund Builders is a contractor that has passed the safety inspection. So Lund Builders will be hired for the school project. Find (a) one assumption the argument needs and (b) one assumption that would make the conclusion certain.
+  hints:
+  - Notice that the first premise goes from "approved list" to "passed", not the other way.
+  steps:
+  - 'Step 1: the premise says approved implies passed. Lund passed. That does not put Lund on the list: the argument reverses the conditional.'
+  - 'Step 2: a necessary assumption: Lund is eligible to be hired for the school project. If Lund could not be hired at all, the conclusion fails.'
+  - 'Step 3: a sufficient assumption must guarantee the hire. For example: "Every contractor that has passed the safety inspection will be hired for the school project."'
+  - 'Step 4: check: with that rule and the premise that Lund passed, the hire follows with certainty.'
+  result: (a) Lund is eligible to be hired; (b) every contractor that passed the inspection will be hired.
+  alternatives: 'Fast method: for "follows logically", write the rule "premise term implies conclusion term" ("passed, then hired") and look for it. For "depends on", look for the weakest statement whose negation kills the conclusion.'
+  status: draft
+- id: gv1.x08
+  concepts:
+  - gv.flaw-question
+  - gv.sample-gap
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Name the flaw in abstract words
+  statement: A magazine asked its readers to vote online for the best city in the country to live in. Corvana won with 41 percent of the votes, so the magazine announced that Corvana is the city most people in the country would prefer to live in. Write the flaw in one sentence that could appear as a GMAT answer choice.
+  hints:
+  - Who voted, and who is the conclusion about?
+  steps:
+  - 'Step 1: sample: readers of the magazine who chose to vote online.'
+  - 'Step 2: population in the conclusion: most people in the country.'
+  - 'Step 3: two gaps: readers are not the population, and voters chose themselves (a campaign by Corvana residents would skew the result).'
+  - 'Step 4: there is also a term shift: 41 percent is not "most".'
+  result: The argument "generalises from a self-selected group of readers to the population as a whole" and "treats a plurality of votes as a majority preference".
+  alternatives: 'Fast method: flaw answers describe structure, not topic. Translate the gap into a template: "draws a conclusion about a group from a sample that may not be representative", then check that the text really does it.'
+  status: draft
+- id: gv1.x09
+  concepts:
+  - gv.complete-the-argument
+  - gv.plan-gap
+  - gv.defender-assumption
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Complete the argument with a defender
+  statement: 'A city plans to cut night-time noise complaints by banning deliveries to shops between 10 p.m. and 6 a.m. Complete: "The ban is unlikely to reduce noise complaints substantially, since ______." Write the ideal completion, then explain why "deliveries are more expensive at night" would be wrong.'
+  hints:
+  - The conclusion says the plan will not work. The blank must give a reason it will not reduce complaints.
+  steps:
+  - 'Step 1: the plan''s gap: complaints are caused largely by night deliveries.'
+  - 'Step 2: the blank should attack that gap: most night-time noise complaints are about bars and road traffic rather than deliveries.'
+  - 'Step 3: "Deliveries are more expensive at night" is about cost. It does not bear on whether banning them reduces complaints; it is out of scope.'
+  result: 'Ideal completion: most night-time noise complaints are about sources other than deliveries.'
+  alternatives: 'Fast method: in completion questions, read the sentence before the blank and treat it as a conclusion. Then pick the option that would be the best premise for it, usually the denial of the plan''s assumption.'
+  status: draft
+- id: gv1.x10
+  concepts:
+  - gv.necessary-assumption
+  - gv.scope
+  - gv.answer-strength
+  - gv.prephrase
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Eliminate four options for four different reasons
+  statement: 'Argument: barcode scanners cut delivery errors by 30 percent at the northern depot of the logistics firm Hallen, so installing the same scanners at its southern depot will also cut errors there. Classify why each option is wrong or right as an assumption. (A) Barcode scanners are cheaper than other error-reduction tools. (B) Errors at the southern depot are not mainly caused by problems that scanners do not address. (C) The northern depot handles more parcels than the southern depot. (D) Scanners will eliminate every delivery error at the southern depot. (E) Delivery errors at the northern depot fell because of the scanners.'
+  hints:
+  - 'Predict first: one depot to another is an analogy.'
+  steps:
+  - 'Step 1: prediction: the southern depot''s errors are of the kind scanners fix.'
+  - 'Step 2: (A) cost comparison: irrelevant comparison, out of scope.'
+  - 'Step 3: (B) matches the prediction. Negated, scanners would not touch the main causes there. Correct.'
+  - 'Step 4: (C) volume comparison between depots: irrelevant comparison.'
+  - 'Step 5: (D) "every error": too strong; the conclusion only says errors will be cut.'
+  - 'Step 6: (E) only restates the premise, which already says the scanners cut the errors. An assumption is unstated, so a restated premise cannot be the answer.'
+  result: (B) is the assumption; (A) and (C) are irrelevant comparisons, (D) is too strong, and (E) restates a premise.
+  alternatives: 'Fast method: give each wrong option a label in two words (irrelevant comparison, too strong, out of scope, premise restated). If you cannot label it, it may be the right answer.'
+  status: draft

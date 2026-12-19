@@ -1,0 +1,35 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gv2
+section: verbal
+status: planned
+study_hours: 9
+objectives:
+- Predict the gap, then look for an option that closes it (strengthen) or widens it (weaken).
+- Attack causal claims with alternative causes, reverse causation and coincidence.
+- Attack plans with feasibility and side effects.
+- For evaluate questions, test the yes and no answers and keep the option where they point opposite ways.
+- Handle EXCEPT variants.
+question_types:
+- 'CR: strengthen'
+- 'CR: weaken'
+- 'CR: evaluate'
+- 'CR: EXCEPT variants'
+traps:
+- Options that affect a premise rather than the gap
+- Irrelevant comparisons
+- Evaluate options whose answer changes nothing
+- Strengthening the opposite conclusion
+gmat_ninja:
+- series: CR 4
+  title: Obsessing Over Question Types
+  duration: '34:38'
+  url: https://www.youtube.com/watch?v=HicYn0bLX4I
+- series: CR 5
+  title: Anticipating the Correct Answer... Incorrectly
+  duration: '28:05'
+  url: https://www.youtube.com/watch?v=DdeA2tSDj4I
+- series: CR 7
+  title: Irrelevant & Out of Scope
+  duration: '40:34'
+  url: https://www.youtube.com/watch?v=M1ghtPNHyP4

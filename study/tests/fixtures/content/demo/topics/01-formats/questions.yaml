@@ -1,0 +1,62 @@
+- id: dd1.q01
+  concepts: [dd.read]
+  kind: case
+  level: easy
+  source: {type: gen}
+  stimulus: dd1.s01
+  q: What happened to ridership in March?
+  options:
+    - {text: It rose., why: The passage says it fell., misconception: "dd.read#one-tab"}
+    - {text: It fell., why: Stated directly., correct: true}
+    - {text: It stayed flat., why: It fell by 4%.}
+- id: dd1.q02
+  concepts: [dd.read]
+  kind: calc
+  level: medium
+  source: {type: gen}
+  format: ds
+  q: What is the value of $x$?
+  statements: ["$2x = 6$", "$x^2 = 9$"]
+  options:
+    - {text: "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.", why: "(1) gives 3; (2) gives 3 or -3.", correct: true}
+    - {text: "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.", why: "(2) leaves two values."}
+    - {text: "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.", why: "(1) alone is enough."}
+    - {text: "EACH statement ALONE is sufficient.", why: "(2) leaves two values."}
+    - {text: "Statements (1) and (2) TOGETHER are NOT sufficient.", why: "(1) alone is enough."}
+- id: dd1.q03
+  concepts: [dd.read]
+  kind: calc
+  level: medium
+  source: {type: gen}
+  format: two-part
+  q: A price $p$ and a quantity $n$ give revenue 60 with $p > n$. Select a value for each.
+  columns: [Price, Quantity]
+  options:
+    - {text: "3"}
+    - {text: "5", correct_for: [2]}
+    - {text: "12", correct_for: [1]}
+    - {text: "15", why: "No option times 15 gives 60.", misconception: "dd.read#one-tab"}
+- id: dd1.q04
+  concepts: [dd.read]
+  kind: case
+  level: hard
+  source: {type: gen}
+  format: grid
+  stimulus: dd1.s02
+  q: For each statement, select Yes if the table supports it.
+  labels: [Yes, No]
+  rows:
+    - {text: North sold the most units., answer: true}
+    - {text: South and West together sold more than North., answer: true, why: "95 + 85 = 180 > 120."}
+    - {text: West has the largest share., answer: false}
+- id: dd1.q05
+  concepts: [dd.read]
+  kind: case
+  level: easy
+  source: {type: gen}
+  format: dropdown
+  stimulus: dd1.s03
+  q: The plant ships on [[1]], when [[2]] trucks run.
+  blanks:
+    - options: [{text: Monday, correct: true}, {text: Tuesday, why: "Email 1 says Monday.", misconception: "dd.read#one-tab"}]
+    - options: [{text: "2"}, {text: "4", correct: true}]

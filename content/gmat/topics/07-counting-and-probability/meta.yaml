@@ -1,0 +1,33 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gq7
+section: quant
+status: planned
+study_hours: 5
+objectives:
+- Decide whether order matters and use n!, nPr and nCr accordingly.
+- 'Handle restrictions: items together, items apart, identical items.'
+- Compute probabilities of 'and' and 'or' events, with and without replacement.
+- Use 1 minus P(none) for 'at least one'.
+- Count by complement when the direct count is long.
+question_types:
+- 'Problem solving: counting and probability'
+- Data Sufficiency on probability (occasional)
+traps:
+- Order versus no order
+- Dividing by the wrong factorial for identical items
+- Adding probabilities of overlapping events
+- With versus without replacement
+gmat_ninja:
+- series: Quant 11
+  title: Counting & Sequences
+  duration: '1:01:59'
+  url: https://www.youtube.com/watch?v=7x8fZ2wXZjI
+- series: Quant 17
+  title: Probability
+  duration: '54:36'
+  url: https://www.youtube.com/watch?v=pLLhBZbS6eo
+- series: Quant 18
+  title: Combinations & Permutations
+  duration: '46:12'
+  url: https://www.youtube.com/watch?v=HgLtEfiKfm4

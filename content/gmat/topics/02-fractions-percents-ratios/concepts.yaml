@@ -1,0 +1,336 @@
+- id: gq.fdp-conversions
+  title: Fraction, decimal and percent conversions
+  kind: concept
+  core: true
+  definition: A fraction, a decimal and a percent are three spellings of one number. A percent is a fraction over 100, and a decimal becomes a percent by moving the point two places right.
+  key_points:
+  - 'Eighths: $12.5\%$ steps ($37.5$, $62.5$, $87.5$).'
+  - 'Sixths and thirds: $16\frac23\%$, $33\frac13\%$, $66\frac23\%$, $83\frac13\%$.'
+  - $\frac17 \approx 14.29\%$, $\frac19 \approx 11.1\%$, $\frac{1}{11} \approx 9.09\%$, $\frac{1}{12} \approx 8.33\%$.
+  misconceptions:
+  - id: percent-decimal-shift
+    text: Moving the decimal point the wrong number of places, for example writing $\frac38$ as $3.75\%$ or $0.375\%$.
+    fix: 'Percent means per hundred: multiply the decimal by 100. Sanity check: $\frac38$ is a bit over a third, so a bit over 33%.'
+  example: $\frac38 = 0.375 = 37.5\%$; $\frac{5}{6} \approx 0.833 = 83\frac13\%$; $\frac17 \approx 14.3\%$.
+  tip: Learn the benchmarks until they come without thought. They make most percent arithmetic a single step.
+  status: draft
+- id: gq.decimal-place-value
+  title: Decimals and powers of ten
+  kind: concept
+  core: true
+  definition: A decimal is a digit string times a power of ten. Multiplying decimals adds their decimal places; dividing is cleanest after writing both numbers as a digit times $10^k$.
+  misconceptions:
+  - id: decimal-point-count
+    text: Losing or gaining a power of ten when multiplying or dividing decimals.
+    fix: Rewrite each number as an integer times a power of ten, work with the integers, and add or subtract the exponents.
+  example: $\frac{0.003 \times 0.02}{0.0006} = \frac{6 \times 10^{-5}}{6 \times 10^{-4}} = 10^{-1}$.
+  tip: Before choosing, estimate the order of magnitude. Wrong options in decimal questions are usually the right digits with the point in the wrong place.
+  status: draft
+- id: gq.repeating-decimals
+  title: Repeating decimals
+  kind: formula
+  core: true
+  definition: A decimal whose block of $k$ digits repeats forever equals that block over $k$ nines. If the repeat starts later, subtract the non-repeating part and use a denominator with nines followed by zeros.
+  misconceptions:
+  - id: truncate-repeat
+    text: Treating a repeating decimal as if it stopped, so $0.\overline{36}$ becomes $\frac{36}{100}$.
+    fix: Only terminating decimals sit over a power of ten. A repeating block of $k$ digits sits over $k$ nines.
+  - id: wrong-denominator
+    text: Using the wrong count of nines or zeros, for example $\frac{36}{90}$ for $0.\overline{36}$.
+    fix: One nine per repeating digit, then one zero per digit between the point and the start of the repeat.
+  relations:
+    requires:
+    - gq.terminating-decimals
+  example: $0.\overline{36} = \frac{36}{99} = \frac{4}{11}$; $0.2\overline{45} = \frac{245 - 2}{990} = \frac{243}{990} = \frac{27}{110}$.
+  blocks:
+  - type: formula
+    tex:
+    - 0.\overline{a_1 \ldots a_k} = \frac{a_1 \ldots a_k}{10^k - 1}
+  status: draft
+- id: gq.comparing-fractions
+  title: Comparing and estimating fractions
+  kind: concept
+  core: true
+  definition: 'To compare positive fractions, cross-multiply, or compare each with a benchmark such as $\frac12$ or 1. When all are just below 1, compare what each is missing from 1: the smallest gap wins.'
+  key_points:
+  - $\frac{a}{b} > \frac{c}{d}$ (all positive) iff $ad > bc$.
+  - 'Fractions near 1: compare complements $1 - \frac{a}{b} = \frac{b - a}{b}$.'
+  - 'Fractions near $\frac12$: compare $2a$ with $b$.'
+  misconceptions:
+  - id: bigger-terms-bigger-fraction
+    text: Assuming the fraction with the larger numerator and denominator is the larger one.
+    fix: Size depends on the ratio, not the terms. Compare by cross-multiplying or by the gap to 1.
+  example: '$\frac{13}{18}$ against $\frac{8}{11}$: $13 \times 11 = 143 < 144 = 8 \times 18$, so $\frac{8}{11}$ is larger.'
+  tip: Do not convert five fractions to decimals. Find the benchmark that separates them, then cross-multiply only the close pair.
+  status: draft
+- id: gq.fraction-behaviour
+  title: How fractions move when their terms change
+  kind: concept
+  core: true
+  definition: 'Adding the same positive amount to the numerator and denominator of a positive fraction moves it toward 1: up if it was below 1, down if it was above. Multiplying both terms by the same number leaves it unchanged.'
+  key_points:
+  - $\frac{x + k}{y + k} - \frac{x}{y} = \frac{k(y - x)}{y(y + k)}$ for $y, k > 0$.
+  - Squaring a fraction between 0 and 1 makes it smaller; taking its square root makes it larger.
+  misconceptions:
+  - id: same-change-keeps-value
+    text: Believing that adding or subtracting the same amount on top and bottom leaves the fraction unchanged.
+    fix: Only multiplying or dividing both terms keeps the value. Adding moves the fraction toward 1; subtracting moves it away.
+  example: $\frac23 \to \frac{3}{4} \to \frac{4}{5}$ rises toward 1; $\frac53 \to \frac64 = 1.5$ falls toward 1.
+  status: draft
+- id: gq.fraction-of-remainder
+  title: Fractions of what remains
+  kind: steps
+  core: true
+  definition: When each step takes a fraction of what is left, multiply the fractions that remain after each step. Fractions of the remainder are never added or subtracted from the whole.
+  misconceptions:
+  - id: fraction-of-whole
+    text: Applying a fraction of the remainder to the original whole, so shares are subtracted from 1 directly.
+    fix: Write what remains after each step and multiply those fractions.
+  - id: answer-wrong-quantity
+    text: 'Answering with an intermediate quantity: the share spent instead of the share left, or an amount at the wrong stage.'
+    fix: Before choosing, reread what the question asks for. Wrong options are built from the intermediate values.
+  example: 'Take $\frac25$, then $\frac13$ of the rest, then $\frac14$ of the rest: $\frac35 \times \frac23 \times \frac34 = \frac{3}{10}$ is left.'
+  tip: Pick a smart total, the LCM of the denominators, and follow the amounts. With $\frac25, \frac13, \frac14$, start at 200 or 20.
+  status: draft
+- id: gq.percent-of
+  title: Percent of a quantity
+  kind: formula
+  core: true
+  definition: $p\%$ of $x$ is $\frac{p}{100} x$. A percent of a percent multiplies, and $p\%$ of $x$ always equals $x\%$ of $p$.
+  misconceptions:
+  - id: add-not-multiply
+    text: Adding or subtracting percents that apply one after the other, so 40% of 25% becomes 65% or 15%.
+    fix: Each percent is a multiplier on the result of the previous one. Multiply them.
+  example: 40% of 25% of 360 is $0.4 \times 0.25 \times 360 = 36$. 16% of 25 is 25% of 16, which is 4.
+  tip: 'Swap the numbers when it helps: 18% of 50 is 50% of 18, which is 9.'
+  status: draft
+- id: gq.percent-change
+  title: Percent change
+  kind: formula
+  core: true
+  definition: Percent change is the change divided by the original value, times 100. The base is always the value before the change.
+  misconceptions:
+  - id: new-value-base
+    text: Dividing the change by the new value instead of the original.
+    fix: 'The base is the starting value. Say it in words: change over before.'
+  - id: ratio-for-change
+    text: Reporting the new value as a percent of the old (115%) as the percent change (15%).
+    fix: Percent change is the ratio minus 100%. A value that is 128% of another is 28% greater.
+  - id: absolute-for-percent
+    text: Reporting the absolute change as if it were a percent.
+    fix: Divide the change by the original value.
+  example: From 80 to 92 is $\frac{12}{80} = 15\%$. From 92 back to 80 is $\frac{12}{92} \approx 13\%$ down.
+  blocks:
+  - type: formula
+    tex:
+    - \text{percent change} = \frac{\text{new} - \text{old}}{\text{old}} \times 100
+  status: draft
+- id: gq.successive-percent
+  title: Successive percent changes
+  kind: formula
+  core: true
+  definition: 'Each percent change is a multiplier: up $p\%$ is $1 + \frac{p}{100}$ and down $p\%$ is $1 - \frac{p}{100}$. Successive changes multiply, and the order does not matter.'
+  key_points:
+  - Two changes $a$ and $b$ combine to $a + b + ab$ (as decimals).
+  - Up $r$ and down $r$, in either order, give $1 - r^2$.
+  misconceptions:
+  - id: add-successive
+    text: Adding successive or differently based percents, so up 25% then down 10% becomes up 15%.
+    fix: 'Multiply the multipliers: $1.25 \times 0.9 = 1.125$, up 12.5%.'
+  - id: up-down-cancel
+    text: Thinking that a rise and a fall of the same percent cancel.
+    fix: 'Up $r$ then down $r$ leaves $1 - r^2$: a net loss of $r^2$.'
+  example: 'Up 30%, down 30%, up 10%: $1.3 \times 0.7 \times 1.1 = 1.001$, a 0.1% rise.'
+  blocks:
+  - type: formula
+    tex:
+    - (1 + a)(1 + b) = 1 + a + b + ab
+  status: draft
+- id: gq.reverse-percent
+  title: Finding the original value
+  kind: steps
+  core: true
+  definition: If a value after a percent change is known, divide it by the multiplier to get the original. Never apply the percent to the final value.
+  misconceptions:
+  - id: apply-percent-to-final
+    text: Applying the percent change to the final value to undo it, for example adding 20% back to a discounted price.
+    fix: 'The percent was taken of the original. Divide by the multiplier: final $/ (1 - 0.2)$.'
+  relations:
+    requires:
+    - gq.successive-percent
+  example: 'After a 20% discount the price is 96: original $= 96 / 0.8 = 120$, not $96 \times 1.2 = 115.20$.'
+  tip: Check by running the change forward from your answer. It takes five seconds and catches the wrong-base error every time.
+  status: draft
+- id: gq.percentage-points
+  title: Percentage points versus percent
+  kind: compare
+  core: true
+  definition: A percentage point is the arithmetic difference between two percentages. A percent change in a rate divides that difference by the old rate.
+  misconceptions:
+  - id: points-vs-percent
+    text: Treating a change in percentage points as a percent change, or adding percentage points to percents.
+    fix: Points are a difference; percent is a ratio. Convert to counts when both a share and a total change.
+  - id: share-vs-count
+    text: Concluding that a share rose because the count behind it rose.
+    fix: A share is count over total. It rises only if the count grows faster than the total.
+  example: A rate going from 4% to 5% rises by 1 percentage point, which is a 25% increase in the rate.
+  tip: 'When a rate and the base both change, work in counts: count = rate times base, and multiply the two multipliers.'
+  status: draft
+- id: gq.percent-more-less
+  title: Percent more than and percent less than
+  kind: formula
+  core: true
+  definition: '''$A$ is $p\%$ more than $B$'' uses $B$ as the base: $A = (1 + \frac{p}{100})B$. The reverse statement uses $A$ as the base, so the percent is different.'
+  key_points:
+  - '$p\%$ more reverses to $\frac{100p}{100 + p}\%$ less: 25% more, 20% less; 50% more, $33\frac13\%$ less.'
+  - '$p\%$ less reverses to $\frac{100p}{100 - p}\%$ more: 20% less, 25% more.'
+  misconceptions:
+  - id: symmetric-more-less
+    text: Assuming that if $A$ is $p\%$ more than $B$, then $B$ is $p\%$ less than $A$.
+    fix: The gap is the same, the base is not. $p\%$ more reverses to $\frac{p}{100 + p}$ less.
+  relations:
+    requires:
+    - gq.percent-change
+  example: '$A$ is 25% more than $B$: $B = 100$, $A = 125$. Then $B$ is $\frac{25}{125} = 20\%$ less than $A$.'
+  status: draft
+- id: gq.profit-markup-discount
+  title: Profit, markup and discount
+  kind: concept
+  core: true
+  definition: Markup and profit are percents of cost unless the question says otherwise. A discount is a percent of the marked price. Chain them as multipliers on the cost.
+  misconceptions:
+  - id: wrong-base-profit
+    text: Computing profit or a fee as a percent of the wrong base, such as profit over selling price, or a commission on sale price treated as a percent of cost.
+    fix: Name the base of every percent before you combine them. Convert everything to multiples of the cost.
+  relations:
+    requires:
+    - gq.successive-percent
+  example: 'Mark up 50%, then 20% off: $1.5 \times 0.8 = 1.2$, a 20% profit on cost.'
+  tip: Set the cost to 100. Every later price and fee becomes a plain number, and the profit percent is the final number minus 100.
+  status: draft
+- id: gq.ratio-basics
+  title: Ratios, parts and the multiplier
+  kind: concept
+  core: true
+  definition: 'A ratio $a : b$ says the quantities are $ak$ and $bk$ for some positive $k$. A part-to-part ratio becomes a part-to-whole fraction by dividing by the sum of the parts.'
+  misconceptions:
+  - id: part-to-part-as-whole
+    text: 'Reading a part-to-part ratio as a fraction of the whole, so 3 : 5 means red is $\frac35$ of the bag.'
+    fix: Red is $\frac{3}{3 + 5}$ of the bag. Add the parts to get the whole.
+  - id: wrong-part
+    text: 'Solving correctly but answering with another quantity: the other part, the total, or a value at the wrong time.'
+    fix: Underline what the question asks for. Ratio questions offer every intermediate count as a wrong option.
+  example: 'Red to blue 3 : 5 with 48 marbles: 8 parts, $k = 6$, red $= 18$, and red is $\frac38$ of the total.'
+  tip: Write the multiplier $k$ explicitly. Every count in the problem is a multiple of it, and integer counts often force its value.
+  status: draft
+- id: gq.combining-ratios
+  title: Combining ratios through a common term
+  kind: steps
+  core: true
+  definition: Two ratios that share a quantity combine only after that quantity is given the same number in both. Scale each ratio so the shared term matches, usually to the LCM of its two values.
+  misconceptions:
+  - id: no-common-term
+    text: 'Joining the ratios without matching the shared term, so $3 : 4$ and $6 : 5$ become $3 : 4 : 5$.'
+    fix: The 4 and the 6 are both $b$ in different units. Scale to a common $b$ first, or multiply $\frac{a}{b} \times \frac{b}{c}$.
+  relations:
+    requires:
+    - gq.ratio-basics
+  example: '$a : b = 3 : 4$ and $b : c = 6 : 5$. Make $b = 12$: $9 : 12$ and $12 : 10$, so $a : b : c = 9 : 12 : 10$.'
+  blocks:
+  - type: formula
+    tex:
+    - \frac{a}{c} = \frac{a}{b} \cdot \frac{b}{c}
+  status: draft
+- id: gq.changing-ratios
+  title: Ratios that change
+  kind: steps
+  core: true
+  definition: When quantities in a ratio change, write the before-counts as $ak$ and $bk$, apply the changes, set the new ratio, and solve for $k$. If one quantity does not change, keep its parts fixed and rescale the other.
+  misconceptions:
+  - id: same-multiplier-after-change
+    text: Using the same multiplier $k$ before and after a change when both terms changed.
+    fix: Keep one $k$ for the original counts and express the new counts as $ak \pm$ change.
+  relations:
+    requires:
+    - gq.ratio-basics
+  example: 'Boys : girls 5 : 3, then 8 girls join and it is 5 : 4. Boys fixed at 5 parts, girls go from 3 to 4 parts, so 8 girls are one part: 40 boys.'
+  tip: 'Check the answer by recomputing both ratios. Integer counts are a free check: a fractional $k$ means a setup error.'
+  status: draft
+- id: gq.inverse-proportion
+  title: Direct and inverse proportion
+  kind: concept
+  core: true
+  definition: Two quantities are inversely proportional when their product is fixed, such as price and quantity at constant revenue. If one is multiplied by $m$, the other must be multiplied by $\frac1m$.
+  misconceptions:
+  - id: mirror-percent
+    text: Assuming a $p\%$ fall in one factor is offset by a $p\%$ rise in the other.
+    fix: 'Offsetting multipliers are reciprocals: down 20% needs up 25%, down 25% needs up $33\frac13\%$, down 50% needs up 100%.'
+  relations:
+    requires:
+    - gq.successive-percent
+  example: Price falls 25% (times $\frac34$), so quantity must rise to $\frac43$, up $33\frac13\%$.
+  status: draft
+- id: gq.weighted-percent
+  title: Weighted averages of percents and ratios
+  kind: formula
+  core: true
+  definition: Combining groups gives a percent that is the average of the group percents weighted by group size. The combined value sits closer to the larger group, and the distances to each group's value are in the inverse ratio of the sizes.
+  misconceptions:
+  - id: simple-average
+    text: Averaging the group percents without weighting by size.
+    fix: Count the members of each kind and divide by the total, or weight each percent by its group size.
+  - id: swapped-weights
+    text: Giving the larger weight to the group farther from the combined value.
+    fix: The combined value lies closer to the bigger group. Sizes are in the inverse ratio of the distances.
+  example: '40 people at 30% and 60 at 55%: $\frac{12 + 33}{100} = 45\%$, closer to 55%.'
+  tip: The distance shortcut turns many mixture and profit-and-loss questions into one ratio.
+  blocks:
+  - type: formula
+    tex:
+    - \bar{p} = \frac{n_1 p_1 + n_2 p_2}{n_1 + n_2}, \qquad \frac{n_1}{n_2} = \frac{p_2 - \bar{p}}{\bar{p} - p_1}
+  status: draft
+- id: gq.ratio-vs-absolute
+  title: Ratios versus actual numbers
+  kind: concept
+  core: true
+  definition: A ratio fixes proportions, not sizes. A question that asks for a ratio, a fraction or a percent can be answered from ratio information alone; a question that asks for a count needs at least one actual count.
+  misconceptions:
+  - id: need-totals
+    text: Believing a percent or ratio question needs an actual total, which turns a sufficient statement into a choice of 'both together'.
+    fix: First ask whether the question is a ratio or a count. Ratio questions are answered by ratio statements.
+  - id: ratio-gives-count
+    text: Believing a ratio alone gives the actual counts.
+    fix: A ratio leaves the multiplier $k$ free. One actual count, total or difference is needed to fix it.
+  example: '''Women are 25% of the number of men'' fixes the women''s share at 20% with no headcount. ''There are 60 men'' fixes no share at all.'
+  tip: In Data Sufficiency, rephrase the question as 'what is the ratio' or 'what is $k$' before reading the statements.
+  status: draft
+- id: gq.smart-numbers
+  title: Smart numbers
+  kind: steps
+  core: true
+  definition: 'When a question gives only percents, fractions or ratios and no actual values, pick a convenient starting value: 100 for percents, the LCM of the denominators for fractions. The answer does not depend on the choice.'
+  misconceptions:
+  - id: smart-number-with-given-value
+    text: Picking a smart number for a quantity whose value the question already fixes, or for two quantities that are linked.
+    fix: Pick only for one free quantity, and derive every other value from it.
+  example: '$A$ is 60% more than $B$ and $C$ is 20% less than $A$: take $B = 100$, so $A = 160$ and $C = 128$.'
+  tip: 100 makes percents readable; the LCM keeps fractions whole. If a count must be an integer, choose a start that keeps every step an integer.
+  status: draft
+- id: gq.compound-growth
+  title: Constant rate equivalent to several changes
+  kind: formula
+  core: true
+  definition: The constant rate $r$ that matches changes $a$ and $b$ over two periods solves $(1 + r)^2 = (1 + a)(1 + b)$. It is a geometric mean, always at or slightly below the simple average of the rates.
+  misconceptions:
+  - id: average-the-rates
+    text: Taking the simple average of the rates, or half the total change, as the constant rate.
+    fix: Compounding means multiplying. Square your candidate rate and compare with the total multiplier.
+  relations:
+    requires:
+    - gq.successive-percent
+  example: 'Up 10% then up 20%: $1.1 \times 1.2 = 1.32$, and $\sqrt{1.32} \approx 1.149$, so about 14.9% a year, not 15%.'
+  blocks:
+  - type: formula
+    tex:
+    - (1 + r)^n = (1 + a_1)(1 + a_2) \cdots (1 + a_n)
+  status: draft

@@ -1,0 +1,21 @@
+target:
+  total: 700
+  quant: 86
+  verbal: 85
+  data_insights: 82
+entries:
+  - date: 2026-12-01
+    kind: diagnostic
+    source: Official Practice 1
+    total: 605
+    quant: 80
+    verbal: 79
+    di: 75
+  - date: 2026-12-14
+    type: mock
+    source: Official Practice 2
+    total: 645
+    quant: 83
+    verbal: 80
+    data_insights: 77
+    notes: Timing issues in DI.

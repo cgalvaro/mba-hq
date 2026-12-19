@@ -1,0 +1,23 @@
+- id: dd1.s01
+  kind: passage
+  title: A short passage
+  text: |
+    Ferry tickets rose 10% in March. Ridership fell 4% in the same month.
+- id: dd1.s02
+  kind: table
+  title: Sales by region
+  table:
+    columns: [Region, Units, Share (%)]
+    rows:
+      - [North, 120, 40]
+      - [South, 95, 31.7]
+      - [West, 85, 28.3]
+- id: dd1.s03
+  kind: tabs
+  title: Two sources
+  tabs:
+    - {label: Email 1, text: "The plant ships on Mondays."}
+    - label: Schedule
+      table:
+        columns: [Day, Trucks]
+        rows: [[Monday, 4], [Tuesday, 2]]

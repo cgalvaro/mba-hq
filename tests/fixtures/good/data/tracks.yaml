@@ -1,0 +1,10 @@
+- id: gmat
+  name: GMAT
+  tagline: One strong score, banked early
+  status: You have not taken a mock yet.
+  facts:
+    - { label: Target, value: 695+, note: 97th percentile }
+    - { label: Valid until, value: 2032 }
+- id: profile
+  name: Profile
+  facts: []

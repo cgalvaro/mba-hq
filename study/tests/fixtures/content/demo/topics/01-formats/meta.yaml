@@ -1,0 +1,7 @@
+id: dd1
+study_hours: 2
+objectives: [Read every format.]
+question_types: [All five]
+traps: [Reading one tab only]
+gmat_ninja:
+  - {series: DI 1, title: Demo lesson, duration: "10:00", url: "https://www.youtube.com/watch?v=demo"}

@@ -1,0 +1,1069 @@
+- id: gq4.q01
+  concepts:
+  - gq.power-of-power
+  - gq.exponent-rules
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $\dfrac{(3^4)^2 \cdot 3^3}{3^9}$?
+  options:
+  - text: $\frac{1}{9}$
+    why: 'This drops the outer square: $3^{4 + 3 - 9} = 3^{-2}$. The bracket raises $3^4$ to the power 2.'
+    misconception: gq.power-of-power#dropped-outer-power
+  - text: '1'
+    why: 'This adds the exponents in $(3^4)^2$ to get $3^6$, so $3^{6 + 3 - 9} = 3^0$. A power of a power multiplies.'
+    misconception: gq.power-of-power#add-instead-of-multiply
+  - text: '6'
+    why: 'The exponent 2 is right, but $3^2$ was computed as $3 \times 2$.'
+    misconception: gq.exponent-rules#base-times-exponent
+  - text: '9'
+    why: 'Correct. $(3^4)^2 = 3^8$, so the value is $3^{8 + 3 - 9} = 3^2 = 9$.'
+    correct: true
+  - text: $3^{10}$
+    why: 'This reads $(3^4)^2$ as $3^{4^2} = 3^{16}$, so $3^{16 + 3 - 9} = 3^{10}$. The bracket means $3^{4 \cdot 2}$.'
+    misconception: gq.power-of-power#stacked-exponent
+  why: 'Multiply for a power of a power, add for a product, subtract for a quotient: $3^{8 + 3 - 9} = 3^2 = 9$.'
+  status: draft
+- id: gq4.q02
+  concepts:
+  - gq.negative-exponents
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $\left(\frac{2}{5}\right)^{-2}$?
+  options:
+  - text: $-\frac{4}{25}$
+    why: A negative exponent does not make the result negative. It means take the reciprocal.
+    misconception: gq.negative-exponents#negative-result
+  - text: $\frac{4}{25}$
+    why: This squares $\frac{2}{5}$ and ignores the minus sign in the exponent.
+    misconception: gq.negative-exponents#ignore-sign
+  - text: $\frac{5}{4}$
+    why: 'This flips the fraction correctly but squares only the denominator: $\frac{5}{2^2}$.'
+    misconception: gq.exponent-rules#partial-power
+  - text: $\frac{25}{4}$
+    why: 'Correct. $\left(\frac{2}{5}\right)^{-2} = \left(\frac{5}{2}\right)^2 = \frac{25}{4}$.'
+    correct: true
+  - text: $\frac{25}{2}$
+    why: 'This flips the fraction but squares only the numerator: $\frac{5^2}{2}$.'
+    misconception: gq.exponent-rules#partial-power
+  why: 'Flip, then apply the positive exponent to numerator and denominator: $\frac{25}{4}$.'
+  status: draft
+- id: gq4.q03
+  concepts:
+  - gq.fractional-exponents
+  - gq.negative-exponents
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $64^{-2/3}$?
+  options:
+  - text: $-\frac{128}{3}$
+    why: 'This multiplies the base by the exponent: $64 \times \left(-\frac{2}{3}\right)$. An exponent is not a factor.'
+    misconception: gq.fractional-exponents#multiply-base
+  - text: '$-16$'
+    why: '$64^{2/3} = 16$ is right, but the minus sign in the exponent asks for a reciprocal, not a negative number.'
+    misconception: gq.negative-exponents#negative-result
+  - text: $-\frac{1}{16}$
+    why: The reciprocal is right but the sign is not. A positive base raised to any power stays positive.
+    misconception: gq.negative-exponents#negative-result
+  - text: $\frac{1}{16}$
+    why: 'Correct. $\sqrt[3]{64} = 4$, $4^2 = 16$, and the negative exponent gives $\frac{1}{16}$.'
+    correct: true
+  - text: '16'
+    why: This computes $64^{2/3}$ and ignores the minus sign in the exponent.
+    misconception: gq.negative-exponents#ignore-sign
+  why: 'Read $-\frac{2}{3}$ in three parts: the 3 is a cube root (4), the 2 a square (16), the minus a reciprocal ($\frac{1}{16}$).'
+  status: draft
+- id: gq4.q04
+  concepts:
+  - gq.sum-of-powers
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following is equal to $3^8 + 3^8 + 3^8$?
+  options:
+  - text: $3^{9}$
+    why: 'Correct. Three equal terms are $3 \cdot 3^8 = 3^9$.'
+    correct: true
+  - text: $3^{11}$
+    why: 'This adds 3 to the exponent because there are three terms. Three copies multiply the value by 3, which adds 1 to the exponent.'
+    misconception: gq.sum-of-powers#count-into-exponent
+  - text: $9^{8}$
+    why: 'This adds the bases. $9^8 = 3^{16}$, far larger than the sum.'
+    misconception: gq.sum-of-powers#add-bases
+  - text: $3^{24}$
+    why: 'This treats the sum as a product, $(3^8)^3$. Only multiplication adds exponents.'
+    misconception: gq.sum-of-powers#sum-as-product
+  - text: $27^{24}$
+    why: 'This treats the sum as a product and then multiplies the bases while adding the exponents. Both steps are wrong.'
+    misconception: gq.exponent-rules#multiply-bases
+  why: '$x + x + x = 3x$ with $x = 3^8$, and $3 \cdot 3^8 = 3^9$.'
+  status: draft
+- id: gq4.q05
+  concepts:
+  - gq.simplifying-radicals
+  - gq.radical-arithmetic
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is $\sqrt{72} + \sqrt{50}$?
+  options:
+  - text: $\sqrt{122}$
+    why: 'This adds under one root. $\sqrt{a} + \sqrt{b}$ is not $\sqrt{a + b}$; here $\sqrt{122} \approx 11.0$ while the sum is about 15.6.'
+    misconception: gq.radical-arithmetic#sqrt-of-sum
+  - text: $11\sqrt{2}$
+    why: 'Correct. $\sqrt{72} = \sqrt{36 \cdot 2} = 6\sqrt{2}$ and $\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt{2}$.'
+    correct: true
+  - text: $31\sqrt{2}$
+    why: 'This takes 25 out of $\sqrt{50}$ without its root: $6\sqrt{2} + 25\sqrt{2}$. The factor that leaves the root is $\sqrt{25} = 5$.'
+    misconception: gq.simplifying-radicals#unrooted-factor
+  - text: '60'
+    why: 'This multiplies the radicals: $\sqrt{72 \cdot 50} = \sqrt{3600} = 60$. The question asks for the sum.'
+  - text: $61\sqrt{2}$
+    why: 'This takes 36 and 25 out of the roots without rooting them: $36\sqrt{2} + 25\sqrt{2}$.'
+    misconception: gq.simplifying-radicals#unrooted-factor
+  why: 'Pull out the largest square factor, then add like radicals: $6\sqrt{2} + 5\sqrt{2} = 11\sqrt{2}$.'
+  status: draft
+- id: gq4.q06
+  concepts:
+  - gq.rationalising
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following is equal to $\dfrac{18}{\sqrt{6}}$?
+  options:
+  - text: $\frac{\sqrt{6}}{2}$
+    why: 'This multiplies by $\frac{\sqrt{6}}{\sqrt{6}}$ but takes $\sqrt{6} \cdot \sqrt{6}$ as 36: $\frac{18\sqrt{6}}{36}$. The product is 6.'
+    misconception: gq.radical-arithmetic#root-times-root
+  - text: $\sqrt{3}$
+    why: 'This puts the whole fraction under the root, $\sqrt{18/6}$. Only the denominator was a root.'
+    misconception: gq.rationalising#root-everything
+  - text: '3'
+    why: This divides 18 by 6 and loses the root. $\sqrt{6}$ is about 2.45, so the answer must be about 7.3.
+    misconception: gq.rationalising#lost-root
+  - text: $3\sqrt{6}$
+    why: 'Correct. $\frac{18}{\sqrt{6}} \cdot \frac{\sqrt{6}}{\sqrt{6}} = \frac{18\sqrt{6}}{6} = 3\sqrt{6}$.'
+    correct: true
+  - text: $18\sqrt{6}$
+    why: This multiplies the numerator by $\sqrt{6}$ and forgets that the denominator became 6.
+    misconception: gq.rationalising#forget-divide
+  why: 'Multiply top and bottom by $\sqrt{6}$: $\frac{18\sqrt{6}}{6} = 3\sqrt{6}$. Check: $3 \times 2.45 \approx 7.3$ and $18 / 2.45 \approx 7.3$.'
+  status: draft
+- id: gq4.q07
+  concepts:
+  - gq.powers-between-0-and-1
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x = 0.64$, which of the following is greatest?
+  options:
+  - text: $x^3$
+    why: 'For $0 < x < 1$, higher powers are smaller: $x^3 \approx 0.26$ is the least of the five.'
+    misconception: gq.powers-between-0-and-1#powers-always-grow
+  - text: $x^2$
+    why: '$x^2 \approx 0.41$, smaller than $x$. Squaring a number between 0 and 1 shrinks it.'
+    misconception: gq.powers-between-0-and-1#powers-always-grow
+  - text: $x$
+    why: '$x = 0.64$, but roots of a number between 0 and 1 are larger than the number.'
+  - text: $\sqrt{x}$
+    why: '$\sqrt{0.64} = 0.8$ is larger than $x$, but a cube root sits even closer to 1.'
+    misconception: gq.powers-between-0-and-1#root-smaller
+  - text: $\sqrt[3]{x}$
+    why: 'Correct. Between 0 and 1, the smaller the exponent the larger the value; $x^{1/3} \approx 0.86$ beats $x^{1/2} = 0.8$.'
+    correct: true
+  why: 'For $0 < x < 1$: $x^3 < x^2 < x < x^{1/2} < x^{1/3}$, all below 1. Exponent smaller, value closer to 1.'
+  status: draft
+- id: gq4.q08
+  concepts:
+  - gq.negative-base-parity
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $(-2)^5 + (-2)^4 - (-2)^3$?
+  options:
+  - text: '$-40$'
+    why: 'This takes $(-2)^4$ as $-16$: $-32 - 16 + 8$. An even power of a negative number is positive.'
+    misconception: gq.negative-base-parity#even-power-negative
+  - text: '$-24$'
+    why: 'This gets each power right but subtracts $(-2)^3$ as if it were $+8$: $-32 + 16 - 8$. Minus a negative is a plus.'
+    misconception: gq.negative-base-parity#double-negative
+  - text: '$-8$'
+    why: 'Correct. $-32 + 16 - (-8) = -32 + 16 + 8 = -8$.'
+    correct: true
+  - text: '8'
+    why: 'This swaps the parity rule, making odd powers positive and even powers negative: $32 - 16 - 8$.'
+    misconception: gq.negative-base-parity#parity-swapped
+  - text: '40'
+    why: 'This drops the signs inside the brackets: $32 + 16 - 8$.'
+    misconception: gq.negative-base-parity#sign-ignored
+  why: 'Odd powers of $-2$ are negative, even powers positive: $-32 + 16 + 8 = -8$.'
+  status: draft
+- id: gq4.q09
+  concepts:
+  - gq.common-base
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $4^{x + 1} = 8^{x - 1}$, what is the value of $x$?
+  options:
+  - text: '$-1$'
+    why: 'This expands $3(x - 1)$ as $3x + 3$: $2x + 2 = 3x + 3$. Check: $4^0 = 1$ but $8^{-2} = \frac{1}{64}$.'
+  - text: '2'
+    why: 'This writes $4^{x+1}$ as $2^{2x + 1}$, multiplying only the $x$ by 2: $2x + 1 = 3x - 1$. The whole exponent is multiplied.'
+    misconception: gq.common-base#partial-rewrite
+  - text: '3'
+    why: 'This uses $8 = 2^4$: $2x + 2 = 4x - 4$. But $8 = 2^3$.'
+    misconception: gq.common-base#wrong-power
+  - text: '5'
+    why: 'Correct. $2^{2(x + 1)} = 2^{3(x - 1)}$, so $2x + 2 = 3x - 3$ and $x = 5$. Check: $4^6 = 2^{12} = 8^4$.'
+    correct: true
+  - text: '7'
+    why: 'Check: $4^8 = 2^{16}$ but $8^6 = 2^{18}$. Not equal.'
+  why: 'Rewrite both sides in base 2 and equate the full exponents: $2(x + 1) = 3(x - 1)$, so $x = 5$.'
+  status: draft
+- id: gq4.q10
+  concepts:
+  - gq.even-and-odd-roots
+  - gq.sqrt-of-square
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x = -7$, what is the value of $\sqrt{x^2} + \sqrt[3]{x^3}$?
+  options:
+  - text: '$-14$'
+    why: 'This takes $\sqrt{x^2} = x$. The square root sign gives the non-negative root: $\sqrt{49} = 7$.'
+    misconception: gq.sqrt-of-square#root-of-square-is-x
+  - text: '$-7$'
+    why: 'This is only the cube root term. The square root term adds 7.'
+  - text: '0'
+    why: 'Correct. $\sqrt{x^2} = |x| = 7$ and $\sqrt[3]{x^3} = x = -7$.'
+    correct: true
+  - text: '7'
+    why: 'This is only the square root term. The cube root of $-343$ is $-7$ and must be added.'
+  - text: '14'
+    why: 'This makes the cube root positive too. Odd roots keep the sign: $\sqrt[3]{-343} = -7$.'
+    misconception: gq.even-and-odd-roots#odd-root-abs
+  why: 'Even roots return $|x|$; odd roots return $x$. So $7 + (-7) = 0$.'
+  status: draft
+- id: gq4.q11
+  concepts:
+  - gq.powers-of-ten
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $\dfrac{(4 \times 10^{-3})(6 \times 10^{5})}{8 \times 10^{-2}}$?
+  options:
+  - text: '0.0003'
+    why: 'This subtracts the exponents the wrong way round: $10^{-2 - 2}$ instead of $10^{2 - (-2)}$.'
+    misconception: gq.powers-of-ten#wrong-direction
+  - text: '3'
+    why: 'This divides by $10^{2}$ instead of $10^{-2}$, so the powers cancel. Dividing by $10^{-2}$ multiplies by 100.'
+    misconception: gq.powers-of-ten#wrong-direction
+  - text: '300'
+    why: 'This ignores the $10^{-2}$ in the denominator: $3 \times 10^2$.'
+    misconception: gq.powers-of-ten#ignore-denominator
+  - text: 30,000
+    why: 'Correct. The numbers give $\frac{4 \cdot 6}{8} = 3$ and the powers $10^{-3 + 5 - (-2)} = 10^4$.'
+    correct: true
+  - text: 3,000,000
+    why: 'This drops every minus sign: $10^{3 + 5 - 2} = 10^6$.'
+    misconception: gq.powers-of-ten#drop-minus
+  why: 'Handle the numbers and the powers of 10 separately: $3 \times 10^{-3 + 5 + 2} = 3 \times 10^4$.'
+  status: draft
+- id: gq4.q12
+  concepts:
+  - gq.sum-of-powers
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $\dfrac{2^{20} + 2^{22}}{2^{19}}$?
+  options:
+  - text: '2'
+    why: 'This divides only the first term: $2^{20} / 2^{19}$. Both terms of the sum are divided.'
+  - text: '5'
+    why: 'This factors $2^{20}(1 + 4)$ correctly but then cancels $2^{20}$ against $2^{19}$ as if they were equal. $2^{20} / 2^{19} = 2$.'
+    misconception: gq.sum-of-powers#lost-factor
+  - text: '8'
+    why: 'This divides only the second term: $2^{22} / 2^{19}$.'
+  - text: '10'
+    why: 'Correct. $2^{20} + 2^{22} = 2^{20}(1 + 4) = 5 \cdot 2^{20}$, and $5 \cdot 2^{20} / 2^{19} = 10$.'
+    correct: true
+  - text: $2^{23}$
+    why: 'This adds the exponents of a sum, $2^{42}$, then divides. Exponents add only in products.'
+    misconception: gq.sum-of-powers#add-exponents
+  why: 'Factor out the smallest power: $2^{20}(1 + 2^2) = 5 \cdot 2^{20}$. Dividing by $2^{19}$ leaves $5 \cdot 2 = 10$.'
+  status: draft
+- id: gq4.q13
+  concepts:
+  - gq.sum-of-powers
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $\dfrac{3^{15} - 3^{13}}{3^{12} + 3^{11}}$?
+  options:
+  - text: '4.5'
+    why: 'This factors the numerator as $3^{13}(3 - 1)$. The gap between 15 and 13 is two, so the bracket is $3^2 - 1 = 8$.'
+    misconception: gq.sum-of-powers#wrong-bracket
+  - text: '9'
+    why: 'This keeps $3^{13} / 3^{11} = 9$ and drops the brackets $\frac{8}{4} = 2$.'
+    misconception: gq.sum-of-powers#lost-factor
+  - text: '18'
+    why: 'Correct. $\frac{3^{13}(9 - 1)}{3^{11}(3 + 1)} = 9 \cdot \frac{8}{4} = 18$.'
+    correct: true
+  - text: '27'
+    why: 'This cancels the leading terms, $3^{15} / 3^{12}$, as if the other terms did not matter. They are a ninth and a third of the leading terms, not negligible.'
+    misconception: gq.sum-of-powers#cancel-termwise
+  - text: '72'
+    why: 'This factors the numerator correctly but forgets the bracket $3 + 1 = 4$ in the denominator: $9 \cdot 8$.'
+    misconception: gq.sum-of-powers#lost-factor
+  why: 'Factor the smallest power out of each line: numerator $3^{13} \cdot 8$, denominator $3^{11} \cdot 4$. Result $9 \cdot 2 = 18$.'
+  status: draft
+- id: gq4.q14
+  concepts:
+  - gq.fractional-exponents
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x > 0$ and $x^{3/2} = 64$, what is the value of $x$?
+  options:
+  - text: '4'
+    why: 'This takes the cube root of 64 and stops. $x = 64^{2/3}$ needs the square of that root too: $4^2 = 16$.'
+    misconception: gq.fractional-exponents#root-power-confusion
+  - text: '16'
+    why: 'Correct. Raise both sides to the power $\frac{2}{3}$: $x = 64^{2/3} = 4^2 = 16$. Check: $16^{3/2} = 4^3 = 64$.'
+    correct: true
+  - text: $\frac{128}{3}$
+    why: 'This divides 64 by $\frac{3}{2}$, treating the exponent as a coefficient.'
+    misconception: gq.fractional-exponents#multiply-base
+  - text: '96'
+    why: 'This multiplies 64 by $\frac{3}{2}$. An exponent is not a factor.'
+    misconception: gq.fractional-exponents#multiply-base
+  - text: '512'
+    why: 'This raises 64 to the power $\frac{3}{2}$ instead of the reciprocal power $\frac{2}{3}$.'
+    misconception: gq.fractional-exponents#inverse-exponent
+  why: 'Undo a power with its reciprocal: $x = 64^{2/3} = (\sqrt[3]{64})^2 = 16$.'
+  status: draft
+- id: gq4.q15
+  concepts:
+  - gq.comparing-powers
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following is greatest?
+  options:
+  - text: $10^{15}$
+    why: 'As a fifth power, $10^{15} = (10^3)^5 = 1000^5$, the smallest of the five. The largest base does not win.'
+    misconception: gq.comparing-powers#bigger-base-wins
+  - text: $6^{20}$
+    why: '$6^{20} = (6^4)^5 = 1296^5$.'
+  - text: $5^{25}$
+    why: '$5^{25} = (5^5)^5 = 3125^5$.'
+  - text: $2^{60}$
+    why: '$2^{60} = (2^{12})^5 = 4096^5$. The largest exponent does not win either.'
+    misconception: gq.comparing-powers#bigger-exponent-wins
+  - text: $3^{40}$
+    why: 'Correct. $3^{40} = (3^8)^5 = 6561^5$, the largest of the five.'
+    correct: true
+  why: 'The exponents share the factor 5, so compare the fifth roots: $1000$, $1296$, $3125$, $4096$, $6561$.'
+  status: draft
+- id: gq4.q16
+  concepts:
+  - gq.rationalising
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following is equal to $\dfrac{4}{\sqrt{7} - \sqrt{3}}$?
+  options:
+  - text: $\sqrt{7} - \sqrt{3}$
+    why: 'This keeps the original minus sign. Multiplying by the conjugate $\sqrt{7} + \sqrt{3}$ puts a plus in the numerator.'
+    misconception: gq.rationalising#conjugate-sign
+  - text: $\frac{\sqrt{7} + \sqrt{3}}{4}$
+    why: 'This squares the denominator twice, getting $(7 - 3)^2 = 16$. The conjugate product is $7 - 3 = 4$.'
+    misconception: gq.rationalising#denominator-squared
+  - text: '2'
+    why: 'This treats $\sqrt{7} - \sqrt{3}$ as $\sqrt{7 - 3} = 2$. Roots do not subtract that way.'
+    misconception: gq.radical-arithmetic#sqrt-of-sum
+  - text: $\sqrt{7} + \sqrt{3}$
+    why: 'Correct. $\frac{4(\sqrt{7} + \sqrt{3})}{(\sqrt{7} - \sqrt{3})(\sqrt{7} + \sqrt{3})} = \frac{4(\sqrt{7} + \sqrt{3})}{4}$.'
+    correct: true
+  - text: $4(\sqrt{7} + \sqrt{3})$
+    why: 'This multiplies by the conjugate on top and forgets that the denominator became 4.'
+    misconception: gq.rationalising#forget-divide
+  why: 'Multiply by the conjugate: the denominator becomes $7 - 3 = 4$, which cancels the 4 on top.'
+  status: draft
+- id: gq4.q17
+  concepts:
+  - gq.fractional-exponents
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following is equal to $\sqrt{2\sqrt{2\sqrt{2}}}$?
+  options:
+  - text: $2^{1/8}$
+    why: 'This multiplies the three halves, $\frac{1}{2} \cdot \frac{1}{2} \cdot \frac{1}{2}$. That would be $\sqrt{\sqrt{\sqrt{2}}}$, with no 2 outside each inner root.'
+    misconception: gq.fractional-exponents#nested-multiply
+  - text: $2^{3/4}$
+    why: 'This stops after two levels, $\frac{1}{2} + \frac{1}{4}$. The innermost 2 contributes another $\frac{1}{8}$.'
+  - text: $2^{7/8}$
+    why: 'Correct. From the outside in, the three 2s carry exponents $\frac{1}{2}$, $\frac{1}{4}$ and $\frac{1}{8}$, which add to $\frac{7}{8}$.'
+    correct: true
+  - text: '2'
+    why: 'An infinite nest of this kind tends to 2, but three levels stop short: the exponent is $\frac{7}{8}$, not 1.'
+  - text: $2^{3/2}$
+    why: 'This gives every 2 the exponent $\frac{1}{2}$. Each deeper 2 sits under one more square root, so its exponent halves again.'
+    misconception: gq.fractional-exponents#nested-add
+  why: 'Work from the inside: $2\sqrt{2} = 2^{3/2}$, then $2 \cdot 2^{3/4} = 2^{7/4}$, then the outer root gives $2^{7/8}$.'
+  status: draft
+- id: gq4.q18
+  concepts:
+  - gq.comparing-powers
+  - gq.fractional-exponents
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following is greatest?
+  options:
+  - text: $\sqrt[12]{400}$
+    why: 'Raised to the 12th power it gives 400, the smallest. The large radicand is outweighed by the large index.'
+    misconception: gq.comparing-powers#bigger-base-wins
+  - text: $\sqrt[4]{8}$
+    why: 'Raised to the 12th power: $8^3 = 512$.'
+  - text: $\sqrt[3]{5}$
+    why: 'Raised to the 12th power: $5^4 = 625$.'
+  - text: $\sqrt{3}$
+    why: 'Raised to the 12th power: $3^6 = 729$. A small index alone does not make it the largest.'
+    misconception: gq.comparing-powers#index-only
+  - text: $\sqrt[6]{30}$
+    why: 'Correct. Raised to the 12th power: $30^2 = 900$, the largest.'
+    correct: true
+  why: 'Raise all five to the LCM of the indices, 12: 400, 512, 625, 729, 900. Raising positive numbers to a positive power keeps their order.'
+  status: draft
+- id: gq4.q19
+  concepts:
+  - gq.fractional-exponents
+  - gq.exponent-rules
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x > 0$, which of the following is equal to $\dfrac{\sqrt{x^3} \cdot \sqrt[3]{x^2}}{x^{1/6}}$?
+  options:
+  - text: $x^{5/6}$
+    why: 'This multiplies the exponents of the two factors, $\frac{3}{2} \cdot \frac{2}{3} = 1$, then subtracts $\frac{1}{6}$. A product adds exponents.'
+    misconception: gq.exponent-rules#multiply-exponents
+  - text: $x$
+    why: 'Check with $x = 64$: the expression is $512 \cdot 16 / 2 = 4096 = 64^2$, not 64.'
+  - text: $x^{2}$
+    why: 'Correct. $\frac{3}{2} + \frac{2}{3} - \frac{1}{6} = \frac{9 + 4 - 1}{6} = 2$.'
+    correct: true
+  - text: $x^{13/6}$
+    why: 'This adds $\frac{3}{2} + \frac{2}{3}$ and forgets to divide by $x^{1/6}$.'
+  - text: $x^{7/3}$
+    why: 'This adds the denominator exponent instead of subtracting it: $\frac{9 + 4 + 1}{6} = \frac{7}{3}$.'
+    misconception: gq.exponent-rules#quotient-direction
+  why: 'Convert every root to a fractional exponent, then add and subtract over the common denominator 6: $\frac{9}{6} + \frac{4}{6} - \frac{1}{6} = 2$.'
+  status: draft
+- id: gq4.q20
+  concepts:
+  - gq.negative-exponents
+  - gq.special-products
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x$ and $y$ are nonzero and $x \ne y$, which of the following is equal to $\dfrac{x^{-2} - y^{-2}}{x^{-1} - y^{-1}}$?
+  options:
+  - text: $x + y$
+    why: 'This treats the negative exponents as positive: $\frac{x^2 - y^2}{x - y} = x + y$.'
+    misconception: gq.negative-exponents#ignore-sign
+  - text: $x - y$
+    why: 'Check with $x = 1$, $y = 2$: the expression is $\frac{1 - 1/4}{1 - 1/2} = \frac{3}{2}$, not $-1$.'
+  - text: $\frac{x + y}{xy}$
+    why: 'Correct. With $a = \frac{1}{x}$ and $b = \frac{1}{y}$, the expression is $\frac{a^2 - b^2}{a - b} = a + b = \frac{1}{x} + \frac{1}{y} = \frac{x + y}{xy}$.'
+    correct: true
+  - text: $\frac{x - y}{xy}$
+    why: 'This factors $a^2 - b^2$ with the wrong sign in one bracket. The factor that survives is $a + b$, not $a - b$.'
+  - text: $\frac{xy}{x + y}$
+    why: 'This is the reciprocal of the answer. A negative exponent flips one factor, not the whole result.'
+    misconception: gq.negative-exponents#flip-whole
+  why: 'Substitute $a = x^{-1}$, $b = y^{-1}$: a difference of squares over $a - b$ leaves $a + b = \frac{x + y}{xy}$.'
+  status: draft
+- id: gq4.q21
+  concepts:
+  - gq.powers-between-0-and-1
+  - gq.negative-base-parity
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $-1 < x < 0$, which of the following lists the four numbers in increasing order?
+  options:
+  - text: $\frac{1}{x} < x < x^3 < x^2$
+    why: 'Correct. With $x = -\frac{1}{2}$: $-2 < -0.5 < -0.125 < 0.25$. The cube keeps the sign but moves toward 0; the square is positive; the reciprocal is below $-1$.'
+    correct: true
+  - text: $x < x^3 < x^2 < \frac{1}{x}$
+    why: 'This treats $\frac{1}{x}$ as large and positive, as it is for $0 < x < 1$. For negative $x$ the reciprocal is below $-1$.'
+    misconception: gq.powers-between-0-and-1#positive-only
+  - text: $x^3 < x^2 < x < \frac{1}{x}$
+    why: 'This is the order for $0 < x < 1$. Here $x$ and $x^3$ are negative, so $x^2$ cannot sit between them.'
+    misconception: gq.powers-between-0-and-1#positive-only
+  - text: $x^3 < x < \frac{1}{x} < x^2$
+    why: 'This assumes the cube is the most negative. For $-1 < x < 0$, $|x^3| < |x|$, so $x^3$ is closer to 0 than $x$.'
+    misconception: gq.powers-between-0-and-1#negative-fraction-order
+  - text: $\frac{1}{x} < x^3 < x < x^2$
+    why: 'This puts $x^3$ below $x$. With $x = -\frac{1}{2}$, $x^3 = -0.125$ is greater than $-0.5$.'
+    misconception: gq.powers-between-0-and-1#negative-fraction-order
+  why: 'Pick $x = -\frac{1}{2}$ and compute: $\frac{1}{x} = -2$, $x = -0.5$, $x^3 = -0.125$, $x^2 = 0.25$. Each pair keeps its order for every $x$ in the interval.'
+  status: draft
+- id: gq4.q22
+  concepts:
+  - gq.prime-base-rewrite
+  - gq.exponent-rules
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $\dfrac{6^8 \cdot 10^3}{15^4 \cdot 4^5}$?
+  options:
+  - text: $\frac{2}{5}$
+    why: 'This drops the $3^4$ left over from $\frac{3^8}{3^4}$, as if the threes cancelled completely.'
+  - text: $\frac{162}{5}$
+    why: 'Correct. Twos: $8 + 3 - 10 = 1$. Threes: $8 - 4 = 4$. Fives: $3 - 4 = -1$. So $\frac{2 \cdot 81}{5}$.'
+    correct: true
+  - text: '162'
+    why: 'This forgets the fives: $10^3$ brings $5^3$ and $15^4$ brings $5^4$, leaving one 5 in the denominator.'
+  - text: $\frac{1296}{5}$
+    why: 'This writes $4^5$ as $2^7$, adding the exponents. $4^5 = (2^2)^5 = 2^{10}$.'
+    misconception: gq.power-of-power#add-instead-of-multiply
+  - text: '810'
+    why: 'This puts the leftover 5 in the numerator. $5^3 / 5^4 = 5^{-1}$.'
+    misconception: gq.exponent-rules#quotient-direction
+  why: 'Split every base into primes and count each prime: $2^{11 - 10} \cdot 3^{8 - 4} \cdot 5^{3 - 4} = \frac{162}{5}$.'
+  status: draft
+- id: gq4.q23
+  concepts:
+  - gq.exponent-inequalities
+  - gq.common-base
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the smallest integer $n$ for which $\left(\frac{1}{8}\right)^n < 16^{-7}$?
+  options:
+  - text: '4'
+    why: 'This writes $16^{-7}$ as $2^{-11}$, adding 4 and 7. $16^{-7} = (2^4)^{-7} = 2^{-28}$.'
+    misconception: gq.power-of-power#add-instead-of-multiply
+  - text: '8'
+    why: 'This compares the exponents $n$ and 7 directly, though the bases 8 and 16 differ.'
+    misconception: gq.common-base#equate-different-bases
+  - text: '9'
+    why: '$\left(\frac{1}{8}\right)^9 = 2^{-27}$, which is still larger than $2^{-28}$. The boundary needs $3n > 28$.'
+    misconception: gq.exponent-inequalities#boundary
+  - text: '10'
+    why: 'Correct. $2^{-3n} < 2^{-28}$ means $-3n < -28$, so $n > 9\frac{1}{3}$. The smallest integer is 10.'
+    correct: true
+  - text: '28'
+    why: '28 is the exponent in $2^{-28}$, not the value of $n$. Already at $n = 10$ the left side is $2^{-30}$, below $2^{-28}$.'
+    misconception: gq.common-base#equate-different-bases
+  why: 'Base 2 on both sides: $2^{-3n} < 2^{-28}$. With base above 1, compare exponents: $-3n < -28$, so $n > 9.33$ and $n = 10$.'
+  status: draft
+- id: gq4.q24
+  concepts:
+  - gq.exponent-substitution
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the sum of all values of $x$ that satisfy $x - 5\sqrt{x} + 6 = 0$?
+  options:
+  - text: '5'
+    why: 'This is the sum of the values of $\sqrt{x}$, 2 and 3. The question asks for $x$.'
+    misconception: gq.exponent-substitution#answer-u
+  - text: '6'
+    why: 'This is the product of the values of $\sqrt{x}$. The question asks for the sum of the values of $x$.'
+    misconception: gq.exponent-substitution#answer-u
+  - text: '13'
+    why: 'Correct. With $u = \sqrt{x}$: $u^2 - 5u + 6 = 0$, so $u = 2$ or 3 and $x = 4$ or 9. Both check.'
+    correct: true
+  - text: '25'
+    why: 'This squares the sum of the roots, $(2 + 3)^2$. The sum of the squares is $4 + 9$.'
+    misconception: gq.special-products#square-of-sum
+  - text: '36'
+    why: 'This is the product of the two solutions, $4 \cdot 9$, not their sum.'
+    misconception: gq.answer-the-question#intermediate-value
+  why: 'Set $u = \sqrt{x} \ge 0$. Then $(u - 2)(u - 3) = 0$, $x = 4$ or $x = 9$, sum 13. Check: $4 - 10 + 6 = 0$ and $9 - 15 + 6 = 0$.'
+  status: draft
+- id: gq4.q25
+  concepts:
+  - gq.exponent-inequalities
+  - gq.special-products
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: For how many positive integers $n$ is $\sqrt{n}$ greater than 7.5 and less than 8.2?
+  options:
+  - text: '1'
+    why: This counts only the perfect square 64. $\sqrt{n}$ need not be an integer.
+  - text: '8'
+    why: 'This squares 8.2 as $64 + 0.04 = 64.04$, dropping the middle term $2 \cdot 8 \cdot 0.2$. Then it counts 57 to 64.'
+    misconception: gq.special-products#square-of-sum
+  - text: '11'
+    why: 'Correct. Square the bounds: $56.25 < n < 67.24$, so $n = 57, \ldots, 67$, which is 11 integers.'
+    correct: true
+  - text: '12'
+    why: 'This rounds $7.5^2 = 56.25$ down to 56 and includes it. $\sqrt{56} \approx 7.48$ is below 7.5.'
+    misconception: gq.exponent-inequalities#boundary
+  - text: '15'
+    why: 'This squares both bounds without the middle term: $49.25$ and $64.04$, giving 50 to 64.'
+    misconception: gq.special-products#square-of-sum
+  why: 'Squaring positive numbers keeps the order: $7.5^2 = 56.25$ and $8.2^2 = 67.24$. Count 57 to 67: $67 - 57 + 1 = 11$.'
+  status: draft
+- id: gq4.q26
+  concepts:
+  - gq.digits-of-powers
+  - gq.prime-base-rewrite
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many digits does the integer $4^{12} \cdot 5^{20}$ have?
+  options:
+  - text: '20'
+    why: 'This counts only the zeros of $10^{20}$. The leftover 16 adds two leading digits.'
+    misconception: gq.digits-of-powers#count-zeros-only
+  - text: '21'
+    why: 'This treats $10^{20}$ as having 20 digits and the 16 in front as one more. $10^{20}$ alone has 21 digits, and 16 has two.'
+    misconception: gq.digits-of-powers#count-zeros-only
+  - text: '22'
+    why: 'Correct. $4^{12} \cdot 5^{20} = 2^{24} \cdot 5^{20} = 2^4 \cdot 10^{20} = 16$ followed by 20 zeros.'
+    correct: true
+  - text: '23'
+    why: 'This would be the count for $10^{22}$. Only 20 fives are available to pair with the 24 twos.'
+  - text: '32'
+    why: 'This adds the exponents 12 and 20. The number of digits depends on how many 10s form, not on the exponents.'
+    misconception: gq.digits-of-powers#count-exponents
+  why: 'Pair twos with fives to make tens: $2^{24} 5^{20} = 2^4 \cdot 10^{20} = 16 \times 10^{20}$, which has $2 + 20 = 22$ digits.'
+  status: draft
+- id: gq4.q27
+  concepts:
+  - gq.digits-of-powers
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the sum of the digits of $2^{30} \cdot 5^{27} - 1$?
+  options:
+  - text: '243'
+    why: 'This counts the 27 nines and forgets the leading 7.'
+    misconception: gq.digits-of-powers#nines-count
+  - text: '250'
+    why: 'Correct. $2^{30} 5^{27} = 8 \cdot 10^{27}$. Subtracting 1 gives 7 followed by 27 nines: $7 + 27 \cdot 9 = 250$.'
+    correct: true
+  - text: '252'
+    why: 'This treats the number as $10^{28} - 1$, 28 nines. The leading 8 becomes 7, not a 9.'
+    misconception: gq.digits-of-powers#nines-count
+  - text: '259'
+    why: 'This keeps the 7 but counts 28 nines. $8 \cdot 10^{27}$ has 27 zeros, so 27 nines appear.'
+    misconception: gq.digits-of-powers#nines-count
+  - text: '270'
+    why: 'This uses the exponent 30 for the count of nines. Only 27 tens form; the three extra twos make the 8.'
+    misconception: gq.digits-of-powers#nines-count
+  why: 'Pair 27 twos with 27 fives: $8 \cdot 10^{27} - 1 = 7\underbrace{99\ldots9}_{27}$. Digit sum $7 + 243 = 250$.'
+  status: draft
+- id: gq4.q28
+  concepts:
+  - gq.sum-of-powers
+  - gq.common-base
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the greatest prime factor of $4^{17} - 2^{28}$?
+  options:
+  - text: '2'
+    why: 'A difference of two powers of 2 is not a power of 2. The bracket left after factoring, $2^6 - 1 = 63$, brings odd primes.'
+    misconception: gq.sum-of-powers#cancel-termwise
+  - text: '3'
+    why: '3 divides 63, but $63 = 3^2 \cdot 7$, and 7 is larger.'
+  - text: '7'
+    why: 'Correct. $4^{17} = 2^{34}$, so the number is $2^{28}(2^6 - 1) = 2^{28} \cdot 63 = 2^{28} \cdot 3^2 \cdot 7$.'
+    correct: true
+  - text: '31'
+    why: '31 is $2^5 - 1$, which would come from an exponent gap of 5. The gap is $34 - 28 = 6$.'
+    misconception: gq.power-of-power#add-instead-of-multiply
+  - text: '63'
+    why: '63 is the bracket $2^6 - 1$, but it is not prime: $63 = 9 \cdot 7$.'
+  why: 'Common base, factor out the smaller power, factor the bracket: $2^{28}(64 - 1) = 2^{28} \cdot 3^2 \cdot 7$.'
+  status: draft
+- id: gq4.q29
+  concepts:
+  - gq.negative-base-parity
+  - gq.even-and-odd-roots
+  - gq.negative-exponents
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x^6 = 64$ and $x^5 \cdot x^{-2} < 0$, what is the value of $x^{-2} + x^{-3}$?
+  options:
+  - text: '$-4$'
+    why: 'This uses $x^2 + x^3 = 4 - 8$, treating the negative exponents as positive.'
+    misconception: gq.negative-exponents#ignore-sign
+  - text: $-\frac{3}{8}$
+    why: 'This takes $(-2)^{-2}$ as $-\frac{1}{4}$. An even power of a negative number is positive.'
+    misconception: gq.negative-base-parity#even-power-negative
+  - text: $-\frac{1}{8}$
+    why: 'This swaps the signs: $-\frac{1}{4} + \frac{1}{8}$. The even power is positive and the odd power negative.'
+    misconception: gq.negative-base-parity#parity-swapped
+  - text: $\frac{1}{8}$
+    why: 'Correct. $x^6 = 64$ gives $x = \pm 2$; $x^3 < 0$ picks $x = -2$. Then $\frac{1}{4} - \frac{1}{8} = \frac{1}{8}$.'
+    correct: true
+  - text: $\frac{3}{8}$
+    why: 'This uses $x = 2$ and ignores the condition $x^3 < 0$, which rules it out.'
+    misconception: gq.even-and-odd-roots#missing-negative
+  why: 'An even power has two real roots, $\pm 2$. The second condition simplifies to $x^3 < 0$, so $x = -2$: $\frac{1}{4} + \left(-\frac{1}{8}\right) = \frac{1}{8}$.'
+  status: draft
+- id: gq4.q30
+  concepts:
+  - gq.powers-between-0-and-1
+  - gq.test-cases
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x^3 < x^2$, which of the following must be true?
+  options:
+  - text: $x < 0$
+    why: '$x = \frac{1}{2}$ satisfies $x^3 < x^2$ ($\frac{1}{8} < \frac{1}{4}$) and is positive.'
+    misconception: gq.test-cases#one-case-proof
+  - text: $0 < x < 1$
+    why: '$x = -1$ satisfies $-1 < 1$ and is negative. Fractions are not the only solutions.'
+    misconception: gq.powers-between-0-and-1#positive-only
+  - text: $x < 1$
+    why: 'Correct. $x^2 - x^3 = x^2(1 - x) > 0$ needs $x \ne 0$ and $x < 1$. Every solution is below 1.'
+    correct: true
+  - text: $x^2 < 1$
+    why: '$x = -2$ satisfies $-8 < 4$, but $x^2 = 4$.'
+    misconception: gq.powers-between-0-and-1#positive-only
+  - text: $x^4 < x^3$
+    why: '$x = -1$ satisfies the stem, but $x^4 = 1$ is not less than $x^3 = -1$.'
+    misconception: gq.test-cases#one-case-proof
+  why: 'Factor rather than divide: $x^2(1 - x) > 0$ holds for all $x < 1$ except 0. Test a positive fraction, a negative number and a large negative number against each option.'
+  status: draft
+- id: gq4.q31
+  concepts:
+  - gq.nested-radicals
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $\sqrt{5 + 2\sqrt{6}} - \sqrt{5 - 2\sqrt{6}}$?
+  options:
+  - text: '0'
+    why: 'The two radicands differ, $5 + 2\sqrt{6} > 5 - 2\sqrt{6}$, so the difference of their roots is positive.'
+  - text: '2'
+    why: 'Check by squaring: $2^2 = 4$, but the square of the expression is $10 - 2\sqrt{25 - 24} = 8$.'
+  - text: $2\sqrt{2}$
+    why: 'Correct. $5 \pm 2\sqrt{6} = (\sqrt{3} \pm \sqrt{2})^2$, so the value is $(\sqrt{3} + \sqrt{2}) - (\sqrt{3} - \sqrt{2}) = 2\sqrt{2}$.'
+    correct: true
+  - text: $\sqrt{10}$
+    why: 'This squares the expression and drops the cross term $-2\sqrt{(5 + 2\sqrt{6})(5 - 2\sqrt{6})} = -2$.'
+    misconception: gq.nested-radicals#drop-cross-term
+  - text: $2\sqrt{3}$
+    why: 'This is the sum of the two roots, $(\sqrt{3} + \sqrt{2}) + (\sqrt{3} - \sqrt{2})$. The question asks for the difference.'
+    misconception: gq.nested-radicals#sum-for-difference
+  why: 'Either denest ($5 + 2\sqrt{6} = (\sqrt{3} + \sqrt{2})^2$) or square: $x^2 = 10 - 2\sqrt{1} = 8$, and $x > 0$, so $x = 2\sqrt{2}$.'
+  status: draft
+- id: gq4.q32
+  concepts:
+  - gq.even-and-odd-roots
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the product of all real numbers $x$ such that $\sqrt[3]{x^2} = 16$?
+  options:
+  - text: '$-4096$'
+    why: 'Correct. $x^2 = 16^3 = 4096$, so $x = 64$ or $x = -64$, and their product is $-4096$.'
+    correct: true
+  - text: '$-64$'
+    why: 'This keeps only the negative solution. $x = 64$ also works, since $\sqrt[3]{64^2} = 16$.'
+  - text: '0'
+    why: 'This is the sum of the two solutions, $64 + (-64)$. The question asks for the product.'
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '64'
+    why: 'This finds only $x = 64$. Because $x$ is squared under the root, $x = -64$ works too.'
+    misconception: gq.even-and-odd-roots#missing-negative
+  - text: '4096'
+    why: 'This multiplies 64 by itself, counting the positive solution twice. The second solution is $-64$.'
+    misconception: gq.even-and-odd-roots#missing-negative
+  why: 'Cube both sides: $x^2 = 4096$. An even power has two real roots, $\pm 64$. Product $-4096$.'
+  status: draft
+- id: gq4.q33
+  concepts:
+  - gq.linked-exponents
+  - gq.power-of-power
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $2^a = 3$ and $3^b = 16$, what is the value of $ab$?
+  options:
+  - text: '2'
+    why: '$ab = 2$ would give $2^{ab} = 4$. But $2^{ab} = (2^a)^b = 3^b = 16$.'
+  - text: '3'
+    why: '$ab = 3$ would give $2^{ab} = 8$, not 16.'
+  - text: '4'
+    why: 'Correct. $2^{ab} = (2^a)^b = 3^b = 16 = 2^4$, so $ab = 4$.'
+    correct: true
+  - text: '8'
+    why: '$ab = 8$ would give $2^{ab} = 256$, not 16.'
+  - text: '16'
+    why: 'This is the value of $2^{ab}$, not of $ab$.'
+    misconception: gq.linked-exponents#answer-the-power
+  why: 'Chain the equations through a power of a power: $2^{ab} = (2^a)^b = 3^b = 16$. No logarithms needed.'
+  status: draft
+- id: gq4.q34
+  concepts:
+  - gq.perfect-powers
+  - gq.negative-base-parity
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x$ and $y$ are integers, $y > 0$, and $x^y = 4^6$, how many ordered pairs $(x, y)$ are possible?
+  options:
+  - text: '4'
+    why: 'This counts only the pairs with a negative $x$ (even $y$: 2, 4, 6, 12). The positive bases add six more.'
+  - text: '6'
+    why: 'This counts the positive bases only, one for each divisor $y$ of 12. For even $y$, $-x$ works as well.'
+    misconception: gq.perfect-powers#forget-negative-base
+  - text: '10'
+    why: 'Correct. $4^6 = 2^{12}$, so $x = \pm 2^{12/y}$ with $y$ dividing 12: six positive bases, plus negative bases for $y = 2, 4, 6, 12$.'
+    correct: true
+  - text: '12'
+    why: 'This adds a negative base for every $y$. For odd $y$ (1 and 3), a negative base gives a negative result.'
+    misconception: gq.negative-base-parity#sign-ignored
+  - text: '13'
+    why: 'This counts the divisors of $2^{12}$. A pair needs $y$ to divide the exponent 12, not $x$ to divide 4096.'
+    misconception: gq.perfect-powers#count-divisors
+  why: 'Write $4^6 = 2^{12}$. Each divisor $y$ of 12 (1, 2, 3, 4, 6, 12) gives $x = 2^{12/y}$; the four even $y$ also allow $x = -2^{12/y}$. Total $6 + 4 = 10$.'
+  status: draft
+- id: gq4.q35
+  concepts:
+  - gq.rationalising
+  - gq.comparing-powers
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $a = \sqrt{11} - \sqrt{10}$, $b = \sqrt{10} - 3$ and $c = \sqrt{12} - \sqrt{11}$, which of the following is true?
+  options:
+  - text: $a < b < c$
+    why: 'This assumes the gaps between consecutive square roots grow. They shrink, because $\sqrt{n + 1} - \sqrt{n} = \frac{1}{\sqrt{n + 1} + \sqrt{n}}$.'
+    misconception: gq.rationalising#gap-grows
+  - text: $c < a < b$
+    why: 'Correct. Each difference equals 1 over a sum of roots: $c = \frac{1}{\sqrt{12} + \sqrt{11}}$ has the largest denominator, $b = \frac{1}{\sqrt{10} + 3}$ the smallest.'
+    correct: true
+  - text: $a < c < b$
+    why: '$c$ has the larger denominator $\sqrt{12} + \sqrt{11}$, so $c < a$, not $a < c$.'
+  - text: $b < a < c$
+    why: 'This reverses the order completely, as if the differences grew with $n$.'
+    misconception: gq.rationalising#gap-grows
+  - text: $c < b < a$
+    why: '$b = \frac{1}{\sqrt{10} + 3}$ has a smaller denominator than $a = \frac{1}{\sqrt{11} + \sqrt{10}}$, so $b > a$.'
+  why: 'Rationalise each difference: $\sqrt{n + 1} - \sqrt{n} = \frac{1}{\sqrt{n + 1} + \sqrt{n}}$. Larger $n$, larger denominator, smaller value: $c < a < b$.'
+  status: draft
+- id: gq4.q36
+  concepts:
+  - gq.nested-radicals
+  - gq.exponent-rules
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the value of $(\sqrt{5} + 2)^{10}(\sqrt{5} - 2)^{8}$?
+  options:
+  - text: '1'
+    why: 'Eight pairs give $1^8 = 1$, but two factors of $\sqrt{5} + 2$ are left unpaired.'
+  - text: '9'
+    why: 'This squares $\sqrt{5} + 2$ as $5 + 4$ and drops the middle term $2 \cdot 2\sqrt{5}$.'
+    misconception: gq.special-products#square-of-sum
+  - text: $9 + 2\sqrt{5}$
+    why: 'This keeps the middle term but without its factor 2: the middle term of $(\sqrt{5} + 2)^2$ is $2 \cdot \sqrt{5} \cdot 2 = 4\sqrt{5}$.'
+    misconception: gq.special-products#square-of-sum
+  - text: $9 + 4\sqrt{5}$
+    why: 'Correct. $(\sqrt{5} + 2)(\sqrt{5} - 2) = 5 - 4 = 1$, so the product is $1^8 (\sqrt{5} + 2)^2 = 9 + 4\sqrt{5}$.'
+    correct: true
+  - text: $(\sqrt{5} + 2)^{18}$
+    why: 'This adds exponents across different bases. Exponents add only when the bases are equal.'
+    misconception: gq.exponent-rules#multiply-bases
+  why: 'Split $(\sqrt{5} + 2)^{10}$ as $(\sqrt{5} + 2)^8(\sqrt{5} + 2)^2$, pair the eighth powers into $1^8$, and expand the square.'
+  status: draft
+- id: gq4.q37
+  concepts:
+  - gq.rationalising
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following is equal to $\dfrac{1}{\sqrt{2} + \sqrt{3} + \sqrt{5}}$?
+  options:
+  - text: $\frac{\sqrt{2} + \sqrt{3} - \sqrt{5}}{10}$
+    why: 'This takes the denominator after the conjugate as $2 + 3 + 5$. The product is $(\sqrt{2} + \sqrt{3})^2 - 5 = 2\sqrt{6}$.'
+    misconception: gq.radical-arithmetic#sqrt-of-sum
+  - text: $\frac{2\sqrt{3} + 3\sqrt{2} - \sqrt{30}}{12}$
+    why: 'Correct. Multiply by $\sqrt{2} + \sqrt{3} - \sqrt{5}$ to get $\frac{\sqrt{2} + \sqrt{3} - \sqrt{5}}{2\sqrt{6}}$, then by $\frac{\sqrt{6}}{\sqrt{6}}$: $\frac{\sqrt{12} + \sqrt{18} - \sqrt{30}}{12}$.'
+    correct: true
+  - text: $\frac{2\sqrt{3} + 3\sqrt{2} - \sqrt{30}}{6}$
+    why: 'This rationalises $2\sqrt{6}$ but divides by 6 instead of $2 \cdot 6 = 12$.'
+    misconception: gq.rationalising#forget-divide
+  - text: $\sqrt{2} + \sqrt{3} - \sqrt{5}$
+    why: 'This multiplies by the conjugate and assumes the denominator becomes 1. It becomes $2\sqrt{6}$.'
+    misconception: gq.rationalising#forget-divide
+  - text: $\frac{2\sqrt{3} + 3\sqrt{2} + \sqrt{30}}{12}$
+    why: 'The last sign is wrong. The conjugate step puts $-\sqrt{5}$ in the numerator, and $-\sqrt{5} \cdot \sqrt{6} = -\sqrt{30}$.'
+    misconception: gq.rationalising#conjugate-sign
+  why: 'Two rounds of conjugates: group as $(\sqrt{2} + \sqrt{3}) + \sqrt{5}$, multiply by $(\sqrt{2} + \sqrt{3}) - \sqrt{5}$ to get $2\sqrt{6}$ below, then clear $\sqrt{6}$. Estimate check: $\frac{1}{5.38} \approx 0.186$.'
+  status: draft
+- id: gq4.q38
+  concepts:
+  - gq.reciprocal-power-sums
+  - gq.special-products
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x > 0$ and $x^{1/2} + x^{-1/2} = 3$, what is the value of $x^2 + x^{-2}$?
+  options:
+  - text: '7'
+    why: 'This is $x + x^{-1}$, after one squaring. The question needs a second squaring.'
+    misconception: gq.reciprocal-power-sums#stop-early
+  - text: '9'
+    why: 'This squares 3 and forgets the cross term: $(x^{1/2} + x^{-1/2})^2 = x + 2 + x^{-1}$.'
+    misconception: gq.reciprocal-power-sums#forget-minus-two
+  - text: '47'
+    why: 'Correct. Squaring once: $x + 2 + x^{-1} = 9$, so $x + x^{-1} = 7$. Squaring again: $x^2 + 2 + x^{-2} = 49$, so 47.'
+    correct: true
+  - text: '49'
+    why: 'This is $7^2$; the cross term 2 must be subtracted again.'
+    misconception: gq.reciprocal-power-sums#forget-minus-two
+  - text: '81'
+    why: 'This raises 3 to the fourth power and never subtracts a cross term.'
+    misconception: gq.reciprocal-power-sums#forget-minus-two
+  why: 'Each squaring of $t + t^{-1}$ creates a cross term $2 \cdot t \cdot t^{-1} = 2$: $3 \to 9 - 2 = 7 \to 49 - 2 = 47$.'
+  status: draft
+- id: gq4.q39
+  concepts:
+  - gq.common-base
+  - gq.exponent-rules
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $3^x = 5$, what is the value of $9^{x + 1} + 27^{x/3}$?
+  options:
+  - text: '39'
+    why: 'This splits $9^{x + 1}$ into $9^x + 9 = 25 + 9$. A sum in the exponent is a product of powers: $9^x \cdot 9$.'
+    misconception: gq.exponent-rules#exponent-sum-as-sum
+  - text: '50'
+    why: 'This writes $9^{x + 1}$ as $9 \cdot 3^x = 45$. $9^x = (3^x)^2 = 25$, not $3^x$.'
+    misconception: gq.common-base#partial-rewrite
+  - text: '230'
+    why: 'Correct. $9^{x + 1} = 9 \cdot (3^x)^2 = 225$ and $27^{x/3} = 3^{3 \cdot x/3} = 3^x = 5$.'
+    correct: true
+  - text: '250'
+    why: 'This reads $27^{x/3}$ as $9^x$, dividing the base by 3. The exponent is divided, not the base: $27^{x/3} = 3^x$.'
+    misconception: gq.fractional-exponents#divide-base
+  - text: '350'
+    why: 'This takes $27^{x/3}$ as $(3^x)^3 = 125$, forgetting the division by 3 in the exponent.'
+    misconception: gq.common-base#wrong-power
+  why: 'Rewrite everything in powers of $3^x$: $9^{x + 1} = 9(3^x)^2 = 225$ and $27^{x/3} = 3^x = 5$. Total 230.'
+  status: draft
+- id: gq4.q40
+  concepts:
+  - gq.exponent-substitution
+  - gq.common-base
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the sum of all real solutions of $9^x - 4 \cdot 3^{x + 1} + 27 = 0$?
+  options:
+  - text: '1'
+    why: 'This is only the solution from $3^x = 3$. The other factor gives $3^x = 9$.'
+    misconception: gq.exponent-substitution#one-root-only
+  - text: '2'
+    why: 'This is only the solution from $3^x = 9$.'
+    misconception: gq.exponent-substitution#one-root-only
+  - text: '3'
+    why: 'Correct. With $u = 3^x$: $u^2 - 12u + 27 = 0$, so $u = 3$ or 9 and $x = 1$ or 2.'
+    correct: true
+  - text: '12'
+    why: 'This is the sum of the values of $u = 3^x$, not of $x$.'
+    misconception: gq.exponent-substitution#answer-u
+  - text: '27'
+    why: 'This is the product of the values of $u$, 3 and 9.'
+    misconception: gq.exponent-substitution#answer-u
+  why: '$9^x = (3^x)^2$ and $3^{x + 1} = 3 \cdot 3^x$, so the equation is $(u - 3)(u - 9) = 0$. Then $x = 1$ or $x = 2$, sum 3.'
+  status: draft

@@ -1,0 +1,230 @@
+- id: gv2.x01
+  concepts:
+  - gv.strengthen
+  - gv.weaken
+  - gv.alternative-cause
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Label options by direction
+  statement: 'Since a farmers'' market opened every Saturday in the main square of the town of Ourville, Saturday takings at the restaurants around the square have risen by 25 percent. The restaurant owners'' association concludes that the market has brought them more customers. Label each fact S (strengthens), W (weakens) or N (neutral), then pick the best strengthener. (a) Saturday takings at restaurants in other parts of town did not change. (b) A large office building opened beside the square in the same month, and its staff work on Saturdays. (c) The market sells mostly vegetables and cheese. (d) Many market stallholders eat lunch at the restaurants around the square.'
+  hints:
+  - State the conclusion in a few words, then list what else could raise Saturday takings by the square.
+  - A fact that is about the topic but does not change the likelihood of the conclusion is N.
+  steps:
+  - 'Safe method, step 1: conclusion: the market brought the restaurants more customers. Evidence: Saturday takings up 25 percent since it opened.'
+  - 'Step 2: gap: before and after with one cause named. Predict: another change near the square, or a town-wide rise.'
+  - 'Step 3: (a) other restaurants flat, so no town-wide rise: S. (b) new Saturday office staff next door is an alternative cause: W.'
+  - 'Step 4: (c) what the market sells does not change whether it brings customers: N. (d) stallholders eating at the restaurants are customers the market brought: S, but only a part of the rise.'
+  - 'Step 5: between the two S options, (a) removes a rival explanation for the whole rise, while (d) accounts for a small slice. Best strengthener: (a).'
+  result: (a) S, (b) W, (c) N, (d) S. The best strengthener is (a).
+  alternatives: 'Fast method: in causal arguments the strongest strengthener is usually a control group (comparable places without the cause did not change). Spot it, then confirm no option is a direct test such as random assignment.'
+  status: draft
+- id: gv2.x02
+  concepts:
+  - gv.evaluate
+  - gv.pre-existing-difference
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: The yes and no test
+  statement: 'A school district gave tablets to every pupil in six of its twelve primary schools. A year later, reading scores in those six schools were higher than in the other six. The district concludes that tablets improve reading. Run the yes and no test on each question and say which is most useful. (a) Were the six tablet schools chosen because their head teachers volunteered? (b) Do the pupils use the tablets at home as well as at school? (c) Did the tablet schools have higher reading scores than the other schools before the tablets arrived?'
+  hints:
+  - For each question, write what a "yes" does to the conclusion and what a "no" does.
+  steps:
+  - 'Safe method, step 1: conclusion: tablets improve reading. Gap: the two groups of schools may have differed before.'
+  - 'Step 2: (c) yes: the gap existed before, so tablets explain nothing; weakens. No: the groups started equal; strengthens. Opposite directions.'
+  - 'Step 3: (a) yes: volunteer heads may run stronger schools, which hints at a difference; no: less reason to suspect one. It points both ways, but only indirectly, since volunteering does not show scores differed.'
+  - 'Step 4: (b) yes or no, the tablets could still have helped; home use changes how, not whether. Same either way.'
+  - 'Step 5: (c) tests the gap directly; (a) tests a possible source of it. Most useful: (c).'
+  result: (c) is most useful; (a) is relevant but indirect; (b) fails the test.
+  alternatives: 'Fast method: turn your predicted gap into a question ("were the groups already different?") and look for the option that asks it most directly.'
+  status: draft
+- id: gv2.x03
+  concepts:
+  - gv.plan-feasibility
+  - gv.plan-target
+  - gv.plan-side-effect
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Three ways a plan fails
+  statement: 'A city museum wants more visitors from low-income families. It plans to make entry free on Sunday mornings. Name the three standard ways the plan could fail, write one weakener for each, and then write the strongest strengthener you can.'
+  hints:
+  - Can and will the families respond? Is entry price the real barrier? Does the change trigger something that cancels it?
+  steps:
+  - 'Safe method, step 1: goal: more visitors from low-income families. Action: free entry on Sunday mornings.'
+  - 'Step 2: uptake: many low-income parents work weekend shifts, so Sunday mornings suit them least.'
+  - 'Step 3: target: surveys show the main barrier is the cost of travel to the city centre, not the ticket.'
+  - 'Step 4: side effect: free mornings fill with regular visitors who would otherwise have paid, so the museum is crowded and families who come leave quickly or do not return.'
+  - 'Step 5: strengthener: in a survey of low-income families in the city, most named the ticket price as the main reason they had not visited, and most are free on Sunday mornings.'
+  result: Uptake (they cannot come then), target (price is not the barrier), side effect (crowding by existing visitors). The strengthener confirms both uptake and target.
+  alternatives: 'Fast method: for any plan say "can they, is that the cause, what does it trigger?" before reading options. The answer to a plan weaken question is almost always one of the three.'
+  status: draft
+- id: gv2.x04
+  concepts:
+  - gv.alternative-cause
+  - gv.reverse-causation
+  - gv.pre-existing-difference
+  - gv.trend-baseline
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Five ways a causal claim fails
+  statement: 'Cities with more bike-share stations per resident have fewer car trips per resident. A transport consultant concludes that adding bike-share stations reduces car use. For each of the five standard failures (other cause, reverse, pre-existing difference, trend, measurement), write a weakener. Then choose which of these two strengtheners is stronger: (a) cities that added stations in the past five years saw car trips fall, while similar cities that did not saw no change; (b) most bike-share trips are under 5 kilometres, a distance often driven.'
+  hints:
+  - A correlation across cities is weaker evidence than a change inside a city. Which strengthener supplies the change?
+  steps:
+  - 'Safe method, step 1: conclusion: stations reduce car use. Evidence: a correlation across cities.'
+  - 'Step 2: other cause: cities with many stations also have dense centres and good metros, which cut car use on their own.'
+  - 'Step 3: reverse: operators put stations where people already drive little, since that is where bikes get used.'
+  - 'Step 4: pre-existing difference: the cities with many stations had low car use long before bike share existed.'
+  - 'Step 5: trend: car use was falling in those cities for a decade before the stations. Measurement: car trips are counted from surveys that the bike-share cities run more often and on weekdays only.'
+  - 'Step 6: (a) is a before-and-after change with a control group, which answers other cause, reverse and pre-existing difference at once. (b) is a mechanism: plausible, but it does not rule out any rival. Stronger: (a).'
+  result: Five weakeners as above; (a) is the stronger strengthener.
+  alternatives: 'Fast method: rank strengtheners by how many rival explanations they remove. A controlled before-and-after comparison removes most; a mechanism removes none.'
+  status: draft
+- id: gv2.x05
+  concepts:
+  - gv.base-size
+  - gv.numbers-vs-percents
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Share down, count up
+  statement: 'At a bottling plant, the share of bottles rejected at final inspection fell from 3 percent in 2024 to 2 percent in 2025. The plant manager concludes that the plant rejected fewer bottles in 2025. The plant made 10 million bottles in 2024. Find the 2025 output at which the conclusion becomes false, and write one weakener and one strengthener.'
+  hints:
+  - Write rejected bottles as share times output for each year.
+  steps:
+  - 'Safe method, step 1: 2024 rejected bottles: 3 percent of 10 million = 300,000.'
+  - 'Step 2: 2025 rejected bottles = 2 percent of output. The conclusion fails when 0.02 times output is at least 300,000, that is, output of 15 million or more.'
+  - 'Step 3: weakener: the plant added a second line in 2025 and made 16 million bottles (2 percent is 320,000).'
+  - 'Step 4: strengthener: 2025 output was about the same as in 2024 (2 percent of 10 million is 200,000).'
+  result: The conclusion fails if 2025 output reached 15 million bottles, a 50 percent rise. Weakener, output grew by at least half; strengthener, output was flat.
+  alternatives: 'Fast method: the share fell by a third (3 to 2), so the count falls unless output grew by half or more (the inverse of two thirds is 1.5). Ratio of shares, inverted, gives the break-even growth.'
+  status: draft
+- id: gv2.x06
+  concepts:
+  - gv.survey-bias
+  - gv.sample-gap
+  - gv.answer-impact
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Rank weakeners of a survey
+  statement: 'A restaurant leaves comment cards on every table. Of the 300 cards returned last month, 88 percent rated the new menu as better than the old one. The owner concludes that most diners prefer the new menu. Rank these weakeners from strongest to weakest. (a) Waiters hand the cards only to diners who have said something positive about their meal. (b) About 2,000 diners ate at the restaurant last month. (c) A few cards were filled in by staff as a joke.'
+  hints:
+  - Which option shows the returned cards cannot represent diners? Which only tells you the response rate?
+  steps:
+  - 'Safe method, step 1: conclusion: most diners prefer the new menu. Evidence: 88 percent of 300 returned cards.'
+  - 'Step 2: gap: the 300 who returned cards represent all diners.'
+  - 'Step 3: (a) selects respondents for being pleased, which can produce the 88 percent with any underlying view: strongest.'
+  - 'Step 4: (b) a 15 percent response rate raises the question of non-response but does not show which way the bias runs: moderate.'
+  - 'Step 5: (c) a few joke cards among 300 cannot move 88 percent below half: marginal.'
+  result: (a), then (b), then (c).
+  alternatives: 'Fast method: a weakener that names the direction of the bias beats one that only shows the sample is small or incomplete. Anything described as "a few" is usually marginal.'
+  status: draft
+- id: gv2.x07
+  concepts:
+  - gv.analogy-similarity
+  - gv.analogy-gap
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Strengthen and weaken an analogy
+  statement: 'A bank tested longer opening hours (until 8 p.m.) at its twenty branches in the region of Norvia, and new account openings there rose by 18 percent. The bank concludes that extending hours at all 400 of its branches nationwide would raise new account openings by a similar amount. Predict the gap, then classify: (a) Norvia''s branches are mostly in commuter towns where many residents work until 6 p.m. or later, as are most of the bank''s other branches. (b) The Norvia branches also launched a local advertising campaign during the test. (c) Most of the bank''s branches outside Norvia are in rural areas where residents finish work early.'
+  hints:
+  - What made evening opening useful in Norvia? Does the rest of the network share it?
+  steps:
+  - 'Safe method, step 1: conclusion: longer hours everywhere would raise openings by about 18 percent. Evidence: 18 percent in twenty Norvia branches.'
+  - 'Step 2: gap: Norvia resembles the network in what made longer hours work, and the hours (not something else) caused the rise.'
+  - 'Step 3: (a) shows the feature that explains the result is shared: strengthens.'
+  - 'Step 4: (b) gives another cause of the Norvia rise: weakens the first link.'
+  - 'Step 5: (c) a relevant difference in the rest of the network: weakens the second link.'
+  result: (a) strengthens; (b) and (c) weaken, at different links of the argument.
+  alternatives: 'Fast method: an analogy has two links, "it caused the result there" and "here is like there". A weakener can break either; a strengthener usually confirms the second.'
+  status: draft
+- id: gv2.x08
+  concepts:
+  - gv.except-variant
+  - gv.strengthen
+  - gv.plan-feasibility
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Work an EXCEPT question by labels
+  statement: 'A ride-hailing company plans to cut average waiting times for riders in the evening by raising drivers'' pay per trip by 20 percent between 6 and 10 p.m. Question: each of the following strengthens the prediction that waiting times will fall EXCEPT which? (a) Many drivers on the platform have said they would work evenings if pay were higher. (b) Waiting times are long in the evening mainly because too few drivers are online. (c) Most of the company''s drivers also drive for a rival app and switch to whichever pays more. (d) Evening fares charged to riders will not change. (e) Drivers who start their shifts at 6 p.m. tend to work for at least three hours.'
+  hints:
+  - Rewrite the stem as "which does NOT strengthen?" and label every option before choosing.
+  steps:
+  - 'Safe method, step 1: plan: higher evening pay, so more drivers online, so shorter waits.'
+  - 'Step 2: (a) more drivers will respond: S (uptake).'
+  - 'Step 3: (b) the shortage of drivers is the real cause, so adding drivers attacks it: S (target).'
+  - 'Step 4: (c) drivers switch to the higher payer, so the raise pulls drivers from the rival app into this one: S.'
+  - 'Step 5: (d) unchanged fares mean no fall in riders and no extra demand from cheaper trips; this is neutral to the waiting-time mechanism. Label N.'
+  - 'Step 6: (e) drivers who come for the evening stay through the period that matters: S.'
+  result: (d) is the answer; the other four strengthen.
+  alternatives: 'Fast method: on EXCEPT questions, the answer is often the one option that says nothing about the mechanism the plan relies on. Here every S option is about the number of drivers online; (d) is not.'
+  status: draft
+- id: gv2.x09
+  concepts:
+  - gv.evaluate
+  - gv.plan-side-effect
+  - gv.measure-validity
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Find the evaluate question for a plan
+  statement: 'A software company wants to reduce the number of bugs found by customers. It plans to pay its developers a bonus for every month in which no customer reports a bug in their code. Brainstorm three questions an evaluator should ask, run the yes and no test on each, and pick the most useful.'
+  hints:
+  - Think about what developers could do to earn the bonus without writing better code.
+  steps:
+  - 'Safe method, step 1: goal: fewer bugs found by customers. Action: a bonus for months with no customer bug reports.'
+  - 'Step 2: question 1, can developers influence whether or how bugs are reported (for example by handling customer complaints themselves)? Yes: reports may fall with no fall in bugs. No: reports track bugs. Opposite directions.'
+  - 'Step 3: question 2, are most customer-found bugs caused by developer code rather than by third-party components? Yes: the bonus targets the main source. No: developers cannot prevent most bugs. Opposite directions.'
+  - 'Step 4: question 3, is the bonus larger than the bonuses at rival firms? Either answer leaves open whether bugs fall. Same either way.'
+  - 'Step 5: both 1 and 2 pass. Question 1 is the deeper problem because it can make the plan look successful while failing; question 2 bears on how much it can achieve. Most useful: question 1, with question 2 a close second.'
+  result: The most useful question asks whether developers can affect the reporting of bugs rather than the bugs themselves.
+  alternatives: 'Fast method: when a plan rewards a measured number, the first evaluate question is always "can people move the number without moving the thing?"'
+  status: draft
+- id: gv2.x10
+  concepts:
+  - gv.weaken
+  - gv.counterpoint
+  - gv.control-group
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Whose conclusion are you weakening?
+  statement: 'Some historians claim that the opening of a canal in 1790 caused the rapid growth of the port town of Esk. But the growth is better explained by the coal mines that opened nearby in the 1780s, since the town of Brin, which had similar mines but no canal, grew just as fast. Classify each option for a question that asks what most weakens the argument: (a) Most of Esk''s coal was shipped along the canal. (b) Brin was connected to the coast by a new road in 1788. (c) Several towns with canals but no mines did not grow.'
+  hints:
+  - Find the author's conclusion by its contrast word. Then ask whether each option helps or hurts that conclusion, not the historians' view.
+  steps:
+  - 'Safe method, step 1: author''s conclusion (after "But"): the mines, not the canal, better explain Esk''s growth. Evidence: Brin had mines, no canal, and grew as fast.'
+  - 'Step 2: gap: Brin is a fair control, alike apart from the canal.'
+  - 'Step 3: (b) gives Brin its own transport link, an alternative cause of its growth, so Brin no longer shows that mines alone suffice: weakens the author. Best weakener.'
+  - 'Step 4: (a) suggests the canal was what made the mines profitable, so the two causes are linked: it also weakens, but less directly, because it does not touch the Brin comparison.'
+  - 'Step 5: (c) shows canals alone do not cause growth, which hurts the historians and helps the author: wrong direction.'
+  result: (b) weakens most; (a) weakens a little; (c) strengthens the author.
+  alternatives: 'Fast method: in "some say X, but Y" arguments, the weakener usually breaks the author''s evidence for Y (here the control town). Options that hurt X are traps.'
+  status: draft

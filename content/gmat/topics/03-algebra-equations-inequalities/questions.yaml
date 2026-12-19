@@ -1,0 +1,1023 @@
+- id: gq3.q01
+  concepts:
+  - gq.linear-equations
+  - gq.backsolving
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $3(x - 4) + 7 = 2x + 9$, what is the value of $x$?
+  options:
+  - text: '4'
+    why: 'Moving $-5$ to the right without changing its sign gives $x = 9 - 5 = 4$. Check: $3(0) + 7 = 7$, but $2(4) + 9 = 17$.'
+    misconception: gq.linear-equations#move-sign
+  - text: '6'
+    why: Multiplying only the $x$ by 3 gives $3x - 4 + 7 = 2x + 9$ and $x = 6$. The 3 multiplies the $-4$ too.
+    misconception: gq.linear-equations#distribute-partially
+  - text: '14'
+    why: Correct. $3x - 12 + 7 = 2x + 9$, so $3x - 5 = 2x + 9$ and $x = 14$.
+    correct: true
+  - text: '16'
+    why: 'Plug it in: $3(12) + 7 = 43$, but $2(16) + 9 = 41$.'
+  - text: '28'
+    why: Reading $+7$ as $-7$ gives $3x - 19 = 2x + 9$ and $x = 28$.
+    misconception: gq.linear-equations#move-sign
+  why: 'Expand: $3x - 5 = 2x + 9$, so $x = 14$. Check: $3(10) + 7 = 37 = 2(14) + 9$.'
+  status: draft
+- id: gq3.q02
+  concepts:
+  - gq.linear-systems
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $2x + y = 11$ and $x - y = 1$, what is the value of $xy$?
+  options:
+  - text: '1'
+    why: 1 is $x - y$, given in the stem, not $xy$.
+  - text: '3'
+    why: 3 is $y$ alone. The question asks for the product.
+  - text: '4'
+    why: 4 is $x$ alone. The question asks for the product.
+  - text: '7'
+    why: 7 is $x + y$, not $xy$.
+  - text: '12'
+    why: Correct. Adding the equations gives $3x = 12$, so $x = 4$, $y = 3$ and $xy = 12$.
+    correct: true
+  why: 'Add the equations to eliminate $y$: $3x = 12$, $x = 4$, $y = 3$, $xy = 12$.'
+  status: draft
+- id: gq3.q03
+  concepts:
+  - gq.zero-product-property
+  - gq.factoring-quadratics
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following gives all the solutions of $x^2 = 5x$?
+  options:
+  - text: $x = 5$ only
+    why: 'Dividing both sides by $x$ loses the solution $x = 0$: $0^2 = 5 \cdot 0$.'
+    misconception: gq.zero-product-property#divide-by-variable
+  - text: $x = 0$ only
+    why: 'This misses $x = 5$: $25 = 25$.'
+  - text: $x = 0$ or $x = 5$
+    why: Correct. $x^2 - 5x = x(x - 5) = 0$, so $x = 0$ or $x = 5$.
+    correct: true
+  - text: $x = -5$ or $x = 5$
+    why: This solves $x^2 = 25$. With $x = -5$, $x^2 = 25$ but $5x = -25$.
+  - text: $x = -5$ or $x = 0$
+    why: The factor $x - 5$ gives the root $+5$, not $-5$.
+    misconception: gq.factoring-quadratics#root-sign-flip
+  why: 'Move everything to one side and factor: $x(x - 5) = 0$. Never divide by a variable that can be zero.'
+  status: draft
+- id: gq3.q04
+  concepts:
+  - gq.linear-inequalities
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following describes all $x$ such that $5 - 2x > 11$?
+  options:
+  - text: $x < -8$
+    why: 'This adds 5 to 11 instead of subtracting it: $-2x > 16$.'
+    misconception: gq.linear-equations#move-sign
+  - text: $x < -3$
+    why: 'Correct. $-2x > 6$; dividing by $-2$ flips the sign: $x < -3$.'
+    correct: true
+  - text: $x > -3$
+    why: 'Dividing by $-2$ without flipping the inequality. Test $x = 0$: $5 > 11$ is false.'
+    misconception: gq.linear-inequalities#no-flip
+  - text: $x < 3$
+    why: 'Test $x = 0$: $5 > 11$ is false, yet $0 < 3$.'
+  - text: $x > 3$
+    why: 'Test $x = 4$: $5 - 8 = -3$, which is not greater than 11.'
+  why: $5 - 2x > 11 \Rightarrow -2x > 6 \Rightarrow x < -3$. Dividing by a negative number flips the inequality.
+  status: draft
+- id: gq3.q05
+  concepts:
+  - gq.absolute-value
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the sum of all values of $x$ for which $|x - 3| = 7$?
+  options:
+  - text: $-4$
+    why: This is only the negative case, $x - 3 = -7$. The positive case adds $x = 10$.
+    misconception: gq.absolute-value#one-case-only
+  - text: '0'
+    why: Solving $x - 3 = -7$ as $x = -10$ gives $10 + (-10) = 0$. The correct second root is $-4$.
+    misconception: gq.absolute-value#abs-sign-slip
+  - text: '6'
+    why: Correct. $x = 3 + 7 = 10$ or $x = 3 - 7 = -4$, and $10 + (-4) = 6$.
+    correct: true
+  - text: '10'
+    why: 'This is only the positive case. $x = -4$ also works: $|-7| = 7$.'
+    misconception: gq.absolute-value#one-case-only
+  - text: '14'
+    why: This adds 10 and 4, dropping the minus sign of $-4$.
+  why: 'The two solutions are 7 units from 3: 10 and $-4$. They sum to $2 \times 3 = 6$.'
+  status: draft
+- id: gq3.q06
+  concepts:
+  - gq.factoring-quadratics
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following is a solution of $x^2 - x - 12 = 0$?
+  options:
+  - text: $-4$
+    why: '$(x - 4)(x + 3) = 0$ gives $+4$, not $-4$. Check: $16 + 4 - 12 = 8$.'
+    misconception: gq.factoring-quadratics#root-sign-flip
+  - text: $-2$
+    why: $4 + 2 - 12 = -6$, not 0.
+  - text: '2'
+    why: $4 - 2 - 12 = -10$, not 0.
+  - text: '3'
+    why: 'The factor $x + 3$ gives the root $-3$, not $+3$. Check: $9 - 3 - 12 = -6$.'
+    misconception: gq.factoring-quadratics#root-sign-flip
+  - text: '4'
+    why: Correct. $x^2 - x - 12 = (x - 4)(x + 3)$, so the roots are 4 and $-3$.
+    correct: true
+  why: 'Find two numbers with product $-12$ and sum $-1$: $-4$ and $3$. So $(x - 4)(x + 3) = 0$ and the roots are 4 and $-3$.'
+  status: draft
+- id: gq3.q07
+  concepts:
+  - gq.special-products
+  - gd.combined-expressions
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $a + b = 7$ and $a - b = 3$, what is the value of $a^2 - b^2$?
+  options:
+  - text: '4'
+    why: 4 is $7 - 3 = 2b$, not $a^2 - b^2$.
+  - text: '10'
+    why: 10 is $7 + 3 = 2a$, not $a^2 - b^2$.
+  - text: '21'
+    why: Correct. $a^2 - b^2 = (a + b)(a - b) = 7 \times 3 = 21$.
+    correct: true
+  - text: '29'
+    why: 29 is $a^2 + b^2 = 25 + 4$. The question asks for the difference.
+    misconception: gq.special-products#sum-difference-swap
+  - text: '49'
+    why: 49 is $(a + b)^2$, not $a^2 - b^2$.
+    misconception: gq.special-products#sum-difference-swap
+  why: 'Difference of squares: $a^2 - b^2 = (a + b)(a - b) = 21$. No need to find $a = 5$ and $b = 2$.'
+  status: draft
+- id: gq3.q08
+  concepts:
+  - gq.inequality-extremes
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $-3 \le x \le 2$ and $1 \le y \le 4$, what is the greatest possible value of $x - y$?
+  options:
+  - text: $-7$
+    why: $-7 = -3 - 4$ is the least possible value, not the greatest.
+  - text: $-2$
+    why: $2 - 4$ uses the largest $y$. To make a difference large, subtract the smallest $y$.
+    misconception: gq.inequality-extremes#matching-endpoints
+  - text: '1'
+    why: 'Correct. Take the largest $x$ and the smallest $y$: $2 - 1 = 1$.'
+    correct: true
+  - text: '2'
+    why: 2 is the largest $x$, but $y \ge 1$ is always subtracted.
+  - text: '6'
+    why: $2 + 4$ adds the largest $y$ instead of subtracting the smallest.
+    misconception: gq.compound-inequalities#subtract-inequalities
+  why: Max of $x - y$ = max of $x$ minus min of $y$ = $2 - 1 = 1$.
+  status: draft
+- id: gq3.q09
+  concepts:
+  - gq.linear-equations
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $\dfrac{x}{3} + \dfrac{x}{4} = 14$, what is the value of $x$?
+  options:
+  - text: '2'
+    why: $14 / 7 = 2$ divides by the numerator of $\tfrac{7}{12}$ and forgets the denominator 12.
+  - text: '12'
+    why: $4 + 3 = 7$, half of 14.
+  - text: '24'
+    why: Correct. $\tfrac{x}{3} + \tfrac{x}{4} = \tfrac{7x}{12} = 14$, so $x = 24$.
+    correct: true
+  - text: '42'
+    why: $14 \times 3$ solves $\tfrac{x}{3} = 14$ and ignores the second term.
+  - text: '98'
+    why: $14 \times 7$ multiplies by 7 instead of dividing by $\tfrac{7}{12}$.
+  why: 'Multiply by 12: $4x + 3x = 168$, so $x = 24$. Check: $8 + 6 = 14$.'
+  status: draft
+- id: gq3.q10
+  concepts:
+  - gq.absolute-value-inequalities
+  - gq.compound-inequalities
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many integers $x$ satisfy $|2x + 1| < 5$?
+  options:
+  - text: '3'
+    why: One is missing. The integers are $-2, -1, 0, 1$.
+  - text: '4'
+    why: 'Correct. $-5 < 2x + 1 < 5$ gives $-3 < x < 2$: the integers $-2, -1, 0, 1$.'
+    correct: true
+  - text: '5'
+    why: This includes an endpoint. At $x = 2$ or $x = -3$, $|2x + 1| = 5$, which is not less than 5.
+    misconception: gq.compound-inequalities#endpoint-slip
+  - text: '6'
+    why: This includes both endpoints, $-3$ and $2$, where the expression equals 5.
+    misconception: gq.compound-inequalities#endpoint-slip
+  - text: '9'
+    why: 9 counts the integers with $|x| < 5$, ignoring the 2 and the $+1$.
+  why: $|2x + 1| < 5 \iff -6 < 2x < 4 \iff -3 < x < 2$. Four integers.
+  status: draft
+- id: gq3.q11
+  concepts:
+  - gq.discriminant
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: For what value of $k$ does $x^2 + 6x + k = 0$ have exactly one solution?
+  options:
+  - text: $-9$
+    why: 'With $k = -9$ the discriminant is $36 + 36 = 72 > 0$: two solutions.'
+  - text: '3'
+    why: 3 is half of 6, the root's size, not $k$. With $k = 3$ the discriminant is $24 > 0$.
+  - text: '6'
+    why: 'With $k = 6$ the discriminant is $36 - 24 = 12 > 0$: two solutions.'
+  - text: '9'
+    why: Correct. One solution needs $36 - 4k = 0$, so $k = 9$ and the equation is $(x + 3)^2 = 0$.
+    correct: true
+  - text: '36'
+    why: 36 is $b^2$. The condition is $b^2 = 4k$, so divide by 4.
+    misconception: gq.discriminant#b-squared-only
+  why: 'Exactly one solution means a perfect square: $x^2 + 6x + 9 = (x + 3)^2$, so $k = (6/2)^2 = 9$.'
+  status: draft
+- id: gq3.q12
+  concepts:
+  - gq.system-solution-count
+  - gq.linear-systems
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: For what value of $k$ does the system $2x + ky = 5$ and $4x + 6y = 7$ have no solution?
+  options:
+  - text: $-3$
+    why: With $k = -3$, $2 \cdot 6 - 4 \cdot (-3) = 24 \ne 0$, so the lines cross once.
+  - text: '2'
+    why: 'With $k = 2$, $2 \cdot 6 - 4 \cdot 2 = 4 \ne 0$: one solution.'
+  - text: '3'
+    why: Correct. Doubling the first equation gives $4x + 6y = 10$, which contradicts $4x + 6y = 7$.
+    correct: true
+  - text: '6'
+    why: 'Matching the $y$ coefficients is not the condition. With $k = 6$, $12 - 24 \ne 0$: one solution.'
+  - text: '12'
+    why: This inverts the ratio ($\tfrac{4}{2} = \tfrac{k}{6}$). The coefficients must satisfy $\tfrac{2}{4} = \tfrac{k}{6}$.
+    misconception: gq.system-solution-count#ratio-inverted
+  why: 'No solution needs parallel lines: $\tfrac{2}{4} = \tfrac{k}{6} \ne \tfrac{5}{7}$. So $k = 3$.'
+  status: draft
+- id: gq3.q13
+  concepts:
+  - gq.linear-systems
+  - gd.combined-expressions
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $3x + 2y = 17$ and $2x + 3y = 13$, what is the value of $x + y$?
+  options:
+  - text: '1'
+    why: 1 is $y$, not $x + y$.
+  - text: '4'
+    why: Subtracting the equations gives $x - y = 4$. The question asks for $x + y$.
+  - text: '5'
+    why: 5 is $x$, not $x + y$.
+  - text: '6'
+    why: Correct. Adding the equations gives $5x + 5y = 30$, so $x + y = 6$.
+    correct: true
+  - text: '30'
+    why: 30 is $5(x + y)$. Divide by 5.
+  why: 'Symmetric coefficients: add the equations, $5(x + y) = 30$, $x + y = 6$. No need to solve for $x$ and $y$.'
+  status: draft
+- id: gq3.q14
+  concepts:
+  - gq.vieta
+  - gq.special-products
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The roots of $2x^2 - 10x + 7 = 0$ are $r$ and $s$. What is the value of $r^2 + s^2$?
+  options:
+  - text: '11'
+    why: This uses $rs = 7$. The product of the roots is $\tfrac{c}{a} = \tfrac{7}{2}$.
+    misconception: gq.vieta#ignore-leading-coefficient
+  - text: '18'
+    why: Correct. $r + s = 5$ and $rs = \tfrac{7}{2}$, so $r^2 + s^2 = 25 - 7 = 18$.
+    correct: true
+  - text: '25'
+    why: 25 is $(r + s)^2$. Subtract $2rs$.
+    misconception: gq.special-products#square-of-sum
+  - text: '32'
+    why: This adds $2rs$ instead of subtracting it.
+    misconception: gq.special-products#middle-term-sign
+  - text: '93'
+    why: This uses $r + s = 10$. The sum of the roots is $-\tfrac{b}{a} = 5$.
+    misconception: gq.vieta#ignore-leading-coefficient
+  why: $r^2 + s^2 = (r + s)^2 - 2rs = 5^2 - 2 \cdot \tfrac{7}{2} = 18$.
+  status: draft
+- id: gq3.q15
+  concepts:
+  - gq.extraneous-roots
+  - gq.factoring-quadratics
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following gives all real solutions of $\sqrt{x + 7} = x - 5$?
+  options:
+  - text: $x = 2$ only
+    why: $x = 2$ gives $\sqrt{9} = 3$ on the left but $-3$ on the right. It is the extraneous root.
+  - text: $x = 9$ only
+    why: 'Correct. Squaring gives $x^2 - 11x + 18 = 0$, roots 2 and 9. Only 9 checks: $\sqrt{16} = 4 = 9 - 5$.'
+    correct: true
+  - text: $x = 2$ or $x = 9$
+    why: Squaring can create roots. $x = 2$ makes the right side negative, and a square root is never negative.
+    misconception: gq.extraneous-roots#keep-extraneous
+  - text: $x = -2$ or $x = -9$
+    why: $(x - 2)(x - 9) = 0$ gives $+2$ and $+9$.
+    misconception: gq.factoring-quadratics#root-sign-flip
+  - text: No real solution
+    why: '$x = 9$ works: $\sqrt{16} = 4$ and $9 - 5 = 4$.'
+  why: 'Square: $x + 7 = x^2 - 10x + 25$, so $(x - 2)(x - 9) = 0$. The right side must be $\ge 0$, so $x \ge 5$: only $x = 9$.'
+  status: draft
+- id: gq3.q16
+  concepts:
+  - gq.absolute-value-inequalities
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following inequalities is equivalent to $-3 < x < 11$?
+  options:
+  - text: $|x + 4| < 7$
+    why: '$|x + 4| < 7$ is centred at $-4$: $-11 < x < 3$.'
+    misconception: gq.absolute-value-inequalities#center-sign
+  - text: $|x - 4| < 7$
+    why: Correct. The centre is $\tfrac{-3 + 11}{2} = 4$ and the half-width is $\tfrac{11 - (-3)}{2} = 7$.
+    correct: true
+  - text: $|x - 4| < 11$
+    why: The radius is half the width, 7, not the right endpoint. This gives $-7 < x < 15$.
+  - text: $|x - 7| < 4$
+    why: 'This swaps the centre and the radius: $3 < x < 11$.'
+    misconception: gq.absolute-value-inequalities#center-radius-swap
+  - text: $|x - 3| < 11$
+    why: 'This uses the endpoints'' sizes, not the centre and radius: $-8 < x < 14$.'
+  why: $a < x < b$ is $|x - \text{centre}| < \text{radius}$ with centre $\tfrac{a + b}{2} = 4$ and radius $\tfrac{b - a}{2} = 7$.
+  status: draft
+- id: gq3.q17
+  concepts:
+  - gq.quadratic-inequalities
+  - gq.factoring-quadratics
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many integers $x$ satisfy $x^2 - 2x - 15 < 0$?
+  options:
+  - text: '4'
+    why: 4 counts only the positive integers 1 to 4. Nothing in the stem says positive.
+    misconception: gd.hidden-constraints#invented-constraint
+  - text: '6'
+    why: 'One is missing. List them: $-2, -1, 0, 1, 2, 3, 4$.'
+  - text: '7'
+    why: 'Correct. $(x - 5)(x + 3) < 0$ holds between the roots, $-3 < x < 5$: seven integers.'
+    correct: true
+  - text: '8'
+    why: This includes a root. At $x = 5$ or $x = -3$ the expression is 0, not negative.
+    misconception: gq.compound-inequalities#endpoint-slip
+  - text: '9'
+    why: This includes both roots, where the expression equals 0.
+    misconception: gq.compound-inequalities#endpoint-slip
+  why: 'Factor: $(x - 5)(x + 3) < 0$. An upward parabola is negative between its roots: $-3 < x < 5$, the integers $-2$ to $4$.'
+  status: draft
+- id: gq3.q18
+  concepts:
+  - gq.rational-inequalities
+  - gq.backsolving
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following is the solution set of $\dfrac{x - 2}{x + 3} \le 0$?
+  options:
+  - text: $-3 < x \le 2$
+    why: Correct. The fraction is 0 at $x = 2$, undefined at $x = -3$, and negative between them.
+    correct: true
+  - text: $-3 \le x \le 2$
+    why: At $x = -3$ the denominator is 0 and the fraction is undefined.
+    misconception: gq.rational-inequalities#include-excluded
+  - text: $x \le 2$
+    why: 'This multiplies by $x + 3$ as if it were positive. Test $x = -4$: $\tfrac{-6}{-1} = 6 > 0$.'
+    misconception: gq.rational-inequalities#multiply-unknown-sign
+  - text: $x < -3$ or $x \ge 2$
+    why: This is where the fraction is positive (plus the zero at 2). The question asks where it is at most 0.
+    misconception: gq.quadratic-inequalities#inside-outside
+  - text: $-2 \le x < 3$
+    why: The critical points are $x = 2$ and $x = -3$, not $-2$ and $3$.
+    misconception: gq.factoring-quadratics#root-sign-flip
+  why: 'Critical points $-3$ (excluded) and $2$ (included). The quotient is negative between them: $-3 < x \le 2$.'
+  status: draft
+- id: gq3.q19
+  concepts:
+  - gq.inequality-extremes
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $-4 < x < 3$ and $-2 < y < 5$, which of the following could be the value of $xy$?
+  options:
+  - text: $-22$
+    why: The least value approaches $(-4)(5) = -20$ and never reaches it, so $-22$ is impossible.
+  - text: $-20$
+    why: $-20$ needs $x = -4$ and $y = 5$, and both endpoints are excluded.
+    misconception: gq.inequality-extremes#open-endpoint
+  - text: '12'
+    why: Correct. $x = 2.5$ and $y = 4.8$ are allowed and give $xy = 12$.
+    correct: true
+  - text: '15'
+    why: 15 needs $x = 3$ and $y = 5$, and both endpoints are excluded.
+    misconception: gq.inequality-extremes#open-endpoint
+  - text: '16'
+    why: The greatest corner product is $3 \times 5 = 15$, so 16 is out of reach.
+  why: 'Check all four corners: $8, -20, -6, 15$. So $-20 < xy < 15$ with the ends excluded, and only 12 fits.'
+  status: draft
+- id: gq3.q20
+  concepts:
+  - gq.absolute-value
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the sum of all values of $x$ that satisfy $|x - 1| = |2x + 4|$?
+  options:
+  - text: $-6$
+    why: Correct. $x - 1 = 2x + 4$ gives $x = -5$; $x - 1 = -(2x + 4)$ gives $x = -1$. Sum $-6$.
+    correct: true
+  - text: $-5$
+    why: This is only the case where the insides are equal. The opposite-sign case adds $x = -1$.
+    misconception: gq.absolute-value#one-case-only
+  - text: $-1$
+    why: 'This is only the opposite-sign case. $x = -5$ also works: $|-6| = |-6|$.'
+    misconception: gq.absolute-value#one-case-only
+  - text: '5'
+    why: 5 is the product of the two solutions, not their sum.
+  - text: '6'
+    why: The two solutions, $-5$ and $-1$, are both negative, so their sum is $-6$.
+  why: $|A| = |B|$ means $A = B$ or $A = -B$. Here $x = -5$ or $x = -1$; both check.
+  status: draft
+- id: gq3.q21
+  concepts:
+  - gq.extraneous-roots
+  - gq.special-products
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x \ne 3$ and $\dfrac{x^2 - 9}{x - 3} = 2x - 5$, what is the value of $x$?
+  options:
+  - text: $-3$
+    why: $-3$ makes the left side 0, but the right side is $-11$.
+  - text: '2'
+    why: The left side is $2 + 3 = 5$, the right side $-1$.
+  - text: '3'
+    why: Cross-multiplying gives $(x - 3)(x - 8) = 0$, but the stem excludes $x = 3$, where the fraction is undefined.
+    misconception: gq.extraneous-roots#excluded-value
+  - text: '8'
+    why: Correct. The left side is $x + 3$ for $x \ne 3$, and $x + 3 = 2x - 5$ gives $x = 8$.
+    correct: true
+  - text: '11'
+    why: 11 is the sum of the roots of $x^2 - 11x + 24 = 0$, not a root.
+  why: 'Cancel first: $\tfrac{(x - 3)(x + 3)}{x - 3} = x + 3$. Then $x + 3 = 2x - 5$, $x = 8$.'
+  status: draft
+- id: gq3.q22
+  concepts:
+  - gq.integer-linear-solutions
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many ordered pairs of positive integers $(x, y)$ satisfy $3x + 5y = 62$?
+  options:
+  - text: '3'
+    why: One is missing. The pairs are $(19, 1), (14, 4), (9, 7), (4, 10)$.
+  - text: '4'
+    why: Correct. $62 - 5y$ must be a positive multiple of 3, so $y = 1, 4, 7, 10$.
+    correct: true
+  - text: '5'
+    why: This includes $y = 13$, which gives $x = -1$, not positive.
+    misconception: gq.integer-linear-solutions#ignore-positivity
+  - text: '12'
+    why: 12 counts every positive $y$ with $5y < 62$ without checking that $x$ is an integer.
+    misconception: gq.integer-linear-solutions#ignore-integrality
+  - text: '20'
+    why: 20 counts every positive $x$ with $3x < 62$ without checking that $y$ is an integer.
+    misconception: gq.integer-linear-solutions#ignore-integrality
+  why: 'Find one solution, $(19, 1)$, then step $x$ down by 5 and $y$ up by 3 while both stay positive: 4 pairs.'
+  status: draft
+- id: gq3.q23
+  concepts:
+  - gq.special-products
+  - gd.combined-expressions
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x - y = 5$ and $xy = 6$, what is the value of $x^2 + y^2$?
+  options:
+  - text: '13'
+    why: This subtracts $2xy$. From $(x - y)^2 = x^2 - 2xy + y^2$ you add it back.
+    misconception: gq.special-products#middle-term-sign
+  - text: '25'
+    why: 25 is $(x - y)^2$, which still contains $-2xy$.
+    misconception: gq.special-products#square-of-sum
+  - text: '31'
+    why: This adds $xy$ once. The middle term is $2xy = 12$.
+  - text: '37'
+    why: Correct. $x^2 + y^2 = (x - y)^2 + 2xy = 25 + 12 = 37$.
+    correct: true
+  - text: '49'
+    why: 49 is $(x + y)^2 = x^2 + y^2 + 2xy$, which is 12 more than asked.
+    misconception: gq.special-products#sum-difference-swap
+  why: $x^2 + y^2 = (x - y)^2 + 2xy = 25 + 12 = 37$.
+  status: draft
+- id: gq3.q24
+  concepts:
+  - gq.vieta
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: One root of $x^2 + bx - 24 = 0$ is 3. What is the value of $b$?
+  options:
+  - text: $-8$
+    why: $-8$ is the other root, not $b$.
+  - text: $-5$
+    why: This sets $b$ equal to the sum of the roots. The sum is $-b$, so $b = 5$.
+    misconception: gq.vieta#sum-sign
+  - text: '5'
+    why: Correct. The roots multiply to $-24$, so the other root is $-8$; their sum $-5$ equals $-b$.
+    correct: true
+  - text: '8'
+    why: 8 is the size of the other root, not $b$.
+  - text: '11'
+    why: This adds 3 and 8, ignoring that the other root is $-8$.
+  why: 'Plug in $x = 3$: $9 + 3b - 24 = 0$, so $b = 5$. Vieta gives the same: other root $-8$, sum $-5 = -b$.'
+  status: draft
+- id: gq3.q25
+  concepts:
+  - gq.compound-inequalities
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the sum of all integers $x$ such that $3 < 2x - 5 \le 11$?
+  options:
+  - text: '18'
+    why: 'This drops 8, which is allowed: $2(8) - 5 = 11 \le 11$.'
+    misconception: gq.compound-inequalities#endpoint-slip
+  - text: '22'
+    why: This includes 4 (where $2x - 5 = 3$, not greater than 3) and drops 8.
+    misconception: gq.compound-inequalities#endpoint-slip
+  - text: '26'
+    why: 'Correct. $8 < 2x \le 16$, so $4 < x \le 8$: $5 + 6 + 7 + 8 = 26$.'
+    correct: true
+  - text: '30'
+    why: This includes $x = 4$, where $2x - 5 = 3$ fails the strict inequality.
+    misconception: gq.compound-inequalities#endpoint-slip
+  - text: '35'
+    why: This shifts the range to 5 to 9, but $x = 9$ gives $13 > 11$.
+  why: 'Add 5 to all three parts, then divide by 2: $4 < x \le 8$. Watch which end is strict.'
+  status: draft
+- id: gq3.q26
+  concepts:
+  - gq.piecewise-absolute
+  - gq.absolute-value
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many integers $x$ satisfy $|x + 3| + |x - 5| = 8$?
+  options:
+  - text: '0'
+    why: In the middle region the $x$ terms cancel to $8 = 8$. That is true for every $x$ there, not a contradiction.
+    misconception: gq.piecewise-absolute#identity-as-contradiction
+  - text: '1'
+    why: 1 is the midpoint, $x = 1$. It works, but so does every point between $-3$ and $5$.
+  - text: '2'
+    why: The outer cases give only $x = 5$ and $x = -3$. The middle case adds every point between them.
+    misconception: gq.piecewise-absolute#endpoints-only
+  - text: '7'
+    why: 'This excludes $-3$ and $5$, but both work: $0 + 8 = 8$.'
+    misconception: gq.compound-inequalities#endpoint-slip
+  - text: '9'
+    why: 'Correct. The sum of distances to $-3$ and $5$ is at least 8, and equals 8 exactly for $-3 \le x \le 5$: nine integers.'
+    correct: true
+  why: $|x + 3| + |x - 5|$ is the sum of the distances from $x$ to $-3$ and to $5$. Those points are 8 apart, so every $x$ between them gives exactly 8.
+  status: draft
+- id: gq3.q27
+  concepts:
+  - gq.inequality-extremes
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $-5 \le a \le 2$ and $-3 \le b \le 4$, what is the difference between the greatest and the least possible values of $ab$?
+  options:
+  - text: '14'
+    why: 'This takes the largest $a$ in both products: max $2 \cdot 4 = 8$, min $2 \cdot (-3) = -6$. The corners with $a = -5$ are missed.'
+    misconception: gq.inequality-extremes#corner-miss
+  - text: '15'
+    why: 15 is the greatest value alone, $(-5)(-3)$.
+  - text: '21'
+    why: The maximum 15 is right, but the minimum is $(-5)(4) = -20$, not $-6$.
+    misconception: gq.inequality-extremes#corner-miss
+  - text: '28'
+    why: The minimum $-20$ is right, but the maximum is $(-5)(-3) = 15$, not $8$.
+    misconception: gq.inequality-extremes#corner-miss
+  - text: '35'
+    why: Correct. The corners give $15, -20, -6, 8$. So $15 - (-20) = 35$.
+    correct: true
+  why: 'For a product, test all four corner pairs. Two negatives can give the maximum: $(-5)(-3) = 15$. Minimum $(-5)(4) = -20$.'
+  status: draft
+- id: gq3.q28
+  concepts:
+  - gq.system-solution-count
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: For which values of $k$ does the system $kx + 4y = 8$ and $x + ky = 4$ have infinitely many solutions?
+  options:
+  - text: $k = -2$ only
+    why: 'With $k = -2$ the equations become $x - 2y = -4$ and $x - 2y = 4$: parallel lines, no solution.'
+  - text: $k = 2$ only
+    why: Correct. With $k = 2$ the first equation is twice the second, $x + 2y = 4$, so every point on that line works.
+    correct: true
+  - text: $k = -2$ or $k = 2$
+    why: $k^2 = 4$ only rules out a unique solution. For $k = -2$ the constants disagree and there is no solution.
+    misconception: gq.system-solution-count#zero-det-infinite
+  - text: $k = 4$ only
+    why: 'With $k = 4$, $4 \cdot 4 - 1 \cdot 4 = 12 \ne 0$: one solution.'
+  - text: No value of $k$
+    why: $k = 2$ makes the two equations identical.
+  why: 'A non-unique solution needs $k \cdot k - 4 \cdot 1 = 0$, so $k = \pm 2$. Then check the constants: $k = 2$ gives one line, $k = -2$ two parallel lines.'
+  status: draft
+- id: gq3.q29
+  concepts:
+  - gq.vieta
+  - gq.integer-linear-solutions
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The equation $x^2 - kx + 12 = 0$ has two roots, both positive integers. What is the sum of all possible values of $k$?
+  options:
+  - text: '0'
+    why: This includes negative root pairs such as $(-3, -4)$. The stem says both roots are positive.
+    misconception: gd.hidden-constraints#ignored-constraint
+  - text: '7'
+    why: 7 comes from the pair $(3, 4)$ only. The pairs $(2, 6)$ and $(1, 12)$ also work.
+  - text: '15'
+    why: This misses the pair $(1, 12)$, which gives $k = 13$.
+    misconception: gq.factor-count#forgot-endpoints
+  - text: '28'
+    why: 'Correct. Positive pairs with product 12: $(1, 12), (2, 6), (3, 4)$, so $k = 13, 8, 7$ and the sum is 28.'
+    correct: true
+  - text: '56'
+    why: This counts $(3, 4)$ and $(4, 3)$ separately, but they give the same equation and the same $k$.
+  why: Roots $r, s$ with $rs = 12$ and $r + s = k$. List the unordered positive factor pairs of 12 and add their sums.
+  status: draft
+- id: gq3.q30
+  concepts:
+  - gq.extraneous-roots
+  - gq.special-products
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following gives all solutions of $\dfrac{1}{x - 2} + \dfrac{1}{x + 2} = \dfrac{4}{x^2 - 4}$?
+  options:
+  - text: $x = -2$
+    why: $x = -2$ makes two denominators zero.
+  - text: $x = 0$
+    why: The left side is $-\tfrac12 + \tfrac12 = 0$, the right side $\tfrac{4}{-4} = -1$.
+  - text: $x = 2$
+    why: Clearing denominators gives $2x = 4$, but $x = 2$ makes $x - 2 = 0$. It is excluded.
+    misconception: gq.extraneous-roots#excluded-value
+  - text: $x = -2$ or $x = 2$
+    why: Both values make a denominator zero.
+  - text: No value of $x$ satisfies the equation
+    why: Correct. Multiplying by $x^2 - 4$ gives $2x = 4$, and the only candidate, $x = 2$, is excluded.
+    correct: true
+  why: 'Write the forbidden values first: $x \ne \pm 2$. Clearing denominators gives $(x + 2) + (x - 2) = 4$, so $x = 2$, which is forbidden.'
+  status: draft
+- id: gq3.q31
+  concepts:
+  - gq.piecewise-absolute
+  - gq.absolute-value
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many integers $x$ with $-10 \le x \le 10$ satisfy $|x - 2| > |x + 4|$?
+  options:
+  - text: '7'
+    why: 'Reading $|x + 4|$ as the distance to $+4$ gives $|x - 2| > |x - 4|$, true for $x > 3$: the seven integers 4 to 10.'
+    misconception: gq.absolute-value-inequalities#center-sign
+  - text: '8'
+    why: 'This drops $x = -2$, which works: $|{-4}| = 4 > 2 = |2|$.'
+  - text: '9'
+    why: Correct. $x$ is closer to $-4$ than to $2$ exactly when $x < -1$, the midpoint. The integers are $-10$ to $-2$.
+    correct: true
+  - text: '10'
+    why: This includes $x = -1$, the midpoint, where both sides equal 3 and the strict inequality fails.
+    misconception: gq.piecewise-absolute#equidistant-point
+  - text: '11'
+    why: '11 counts the integers above $-1$ (0 to 10), where $|x - 2| < |x + 4|$: the opposite region.'
+    misconception: gq.absolute-value-inequalities#wrong-region
+  why: $|x - 2|$ is the distance to 2 and $|x + 4|$ the distance to $-4$. The left is larger when $x$ is on the $-4$ side of the midpoint $-1$.
+  status: draft
+- id: gq3.q32
+  concepts:
+  - gq.quadratic-form-substitution
+  - gq.absolute-value-inequalities
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many integers $x$ satisfy $(x^2 - 5)^2 < 16$?
+  options:
+  - text: '1'
+    why: This keeps $x = 2$ and forgets $x = -2$, which gives the same square.
+    misconception: gq.quadratic-form-substitution#drop-negative-root
+  - text: '2'
+    why: Correct. $|x^2 - 5| < 4$ gives $1 < x^2 < 9$, so $x = \pm 2$.
+    correct: true
+  - text: '4'
+    why: This includes $x = \pm 1$ or $x = \pm 3$, where $(x^2 - 5)^2 = 16$ exactly.
+    misconception: gq.compound-inequalities#endpoint-slip
+  - text: '5'
+    why: This keeps only $x^2 - 5 < 4$ and forgets $x^2 - 5 > -4$, so it wrongly admits $-1$, $0$ and $1$.
+    misconception: gq.quadratic-inequalities#root-one-side
+  - text: '6'
+    why: This includes $\pm 1$ and $\pm 3$, where the left side equals 16, not less.
+    misconception: gq.compound-inequalities#endpoint-slip
+  why: Let $u = x^2 - 5$. $u^2 < 16$ means $-4 < u < 4$, so $1 < x^2 < 9$ and $x = \pm 2$.
+  status: draft
+- id: gq3.q33
+  concepts:
+  - gq.quadratic-form-substitution
+  - gq.factoring-quadratics
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x^2 - 5xy + 6y^2 = 0$ and $y \ne 0$, which of the following could be the value of $\dfrac{x + y}{y}$?
+  options:
+  - text: $-2$
+    why: This comes from roots $\tfrac{x}{y} = -2$ or $-3$. The factors $(x - 2y)(x - 3y)$ give $+2$ and $+3$.
+    misconception: gq.factoring-quadratics#root-sign-flip
+  - text: '2'
+    why: 2 is a possible value of $\tfrac{x}{y}$. Then $\tfrac{x + y}{y} = 3$, not 2.
+  - text: '4'
+    why: Correct. $\tfrac{x}{y} = 2$ or $3$, so $\tfrac{x + y}{y} = \tfrac{x}{y} + 1 = 3$ or $4$.
+    correct: true
+  - text: '5'
+    why: 5 is the sum of the two possible ratios, not a value of the expression.
+  - text: '6'
+    why: 6 is the product of the two possible ratios.
+  why: 'Divide by $y^2$: $t^2 - 5t + 6 = 0$ with $t = \tfrac{x}{y}$, so $t = 2$ or $3$ and $\tfrac{x + y}{y} = t + 1 = 3$ or $4$.'
+  status: draft
+- id: gq3.q34
+  concepts:
+  - gq.rational-inequalities
+  - gq.backsolving
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following describes all $x$ such that $\dfrac{x}{x - 1} > 2$?
+  options:
+  - text: $x < 2$
+    why: 'This multiplies by $x - 1$ as if it were positive. Test $x = 0$: $0 > 2$ is false.'
+    misconception: gq.rational-inequalities#multiply-unknown-sign
+  - text: $x > 2$
+    why: 'Test $x = 3$: $\tfrac{3}{2} > 2$ is false.'
+  - text: $1 < x < 2$
+    why: Correct. $\tfrac{x}{x - 1} - 2 = \tfrac{2 - x}{x - 1} > 0$, which holds between 1 and 2.
+    correct: true
+  - text: $x < 1$ or $x > 2$
+    why: This is where $\tfrac{2 - x}{x - 1}$ is negative, the opposite of what is asked.
+    misconception: gq.quadratic-inequalities#inside-outside
+  - text: $0 < x < 1$
+    why: 'Test $x = 0.5$: $\tfrac{0.5}{-0.5} = -1$, not greater than 2.'
+  why: 'Bring everything to one side: $\tfrac{2 - x}{x - 1} > 0$. Critical points 1 and 2; the quotient is positive between them. Check $x = 1.5$: $3 > 2$.'
+  status: draft
+- id: gq3.q35
+  concepts:
+  - gq.inequality-extremes
+  - gd.hidden-constraints
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x$ and $y$ are integers with $|x| \le 3$ and $|y| \le 4$, what is the greatest possible value of $x^2 - xy$?
+  options:
+  - text: $-3$
+    why: $x = 3$, $y = 4$ takes the largest value of each, which makes $-xy$ as small as possible.
+    misconception: gq.inequality-extremes#matching-endpoints
+  - text: '9'
+    why: 9 comes from $y = 0$. Giving $y$ the opposite sign to $x$ adds $-xy > 0$.
+  - text: '12'
+    why: 12 is the largest value of $-xy$ alone. $x^2 = 9$ is added on top.
+  - text: '21'
+    why: Correct. $x^2 - xy \le |x|^2 + |x||y| \le 9 + 12$, reached at $x = 3$, $y = -4$.
+    correct: true
+  - text: '49'
+    why: $(|x| + |y|)^2 = 49$ would need a $y^2$ term, which the expression does not have.
+  why: 'Make $x^2$ as large as possible ($|x| = 3$) and $-xy$ positive and large ($y = -4$ when $x = 3$): $9 + 12 = 21$.'
+  status: draft
+- id: gq3.q36
+  concepts:
+  - gq.integer-linear-solutions
+  - gq.inequality-extremes
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $a$ and $b$ are positive integers and $7a + 4b = 100$, what is the greatest possible value of $a - b$?
+  options:
+  - text: $-3$
+    why: $-3$ comes from $(a, b) = (8, 11)$, a valid pair but not the best.
+  - text: '4'
+    why: 4 is $b$ in the best pair $(12, 4)$, not $a - b$.
+  - text: '8'
+    why: Correct. $7a$ must be a multiple of 4, so $a = 4, 8, 12$ with $b = 18, 11, 4$. The best is $12 - 4 = 8$.
+    correct: true
+  - text: '12'
+    why: 12 is the largest valid $a$, but $b = 4$ is subtracted.
+  - text: '14'
+    why: $a = 14$ is the largest $a$ with $7a < 100$, but then $4b = 2$ and $b$ is not an integer.
+    misconception: gq.integer-linear-solutions#ignore-integrality
+  why: '$4b = 100 - 7a$ forces $a$ to be a multiple of 4. Try $a = 12$: $b = 4$, $a - b = 8$. $a = 16$ makes $b$ negative.'
+  status: draft
+- id: gq3.q37
+  concepts:
+  - gq.sqrt-of-square
+  - gq.absolute-value
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x < -2$, which of the following is equal to $\sqrt{(x + 2)^2} + |1 - x|$?
+  options:
+  - text: $-3$
+    why: This gives the wrong sign to $|1 - x|$. For $x < -2$, $1 - x > 0$, so $|1 - x| = 1 - x$.
+  - text: '3'
+    why: This uses $\sqrt{(x + 2)^2} = x + 2$, which is negative here. A square root is never negative.
+    misconception: gq.sqrt-of-square#root-of-square-is-x
+  - text: $2x + 1$
+    why: This takes $\sqrt{(x + 2)^2} = x + 2$ and $|1 - x| = x - 1$. Both have the wrong sign for $x < -2$.
+    misconception: gq.sqrt-of-square#root-of-square-is-x
+  - text: $-2x - 1$
+    why: 'Correct. $x + 2 < 0$, so $\sqrt{(x + 2)^2} = -(x + 2)$; $1 - x > 0$. Sum: $-x - 2 + 1 - x = -2x - 1$.'
+    correct: true
+  - text: $-2x - 3$
+    why: 'This writes $|1 - x|$ as $-1 - x$, a sign slip inside the bracket. Test $x = -3$: the value is $1 + 4 = 5$, not 3.'
+  why: '$\sqrt{u^2} = |u|$. For $x < -2$: $|x + 2| = -x - 2$ and $|1 - x| = 1 - x$. Test $x = -3$: $1 + 4 = 5 = -2(-3) - 1$.'
+  status: draft
+- id: gq3.q38
+  concepts:
+  - gq.discriminant
+  - gq.quadratic-inequalities
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $x^2 + 4x + k > 0$ for every real number $x$, which of the following could be the value of $k$?
+  options:
+  - text: $-4$
+    why: At $x = 0$ the expression is $-4 < 0$.
+  - text: '0'
+    why: At $x = -1$ the expression is $1 - 4 = -3 < 0$.
+  - text: '2'
+    why: At $x = -2$ the expression is $4 - 8 + 2 = -2 < 0$.
+  - text: '4'
+    why: At $x = -2$ the expression is $(x + 2)^2 = 0$, which is not greater than 0.
+    misconception: gq.discriminant#boundary
+  - text: '5'
+    why: Correct. $x^2 + 4x + 5 = (x + 2)^2 + 1 \ge 1 > 0$ for every $x$.
+    correct: true
+  why: 'Complete the square: $(x + 2)^2 + (k - 4)$. Always positive needs $k - 4 > 0$, so $k > 4$. $k = 4$ fails at $x = -2$.'
+  status: draft
+- id: gq3.q39
+  concepts:
+  - gq.linear-systems
+  - gd.combined-expressions
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $2x + 3y - z = 9$ and $x - y + 2z = 1$, what is the value of $4x + 11y - 7z$?
+  options:
+  - text: '8'
+    why: 8 is $9 - 1$, one copy of each equation subtracted. That gives $x + 4y - 3z$, not the target.
+  - text: '25'
+    why: Correct. $3(2x + 3y - z) - 2(x - y + 2z) = 4x + 11y - 7z$, so the value is $27 - 2 = 25$.
+    correct: true
+  - text: '27'
+    why: 27 is three times the first equation, which gives $6x + 9y - 3z$. The second equation must be subtracted twice.
+  - text: '29'
+    why: This adds $2 \times 1$ instead of subtracting it.
+    misconception: gq.linear-systems#elimination-sign-slip
+  - text: It cannot be determined from the information given
+    why: '$x$, $y$ and $z$ are not fixed, but this combination is: it equals 3 times the first equation minus 2 times the second.'
+    misconception: gq.linear-systems#count-unknowns
+  why: 'Look for $m$ and $n$ with $m(2, 3, -1) + n(1, -1, 2) = (4, 11, -7)$. From $x$ and $y$: $m = 3$, $n = -2$, and the $z$ coefficient checks: $-3 - 4 = -7$.'
+  status: draft
+- id: gq3.q40
+  concepts:
+  - gq.abs-triangle-inequality
+  - gq.absolute-value
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: If $|a - b| = |a| + |b|$, which of the following must be true?
+  options:
+  - text: $ab < 0$
+    why: $a = 0$, $b = 5$ satisfies the equation ($5 = 0 + 5$) with $ab = 0$.
+    misconception: gq.abs-triangle-inequality#strict-sign
+  - text: $ab \le 0$
+    why: Correct. $|a + (-b)| = |a| + |-b|$ holds exactly when $a$ and $-b$ do not have strictly opposite signs, that is, $a(-b) \ge 0$, so $ab \le 0$.
+    correct: true
+  - text: $ab \ge 0$
+    why: '$a = 1$, $b = -1$: $|2| = 2 = 1 + 1$, but $ab = -1$.'
+  - text: $a \ge b$
+    why: '$a = -1$, $b = 2$: $|-3| = 3 = 1 + 2$, but $a < b$.'
+  - text: $a + b = 0$
+    why: '$a = 2$, $b = -1$: $|3| = 3 = 2 + 1$, but $a + b = 1$.'
+  why: $|a - b| = |a| + |b|$ says $a$ and $b$ lie on opposite sides of 0 or one of them is 0. So $ab \le 0$ always, and nothing stronger.
+  status: draft

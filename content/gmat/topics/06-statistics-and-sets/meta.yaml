@@ -1,0 +1,33 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gq6
+section: quant
+status: planned
+study_hours: 4
+objectives:
+- Use sum = mean x count to handle added or removed values.
+- Find medians of evenly spaced and unordered sets; know when mean equals median.
+- Judge how standard deviation changes when values are added, shifted or scaled, without computing it.
+- Solve weighted averages.
+- Solve two set problems with a 2x2 table and three set problems with the inclusion-exclusion formula, including 'exactly two'.
+question_types:
+- 'Problem solving: statistics and overlapping sets'
+- Table Analysis and Graphics Interpretation questions on medians and ranges (gd2)
+traps:
+- Median of an unsorted list
+- Standard deviation unchanged by adding a constant
+- Double counting the middle of a three-set Venn
+- Neither category forgotten
+gmat_ninja:
+- series: Quant 14
+  title: Overlapping Sets
+  duration: '46:03'
+  url: https://www.youtube.com/watch?v=TRlVgm7RdmE
+- series: Quant 15
+  title: Statistics Part I
+  duration: '45:12'
+  url: https://www.youtube.com/watch?v=zp4axuvNEcU
+- series: Quant 16
+  title: Statistics Part II
+  duration: '57:24'
+  url: https://www.youtube.com/watch?v=RAVTJPmkGSA

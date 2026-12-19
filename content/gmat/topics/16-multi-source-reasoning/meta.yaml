@@ -1,0 +1,30 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gd3
+section: di
+status: planned
+study_hours: 6
+objectives:
+- Skim every tab first and note what each one contains.
+- Locate the exact tab and line for each question.
+- Combine conditions and exceptions stated in different tabs.
+- Decide when to guess on a long set to protect the section's time.
+question_types:
+- 'MSR: multiple choice'
+- 'MSR: three yes/no or true/false statements'
+traps:
+- Missing an exception in another tab
+- Over-reading every tab in detail
+- Spending too long on the first question of a set
+gmat_ninja:
+- series: DI 7
+  title: Intro to Multi-Source Reasoning
+  duration: '49:10'
+  url: https://www.youtube.com/watch?v=-Ayc-MpRkpk
+- series: DI 8
+  title: Key Reminders for Multi-Source Reasoning
+  duration: '43:16'
+  url: https://www.youtube.com/watch?v=0Y3MPLstsRw
+- series: Companion
+  title: Skip an Entire Multi-Source Reasoning Set?
+  url: https://www.youtube.com/watch?v=ZWfClo8rzZo

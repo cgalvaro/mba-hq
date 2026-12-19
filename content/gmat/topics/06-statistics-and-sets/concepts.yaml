@@ -1,0 +1,435 @@
+- id: gq.mean-sum-count
+  title: Mean through the sum
+  kind: formula
+  core: true
+  definition: The mean is the sum divided by the count, so sum = mean × count. Almost every mean question is solved on sums, never on means directly.
+  key_points:
+  - Turn every "the mean of n values is m" into "the sum is $nm$" as soon as you read it.
+  - A removed or added value is a difference of two sums, not a difference of two means.
+  misconceptions:
+  - id: mean-difference-as-value
+    text: Taking the change in the mean (or the difference between two means) as the value added or removed.
+    fix: Convert both means to sums and subtract the sums.
+  - id: new-mean-as-value
+    text: Assuming the added or removed value equals the old or the new mean.
+    fix: A value equal to the mean leaves the mean unchanged. If the mean moved, the value is not the mean.
+  example: 'Six numbers have mean 14 (sum 84). Five of them have mean 12 (sum 60). The removed number is $84 - 60 = 24$.'
+  blocks:
+  - type: formula
+    tex:
+    - \text{sum} = \text{mean} \times n
+  status: draft
+- id: gq.change-in-mean
+  title: Adding, removing or replacing a value
+  kind: steps
+  core: true
+  definition: When one value enters a list of $n$, the new value equals the old mean plus $(n + 1)$ times the rise in the mean. When one value replaces another, the sum changes by $n$ times the change in the mean.
+  key_points:
+  - 'Added value $= \text{old mean} + (n + 1) \times \text{rise}$: it must lift itself and the $n$ old values.'
+  - 'Replacement: new value $-$ old value $= n \times \Delta\text{mean}$, with $n$ unchanged.'
+  - A value above the mean raises it, below lowers it, equal leaves it.
+  misconceptions:
+  - id: old-count
+    text: Multiplying the change in the mean by the old count when a value was added (or by the new count when one was removed).
+    fix: Use the count of the list whose mean you are comparing with. After adding one value there are $n + 1$ values to lift.
+  - id: change-not-scaled
+    text: Changing the value by the change in the mean alone, without multiplying by the count.
+    fix: A mean that drops by 1.5 across 11 values means the sum dropped by $16.5$.
+  relations:
+    requires:
+    - gq.mean-sum-count
+  example: 'Eight values have mean 25. A ninth raises the mean to 27. It is $25 + 9 \times 2 = 43$. Check on sums: $243 - 200 = 43$.'
+  status: draft
+- id: gq.weighted-mean
+  title: Weighted mean and the see-saw
+  kind: formula
+  core: true
+  definition: The mean of combined groups is the mean of the group means weighted by group size. It lies between the group means, closer to the larger group, and the sizes are inversely proportional to the distances from the overall mean.
+  key_points:
+  - 'Combined mean $= \frac{n_1 m_1 + n_2 m_2}{n_1 + n_2}$. Percent weights work the same way.'
+  - 'See-saw: $\frac{n_1}{n_2} = \frac{m_2 - m}{m - m_1}$. The group farther from the overall mean is the smaller one.'
+  - The same tool is the mixture rule of topic gq5 (`gq.mixture-weighted-average`).
+  misconceptions:
+  - id: unweighted-mean
+    text: Averaging group means as if the groups had the same size.
+    fix: Weight each mean by its group size or percent weight. Only equal groups give the plain average.
+  - id: weights-swapped
+    text: Giving each mean the other group's weight, so the result leans toward the smaller group.
+    fix: The overall mean sits closer to the larger group. Check the direction before choosing.
+  example: 'Engineers average 47, analysts 37, everyone 41. Distances are 6 and 4, so engineers : analysts $= 4 : 6 = 2 : 3$.'
+  blocks:
+  - type: formula
+    tex:
+    - \bar{x} = \frac{\sum n_i m_i}{\sum n_i}
+  status: draft
+- id: gq.mean-deviations
+  title: Deviations from the mean
+  kind: concept
+  definition: The deviations of the values from their mean add up to zero. Measuring each value from a convenient base gives the mean fast and is the raw material of the standard deviation.
+  key_points:
+  - 'Mean of 47, 52, 58, 43: from 50 the deviations are $-3, +2, +8, -7$, sum 0, so the mean is 50.'
+  - A value $k$ above the mean must be balanced by values totalling $k$ below it.
+  example: 'In 6, 6, 18, 15, 15 the mean is 12: deviations $-6, -6, +6, +3, +3$ add to 0.'
+  tip: Pick the base near the middle of the data so the deviations are small.
+  status: draft
+- id: gq.median
+  title: Median
+  kind: concept
+  core: true
+  definition: The middle value of a sorted list. With an even count it is the mean of the two middle values.
+  key_points:
+  - Sort first, always. The position is $\frac{n + 1}{2}$ for odd $n$ and the mean of positions $\frac{n}{2}$ and $\frac{n}{2} + 1$ for even $n$.
+  - The median ignores how extreme the end values are. Raising the largest value moves the mean, not the median.
+  - An unknown value in a list can be the median itself, or sit on either side. Split into cases.
+  misconceptions:
+  - id: unsorted-median
+    text: Taking the middle position of the list as written, before sorting.
+    fix: Sort the list, or at least count how many values lie below and above a candidate.
+  - id: one-middle-value
+    text: With an even count, taking one of the two middle values instead of their mean.
+    fix: Even count means two middle values. Average them.
+  example: 'Sorted, 17, 4, 23, 9, 12, 30, 8, 15 is 4, 8, 9, 12, 15, 17, 23, 30. The median is $\frac{12 + 15}{2} = 13.5$.'
+  status: draft
+- id: gq.evenly-spaced-sets
+  title: Evenly spaced sets
+  kind: formula
+  core: true
+  definition: In a set with a constant gap (consecutive integers, multiples of $k$, an arithmetic sequence), the mean equals the median equals the average of the first and last terms.
+  key_points:
+  - 'Count $= \frac{\text{last} - \text{first}}{\text{gap}} + 1$.'
+  - Sum $=$ count × mean. The middle term is the mean, so a sum of an odd number of consecutive terms is the middle term times the count.
+  - Any symmetric slice (the 5 largest of 9 consecutive even numbers) is itself evenly spaced.
+  misconceptions:
+  - id: count-off-by-one
+    text: Counting terms as (last minus first) divided by the gap, without the $+1$ for the first term.
+    fix: Test on a tiny case. From 2 to 6 by 2 there are 3 terms, not 2.
+  - id: wrong-endpoints
+    text: Averaging the wrong endpoints, such as 0 or the first multiple outside the range.
+    fix: Use the first and last terms that are actually in the set.
+  example: 'Multiples of 6 from 18 to 96: count $\frac{96 - 18}{6} + 1 = 14$, mean $\frac{18 + 96}{2} = 57$, sum $14 \times 57 = 798$.'
+  blocks:
+  - type: formula
+    tex:
+    - \text{mean} = \text{median} = \frac{\text{first} + \text{last}}{2}
+    - n = \frac{\text{last} - \text{first}}{\text{gap}} + 1
+  status: draft
+- id: gq.mean-vs-median
+  title: Mean versus median
+  kind: concept
+  definition: Mean and median coincide for symmetric data such as evenly spaced sets. A long tail on one side pulls the mean toward it while the median stays put.
+  key_points:
+  - Mean above median suggests large outliers; mean below median, small ones.
+  - '"Mean equals median" with an unknown value is a case question: one equation per possible position of the unknown.'
+  misconceptions:
+  - id: mean-equals-median
+    text: Assuming the mean and the median are always equal, or equal for any odd-sized list.
+    fix: They are equal only for special (for example symmetric) data. Compute both.
+  - id: mean-for-median
+    text: Computing the mean when the question asks for the median, or the reverse.
+    fix: Reread the statistic named in the last line before you compute.
+  - id: missing-case
+    text: Solving only the case where the unknown is the middle value.
+    fix: List every position the unknown can take (below, in the middle, above) and keep each root that falls in its own range.
+  relations:
+    requires:
+    - gq.median
+    - gq.mean-sum-count
+  example: 'In 3, 5, 5, 6, 8, 9, 13 the mean is 7 and the median 6. The 13 pulls the mean up.'
+  status: draft
+- id: gq.mode
+  title: Mode
+  kind: concept
+  definition: The value that occurs most often. A list can have several modes; "the mode is 4" on the GMAT means 4 occurs strictly more often than any other value.
+  key_points:
+  - A unique mode limits how often other values may repeat, which matters when you build extreme lists.
+  misconceptions:
+  - id: mode-not-unique
+    text: Building a list in which another value repeats as often as the stated mode.
+    fix: If the mode appears $k$ times, every other value may appear at most $k - 1$ times.
+  - id: mode-for-other-stat
+    text: Reporting the most frequent value when the question asks for the mean or the median.
+    fix: Name the statistic before you compute.
+  example: 'In 4, 4, 4, 14, 14, 15, 15 the mode is 4 (three times) and 14 and 15 may appear twice each.'
+  status: draft
+- id: gq.range
+  title: Range
+  kind: concept
+  definition: The largest value minus the smallest. It depends only on the two extremes.
+  key_points:
+  - A new value changes the range only if it falls outside the old extremes.
+  - Range and standard deviation measure spread differently. A bigger range does not guarantee a bigger standard deviation.
+  misconceptions:
+  - id: endpoint-for-range
+    text: Answering an endpoint (the new minimum, the maximum) instead of the difference.
+    fix: Range is always a difference. Write max minus min explicitly.
+  example: 'Scores with range 25 and maximum 94 have minimum 69. Adding 61 makes the range $94 - 61 = 33$.'
+  status: draft
+- id: gq.frequency-tables
+  title: Statistics from a frequency table
+  kind: steps
+  definition: A frequency table lists each value with how many times it occurs. The median is found by counting positions through the cumulative frequencies; the mean is $\frac{\sum (\text{value} \times \text{frequency})}{\sum \text{frequency}}$.
+  key_points:
+  - Total count first, then the median position, then walk the cumulative counts.
+  - The statistics are about the values, not about the frequency column.
+  misconceptions:
+  - id: stats-of-frequencies
+    text: Computing the median or mean of the frequency column.
+    fix: The frequencies say how many times each value occurs. The answer is one of the values (or between two of them).
+  - id: median-of-categories
+    text: Taking the middle of the list of distinct values, ignoring how often each occurs.
+    fix: Expand mentally to the full list of $n$ values and find the middle position.
+  example: '25 households with 0, 1, 2, 3 cars in counts 4, 9, 8, 4. Position 13 lies in the "1 car" block (positions 5 to 13), so the median is 1.'
+  status: draft
+- id: gq.extreme-value-construction
+  title: Building a list to maximise or minimise one value
+  kind: steps
+  definition: To push one value to its extreme under a fixed sum, push every other value the opposite way as far as the constraints allow (positive, integer, distinct, median, mode), then give the leftover sum to the target.
+  key_points:
+  - Write the sorted slots $a_1 \le \dots \le a_n$, mark which constraints bind each slot, and fill from the target's opposite side.
+  - Read "different", "positive" and "integer" before you start. Each one changes the answer.
+  - Check the final list against every condition of the stem.
+  misconceptions:
+  - id: others-not-minimised
+    text: Leaving the other values at convenient numbers instead of their smallest (or largest) allowed values.
+    fix: Every value you do not push to its limit costs the target.
+  - id: distinct-ignored
+    text: Repeating values when the stem says the numbers are different, or forbidding repeats it allows.
+    fix: Underline "different" or "distinct". If it is absent, repeats are allowed unless another condition (a unique mode) limits them.
+  example: 'Five different positive integers with mean 12 and median 13: take 1, 2, 13, 14, so the largest is $60 - 30 = 30$ and the greatest range is 29.'
+  status: draft
+- id: gq.standard-deviation
+  title: Standard deviation
+  kind: concept
+  core: true
+  definition: A measure of how far the values typically sit from their mean. The GMAT definition is the square root of the average squared deviation, dividing by $n$.
+  key_points:
+  - It is 0 exactly when all values are equal, and it is never negative.
+  - It depends on the gaps between values, not on their size. 1000, 1001, 1002 has a smaller SD than 1, 5, 9.
+  - You rarely compute it. You compare, or track how it changes.
+  misconceptions:
+  - id: size-not-spread
+    text: Thinking large values mean a large standard deviation.
+    fix: Shift the set so its mean is 0 and look only at the deviations.
+  - id: range-as-sd
+    text: Ranking spread by the range alone.
+    fix: A set with values clustered at the mean and one outlier can have a bigger range but a smaller SD than a set with values pushed to both ends.
+  relations:
+    requires:
+    - gq.mean-deviations
+  example: 'For 2, 6, 10, 14 the mean is 8, deviations $\pm 2, \pm 6$, average square $\frac{4 + 36 + 4 + 36}{4} = 20$, SD $= \sqrt{20}$.'
+  blocks:
+  - type: formula
+    tex:
+    - \sigma = \sqrt{\frac{\sum (x_i - \bar{x})^2}{n}}
+  status: draft
+- id: gq.sd-transformations
+  title: How shifts and scalings change the SD
+  kind: formula
+  core: true
+  definition: Adding a constant to every value moves the mean but leaves the standard deviation unchanged. Multiplying every value by $k$ multiplies the mean by $k$ and the SD by $|k|$ (the variance by $k^2$).
+  key_points:
+  - '$y = ax + b$: mean $a\bar{x} + b$, SD $|a|\sigma$.'
+  - Negating every value reflects the set and keeps the SD.
+  - A value's distance from the mean in SDs keeps its size under $ax + b$; its sign flips when $a < 0$.
+  misconceptions:
+  - id: shift-changes-sd
+    text: Adding the constant to the standard deviation as well.
+    fix: Shifting every value moves the whole set together. The gaps, and so the SD, do not change.
+  - id: variance-factor
+    text: Multiplying the SD by $k^2$, or by $k$ when the question asks for the variance.
+    fix: SD scales by $|k|$, variance by $k^2$.
+  - id: scale-ignored
+    text: Leaving the SD unchanged when every value is multiplied.
+    fix: Multiplying stretches every gap by $|k|$.
+  - id: sign-flip
+    text: Forgetting that a negative factor sends values above the mean to below it.
+    fix: Under $y = ax + b$ with $a < 0$, the order of the values reverses.
+  relations:
+    requires:
+    - gq.standard-deviation
+  example: 'SD 4; each value multiplied by 3 then increased by 5: new SD $3 \times 4 = 12$.'
+  blocks:
+  - type: formula
+    tex:
+    - \sigma_{ax + b} = |a| \, \sigma_x
+  status: draft
+- id: gq.sd-adding-values
+  title: Adding values to a set
+  kind: concept
+  core: true
+  definition: A new value close to the mean (within one SD) lowers the standard deviation, a value farther than one SD raises it, and a value exactly one SD from the mean leaves it unchanged when the mean does not move.
+  key_points:
+  - Values equal to the mean add zero to the sum of squares but add to the count, so the SD falls (unless it was 0).
+  - 'Pairs symmetric about the mean ($m \pm d$) keep the mean, so the new variance is $\frac{n\sigma^2 + 2d^2}{n + 2}$.'
+  - If the added values move the mean, every old deviation changes. Recompute around the new mean.
+  misconceptions:
+  - id: adding-mean-keeps-sd
+    text: Believing that values equal to the mean leave the SD unchanged.
+    fix: The squared deviations keep their total but are now averaged over more values, so the SD falls.
+  - id: old-mean-kept
+    text: Measuring deviations from the old mean after the added values have moved it.
+    fix: Find the new mean first. The sum of squares around it is the old sum plus $n(\text{shift})^2$ plus the new values' squares.
+  - id: sd-averaged
+    text: Combining standard deviations by averaging them, as if they were means.
+    fix: Work with sums of squared deviations, then divide by the new count and take the root.
+  relations:
+    requires:
+    - gq.standard-deviation
+  example: 'Six values, mean 10, SD 2 (sum of squares 24). Adding 4 and 16 keeps the mean at 10 and adds $36 + 36$: variance $\frac{96}{8} = 12$, SD $2\sqrt{3}$.'
+  status: draft
+- id: gq.sd-comparison
+  title: Comparing standard deviations without computing
+  kind: steps
+  definition: Two sets with the same pattern of gaps have the same SD; a set whose gaps are $k$ times larger has $k$ times the SD. Otherwise compare how far the values sit from their own means.
+  key_points:
+  - Remove the mean (shift) and factor out a common gap (scale), then compare the remaining patterns.
+  - Values pushed to both ends give a larger SD than values clustered in the middle with one outlier.
+  misconceptions:
+  - id: ratio-inverted
+    text: Writing the ratio of SDs upside down, or taking a square root of a ratio that is already linear.
+    fix: SD is in the same units as the data. Gaps 4 times as wide give an SD 4 times as large.
+  relations:
+    requires:
+    - gq.sd-transformations
+  example: '14, 18, 22, 26, 30 has gaps of 4; 101, 102, 103, 104, 105 has gaps of 1. Same pattern, so the first SD is 4 times the second.'
+  status: draft
+- id: gq.variance
+  title: Variance and combined groups
+  kind: formula
+  definition: The variance is the square of the SD, the average squared deviation. For two groups of equal size, the combined variance is the average of the group variances plus the variance of the group means.
+  key_points:
+  - 'Combined variance $= \frac{n_1 \sigma_1^2 + n_2 \sigma_2^2}{n_1 + n_2} + \frac{n_1 (m_1 - m)^2 + n_2 (m_2 - m)^2}{n_1 + n_2}$.'
+  - Two groups with the same SD and different means always give a larger combined SD.
+  misconceptions:
+  - id: variance-for-sd
+    text: Answering the variance when the SD is asked, or the reverse.
+    fix: Take the square root at the end. Check units against the data.
+  relations:
+    requires:
+    - gq.standard-deviation
+  example: 'Two groups of 4, both SD 3, means 10 and 16. Within part 9, between part $3^2 = 9$, total variance 18, SD $3\sqrt{2}$.'
+  status: draft
+- id: gq.z-score
+  title: Distance in standard deviations
+  kind: formula
+  definition: How many standard deviations a value lies from the mean, $z = \frac{x - \bar{x}}{\sigma}$. Above the mean is positive, below is negative.
+  key_points:
+  - '"Within 2 SDs of the mean" is the interval $[\bar{x} - 2\sigma, \bar{x} + 2\sigma]$.'
+  - Two values with known $z$ give two equations for the mean and the SD.
+  misconceptions:
+  - id: raw-distance
+    text: Reporting the distance in the data's units instead of in SDs.
+    fix: Divide the distance by the SD of the same set.
+  - id: old-sd-unit
+    text: Dividing a distance in the transformed set by the SD of the original set.
+    fix: Use the mean and SD of the set the value now belongs to.
+  relations:
+    requires:
+    - gq.standard-deviation
+    - gq.sd-transformations
+  example: 'Mean 58, SD 8: 74 is $\frac{16}{8} = 2$ SDs above, 50 is 1 SD below.'
+  status: draft
+- id: gq.two-set-overlap
+  title: Two overlapping sets
+  kind: formula
+  core: true
+  definition: 'Total = A + B − both + neither. The members of both groups are counted twice in A + B, so they are subtracted once.'
+  key_points:
+  - Read whether "neither" exists. "Everyone has at least one" means neither is 0.
+  - '"A only" is A minus both, not A.'
+  misconceptions:
+  - id: neither-forgotten
+    text: Leaving out the people in neither group, so the overlap comes out too small.
+    fix: Write all four terms of the formula and fill "neither" even when it is 0.
+  - id: only-vs-total
+    text: Answering "A only" with A, or A with "A only".
+    fix: Draw the two circles and label the three regions plus the outside.
+  example: '60 employees, 35 speak English, 28 French, 9 neither: $60 = 35 + 28 - \text{both} + 9$, so both $= 12$.'
+  blocks:
+  - type: formula
+    tex:
+    - T = A + B - (A \cap B) + N
+  status: draft
+- id: gq.double-set-matrix
+  title: The double-set matrix
+  kind: steps
+  core: true
+  definition: A 2 by 2 table (plus totals) for two yes/no attributes. Each row and each column adds up, so any five filled cells fix the other four.
+  key_points:
+  - Use it whenever the two attributes split everyone (sales or not, remote or not), especially with percents or fractions.
+  - '"Of the X, a fraction are Y" fills a cell from a row total, not from the grand total.'
+  misconceptions:
+  - id: wrong-base
+    text: Taking a fraction of the wrong total, or answering a share of everyone when the question asks for a share of one group.
+    fix: Before dividing, name the group in the denominator ("of the students", "of the tennis players").
+  relations:
+    requires:
+    - gq.two-set-overlap
+  example: '60% in sales, 40% of them remote; of the others, 25% remote. Remote total $= 0.6 \times 0.4 + 0.4 \times 0.25 = 34\%$.'
+  status: draft
+- id: gq.three-set-overlap
+  title: Three overlapping sets
+  kind: formula
+  core: true
+  definition: 'Total = A + B + C − (sum of the pairwise overlaps) + (all three) + neither, where each pairwise overlap includes the people in all three.'
+  key_points:
+  - The all-three people are counted 3 times in $A + B + C$ and subtracted 3 times with the pairs, so they are added back once.
+  - When in doubt, fill the seven Venn regions from the centre outward.
+  misconceptions:
+  - id: triple-not-added-back
+    text: Forgetting to add the all-three group back after subtracting the pairs.
+    fix: Count the centre region through the formula. It must end up counted exactly once.
+  - id: triple-sign
+    text: Subtracting the all-three group instead of adding it, or adding it more than once.
+    fix: Pairs including the centre subtract it 3 times; add it back once.
+  relations:
+    requires:
+    - gq.two-set-overlap
+  example: '45 art, 38 music, 30 drama, pairs 12, 10, 8, all three 5: union $113 - 30 + 5 = 88$.'
+  blocks:
+  - type: formula
+    tex:
+    - T = A + B + C - (AB + AC + BC) + ABC + N
+  status: draft
+- id: gq.exactly-two
+  title: Exactly two versus at least two
+  kind: formula
+  definition: 'With "exactly two" ($E_2$) and "all three" ($E_3$) counts, Total = A + B + C − $E_2$ − $2E_3$ + neither. Equivalently, $A + B + C = E_1 + 2E_2 + 3E_3$.'
+  key_points:
+  - '"Exactly two" excludes the centre; "both A and B" or "at least two" includes it.'
+  - The counting identity $A + B + C = E_1 + 2E_2 + 3E_3$ solves most "exactly" questions in one line.
+  misconceptions:
+  - id: pairs-as-exactly-two
+    text: Using the pairwise-overlap formula with an "exactly two" count, or the reverse.
+    fix: Check the wording. Exactly two counts each such person once; pairwise overlaps count the centre in every pair.
+  - id: triple-weight
+    text: Subtracting the all-three group once (or three times) in the exactly-two formula.
+    fix: A centre person is counted 3 times in $A + B + C$ and must be counted once, so subtract $2E_3$.
+  relations:
+    requires:
+    - gq.three-set-overlap
+  example: '200 readers, 90, 80, 70 read A, B, C, 35 exactly two, 10 all three: union $240 - 35 - 20 = 185$, none 15.'
+  blocks:
+  - type: formula
+    tex:
+    - A + B + C = E_1 + 2E_2 + 3E_3
+  status: draft
+- id: gq.overlap-bounds
+  title: Smallest and largest overlap
+  kind: steps
+  definition: The overlap of two groups is at most the smaller group and at least $A + B - T$ (or 0). For three groups, at least $A + B + C - 2T$ are in all three.
+  key_points:
+  - Maximum overlap puts the smaller group entirely inside the larger.
+  - 'Minimum overlap spreads the groups apart; the overflow above the total is forced into the overlap. Three groups: count the absences, $T - A$, $T - B$, $T - C$; at most that many people miss at least one group.'
+  misconceptions:
+  - id: min-overlap-zero
+    text: Assuming the overlap can always be 0.
+    fix: If $A + B$ exceeds the total, at least $A + B - T$ must be in both.
+  - id: two-set-bound-for-three
+    text: Using the two-set bound $A + B - T$ when the question asks about all three groups.
+    fix: For three groups the forced overlap is $A + B + C - 2T$.
+  relations:
+    requires:
+    - gq.two-set-overlap
+  example: '100 runners finish races with 80, 75 and 70 finishers. Absences total $20 + 25 + 30 = 75$, so at least $100 - 75 = 25$ finished all three.'
+  status: draft

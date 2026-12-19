@@ -1,0 +1,45 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gv4
+section: verbal
+status: planned
+study_hours: 9
+objectives:
+- Read for structure and point of view, not for detail; write a 3 to 6 word map per paragraph.
+- Separate the author's view from the views the author reports.
+- Answer primary purpose and main idea questions at the right level of scope.
+- Answer structure and function questions (why does the author mention X).
+- Keep RC pacing at about 6 to 8 minutes per passage with its questions.
+question_types:
+- 'RC: main idea / primary purpose'
+- 'RC: structure and organisation'
+- 'RC: function of a sentence or paragraph'
+- 'RC: author''s attitude'
+traps:
+- Purpose too broad or too narrow
+- Confusing a reported view with the author's
+- Wrong verb in purpose options (criticise versus describe)
+- Reading too fast and rereading
+gmat_ninja:
+- series: RC 1
+  title: How to approach GMAT Focus Reading Comprehension
+  duration: '1:11:37'
+  url: https://www.youtube.com/watch?v=fIX4fVLUDgs
+- series: RC 2
+  title: Point of View in Reading Comprehension Passages
+  duration: '58:52'
+  url: https://www.youtube.com/watch?v=DDCmm0t7CB8
+- series: RC 3
+  title: How to Approach Science Passages on the GMAT Focus & EA
+  duration: '55:17'
+  url: https://www.youtube.com/watch?v=irk3bbVAIQo
+- series: RC 4
+  title: How to Tackle Humanities Passages on the GMAT Focus & EA
+  duration: '1:05:25'
+  url: https://www.youtube.com/watch?v=FfeGDpxGaoE
+- series: Companion
+  title: Don't Read Too Fast
+  url: https://www.youtube.com/watch?v=vqyDJHmbizw
+- series: Companion
+  title: Why You're Missing Primary Purpose Questions
+  url: https://www.youtube.com/watch?v=fvjxFGvelvY

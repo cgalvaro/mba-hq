@@ -1,0 +1,43 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gv1
+section: verbal
+status: pilot
+study_hours: 9
+objectives:
+- Find the main conclusion, intermediate conclusions, premises, background and counterpoints.
+- State the gap between premises and conclusion in one sentence before reading the options.
+- 'Recognise the common gaps: causal, plan, sample, analogy, term shift, number versus percent.'
+- Use the negation test on assumption options and tell necessary from sufficient assumptions.
+- Identify flaws and complete arguments that turn on the same gaps.
+question_types:
+- 'CR: assumption (necessary)'
+- 'CR: assumption (sufficient, ''conclusion follows logically if'')'
+- 'CR: flaw'
+- 'CR: complete the argument'
+- 'CR: identify the conclusion'
+traps:
+- Choosing an option that strengthens but is not required
+- Options that are too strong (all, never, only)
+- Out of scope terms
+- Restating a premise
+- Mistaking an intermediate conclusion for the main one
+gmat_ninja:
+- series: CR 1
+  title: How to Approach GMAT Focus Critical Reasoning
+  duration: '37:37'
+  url: https://www.youtube.com/watch?v=mR346Xb8JPs
+- series: CR 2
+  title: Missing the Heart of the Passage
+  duration: '49:39'
+  url: https://www.youtube.com/watch?v=nJZVMFSqvvE
+- series: CR 3
+  title: Paraphrasing
+  duration: '26:30'
+  url: https://www.youtube.com/watch?v=TuU3EFy4mns
+- series: Companion
+  title: Don't Read the Question First
+  url: https://www.youtube.com/watch?v=x31_cZGNPwg
+- series: Companion
+  title: Don't Just REACT, Stop and THINK
+  url: https://www.youtube.com/watch?v=M7G_u6QCw2c

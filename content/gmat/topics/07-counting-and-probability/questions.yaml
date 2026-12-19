@@ -1,0 +1,1049 @@
+- id: gq7.q01
+  concepts:
+  - gq.multiplication-principle
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A café builds each sandwich from one of 4 breads, one of 6 fillings and one of 3 sauces. How many different sandwiches can it offer?
+  options:
+  - text: '13'
+    why: Adding the choices, $4 + 6 + 3$. Every bread goes with every filling and every sauce, so multiply.
+    misconception: gq.multiplication-principle#add-instead
+  - text: '18'
+    why: $6 \times 3$ leaves out the choice of bread.
+    misconception: gq.multiplication-principle#forgot-stage
+  - text: '24'
+    why: $4 \times 6$ leaves out the choice of sauce.
+    misconception: gq.multiplication-principle#forgot-stage
+  - text: '72'
+    why: 'Correct. Three independent choices: $4 \times 6 \times 3 = 72$.'
+    correct: true
+  - text: '432'
+    why: $72 \times 3!$ counts the order in which bread, filling and sauce are chosen. The three slots are already different, so order adds nothing.
+    misconception: gq.order-matters#extra-order
+  why: 'One choice from each of three stages: multiply, $4 \times 6 \times 3 = 72$.'
+  status: draft
+- id: gq7.q02
+  concepts:
+  - gq.factorial-arrangements
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Five speakers will present one after another at a conference. In how many different orders can they present?
+  options:
+  - text: '15'
+    why: $1 + 2 + 3 + 4 + 5$ adds where it should multiply.
+    misconception: gq.multiplication-principle#add-instead
+  - text: '24'
+    why: $4! = 24$ orders only four speakers, as if the first one were fixed.
+    misconception: gq.factorial-arrangements#fixed-first
+  - text: '60'
+    why: Half of $5!$ treats an order and its reverse as the same schedule. They are different schedules.
+    misconception: gq.factorial-arrangements#halved
+  - text: '120'
+    why: Correct. $5 \times 4 \times 3 \times 2 \times 1 = 5! = 120$.
+    correct: true
+  - text: '3125'
+    why: $5^5$ lets one speaker fill several slots. Each speaker presents once.
+    misconception: gq.factorial-arrangements#repetition-allowed
+  why: 'Five distinct people in five slots: $5! = 120$.'
+  status: draft
+- id: gq7.q03
+  concepts:
+  - gq.combinations
+  - gq.order-matters
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A manager picks 3 of 8 analysts to form a review panel. How many different panels are possible?
+  options:
+  - text: '24'
+    why: $8 \times 3$ multiplies the pool by the panel size. That is not a counting rule.
+    misconception: gq.combinations#n-times-r
+  - text: '56'
+    why: 'Correct. A panel has no order: $\binom{8}{3} = \dfrac{8 \cdot 7 \cdot 6}{3!} = 56$.'
+    correct: true
+  - text: '168'
+    why: $\dfrac{336}{2}$ divides by 2 instead of $3! = 6$. Three people can be ordered in 6 ways.
+    misconception: gq.combinations#partial-divide
+  - text: '336'
+    why: $8 \cdot 7 \cdot 6$ counts ordered selections, so each panel appears $3! = 6$ times.
+    misconception: gq.combinations#order-counted
+  - text: '512'
+    why: $8^3$ lets the same analyst be picked more than once, and it counts order.
+    misconception: gq.permutations#repetition-allowed
+  why: 'Order does not matter in a panel: $\binom{8}{3} = 56$.'
+  status: draft
+- id: gq7.q04
+  concepts:
+  - gq.probability-basics
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A bag holds 5 red, 3 blue and 4 green marbles. One marble is drawn at random. What is the probability that it is not blue?
+  options:
+  - text: $\dfrac{1}{4}$
+    why: That is the probability that it is blue, $\dfrac{3}{12}$. The question asks for the complement.
+    misconception: gq.probability-basics#complement-flipped
+  - text: $\dfrac{1}{3}$
+    why: $\dfrac{4}{12}$ is the probability that it is green.
+  - text: $\dfrac{5}{12}$
+    why: $\dfrac{5}{12}$ is the probability that it is red. Green marbles are not blue either.
+  - text: $\dfrac{2}{3}$
+    why: '$\dfrac{8}{12}$ is the probability that it is not green: the colours were mixed up.'
+  - text: $\dfrac{3}{4}$
+    why: 'Correct. $9$ of the $12$ marbles are not blue: $\dfrac{9}{12} = \dfrac34$.'
+    correct: true
+  why: $P(\text{not blue}) = 1 - \dfrac{3}{12} = \dfrac34$.
+  status: draft
+- id: gq7.q05
+  concepts:
+  - gq.independent-events
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A spinner has five equal sectors numbered 1 to 5. It is spun twice. What is the probability that both results are odd?
+  options:
+  - text: $\dfrac{4}{25}$
+    why: $\left(\dfrac25\right)^2$ is the probability that both results are even.
+  - text: $\dfrac{3}{10}$
+    why: $\dfrac35 \cdot \dfrac24$ removes an odd number after the first spin, as if drawing without replacement. A spinner can land on the same number again.
+    misconception: gq.without-replacement#removed-when-replaced
+  - text: $\dfrac{9}{25}$
+    why: 'Correct. The spins are independent: $\dfrac35 \cdot \dfrac35 = \dfrac{9}{25}$.'
+    correct: true
+  - text: $\dfrac{3}{5}$
+    why: That is the probability for one spin only.
+    misconception: gq.independent-events#one-stage
+  - text: $\dfrac{6}{5}$
+    why: $\dfrac35 + \dfrac35$ is greater than 1, which no probability can be. 'Both' means multiply.
+    misconception: gq.independent-events#add-and
+  why: 'Three of five numbers are odd; two independent spins: $\left(\dfrac35\right)^2 = \dfrac{9}{25}$.'
+  status: draft
+- id: gq7.q06
+  concepts:
+  - gq.at-least-one
+  - gq.independent-events
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A fair coin is tossed 4 times. What is the probability of getting at least one head?
+  options:
+  - text: $\dfrac{1}{16}$
+    why: That is the probability of no heads at all, the complement of what is asked.
+    misconception: gq.at-least-one#p-none-confused
+  - text: $\dfrac{1}{4}$
+    why: $\dfrac{4}{16}$ is the probability of exactly one head.
+    misconception: gq.at-least-one#exactly-vs-at-least
+  - text: $\dfrac{1}{2}$
+    why: That is the probability of a head on a single toss.
+    misconception: gq.independent-events#one-stage
+  - text: $\dfrac{7}{8}$
+    why: $1 - \left(\dfrac12\right)^3$ uses three tosses instead of four.
+  - text: $\dfrac{15}{16}$
+    why: Correct. $1 - P(\text{no heads}) = 1 - \left(\dfrac12\right)^4 = \dfrac{15}{16}$.
+    correct: true
+  why: 'At least one: $1 - P(\text{none}) = 1 - \dfrac{1}{16} = \dfrac{15}{16}$.'
+  status: draft
+- id: gq7.q07
+  concepts:
+  - gq.permutations
+  - gq.order-matters
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Ten runners compete in a final. Gold, silver and bronze medals go to three different runners. How many different medal outcomes are possible?
+  options:
+  - text: '30'
+    why: $10 \times 3$ multiplies the field by the number of medals. That is not a counting rule.
+    misconception: gq.combinations#n-times-r
+  - text: '120'
+    why: $\binom{10}{3}$ counts who gets a medal but not which one. Gold to one runner and silver to another differs from the reverse.
+    misconception: gq.permutations#used-combination
+  - text: '720'
+    why: 'Correct. $10 \cdot 9 \cdot 8 = 720$: gold, then silver, then bronze.'
+    correct: true
+  - text: '1000'
+    why: $10^3$ lets one runner win several medals.
+    misconception: gq.permutations#repetition-allowed
+  - text: '5040'
+    why: $10 \cdot 9 \cdot 8 \cdot 7$ fills four places. There are three medals.
+  why: 'The medals are different, so order matters: $_{10}P_3 = 10 \cdot 9 \cdot 8 = 720$.'
+  status: draft
+- id: gq7.q08
+  concepts:
+  - gq.identical-items
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Six flags are hung in a row: 3 identical red flags, 2 identical blue flags and 1 white flag. How many different-looking rows are possible?'
+  options:
+  - text: '20'
+    why: '$\binom63$ places the red flags but not the others. The blue flags still take 2 of the 3 remaining places in $\binom32 = 3$ ways: $20 \times 3 = 60$.'
+    misconception: gq.multiplication-principle#forgot-stage
+  - text: '60'
+    why: Correct. $\dfrac{6!}{3!\,2!\,1!} = \dfrac{720}{12} = 60$.
+    correct: true
+  - text: '120'
+    why: $\dfrac{6!}{3!}$ removes the repeats of the red flags but not of the blue ones.
+    misconception: gq.identical-items#wrong-factorial
+  - text: '360'
+    why: $\dfrac{6!}{2!}$ removes the repeats of the blue flags but not of the red ones.
+    misconception: gq.identical-items#wrong-factorial
+  - text: '720'
+    why: $6!$ treats identical flags as different.
+    misconception: gq.identical-items#no-division
+  why: 'Divide $6!$ by the factorial of each group of identical items: $\dfrac{6!}{3!\,2!} = 60$.'
+  status: draft
+- id: gq7.q09
+  concepts:
+  - gq.or-rule
+  - gq.probability-basics
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Events $A$ and $B$ are mutually exclusive, $P(A) = 0.3$ and $P(B) = 0.45$. What is the probability that neither $A$ nor $B$ occurs?
+  options:
+  - text: '0.135'
+    why: $0.3 \times 0.45$ would be the probability of both if the events were independent. Mutually exclusive events never occur together, and the question asks for neither.
+    misconception: gq.or-rule#independence-assumed
+  - text: '0.25'
+    why: Correct. They cannot both occur, so $P(A \text{ or } B) = 0.3 + 0.45 = 0.75$ and neither has probability $1 - 0.75 = 0.25$.
+    correct: true
+  - text: '0.385'
+    why: $1 - (0.3 + 0.45 - 0.135)$ subtracts an overlap of $0.3 \times 0.45$, which treats the events as independent. Mutually exclusive means the overlap is 0.
+    misconception: gq.or-rule#independence-assumed
+  - text: '0.75'
+    why: That is $P(A \text{ or } B)$, the complement of what is asked.
+    misconception: gq.probability-basics#complement-flipped
+  - text: '0.865'
+    why: $1 - 0.135$ is the probability that the two do not both occur, computed with an overlap these events do not have.
+  why: 'Mutually exclusive: $P(A \text{ or } B) = 0.75$. Neither: $0.25$.'
+  status: draft
+- id: gq7.q10
+  concepts:
+  - gq.restricted-positions
+  - gq.multiplication-principle
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many four-digit positive integers have only even digits?
+  options:
+  - text: '96'
+    why: $4 \cdot 4 \cdot 3 \cdot 2$ forbids repeated digits. The question allows them.
+  - text: '256'
+    why: $4^4$ keeps 0 out of every position. Only the first digit cannot be 0.
+    misconception: gq.restricted-positions#restriction-everywhere
+  - text: '500'
+    why: 'Correct. First digit 2, 4, 6 or 8 (4 ways); each other digit 0, 2, 4, 6 or 8 (5 ways): $4 \cdot 5^3 = 500$.'
+    correct: true
+  - text: '625'
+    why: $5^4$ lets the first digit be 0, which gives a three-digit number.
+    misconception: gq.restricted-positions#leading-zero
+  - text: '4500'
+    why: That is the number of even four-digit integers, where only the last digit must be even.
+  why: 'Fill the restricted first digit (4 ways), then the free digits (5 ways each): $4 \cdot 125 = 500$.'
+  status: draft
+- id: gq7.q11
+  concepts:
+  - gq.combinations
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In a chess tournament, each of 9 players plays every other player exactly once. How many games are played?
+  options:
+  - text: '8'
+    why: Each player plays 8 games, but the question asks for the total.
+  - text: '36'
+    why: 'Correct. A game is an unordered pair of players: $\binom92 = \dfrac{9 \cdot 8}{2} = 36$.'
+    correct: true
+  - text: '45'
+    why: $\binom{10}{2}$ comes from using $\dfrac{n(n + 1)}{2}$ instead of $\dfrac{n(n - 1)}{2}$.
+  - text: '72'
+    why: $9 \times 8$ counts each game twice, once from each player's side.
+    misconception: gq.combinations#order-counted
+  - text: '81'
+    why: $9^2$ lets players play themselves and counts each game twice.
+  why: 'Games are unordered pairs: $\binom92 = 36$.'
+  status: draft
+- id: gq7.q12
+  concepts:
+  - gq.together-block
+  - gq.factorial-arrangements
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Six friends, including Ana and Bea, sit in a row of six seats. In how many arrangements do Ana and Bea sit next to each other?
+  options:
+  - text: '120'
+    why: $5!$ glues Ana and Bea into one block but forgets that the block can be Ana-Bea or Bea-Ana.
+    misconception: gq.together-block#forgot-internal-order
+  - text: '240'
+    why: 'Correct. Glue them: 5 units in $5! = 120$ ways, times 2 for their order: 240.'
+    correct: true
+  - text: '360'
+    why: 'Half of $6!$. Adjacency is not a 50 percent event: only 5 of the 15 pairs of seats are adjacent, so it is a third of $6!$.'
+    misconception: gq.apart-gaps#half-guess
+  - text: '480'
+    why: That is the number of arrangements in which they are not next to each other, $720 - 240$.
+    misconception: gq.complement-counting#kept-the-complement
+  - text: '720'
+    why: $6!$ ignores the condition.
+  why: 'Block method: $2 \times 5! = 240$.'
+  status: draft
+- id: gq7.q13
+  concepts:
+  - gq.apart-gaps
+  - gq.complement-counting
+  - gq.together-block
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Seven different books are placed on a shelf, among them the two volumes of a dictionary. In how many arrangements are the two volumes not next to each other?
+  options:
+  - text: '1440'
+    why: That is the number with the two volumes together, $2 \cdot 6!$.
+    misconception: gq.complement-counting#kept-the-complement
+  - text: '2520'
+    why: Half of $7!$. Being apart is not a 50 percent event; here it is $\dfrac57$ of all arrangements.
+    misconception: gq.apart-gaps#half-guess
+  - text: '3600'
+    why: 'Correct. All minus together: $7! - 2 \cdot 6! = 5040 - 1440 = 3600$.'
+    correct: true
+  - text: '4320'
+    why: $7! - 6!$ subtracts the together cases without the factor 2 for the order of the two volumes.
+    misconception: gq.together-block#forgot-internal-order
+  - text: '5040'
+    why: $7!$ ignores the condition.
+  why: Apart = all $-$ together $= 5040 - 1440 = 3600$.
+  status: draft
+- id: gq7.q14
+  concepts:
+  - gq.combinations
+  - gq.multiplication-principle
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A team of 4 is chosen from 6 engineers and 4 analysts. How many different teams contain exactly 2 analysts?
+  options:
+  - text: '21'
+    why: $15 + 6$ adds the two choices. Every pair of engineers goes with every pair of analysts, so multiply.
+    misconception: gq.multiplication-principle#add-instead
+  - text: '90'
+    why: Correct. $\binom62 \cdot \binom42 = 15 \cdot 6 = 90$.
+    correct: true
+  - text: '115'
+    why: 'That counts teams with at least 2 analysts: $90 + \binom61\binom43 + \binom44 = 90 + 24 + 1$.'
+    misconception: gq.at-least-one#exactly-vs-at-least
+  - text: '180'
+    why: $6 \cdot 5 \cdot \binom42$ puts the two engineers in order.
+    misconception: gq.combinations#order-counted
+  - text: '210'
+    why: $\binom{10}{4}$ counts all teams, with any number of analysts.
+  why: 'Choose each group separately and multiply: $\binom62\binom42 = 90$.'
+  status: draft
+- id: gq7.q15
+  concepts:
+  - gq.without-replacement
+  - gq.combinations
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A crate holds 12 bulbs, 4 of them defective. Two bulbs are taken at random without replacement. What is the probability that exactly one of them is defective?
+  options:
+  - text: $\dfrac{1}{11}$
+    why: $\dfrac{4}{12} \cdot \dfrac{3}{11}$ is the probability that both are defective.
+  - text: $\dfrac{8}{33}$
+    why: $\dfrac{4}{12} \cdot \dfrac{8}{11}$ counts only defective-then-good. Good-then-defective is equally likely, so double it.
+    misconception: gq.without-replacement#one-order-only
+  - text: $\dfrac{14}{33}$
+    why: $\dfrac{8}{12} \cdot \dfrac{7}{11}$ is the probability that both are good.
+  - text: $\dfrac{4}{9}$
+    why: $2 \cdot \dfrac13 \cdot \dfrac23$ treats the draws as with replacement.
+    misconception: gq.without-replacement#replaced
+  - text: $\dfrac{16}{33}$
+    why: Correct. $\dfrac{\binom41\binom81}{\binom{12}{2}} = \dfrac{32}{66} = \dfrac{16}{33}$.
+    correct: true
+  why: 'Count: $\dfrac{4 \cdot 8}{\binom{12}{2}} = \dfrac{32}{66} = \dfrac{16}{33}$. Or $2 \cdot \dfrac{4}{12} \cdot \dfrac{8}{11}$.'
+  status: draft
+- id: gq7.q16
+  concepts:
+  - gq.at-least-one
+  - gq.without-replacement
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A box has 10 scratch cards, 3 of which are winners. Lena takes 3 cards at random. What is the probability that at least one of them is a winner?
+  options:
+  - text: $\dfrac{7}{24}$
+    why: That is the probability of no winner, $\dfrac{\binom73}{\binom{10}{3}} = \dfrac{35}{120}$.
+    misconception: gq.at-least-one#p-none-confused
+  - text: $\dfrac{21}{40}$
+    why: That is the probability of exactly one winner, $\dfrac{3 \cdot 21}{120}$.
+    misconception: gq.at-least-one#exactly-vs-at-least
+  - text: $\dfrac{657}{1000}$
+    why: $1 - 0.7^3$ treats the draws as with replacement. Each card taken changes the box.
+    misconception: gq.without-replacement#replaced
+  - text: $\dfrac{17}{24}$
+    why: Correct. $1 - \dfrac{\binom73}{\binom{10}{3}} = 1 - \dfrac{35}{120} = \dfrac{85}{120} = \dfrac{17}{24}$.
+    correct: true
+  - text: $\dfrac{9}{10}$
+    why: $3 \cdot \dfrac{3}{10}$ adds the chances card by card and counts the overlaps more than once.
+    misconception: gq.at-least-one#add-probabilities
+  why: 'Complement: $1 - \dfrac{35}{120} = \dfrac{17}{24}$.'
+  status: draft
+- id: gq7.q17
+  concepts:
+  - gq.or-rule
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: An integer is chosen at random from 1 to 60, inclusive. What is the probability that it is divisible by 4 or by 6?
+  options:
+  - text: $\dfrac{1}{12}$
+    why: 'That is the probability of being divisible by both, that is by 12: 5 numbers.'
+  - text: $\dfrac{1}{4}$
+    why: That counts only the multiples of 4.
+  - text: $\dfrac{1}{3}$
+    why: 'Correct. $\dfrac{15 + 10 - 5}{60} = \dfrac{20}{60}$: subtract the multiples of 12, counted twice.'
+    correct: true
+  - text: $\dfrac{3}{8}$
+    why: $\dfrac14 + \dfrac16 - \dfrac14 \cdot \dfrac16$ treats the events as independent. Here the overlap is the multiples of 12, probability $\dfrac{1}{12}$, not $\dfrac{1}{24}$.
+    misconception: gq.or-rule#independence-assumed
+  - text: $\dfrac{5}{12}$
+    why: $\dfrac{15 + 10}{60}$ counts the multiples of 12 twice.
+    misconception: gq.or-rule#no-overlap-subtraction
+  why: 'Inclusion and exclusion: $15 + 10 - 5 = 20$ of 60 numbers.'
+  status: draft
+- id: gq7.q18
+  concepts:
+  - gq.conditional-probability
+  - gq.probability-basics
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Two fair six-sided dice are rolled. Given that the sum is 8, what is the probability that both dice show even numbers?
+  options:
+  - text: $\dfrac{1}{12}$
+    why: $\dfrac{3}{36}$ is the probability of a sum of 8 with both even, out of all 36 rolls. The condition shrinks the sample space to 5 rolls.
+    misconception: gq.conditional-probability#unconditional
+  - text: $\dfrac{5}{36}$
+    why: That is the probability of a sum of 8.
+  - text: $\dfrac{1}{4}$
+    why: That is the probability that both are even with no condition.
+    misconception: gq.conditional-probability#unconditional
+  - text: $\dfrac{3}{5}$
+    why: 'Correct. Sum 8: (2,6), (3,5), (4,4), (5,3), (6,2). Three of the five have both even.'
+    correct: true
+  - text: $\dfrac{2}{3}$
+    why: Listing unordered pairs {2,6}, {3,5}, {4,4} treats them as equally likely. (2,6) and (6,2) are two outcomes; (4,4) is one.
+    misconception: gq.probability-basics#unordered-outcomes
+  why: 'Restrict to the 5 ordered outcomes with sum 8; 3 are both even: $\dfrac35$.'
+  status: draft
+- id: gq7.q19
+  concepts:
+  - gq.restricted-positions
+  - gq.multiplication-principle
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many three-digit positive integers are odd and have three different digits?
+  options:
+  - text: '320'
+    why: 'Correct. Units first: 5 odd digits. Hundreds: 8 (not 0, not the units digit). Tens: 8. $5 \cdot 8 \cdot 8 = 320$.'
+    correct: true
+  - text: '328'
+    why: That is the count of even ones with three different digits, $648 - 320$.
+  - text: '360'
+    why: $9 \cdot 8 \cdot 5$ fills hundreds and tens first and still allows 5 odd units digits. If either of them is odd, fewer odd digits remain. Fill the most restricted place first.
+    misconception: gq.restricted-positions#unrestricted-first
+  - text: '450'
+    why: $9 \cdot 10 \cdot 5$ counts all odd three-digit integers, repeated digits included.
+  - text: '648'
+    why: $9 \cdot 9 \cdot 8$ counts all three-digit integers with different digits, odd or even.
+  why: 'Most restricted first: units 5, hundreds 8, tens 8: 320.'
+  status: draft
+- id: gq7.q20
+  concepts:
+  - gq.stars-and-bars
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A manager hands out 8 identical gift vouchers to 3 employees so that each employee gets at least one. How many different distributions are possible?
+  options:
+  - text: '6'
+    why: 'Giving everyone 2 vouchers first leaves 2 to share, $\binom42 = 6$. The minimum is 1: hand out 3, then share the other 5.'
+    misconception: gq.stars-and-bars#minimum-misapplied
+  - text: '21'
+    why: 'Correct. Give each employee one voucher, then share the remaining 5 freely among 3 people: $\binom{5 + 2}{2} = 21$. Equivalently, pick 2 of the 7 gaps between 8 vouchers.'
+    correct: true
+  - text: '28'
+    why: $\binom82$ uses 8 gaps. A row of 8 vouchers has 7 inner gaps.
+    misconception: gq.stars-and-bars#wrong-formula
+  - text: '45'
+    why: $\binom{10}{2}$ lets an employee get nothing.
+    misconception: gq.stars-and-bars#minimum-ignored
+  - text: '6561'
+    why: $3^8$ treats the vouchers as different and lets employees get nothing.
+    misconception: gq.stars-and-bars#distinct-items
+  why: 'Identical items, distinct people, at least one each: $\binom{8 - 1}{3 - 1} = 21$.'
+  status: draft
+- id: gq7.q21
+  concepts:
+  - gq.binomial-probability
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A fair coin is tossed 5 times. What is the probability of exactly 3 heads?
+  options:
+  - text: $\dfrac{1}{32}$
+    why: That is the probability of one particular sequence, such as HHHTT. There are $\binom53 = 10$ such sequences.
+    misconception: gq.binomial-probability#one-arrangement
+  - text: $\dfrac{1}{8}$
+    why: $\left(\dfrac12\right)^3$ ignores the two tosses that must be tails and the number of arrangements.
+  - text: $\dfrac{5}{16}$
+    why: Correct. $\binom53 \left(\dfrac12\right)^5 = \dfrac{10}{32} = \dfrac{5}{16}$.
+    correct: true
+  - text: $\dfrac{1}{2}$
+    why: That is the probability of at least 3 heads, which is $\dfrac12$ by symmetry.
+    misconception: gq.at-least-one#exactly-vs-at-least
+  - text: $\dfrac{3}{5}$
+    why: $\dfrac35$ is the share of tosses that are heads in the outcome, not the probability of that outcome.
+  why: 'Exactly $k$ of $n$: $\binom{n}{k} p^k (1 - p)^{n - k} = \dfrac{10}{32}$.'
+  status: draft
+- id: gq7.q22
+  concepts:
+  - gq.circular-arrangements
+  - gq.together-block
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Six people sit at a round table with six seats. Seatings that differ only by a rotation count as the same. In how many seatings do Ravi and Sol sit next to each other?
+  options:
+  - text: '24'
+    why: $4!$ forgets the factor 2 for Ravi-Sol versus Sol-Ravi.
+    misconception: gq.together-block#forgot-internal-order
+  - text: '48'
+    why: 'Correct. Glue them: 5 units around a table give $(5 - 1)! = 24$, times 2 for their order.'
+    correct: true
+  - text: '72'
+    why: That is the number of seatings with them apart, $5! - 48$.
+    misconception: gq.complement-counting#kept-the-complement
+  - text: '120'
+    why: $5!$ counts all round seatings and ignores the condition.
+  - text: '240'
+    why: $2 \cdot 5!$ seats the five units in a row, not around a table.
+    misconception: gq.circular-arrangements#linear-count
+  why: 'Round table with $n$ units: $(n - 1)!$. Block of 2: $2 \cdot 4! = 48$.'
+  status: draft
+- id: gq7.q23
+  concepts:
+  - gq.combinations
+  - gq.probability-basics
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: From a group of 5 men and 4 women, 3 people are chosen at random. What is the probability that exactly 2 of them are women?
+  options:
+  - text: $\dfrac{1}{21}$
+    why: That is the probability that all three are women, $\dfrac{4}{84}$.
+  - text: $\dfrac{5}{14}$
+    why: Correct. $\dfrac{\binom42\binom51}{\binom93} = \dfrac{30}{84} = \dfrac{5}{14}$.
+    correct: true
+  - text: $\dfrac{17}{42}$
+    why: That is the probability of at least 2 women, $\dfrac{30 + 4}{84}$.
+    misconception: gq.at-least-one#exactly-vs-at-least
+  - text: $\dfrac{4}{9}$
+    why: That is the probability that one person picked at random is a woman.
+  - text: $\dfrac{10}{21}$
+    why: That is the probability of exactly 2 men, $\dfrac{\binom52\binom41}{84} = \dfrac{40}{84}$.
+  why: 'Favourable over total, both as combinations: $\dfrac{6 \cdot 5}{84} = \dfrac{5}{14}$.'
+  status: draft
+- id: gq7.q24
+  concepts:
+  - gq.grid-paths
+  - gq.multiplication-principle
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A courier walks from corner $P$ to corner $Q$, which is 5 blocks east and 3 blocks north of $P$, moving one block east or north at a time. How many such routes pass through the corner 2 blocks east and 1 block north of $P$?
+  options:
+  - text: '10'
+    why: $\binom52$ counts only the second leg, from that corner to $Q$ (3 east, 2 north).
+    misconception: gq.multiplication-principle#forgot-stage
+  - text: '13'
+    why: $3 + 10$ adds the two legs. Every first leg combines with every second leg, so multiply.
+    misconception: gq.grid-paths#add-legs
+  - text: '30'
+    why: 'Correct. First leg (2 east, 1 north): $\binom31 = 3$. Second leg (3 east, 2 north): $\binom52 = 10$. $3 \times 10 = 30$.'
+    correct: true
+  - text: '56'
+    why: $\binom83$ counts all routes from $P$ to $Q$, through the corner or not.
+  - text: '336'
+    why: $\dfrac{8!}{5!}$ divides by only one factorial. The 3 north moves are identical too.
+    misconception: gq.identical-items#wrong-factorial
+  why: 'Split at the checkpoint and multiply: $\binom31 \cdot \binom52 = 30$.'
+  status: draft
+- id: gq7.q25
+  concepts:
+  - gq.together-block
+  - gq.probability-basics
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Five runners finish a race in a random order with no ties. What is the probability that Alma finishes immediately ahead of Ben?
+  options:
+  - text: $\dfrac{1}{20}$
+    why: $\dfrac15 \cdot \dfrac14$ fixes Alma in one particular place. She can be in any of four places that have a place after them.
+  - text: $\dfrac{1}{5}$
+    why: 'Correct. Treat Alma-then-Ben as one block: $4!$ of the $5!$ orders, $\dfrac{24}{120} = \dfrac15$.'
+    correct: true
+  - text: $\dfrac{1}{4}$
+    why: 'Ben needs the one place right after Alma, 1 of the 4 places left. But if Alma is last there is no such place: $\dfrac45 \cdot \dfrac14 = \dfrac15$.'
+  - text: $\dfrac{2}{5}$
+    why: That is the probability that they finish next to each other in either order.
+  - text: $\dfrac{1}{2}$
+    why: That is the probability that Alma finishes anywhere ahead of Ben.
+  why: 'One block in a fixed order: $\dfrac{4!}{5!} = \dfrac15$.'
+  status: draft
+- id: gq7.q26
+  concepts:
+  - gq.group-division
+  - gq.combinations
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Nine trainees are split into three teams of three. The teams have no names, leaders or roles. How many different splits are possible?
+  options:
+  - text: '84'
+    why: $\binom93$ chooses one team and leaves the other six people unsplit.
+    misconception: gq.multiplication-principle#forgot-stage
+  - text: '280'
+    why: 'Correct. $\binom93\binom63\binom33 = 1680$ counts the teams as first, second and third. Each split appears $3! = 6$ times: $\dfrac{1680}{6} = 280$.'
+    correct: true
+  - text: '560'
+    why: $\dfrac{1680}{3}$ divides by 3 instead of $3!$. Three teams can be ordered in 6 ways.
+    misconception: gq.group-division#divide-by-wrong
+  - text: '840'
+    why: $\dfrac{1680}{2}$ divides by 2 instead of $3!$.
+    misconception: gq.group-division#divide-by-wrong
+  - text: '1680'
+    why: That counts labelled teams. Unnamed teams must be divided by $3!$.
+    misconception: gq.group-division#labeled-groups
+  why: '$\dfrac{\binom93\binom63}{3!} = 280$: divide by $k!$ for $k$ unlabelled groups of equal size.'
+  status: draft
+- id: gq7.q27
+  concepts:
+  - gq.complement-counting
+  - gq.at-least-one
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A code is 4 letters long, each letter chosen from A, B, C, D, E and F, and letters may repeat. How many codes contain at least one vowel?
+  options:
+  - text: '256'
+    why: $4^4$ counts the codes with no vowel, the complement.
+    misconception: gq.complement-counting#kept-the-complement
+  - text: '512'
+    why: $4 \cdot 2 \cdot 4^3$ counts codes with exactly one vowel.
+    misconception: gq.at-least-one#exactly-vs-at-least
+  - text: '1040'
+    why: 'Correct. All codes minus codes without a vowel: $6^4 - 4^4 = 1296 - 256 = 1040$.'
+    correct: true
+  - text: '1296'
+    why: $6^4$ counts all codes.
+  - text: '1728'
+    why: $4 \cdot 2 \cdot 6^3$ picks a place and a vowel, then fills the rest freely. A code with two vowels is counted twice, one with three vowels three times.
+    misconception: gq.complement-counting#overcount-at-least-one
+  why: 'At least one: total $-$ none $= 6^4 - 4^4 = 1040$.'
+  status: draft
+- id: gq7.q28
+  concepts:
+  - gq.at-least-one
+  - gq.without-replacement
+  - gq.combinations
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A drawer holds 4 black, 4 white and 4 grey socks. Three socks are taken at random without replacement. What is the probability that at least two of them are the same colour?
+  options:
+  - text: $\dfrac{3}{55}$
+    why: That is the probability that all three are the same colour, $\dfrac{3 \cdot 4}{220}$.
+  - text: $\dfrac{16}{55}$
+    why: That is the probability that all three colours differ, $\dfrac{4^3}{220}$, the complement.
+    misconception: gq.at-least-one#p-none-confused
+  - text: $\dfrac{36}{55}$
+    why: That is the probability of exactly two of one colour, $\dfrac{3 \cdot \binom42 \cdot 8}{220} = \dfrac{144}{220}$; it leaves out three of a kind.
+    misconception: gq.at-least-one#exactly-vs-at-least
+  - text: $\dfrac{39}{55}$
+    why: Correct. $1 - \dfrac{4 \cdot 4 \cdot 4}{\binom{12}{3}} = 1 - \dfrac{64}{220} = \dfrac{156}{220} = \dfrac{39}{55}$.
+    correct: true
+  - text: $\dfrac{7}{9}$
+    why: $1 - \dfrac{3!}{3^3}$ treats each sock as a fresh draw from three equally likely colours, that is, with replacement.
+    misconception: gq.without-replacement#replaced
+  why: 'Complement of all different: $1 - \dfrac{64}{220} = \dfrac{39}{55}$.'
+  status: draft
+- id: gq7.q29
+  concepts:
+  - gq.conditional-probability
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Machine A makes 60% of a plant's parts, and 2% of its parts are defective. Machine B makes the other 40%, and 5% of its parts are defective. A part chosen at random is defective. What is the probability that machine B made it?
+  options:
+  - text: $\dfrac{4}{125}$
+    why: $0.6 \cdot 0.02 + 0.4 \cdot 0.05 = 0.032$ is the probability that a random part is defective, the condition itself.
+  - text: $\dfrac{3}{8}$
+    why: $\dfrac{0.012}{0.032}$ is the probability that machine A made it.
+  - text: $\dfrac{2}{5}$
+    why: That is B's share of all parts. The defect changes it.
+    misconception: gq.conditional-probability#prior-only
+  - text: $\dfrac{5}{8}$
+    why: Correct. $\dfrac{0.4 \cdot 0.05}{0.6 \cdot 0.02 + 0.4 \cdot 0.05} = \dfrac{0.020}{0.032} = \dfrac58$.
+    correct: true
+  - text: $\dfrac{5}{7}$
+    why: $\dfrac{5}{2 + 5}$ compares the defect rates and ignores that A makes more parts.
+    misconception: gq.conditional-probability#base-rate-ignored
+  why: 'Think of 1,000 parts: A makes 12 defectives, B makes 20. $\dfrac{20}{32} = \dfrac58$.'
+  status: draft
+- id: gq7.q30
+  concepts:
+  - gq.identical-items
+  - gq.apart-gaps
+  - gq.complement-counting
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Seven tiles are laid in a row: 3 identical A tiles, 2 identical B tiles, one C tile and one D tile. In how many different-looking rows are the two B tiles not next to each other?'
+  options:
+  - text: '120'
+    why: 'That is the number of rows with the B tiles together: glue BB and arrange 6 units with 3 identical A, $\dfrac{6!}{3!}$.'
+    misconception: gq.complement-counting#kept-the-complement
+  - text: '180'
+    why: $420 - 2 \cdot \dfrac{6!}{3!}$ doubles the BB block for its internal order. Swapping two identical tiles gives the same row.
+    misconception: gq.together-block#swap-identical
+  - text: '300'
+    why: 'Correct. All rows $\dfrac{7!}{3!\,2!} = 420$, minus rows with BB together, $\dfrac{6!}{3!} = 120$. Check with gaps: arrange A, A, A, C, D in $\dfrac{5!}{3!} = 20$ ways, then put the B tiles in 2 of the 6 gaps, $\binom62 = 15$: $300$.'
+    correct: true
+  - text: '420'
+    why: $\dfrac{7!}{3!\,2!}$ counts all rows and ignores the condition.
+  - text: '2520'
+    why: $\dfrac{7!}{2!}$ treats the A tiles as different and ignores the condition.
+    misconception: gq.identical-items#wrong-factorial
+  why: 'Identical items plus an apart condition: $420 - 120 = 300$, or $20 \cdot \binom62 = 300$ by gaps.'
+  status: draft
+- id: gq7.q31
+  concepts:
+  - gq.at-least-one
+  - gq.independent-events
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A fair six-sided die is rolled $n$ times. What is the smallest $n$ for which the probability of at least one six is greater than $\dfrac34$?
+  options:
+  - text: '2'
+    why: $\left(\dfrac56\right)^2 \approx 0.69$ is below $\dfrac34$, but the condition is on the wrong event. The probability of no six must fall below $\dfrac14$.
+    misconception: gq.at-least-one#p-none-confused
+  - text: '5'
+    why: $\dfrac{n}{6} > \dfrac34$ adds the chances roll by roll. With 5 rolls the true probability is $1 - \left(\dfrac56\right)^5 \approx 0.60$.
+    misconception: gq.at-least-one#add-probabilities
+  - text: '7'
+    why: $1 - \left(\dfrac56\right)^7 \approx 0.721$, still below $\dfrac34$.
+  - text: '8'
+    why: Correct. $\left(\dfrac56\right)^8 \approx 0.233 < 0.25$, while $\left(\dfrac56\right)^7 \approx 0.279$.
+    correct: true
+  - text: '9'
+    why: Nine rolls work, but eight already do, and the question asks for the smallest $n$.
+  why: 'Need $\left(\dfrac56\right)^n < \dfrac14$. Powers of $\dfrac56$: 0.83, 0.69, 0.58, 0.48, 0.40, 0.33, 0.28, 0.23. So $n = 8$.'
+  status: draft
+- id: gq7.q32
+  concepts:
+  - gq.without-replacement
+  - gd.sufficiency
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A box contains only red and blue balls. Two balls are drawn at random without replacement. What is the probability that both are red?<br>(1) The box contains 10 balls.<br>(2) If one ball is drawn at random, the probability that it is red is $\dfrac25$.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) gives the total but not the split: 4 red of 10 gives $\dfrac{4}{10} \cdot \dfrac39 = \dfrac{2}{15}$; 5 red gives $\dfrac{5}{10} \cdot \dfrac49 = \dfrac29$.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: (2) gives the share but not the size. 2 red of 5 gives $\dfrac25 \cdot \dfrac14 = \dfrac{1}{10}$; 4 red of 10 gives $\dfrac{2}{15}$. Without replacement, the size of the box matters.
+    misconception: gq.without-replacement#replaced
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: 'Correct. Together: 4 red of 10, so $\dfrac{4}{10} \cdot \dfrac39 = \dfrac{2}{15}$. Neither statement alone fixes both counts.'
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither statement alone fixes both the number of red balls and the total; see the case pairs above.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Together they fix 4 red and 6 blue, which fixes the probability.
+  why: 'Without replacement the answer depends on the counts, not only the share. (1) and (2) together give 4 red of 10: $\dfrac{2}{15}$.'
+  status: draft
+- id: gq7.q33
+  concepts:
+  - gq.or-rule
+  - gd.sufficiency
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: For two events $A$ and $B$, what is $P(A \text{ or } B)$?<br>(1) The probability that neither $A$ nor $B$ occurs is 0.35.<br>(2) $P(A) = 0.4$ and $P(B) = 0.25$.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: Correct. $P(A \text{ or } B) = 1 - P(\text{neither}) = 0.65$. (2) alone leaves the overlap unknown.
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: 'Without the overlap the union is unknown: 0.65 if the events cannot both occur, $0.4 + 0.25 - 0.1 = 0.55$ if they are independent.'
+    misconception: gq.or-rule#no-overlap-subtraction
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (1) alone already answers the question; (2) adds nothing needed.
+  - text: EACH statement ALONE is sufficient.
+    why: (2) alone does not fix the overlap, so it is not sufficient; see the two cases 0.65 and 0.55.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: '(1) alone is sufficient: ''or'' is the complement of ''neither''.'
+  why: '''$A$ or $B$'' and ''neither'' are complements, so (1) is enough. (2) needs $P(A \text{ and } B)$.'
+  status: draft
+- id: gq7.q34
+  concepts:
+  - gq.combinations
+  - gq.permutations
+  - gd.sufficiency
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A department will form a 2-person committee from its employees. How many different committees are possible?<br>(1) There are 56 ways to choose a chair and a deputy, two different employees, from the department.<br>(2) If one more employee joined, the number of possible 2-person committees would increase by 8.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) alone works, but so does (2): the new committees are exactly those that include the newcomer, one per current employee.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(2) alone works, but so does (1): $n(n - 1) = 56$ has one positive solution, $n = 8$.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Each statement alone already fixes $n = 8$.
+    misconception: gd.c-trap#obvious-c
+  - text: EACH statement ALONE is sufficient.
+    why: 'Correct. (1): $n(n - 1) = 56$ gives $n = 8$, so $\binom82 = 28$ committees. (2): $\binom{n + 1}{2} - \binom{n}{2} = n = 8$, the same answer.'
+    correct: true
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Each statement fixes the number of employees, which fixes the count.
+  why: 'Both statements pin down $n = 8$: (1) as $_nP_2 = 56$, (2) as $n = 8$ new pairs. Answer 28 either way.'
+  status: draft
+- id: gq7.q35
+  concepts:
+  - gq.restricted-positions
+  - gq.combinations
+  - gq.probability-basics
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A three-digit positive integer with three different digits is chosen at random. What is the probability that its digits are in strictly increasing order from left to right, as in 258?
+  options:
+  - text: $\dfrac{7}{75}$
+    why: $\dfrac{84}{900}$ uses all three-digit integers as the denominator, including those with repeated digits.
+    misconception: gq.probability-basics#wrong-denominator
+  - text: $\dfrac{7}{54}$
+    why: 'Correct. An increasing number is a set of 3 digits from 1 to 9 written in order (0 cannot lead): $\binom93 = 84$. There are $9 \cdot 9 \cdot 8 = 648$ numbers with different digits. $\dfrac{84}{648} = \dfrac{7}{54}$.'
+    correct: true
+  - text: $\dfrac{1}{6}$
+    why: One order in $3!$ is increasing, which would give $\dfrac16$ if every digit set gave 6 numbers. A set containing 0 gives only 4 valid numbers, none of them increasing.
+  - text: $\dfrac{5}{27}$
+    why: $\dfrac{120}{648}$ uses $\binom{10}{3}$ and so counts digit sets containing 0, whose increasing order starts with 0.
+    misconception: gq.restricted-positions#leading-zero
+  - text: $\dfrac{17}{54}$
+    why: $\dfrac{84 + 120}{648}$ is the probability of increasing or decreasing order.
+  why: 'Favourable: $\binom93 = 84$. Total: $648$. $\dfrac{84}{648} = \dfrac{7}{54}$.'
+  status: draft
+- id: gq7.q36
+  concepts:
+  - gq.restricted-positions
+  - gq.symmetry-probability
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Five people, including Ada, Ben and Cal, stand in a row. Ada must stand somewhere to the left of Ben, and Cal must not stand at either end. How many arrangements are possible?
+  options:
+  - text: '18'
+    why: Halves twice. The Ada-before-Ben condition halves the count once.
+  - text: '36'
+    why: 'Correct. Cal takes one of the 3 middle places and the others fill the rest in $4!$ ways: 72. Swapping Ada and Ben keeps Cal''s place, so Ada is left of Ben in exactly half: 36.'
+    correct: true
+  - text: '48'
+    why: $\dfrac{5! - 4!}{2}$ removes Cal from only one end.
+    misconception: gq.restricted-positions#one-end-only
+  - text: '60'
+    why: $\dfrac{5!}{2}$ ignores Cal's restriction.
+  - text: '72'
+    why: $3 \cdot 4!$ ignores the Ada-before-Ben condition.
+  why: '$3 \cdot 4! = 72$ with Cal inside, halved by symmetry for Ada before Ben: 36.'
+  status: draft
+- id: gq7.q37
+  concepts:
+  - gq.conditional-probability
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'A jar holds 4 coins: one has heads on both sides and the other three are fair. A coin is drawn at random and tossed twice. It lands heads both times. What is the probability that it is the two-headed coin?'
+  options:
+  - text: $\dfrac{1}{4}$
+    why: That is the probability before the tosses. Two heads make the two-headed coin more likely.
+    misconception: gq.conditional-probability#prior-only
+  - text: $\dfrac{2}{5}$
+    why: $\dfrac{1/4}{1/4 + 3/4 \cdot 1/2}$ conditions on one head only, not two.
+  - text: $\dfrac{7}{16}$
+    why: $\dfrac14 \cdot 1 + \dfrac34 \cdot \dfrac14 = \dfrac{7}{16}$ is the probability of two heads, the condition itself.
+    misconception: gq.conditional-probability#unconditional
+  - text: $\dfrac{1}{2}$
+    why: Weighs the two-headed coin's draw chance, $\dfrac14$, against one fair coin's chance of two heads, $\dfrac14$. It leaves out that a fair coin is drawn with probability $\dfrac34$.
+    misconception: gq.conditional-probability#base-rate-ignored
+  - text: $\dfrac{4}{7}$
+    why: Correct. $\dfrac{\frac14 \cdot 1}{\frac14 \cdot 1 + \frac34 \cdot \frac14} = \dfrac{4/16}{7/16} = \dfrac47$.
+    correct: true
+  why: 'Of 16 equally likely draw-and-toss paths, 4 are the two-headed coin with HH and 3 are a fair coin with HH: $\dfrac47$.'
+  status: draft
+- id: gq7.q38
+  concepts:
+  - gq.circular-arrangements
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Four men and four women sit around a round table with eight seats so that men and women alternate. Seatings that differ only by a rotation count as the same; mirror images count as different. How many seatings are possible?
+  options:
+  - text: '72'
+    why: $\dfrac{3!\,4!}{2}$ treats mirror images as the same. The question says they differ.
+    misconception: gq.circular-arrangements#reflection-divide
+  - text: '144'
+    why: 'Correct. Fix one man to remove rotations. The other 3 men take the alternate seats in $3!$ ways and the women the rest in $4!$: $6 \cdot 24 = 144$.'
+    correct: true
+  - text: '288'
+    why: $2 \cdot 3!\,4!$ adds the row factor for 'man first or woman first'. Once a man is fixed, the women's seats are fixed too.
+  - text: '576'
+    why: $4!\,4!$ does not remove rotations.
+    misconception: gq.circular-arrangements#linear-count
+  - text: '1152'
+    why: $2 \cdot 4!\,4!$ is the count for a row of eight seats.
+    misconception: gq.circular-arrangements#linear-count
+  why: 'Fix one person to kill rotations: $3! \cdot 4! = 144$.'
+  status: draft
+- id: gq7.q39
+  concepts:
+  - gq.symmetry-probability
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Cards numbered 1 to 6 are shuffled and laid in a row. What is the probability that card 1 lies to the left of both card 2 and card 3?
+  options:
+  - text: $\dfrac{1}{6}$
+    why: Counts only the order 1, 2, 3 among the three cards. The order 1, 3, 2 also works.
+  - text: $\dfrac{1}{4}$
+    why: '$\dfrac12 \cdot \dfrac12$ treats ''left of 2'' and ''left of 3'' as independent. They are not: knowing 1 is left of 2 makes it more likely to be left of 3.'
+    misconception: gq.symmetry-probability#independent-pairwise
+  - text: $\dfrac{1}{3}$
+    why: Correct. Among cards 1, 2 and 3, each is equally likely to come first. The other cards do not matter.
+    correct: true
+  - text: $\dfrac{1}{2}$
+    why: That compares card 1 with one card only.
+  - text: $\dfrac{2}{3}$
+    why: That is the probability that card 1 is not the last of the three.
+  why: 'Symmetry: of three cards, card 1 is the leftmost with probability $\dfrac13$.'
+  status: draft
+- id: gq7.q40
+  concepts:
+  - gq.stars-and-bars
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: How many positive integers less than 1,000 have digits that add up to 5?
+  options:
+  - text: '6'
+    why: 'Counts only the numbers below 100: 5, 14, 23, 32, 41, 50.'
+  - text: '15'
+    why: $\binom62$ counts only three-digit numbers, with the hundreds digit at least 1.
+  - text: '21'
+    why: 'Correct. Write each number with three digits, leading zeros allowed: $a + b + c = 5$ with $a, b, c \ge 0$ has $\binom72 = 21$ solutions. No digit can exceed 9, and 000 is not counted because its sum is 0.'
+    correct: true
+  - text: '28'
+    why: $\binom82$ adds one too many to the top of the formula.
+    misconception: gq.stars-and-bars#wrong-formula
+  - text: '35'
+    why: $\binom73$ chooses 3 dividers. Three digits need 2 dividers.
+    misconception: gq.stars-and-bars#wrong-formula
+  why: 'Pad with leading zeros and count $a + b + c = 5$: $\binom{5 + 2}{2} = 21$.'
+  status: draft

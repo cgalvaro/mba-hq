@@ -1,0 +1,3 @@
+- { id: ok-one, track: life, title: Graduate, when: 2027-05, status: later }
+- { id: bad-when, track: life, title: Bad, when: May 2027, status: later }
+- { id: bad-track, track: finance, title: Bad, when: 2027, status: soon }

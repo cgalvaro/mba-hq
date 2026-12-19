@@ -1,0 +1,7 @@
+- id: dd2.q01
+  concepts: [dd.missing]
+  kind: calc
+  level: easy
+  source: {type: gen}
+  q: Broken
+  options: [{text: a, correct: true}, {text: b, why: x}]

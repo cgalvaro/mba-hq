@@ -1,0 +1,11 @@
+id: demo
+slug: demo
+title: Demo
+lang: en
+parts:
+  - {id: di, title: "Data Insights (demo)", topics: [dd1, dd2]}
+assessments:
+  - id: di-section
+    type: exam
+    topics: [dd1, dd2]
+    format: {questions: 4, minutes: 10}

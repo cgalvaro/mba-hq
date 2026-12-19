@@ -1,0 +1,1160 @@
+- id: gv3.q01
+  concepts:
+  - gv.inference
+  - gv.proof-test
+  - gv.conditional-logic
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Every violin made in the Corsi workshop before 1900 has a back made of maple. The Varga Museum owns eleven violins, and at least four of them were made in the Corsi workshop before 1900.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: Most of the violins owned by the Varga Museum have maple backs.
+    why: Four of eleven is not most. The other seven may or may not have maple backs, so this can be false.
+    misconception: gv.inference-strength#too-strong
+  - text: No violin made outside the Corsi workshop has a maple back.
+    why: Reverses the rule. The passage says every pre-1900 Corsi violin is maple-backed, not that only Corsi violins are.
+    misconception: gv.conditional-logic#reverses-conditional
+  - text: The Corsi workshop made more violins before 1900 than after 1900.
+    why: The passage gives no counts for the workshop's output in either period.
+    misconception: gv.scope#out-of-scope
+  - text: At least four of the violins owned by the Varga Museum have maple backs.
+    why: Correct. The four or more Corsi violins made before 1900 all have maple backs, by the first sentence.
+    correct: true
+  - text: Violins made in the Corsi workshop after 1900 do not have maple backs.
+    why: Negates the rule. The rule covers violins made before 1900 and says nothing about later ones.
+    misconception: gv.conditional-logic#negates-conditional
+  why: Combine the rule with the fact about the museum. Only the claim about the four violins is forced.
+  status: draft
+- id: gv3.q02
+  concepts:
+  - gv.inference-numbers
+  - gv.inference
+  - gv.proof-test
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Last season the Ostra chess club ran two tournaments, and no player took part in both. In the spring tournament, 60 percent of the 50 players were juniors. In the autumn tournament, 40 percent of the 80 players were juniors.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: Fewer juniors played in the autumn tournament than in the spring tournament.
+    why: Reads the lower percentage as a lower number. The autumn field was larger, so 40 percent of it is 32, more than 30.
+    misconception: gv.inference-numbers#rate-as-count
+  - text: More juniors played in the autumn tournament than in the spring tournament.
+    why: Correct. Spring had 0.6 × 50 = 30 juniors; autumn had 0.4 × 80 = 32.
+    correct: true
+  - text: The club had more junior members in the autumn than in the spring.
+    why: The passage counts tournament players, not club members. Juniors who did not play are unknown.
+    misconception: gv.scope#out-of-scope
+  - text: Most of the players across the two tournaments were juniors.
+    why: There were 62 juniors among 130 players, which is less than half. The passage contradicts this.
+    misconception: gv.inference#contradicts-passage
+  - text: Juniors performed better in the spring tournament than in the autumn tournament.
+    why: Nothing is said about results, so this can be false.
+    misconception: gv.inference#plausible-not-proven
+  why: Convert both percentages into counts before comparing. A lower share of a larger group can be a larger number.
+  status: draft
+- id: gv3.q03
+  concepts:
+  - gv.conditional-logic
+  - gv.inference
+  - gv.proof-test
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Any glaze made with the Ruoka recipe cracks if it is fired above 1,250 degrees. Every bowl in the Inari Gallery's spring exhibition is glazed with the Ruoka recipe, and none of these bowls has a cracked glaze.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: Every Ruoka-glazed bowl fired at or below 1,250 degrees has an uncracked glaze.
+    why: Negates the rule. Firing above 1,250 degrees guarantees cracking, but a glaze could crack at lower temperatures for other reasons.
+    misconception: gv.conditional-logic#negates-conditional
+  - text: Glazes made with other recipes can be fired above 1,250 degrees without cracking.
+    why: Other recipes are never discussed.
+    misconception: gv.scope#out-of-scope
+  - text: Some bowls in the exhibition were fired at exactly 1,250 degrees.
+    why: All we know is that none went above 1,250 degrees. They may all have been fired much lower.
+    misconception: gv.inference#plausible-not-proven
+  - text: The Ruoka recipe is used mainly for bowls.
+    why: The passage says nothing about what else the recipe is used for.
+    misconception: gv.scope#out-of-scope
+  - text: No bowl in the Inari Gallery's spring exhibition was fired above 1,250 degrees.
+    why: 'Correct. This is the contrapositive: a Ruoka glaze fired above 1,250 degrees would be cracked, and none is.'
+    correct: true
+  why: If A then B; not B; therefore not A. The contrapositive is the only safe move.
+  status: draft
+- id: gv3.q04
+  concepts:
+  - gv.most-supported
+  - gv.inference
+  - gv.proof-test
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Seismometers at the Tolva observatory detect every earthquake in the Tolva region stronger than magnitude 2. In 2025 the observatory detected 140 earthquakes in the region, none of them stronger than magnitude 4. In 2024 it detected 95 earthquakes in the region, three of which were stronger than magnitude 4.<br>Which of the following is most strongly supported by the information above?
+  options:
+  - text: The Tolva region had more earthquakes of every size in 2025 than in 2024.
+    why: Earthquakes of magnitude 2 or less are not detected, so their numbers are unknown, and above magnitude 4 there were fewer in 2025 (none against three).
+    misconception: gv.inference#plausible-not-proven
+  - text: Earthquakes in the Tolva region are becoming more frequent.
+    why: Two years of data do not establish a trend.
+    misconception: gv.inference-strength#too-strong
+  - text: No earthquake in the Tolva region in 2025 was stronger than magnitude 4.
+    why: Correct. Any such earthquake would also be stronger than magnitude 2, so it would have been detected, and none was.
+    correct: true
+  - text: The observatory's equipment was improved between 2024 and 2025.
+    why: An invented explanation for the higher count. Nothing in the passage points to it.
+    misconception: gv.most-supported#speculative-leap
+  - text: The earthquakes stronger than magnitude 4 in 2024 damaged buildings in the region.
+    why: Damage is never mentioned; this relies on outside assumptions about large earthquakes.
+    misconception: gv.inference#outside-knowledge
+  why: Even when the stem says "most strongly supported", the best answer is usually provable. Here two facts combine into a certainty.
+  status: draft
+- id: gv3.q05
+  concepts:
+  - gv.paradox
+  - gv.two-facts
+  - gv.resolver
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: At the start of this season, the Kestrel Theatre cut the price of tickets for its weekday matinees by half. Yet attendance at weekday matinees this season has been lower than last season.<br>Which of the following, if true, most helps to explain the discrepancy described above?
+  options:
+  - text: At the start of the season the theatre moved its weekday matinees from late afternoon to late morning, when most of the students who made up the bulk of its matinee audience are in class.
+    why: Correct. The price cut alone would raise attendance, but the new time excludes the core audience, so attendance can fall despite cheaper tickets.
+    correct: true
+  - text: Ticket prices for the Kestrel's evening performances did not change this season.
+    why: Evening prices bear on neither side of the discrepancy about matinees.
+    misconception: gv.scope#out-of-scope
+  - text: Many theatregoers say they choose a play mainly by its reviews rather than its price.
+    why: This explains why a price cut might not raise attendance, not why attendance fell. It covers one side only.
+    misconception: gv.paradox#one-side-only
+  - text: The halving of matinee prices was advertised widely in local newspapers.
+    why: If people knew about the cut, attendance should have risen. This sharpens the puzzle.
+    misconception: gv.paradox#deepens
+  - text: The theatre's production costs rose this season.
+    why: Costs to the theatre do not affect how many people attend.
+    misconception: gv.scope#out-of-scope
+  why: 'Fact one: price halved. Fact two: attendance fell. A resolution must give a reason attendance fell that coexists with the lower price.'
+  status: draft
+- id: gv3.q06
+  concepts:
+  - gv.paradox
+  - gv.resolver-patterns
+  - gv.two-facts
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Amateur astronomers in the country of Tervo reported three times as many meteor sightings to the national register in 2025 as in 2015. Yet professional observatories in Tervo, which count meteors with automatic cameras, recorded about the same number of meteors in both years.<br>Which of the following, if true, most helps to explain the discrepancy described above?
+  options:
+  - text: Automatic cameras can detect meteors too faint to be seen with the naked eye.
+    why: A difference that existed in both years cannot explain why only the amateur count changed.
+    misconception: gv.resolver#irrelevant-difference
+  - text: Several new professional observatories opened in Tervo between 2015 and 2025.
+    why: More observatories should have raised the professional count, which makes its flat number more puzzling.
+    misconception: gv.paradox#deepens
+  - text: Light pollution in Tervo's cities increased between 2015 and 2025.
+    why: More light pollution would make amateur sightings rarer, which sharpens the discrepancy.
+    misconception: gv.paradox#deepens
+  - text: The number of amateur astronomers in Tervo who report sightings to the national register roughly tripled between 2015 and 2025.
+    why: Correct. Three times as many observers explains three times as many reports while the number of meteors stays the same.
+    correct: true
+  - text: In both years, about a tenth of amateur reports were later found to be satellites or aircraft.
+    why: The error rate is the same in both years, so it does not explain the tripling.
+    misconception: gv.resolver#irrelevant-difference
+  why: When a count of reports rises but the thing itself does not, look for a change in how many people report or how they report.
+  status: draft
+- id: gv3.q07
+  concepts:
+  - gv.paradox
+  - gv.resolver
+  - gv.two-facts
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In its first three months in supermarkets, Gelda Foods' new frozen pizza outsold every rival frozen pizza brand. Yet Gelda lost money on the pizza during those three months.<br>Which of the following, if true, most helps to explain the discrepancy described above?
+  options:
+  - text: Frozen pizza is one of the fastest-growing categories in supermarkets.
+    why: This could explain strong sales, but not the loss. One side only.
+    misconception: gv.paradox#one-side-only
+  - text: To win shelf space, Gelda paid supermarkets large one-time listing fees and sold the pizza at an introductory price below its cost of production.
+    why: Correct. Low prices drive high sales, and selling below cost plus the listing fees produces a loss. Both facts follow.
+    correct: true
+  - text: Gelda's pizza received favourable reviews in several food magazines.
+    why: Again explains the sales, not the loss.
+    misconception: gv.paradox#one-side-only
+  - text: Gelda's other frozen products were profitable during the same three months.
+    why: Other products are outside the discrepancy, which is about the pizza.
+    misconception: gv.scope#out-of-scope
+  - text: Most of Gelda's rivals have sold frozen pizza for many years.
+    why: How long rivals have been in the market does not explain why Gelda lost money while selling the most.
+    misconception: gv.resolver#irrelevant-difference
+  why: Strong sales and a loss together point to price, one-time costs, or cost per unit.
+  status: draft
+- id: gv3.q08
+  concepts:
+  - gv.boldface
+  - gv.boldface-roles
+  - gv.premise
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Some historians argue that the medieval town of Orlo grew rich mainly through the wool trade. But **Orlo's tax records show that wool made up less than a tenth of the goods taxed at the town gates.** Moreover, the town's largest surviving houses were all built by salt merchants. **Salt, not wool, was therefore the main source of Orlo's wealth.**<br>In the argument above, the two portions in boldface play which of the following roles?
+  options:
+  - text: The first is the argument's main conclusion; the second is evidence offered in support of it.
+    why: Swaps the roles. The tax records are evidence; the claim about salt is what they support.
+    misconception: gv.boldface#role-reversed
+  - text: The first is a view that the argument opposes; the second is the argument's main conclusion.
+    why: The opposed view is the historians' claim about wool, which is not in bold. The first bold part is the author's own evidence.
+    misconception: gv.boldface-roles#whose-position
+  - text: The first is evidence offered in support of the historians' view; the second is the argument's main conclusion.
+    why: The tax records undercut the historians' view; they do not support it.
+    misconception: gv.boldface#wrong-relation
+  - text: Both are evidence offered in support of the view that wool made Orlo rich.
+    why: Both parts work against the wool view.
+    misconception: gv.boldface#wrong-relation
+  - text: The first is evidence offered in support of the argument's main conclusion; the second is that conclusion.
+    why: Correct. The tax records are a premise against the wool view and for salt; the second sentence, marked by "therefore", is what the argument sets out to show.
+    correct: true
+  why: 'Map first: opposing view, premise, premise, conclusion. Then match each bold part to its slot.'
+  status: draft
+- id: gv3.q09
+  concepts:
+  - gv.boldface
+  - gv.boldface-roles
+  - gv.conclusion
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Some managers at Pallas Software believe that hiring more testers will reduce the number of bugs that reach customers. **This belief is probably mistaken.** Pallas's records show that **most bugs that reach customers occur in features that are switched on only after release, which testers never see.** Extra testers would therefore find more bugs in the features they already test, not in the ones that cause customers problems.<br>In the argument above, the two portions in boldface play which of the following roles?
+  options:
+  - text: The first is a position that the argument opposes; the second is evidence for that position.
+    why: The first bold part is the author's verdict on the managers' belief, not the belief itself.
+    misconception: gv.boldface-roles#whose-position
+  - text: The first is evidence offered in support of the second; the second is the argument's main conclusion.
+    why: Reverses the roles. The records support the verdict, not the other way round.
+    misconception: gv.boldface#role-reversed
+  - text: The first is the argument's main conclusion; the second is evidence offered in support of that conclusion.
+    why: Correct. The author rejects the managers' belief, and the records about post-release features are the reason given.
+    correct: true
+  - text: The first is the argument's main conclusion; the second is a consideration that weighs against it.
+    why: The records support the author's verdict; they do not weigh against it.
+    misconception: gv.boldface#wrong-relation
+  - text: The first is an intermediate conclusion; the second is the argument's main conclusion.
+    why: The second part is a fact taken from records, offered as evidence. It is not concluded from anything.
+    misconception: gv.boldface#role-reversed
+  why: A short sentence that passes judgement on someone else's view is usually the author's main conclusion.
+  status: draft
+- id: gv3.q10
+  concepts:
+  - gv.method
+  - gv.argument-moves
+  - gv.counterexample
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Mayor: Opponents of the new marina say it will drive away the herons that nest in the estuary. But the same objection was raised when the town built its first marina in 1998, and the estuary''s heron colony is larger today than it was then.<br>The mayor responds to the opponents by'
+  options:
+  - text: citing an earlier case in which a similar prediction turned out to be wrong
+    why: Correct. The 1998 marina is a past case where the same fear did not come true.
+    correct: true
+  - text: showing that the opponents have misread data about the size of the heron colony
+    why: The mayor does not claim the opponents misread any data.
+    misconception: gv.method#wrong-move
+  - text: questioning the motives of the people who oppose the marina
+    why: The mayor never discusses why the opponents hold their view.
+    misconception: gv.method#wrong-move
+  - text: arguing that the benefits of the marina outweigh any harm it may do to the herons
+    why: The mayor does not weigh benefits against harm; the reply denies that harm is likely.
+    misconception: gv.method#wrong-move
+  - text: proving that the new marina cannot harm the herons
+    why: One earlier case makes harm less likely; it does not prove harm impossible.
+    misconception: gv.method#overstates-move
+  why: 'Describe the move in abstract words: a precedent where the same prediction failed.'
+  status: draft
+- id: gv3.q11
+  concepts:
+  - gv.dialogue-reply
+  - gv.method
+  - gv.argument-moves
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Ines: Since we switched to the new pruning method three years ago, our vineyard''s yield has risen by a fifth. The method works.<br>Tomas: Over the same three years, yields rose by about a fifth at every vineyard in the valley, including those that kept the old method.<br>Tomas responds to Ines by'
+  options:
+  - text: denying that the vineyard's yield has risen
+    why: Tomas accepts the rise and challenges only what caused it.
+    misconception: gv.dialogue-reply#misreads-target
+  - text: arguing that the new pruning method has lowered the vineyard's yield
+    why: Tomas only removes the support for Ines's claim. He does not argue the method did harm.
+    misconception: gv.method#overstates-move
+  - text: pointing out that Ines's conclusion contradicts Ines's own evidence
+    why: Ines's evidence and conclusion are consistent; Tomas adds new evidence.
+    misconception: gv.method#wrong-move
+  - text: suggesting that something other than the cause Ines cites could account for the result Ines describes
+    why: Correct. If yields rose equally without the new method, a valley-wide factor such as weather could explain the rise.
+    correct: true
+  - text: offering evidence that the new method is more costly than the old one
+    why: Cost is never mentioned.
+    misconception: gv.method#wrong-move
+  why: Tomas brings a comparison group that did the same without the cause. That is the abstract move.
+  status: draft
+- id: gv3.q12
+  concepts:
+  - gv.quantifier-logic
+  - gv.inference-numbers
+  - gv.proof-test
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Of the 120 delegates at a linguistics conference, 70 gave a talk and 80 attended the closing dinner.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: At most 30 delegates both gave a talk and attended the closing dinner.
+    why: Turns the minimum into a maximum. The overlap can be as large as 70, if every speaker went to the dinner.
+    misconception: gv.quantifier-logic#bound-reversed
+  - text: At least 30 delegates both gave a talk and attended the closing dinner.
+    why: Correct. 70 + 80 = 150, which exceeds 120 by 30, so at least 30 delegates must be in both groups.
+    correct: true
+  - text: Some delegates neither gave a talk nor attended the closing dinner.
+    why: If the overlap is exactly 30, every delegate did at least one of the two. This can be false.
+    misconception: gv.inference#plausible-not-proven
+  - text: Most delegates who gave a talk attended the closing dinner.
+    why: Only 30 of the 70 speakers are guaranteed to have attended, which is less than half.
+    misconception: gv.inference-strength#too-strong
+  - text: Delegates who gave a talk were more likely than other delegates to attend the closing dinner.
+    why: With an overlap of 30, 30 of 70 speakers attended and all 50 non-speakers did. The reverse can hold.
+    misconception: gv.inference#plausible-not-proven
+  why: 'Two groups inside a total: minimum overlap = sum of groups minus the total. Anything about the maximum or about proportions is unforced.'
+  status: draft
+- id: gv3.q13
+  concepts:
+  - gv.conditional-logic
+  - gv.quantifier-logic
+  - gv.proof-test
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: At the Brennan auction house, every painting offered in the evening sale has an estimated value above one million euros. Most paintings with an estimate above one million euros are examined by two independent experts before they are offered; the rest are examined by only one. Brennan never offers a written guarantee of authenticity with a painting that was examined by only one expert. This year the Ostrow landscape was offered in Brennan's evening sale with a written guarantee of authenticity.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: Most of the paintings offered in Brennan's evening sale were examined by two independent experts.
+    why: '"Most" of the high-estimate paintings does not carry over to a subgroup. With 70 two-expert and 30 one-expert paintings above one million, an evening sale of 25 one-expert and 5 two-expert paintings fits every fact.'
+    misconception: gv.inference#plausible-not-proven
+  - text: Every painting Brennan offers with a written guarantee of authenticity was examined by two independent experts.
+    why: The two-or-one rule covers only paintings estimated above one million. A guaranteed painting estimated at 300,000 euros and examined by three experts, or by none, breaks nothing in the passage.
+    misconception: gv.inference-strength#too-strong
+  - text: Some paintings offered in Brennan's evening sale had no written guarantee of authenticity.
+    why: Every painting in the evening sale could have been examined by two experts and guaranteed. Nothing forces an unguaranteed one.
+    misconception: gv.inference#plausible-not-proven
+  - text: The Ostrow landscape sold for more than one million euros.
+    why: The rules concern the estimate, not the price paid. A painting estimated above one million can sell below it, or not sell.
+    misconception: gv.inference#shifts-term
+  - text: The Ostrow landscape was examined by two independent experts before it was offered.
+    why: Correct. Evening sale means an estimate above one million; such paintings are examined by two experts or by only one; a guarantee rules out only one. So two.
+    correct: true
+  why: Chain the facts about the one painting (evening sale, so above one million, so two or one; guarantee, so not one). Statements about "most" or about all guaranteed paintings reach beyond the group the rules cover.
+  status: draft
+- id: gv3.q14
+  concepts:
+  - gv.inference-numbers
+  - gv.inference
+  - gv.proof-test
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: By weight, green tea made up 30 percent of the tea sold by the Kanto Tea Company in 2024 and 36 percent in 2025. The total weight of tea Kanto sold was 10 percent lower in 2025 than in 2024.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: Kanto's revenue from green tea was higher in 2025 than in 2024.
+    why: The data are about weight. Prices could have fallen enough to lower revenue.
+    misconception: gv.inference#shifts-term
+  - text: Kanto sold a smaller weight of green tea in 2025 than in 2024.
+    why: Assumes that a smaller total means a smaller part. The share rose enough to outweigh the fall in the total.
+    misconception: gv.inference-numbers#rate-as-count
+  - text: Kanto sold a greater weight of green tea in 2025 than in 2024.
+    why: Correct. With a 2024 total of 100 units, green tea was 30 units in 2024 and 0.36 × 90 = 32.4 units in 2025.
+    correct: true
+  - text: The weight of other teas Kanto sold fell by less than 10 percent.
+    why: Other teas went from 70 units to 0.64 × 90 = 57.6 units, a fall of about 18 percent. The passage contradicts this.
+    misconception: gv.inference#contradicts-passage
+  - text: Green tea became more popular among Kanto's customers.
+    why: More green tea by weight could come from fewer customers buying larger amounts. Popularity is not proven.
+    misconception: gv.inference#plausible-not-proven
+  why: Pick a convenient total (100) and turn every share into a quantity before reading the options.
+  status: draft
+- id: gv3.q15
+  concepts:
+  - gv.most-supported
+  - gv.inference
+  - gv.proof-test
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Every coin minted in the city of Aurel carries the name of the ruler in whose reign it was struck. Queen Talia ruled Aurel for thirty years and was succeeded by her son Brenn, who ruled for four. A hoard found near Lake Vinn contained 400 Aurel coins; 390 carry Talia's name and 10 carry Brenn's. Aurel went on minting coins for sixty years after Brenn's reign ended, and coins from every one of those later reigns have been found elsewhere in the region.<br>Which of the following is most strongly supported by the information above?
+  options:
+  - text: At least some of the coins in the hoard were placed in it after Brenn's reign had begun.
+    why: Correct. Ten coins name Brenn, so they were struck during his reign, and a coin cannot be placed in a hoard before it is struck.
+    correct: true
+  - text: The hoard was buried during Brenn's reign.
+    why: Very likely, given that no later coin is in it, but not proven. Someone could have kept old coins and buried them long after Brenn's reign. A certain option beats a likely one.
+    misconception: gv.inference#plausible-not-proven
+  - text: Aurel struck more coins during Talia's reign than during Brenn's.
+    why: One hoard's mix does not measure the mint's output. The owner may simply have saved older coins.
+    misconception: gv.most-supported#speculative-leap
+  - text: No coin minted in Aurel after Brenn's reign ever reached the area around Lake Vinn.
+    why: One hoard without later coins says nothing about every coin that reached the area.
+    misconception: gv.inference-strength#too-strong
+  - text: The coins in the hoard were collected by a single owner.
+    why: Nothing in the passage tells us who collected the coins or how many people did.
+    misconception: gv.most-supported#speculative-leap
+  why: The likely story (buried under Brenn) tempts. The credited option is dull but certain, because it follows from the ten Brenn coins alone.
+  status: draft
+- id: gv3.q16
+  concepts:
+  - gv.could-be-true
+  - gv.inference-numbers
+  - gv.proof-test
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'The Larch Valley ski resort sells only two kinds of lift pass: a day pass and a season pass. This winter it raised the price of a day pass by 10 percent and left the price of a season pass unchanged. It sold more season passes than last winter, and its total revenue from lift passes was exactly the same as last winter''s.<br>If the statements above are true, each of the following could be true EXCEPT:'
+  options:
+  - text: The resort sold fewer day passes this winter than last winter.
+    why: This must be true, so it certainly could be true. It is not the exception.
+    misconception: gv.could-be-true#picks-must
+  - text: The resort's revenue from day passes fell by more than 20 percent.
+    why: 'Possible. With a day pass going from 100 to 110 and a season pass at 1,000: 1,100 day and 100 season passes last winter, 700 day and 133 season passes this winter. Both totals are 210,000, and day-pass revenue fell by 30 percent.'
+    misconception: gv.could-be-true#picks-unlikely
+  - text: This winter the resort took more revenue from season passes than from day passes, although last winter it took less.
+    why: 'Possible. With the same prices: 110,000 from day passes and 100,000 from season passes last winter; 800 day and 122 season passes give 88,000 and 122,000 this winter. Totals are equal.'
+    misconception: gv.could-be-true#picks-unlikely
+  - text: The number of day passes the resort sold fell by 5 percent.
+    why: Correct, because it cannot be true. Season-pass revenue rose and the total stayed level, so day-pass revenue fell. At a price 10 percent higher, that needs a fall in the number of day passes of more than 1/11, about 9.1 percent. A 5 percent fall would raise day-pass revenue by about 4.5 percent.
+    correct: true
+  - text: More people skied at Larch Valley this winter than last winter.
+    why: Possible. Passes are not people. One skier can buy many day passes, so fewer day passes can still mean more skiers.
+    misconception: gv.could-be-true#picks-unlikely
+  why: Work out the direction and the size. Day-pass revenue fell; with a 10 percent higher price, the count fell by more than about 9 percent.
+  status: draft
+- id: gv3.q17
+  concepts:
+  - gv.paradox
+  - gv.resolver-patterns
+  - gv.inference-numbers
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Between 2022 and 2025, the average price of a newly built home in Ostavia rose by 15 percent. Over the same period, the average price per square metre of newly built homes in Ostavia fell.<br>Which of the following, if true, most helps to explain the discrepancy described above?
+  options:
+  - text: Construction wages in Ostavia rose sharply between 2022 and 2025.
+    why: Higher wages could explain higher home prices but would push the price per square metre up, not down.
+    misconception: gv.paradox#one-side-only
+  - text: The average floor area of newly built homes in Ostavia increased substantially between 2022 and 2025.
+    why: Correct. If homes became much larger, the price of each home can rise while the price of each square metre falls.
+    correct: true
+  - text: Prices of existing homes in Ostavia rose by more than 15 percent over the same period.
+    why: Existing homes are outside the discrepancy, which concerns new homes.
+    misconception: gv.scope#out-of-scope
+  - text: In both 2022 and 2025, about half of all new homes in Ostavia were built in the capital, where land is most expensive.
+    why: A mix that did not change cannot explain a change in the relation between the two averages.
+    misconception: gv.resolver#irrelevant-difference
+  - text: Demand for newly built homes in Ostavia rose between 2022 and 2025.
+    why: Rising demand explains rising prices but would also raise the price per square metre.
+    misconception: gv.paradox#one-side-only
+  why: Total = rate × size. When a total and a rate move apart, the size moved.
+  status: draft
+- id: gv3.q18
+  concepts:
+  - gv.paradox
+  - gv.resolver
+  - gv.two-facts
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Ships entering the port of Corba through the new northern channel save about two hours compared with the old southern channel, and the port charges the same fee for either. Yet in the year since the northern channel opened, most large container ships arriving at Corba have kept using the southern channel, while most smaller vessels have switched to the northern one.<br>Which of the following, if true, most helps to explain the discrepancy described above?
+  options:
+  - text: Most of the smaller vessels using Corba are ferries and fishing boats whose crews are paid by the hour.
+    why: This explains why small vessels value the time saved. It says nothing about why large container ships give it up. One side only.
+    misconception: gv.paradox#one-side-only
+  - text: The southern channel was dredged ten years ago so that the largest container ships then in service could use it.
+    why: It says the southern channel can take large ships, not that the northern one cannot. Without that added fact it does not explain the choice.
+    misconception: gv.resolver#irrelevant-difference
+  - text: Large container ships burn far more fuel for each hour at sea than smaller vessels do.
+    why: Then large ships gain more from saving two hours, which sharpens the puzzle.
+    misconception: gv.paradox#deepens
+  - text: The captains of large container ships are paid a bonus for reaching port on schedule.
+    why: A ship that arrives two hours early is not late, so a punctuality bonus gives no reason to avoid the faster route. It would help only with an added fact that arriving early is penalised.
+    misconception: gv.resolver#irrelevant-difference
+  - text: Corba's container terminal gives each large container ship a berthing slot booked weeks in advance, and a ship that arrives early must wait at anchor until its slot, whereas smaller vessels berth as soon as they arrive.
+    why: Correct. For large ships the two hours saved are spent waiting at anchor, so the faster channel gains them nothing; smaller vessels do gain, so they switch. Both facts hold together.
+    correct: true
+  why: An advantage that one group takes and another ignores usually means the advantage does not reach the second group. Look for the option that removes the gain only for the large ships.
+  status: draft
+- id: gv3.q19
+  concepts:
+  - gv.paradox
+  - gv.resolver-patterns
+  - gv.resolver
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: At the Selby rowing club, members who train with heart-rate monitors improved their race times less over the last season than members who train without them. Yet studies of rowers consistently find that training guided by heart-rate monitors improves race times more than training without them.<br>Which of the following, if true, most helps to explain the discrepancy described above?
+  options:
+  - text: Heart-rate monitors have become much cheaper in recent years.
+    why: Price has no bearing on how much users improve.
+    misconception: gv.scope#out-of-scope
+  - text: Selby members who use monitors train more hours a week than other members.
+    why: More training should mean more improvement, which sharpens the puzzle.
+    misconception: gv.paradox#deepens
+  - text: At Selby, heart-rate monitors are used mostly by the club's most experienced rowers, whose race times have little room left to improve.
+    why: Correct. The two groups at Selby differ in experience, so the monitor users can improve less even if monitors help.
+    correct: true
+  - text: The studies measured improvement over a full season, as the Selby figures do.
+    why: This rules out a difference in time frame as an explanation and so leaves the puzzle intact.
+    misconception: gv.paradox#deepens
+  - text: Selby members who use monitors say they enjoy training more than they used to.
+    why: Enjoyment does not explain smaller gains in race times.
+    misconception: gv.scope#out-of-scope
+  why: When a local result contradicts a general finding, look for a way the local groups differ.
+  status: draft
+- id: gv3.q20
+  concepts:
+  - gv.boldface
+  - gv.boldface-relation
+  - gv.counterpoint
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The Ferrin city council says that **the new tram line has reduced car traffic in the city centre**, pointing to a 12 percent fall in the number of cars entering the centre since the line opened. But in the month the line opened, the council also doubled parking charges in the centre, and **a rise in parking charges of that size could by itself account for a fall in traffic of this size.** The fall in car traffic is therefore no evidence that the tram has worked. Since the council's only case for a second tram line is that the first one has worked, its plan to start building a second line next year is premature.<br>In the argument above, the two portions in boldface play which of the following roles?
+  options:
+  - text: The first is a claim that the argument says the cited evidence fails to establish; the second supports a conclusion that the argument then uses to reach its main conclusion.
+    why: Correct. The argument says the fall in traffic is no evidence for the council's claim, without saying the claim is false. The parking point supports "no evidence", which in turn supports the main conclusion that the second line is premature.
+    correct: true
+  - text: The first is a claim that the argument says the cited evidence fails to establish; the second is the argument's main conclusion.
+    why: The second part is a premise. The main conclusion is the last sentence, about the second line.
+    misconception: gv.conclusion#premise-as-conclusion
+  - text: The first is a claim that the argument rejects as false; the second supports a conclusion that the argument then uses to reach its main conclusion.
+    why: The argument shows only that the fall could have another cause. It never says the tram failed to reduce traffic, so it does not reject the claim as false.
+    misconception: gv.boldface-relation#accepts-vs-rejects
+  - text: The first is the argument's intermediate conclusion; the second is evidence offered in support of it.
+    why: The first part is the council's claim, which the argument questions. The intermediate conclusion is "no evidence that the tram has worked".
+    misconception: gv.boldface-roles#whose-position
+  - text: The first is a claim that the argument says the cited evidence fails to establish; the second is evidence offered in support of that claim.
+    why: The parking point offers another cause for the fall, so it weakens the support for the council's claim.
+    misconception: gv.boldface#wrong-relation
+  why: Separate "this evidence does not show X" from "X is false". An alternative cause removes support; it does not refute.
+  status: draft
+- id: gv3.q21
+  concepts:
+  - gv.boldface
+  - gv.intermediate-conclusion
+  - gv.boldface-roles
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: '**The Halden public library''s plan to stay open until midnight will attract few new users.** A survey shows that almost everyone who says they would use the library late at night is a university student, and **the university library, a ten-minute walk away, already opens until 2 a.m.** Students who want to study late therefore already have a better option. So the money set aside for late opening would be better spent on opening on Sunday mornings.<br>In the argument above, the two portions in boldface play which of the following roles?'
+  options:
+  - text: The first is the argument's main conclusion; the second is evidence offered in support of it.
+    why: The first part is supported, but it in turn supports the recommendation about Sunday opening, which is the main conclusion.
+    misconception: gv.conclusion#intermediate-as-main
+  - text: The first is a prediction that the argument rejects; the second is evidence against that prediction.
+    why: The author makes the prediction; nothing in the argument rejects it.
+    misconception: gv.boldface-roles#whose-position
+  - text: The first is evidence for the main conclusion; the second is a consideration that weighs against the first.
+    why: The second part supports the first, since it is why students would not come.
+    misconception: gv.boldface#wrong-relation
+  - text: The first is a conclusion offered in support of the argument's main conclusion; the second is a premise that helps support the first.
+    why: Correct. The prediction of few new users supports the recommendation in the last sentence, and the fact about the university library supports that prediction.
+    correct: true
+  - text: The first is an intermediate conclusion; the second is the argument's main conclusion.
+    why: The second part is a fact used as a premise. The main conclusion is the last sentence.
+    misconception: gv.boldface#role-reversed
+  why: When a bold claim is supported and then supports a later claim, it is intermediate. Find the last link in the chain.
+  status: draft
+- id: gv3.q22
+  concepts:
+  - gv.boldface
+  - gv.boldface-roles
+  - gv.counterpoint
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Several analysts predict that **the world price of cocoa will fall sharply next year**, because the coming harvest in the main growing regions is expected to be large. That reasoning overlooks stocks. **Chocolate makers have run their stocks of cocoa down to the lowest level in twenty years**, and they will buy heavily to rebuild them even if the harvest is large. So a sharp fall in the price is unlikely.<br>In the argument above, the two portions in boldface play which of the following roles?
+  options:
+  - text: The first is the argument's main conclusion; the second is evidence offered in support of it.
+    why: The first part is the analysts' prediction, which the author rejects.
+    misconception: gv.boldface-roles#whose-position
+  - text: The first is a prediction that the argument disputes; the second is evidence offered in support of the argument's main conclusion.
+    why: Correct. The analysts predict a fall; the author denies it, using the low stocks as evidence.
+    correct: true
+  - text: The first is a prediction that the argument disputes; the second is the argument's main conclusion.
+    why: The second part is a fact about stocks. The conclusion is the last sentence.
+    misconception: gv.conclusion#premise-as-conclusion
+  - text: The first is evidence the analysts rely on; the second is the argument's main conclusion.
+    why: The analysts' evidence is the large harvest. The first part is their prediction, and the second is a premise.
+    misconception: gv.boldface#role-reversed
+  - text: The first is a prediction that the argument supports; the second is evidence for that prediction.
+    why: The author argues against the prediction, so the stocks evidence works against it.
+    misconception: gv.boldface#wrong-relation
+  why: '"Several analysts predict" flags a view the author is about to answer.'
+  status: draft
+- id: gv3.q23
+  concepts:
+  - gv.method
+  - gv.argument-moves
+  - gv.abstract-language
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Councillor: The proposal to ban street performers from the old square rests on residents'' complaints about noise. But of the forty complaints logged last year, thirty-one came from a single address. And the council''s own noise readings in the square never once exceeded the limit set for the city centre. The complaints are not a sound basis for a ban.<br>In the councillor''s argument, the point about the thirty-one complaints from a single address serves to'
+  options:
+  - text: show that the noise in the square stays within the legal limit
+    why: That is a real point in the argument, but it is made by the noise readings, not by the count of complaints.
+    misconception: gv.method#wrong-move
+  - text: suggest that the person at that address is biased against street performers
+    why: The councillor says nothing about the complainant's motives.
+    misconception: gv.method#wrong-move
+  - text: prove that the complaints were false
+    why: Many complaints from one address do not show that the noise did not happen. The councillor casts doubt on their weight, nothing more.
+    misconception: gv.method#overstates-move
+  - text: show that the proposal's supporters misreported the number of complaints
+    why: The councillor accepts that forty complaints were logged and reinterprets what they mean.
+    misconception: gv.dialogue-reply#misreads-target
+  - text: suggest that the number of complaints overstates how widely residents are disturbed
+    why: Correct. Forty complaints sound like a broad problem; most coming from one address suggests few residents are bothered.
+    correct: true
+  why: When a stem asks what one point does, find its own job. Other sentences in the argument may do other real jobs.
+  status: draft
+- id: gv3.q24
+  concepts:
+  - gv.dialogue-reply
+  - gv.method
+  - gv.argument-moves
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Petra: Our firm''s output per employee has fallen since we let staff work from home two days a week. We should end the policy.<br>Jonas: Output per employee fell by about as much at our two main rivals, neither of which allows home working. And our own sales staff, who were never eligible for the policy, saw the same fall as everyone else.<br>Jonas responds to Petra by'
+  options:
+  - text: denying that the firm's output per employee has fallen
+    why: Jonas accepts the fall and compares it with others.
+    misconception: gv.dialogue-reply#misreads-target
+  - text: arguing that the benefits of home working outweigh a fall in output
+    why: Jonas weighs nothing; he questions whether the policy caused the fall.
+    misconception: gv.method#wrong-move
+  - text: pointing to cases in which the effect Petra describes occurred without the cause Petra blames for it
+    why: Correct. Rivals without home working and staff outside the policy saw the same fall, so the policy is not needed to explain it.
+    correct: true
+  - text: identifying the factor that actually caused the fall in output
+    why: Jonas implies some other cause but never names one. Showing the policy is not needed is different from naming what is.
+    misconception: gv.method#half-right
+  - text: showing that Petra's measure of output is unreliable
+    why: Jonas uses the same measure for the rivals and the sales staff; he does not question it.
+    misconception: gv.method#wrong-move
+  why: Two comparison groups that got the effect without the cause. The move removes support for a causal claim without naming a new cause.
+  status: draft
+- id: gv3.q25
+  concepts:
+  - gv.method
+  - gv.argument-moves
+  - gv.abstract-language
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The ink on the newly found Brenner letter was not made before 1850. Before 1850, every ink used in the region was either iron-gall ink or carbon ink. Chemical tests found no iron in the letter's ink, so it is not iron-gall ink. Carbon ink sits on the surface of the paper, but this ink has soaked into the fibres. Some historians suggest that the letter is a later copy of a genuine early letter; whether or not they are right, the ink itself is not from before 1850.<br>The argument proceeds by
+  options:
+  - text: ruling out each of the possibilities that would make its conclusion false
+    why: Correct. Only two pre-1850 inks existed; the test excludes one and the soaking excludes the other.
+    correct: true
+  - text: using chemical evidence to show that the letter is a later copy of a genuine early letter
+    why: The argument mentions the copy theory only to set it aside ("whether or not they are right").
+    misconception: gv.prephrase#word-match
+  - text: inferring the date a document was written from the date of the ink used to write it
+    why: The conclusion is about the ink alone. The argument explicitly leaves open what the letter is.
+    misconception: gv.method#half-right
+  - text: relying on the judgement of historians about the age of the letter
+    why: The historians' view is set aside, not relied on. The argument rests on tests and physical properties.
+    misconception: gv.method#wrong-move
+  - text: arguing that because the ink's exact date cannot be fixed, it must be recent
+    why: The argument does not appeal to uncertainty; it excludes the only older inks.
+    misconception: gv.method#wrong-move
+  why: '"Either A or B; not A; not B" is elimination. Check that the option''s conclusion matches the argument''s: the ink, not the letter.'
+  status: draft
+- id: gv3.q26
+  concepts:
+  - gv.conditional-logic
+  - gv.inference
+  - gv.proof-test
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: At the Mirel Conservatory, no student may perform in the final recital without having passed the theory examination. Every student who performs in the final recital and is not a composition student receives a diploma. Composition students receive a diploma only if they have also published a composition. This year, some students who received a diploma had not published a composition.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: Every student who received a diploma this year performed in the final recital.
+    why: Reverses the second rule. Performing is enough for a non-composition student's diploma, but the passage never says it is required. A non-composition student who got a diploma some other way fits every fact.
+    misconception: gv.conditional-logic#reverses-conditional
+  - text: Every student who passed the theory examination this year received a diploma.
+    why: A composition student can pass, perform and still get no diploma for lack of a published composition.
+    misconception: gv.inference#plausible-not-proven
+  - text: Some students who received a diploma this year had passed the theory examination.
+    why: Very likely, but it needs an unstated fact, that diplomas come only through the recital. If this year's diplomas without a composition all came by some other route and no one passed theory, every statement still holds.
+    misconception: gv.inference#plausible-not-proven
+  - text: Some students who received a diploma this year were not composition students.
+    why: Correct. Some diploma holders had published nothing. A composition student needs a published composition for a diploma, so those students were not composition students.
+    correct: true
+  - text: No composition student who had not published a composition performed in the final recital.
+    why: The publication rule limits diplomas, not performing. Such a student may perform and simply not receive a diploma.
+    misconception: gv.inference#shifts-term
+  why: Only the last sentence is about real students this year. Run it through the one rule it touches (composition students need a publication); the rules about the recital give only sufficient or necessary conditions and force nothing about diploma holders.
+  status: draft
+- id: gv3.q27
+  concepts:
+  - gv.inference-numbers
+  - gv.proof-test
+  - gv.inference
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In the first round of the Kessler spelling competition, each of the 40 contestants received a whole-number score out of 100, no two contestants received the same score, and the average score was exactly 72. The ten contestants with the lowest scores were eliminated.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: Every contestant who was not eliminated scored above 72.
+    why: Possibly false. Eliminated scores 40 to 49 and survivors 50, 51, 67, 70 and 72 to 97 are forty distinct whole numbers that sum to 2,880, and the survivor on 70 is below 72.
+    misconception: gv.inference-strength#too-strong
+  - text: At least one contestant scored 90 or more.
+    why: Correct. The total is 40 × 72 = 2,880. If the top score were at most 91, the forty distinct scores would sum to at most 91 + 90 + ... + 52 = 2,860, which is too little. So the top score is at least 92.
+    correct: true
+  - text: At least one eliminated contestant scored below 50.
+    why: Possibly false. Scores 50 to 59, 60 to 79 and 90 to 99 sum to 2,880; the eliminated ten are 50 to 59.
+    misconception: gv.inference#plausible-not-proven
+  - text: More than half of the contestants scored above 72.
+    why: Confuses the mean with the median. Twenty scores of 73 to 92 plus twenty scores of 33 and 54 to 72 sum to 2,880, with exactly half above 72.
+    misconception: gv.inference-numbers#mean-as-median
+  - text: No contestant scored exactly 72.
+    why: Possibly false. The list in the previous explanation includes a score of 72.
+    misconception: gv.inference#plausible-not-proven
+  why: The hidden constraint is "distinct whole numbers". Forty distinct whole numbers averaging 72 must spread out, which forces a high top score. Test the other options with concrete lists.
+  status: draft
+- id: gv3.q28
+  concepts:
+  - gv.inference-numbers
+  - gv.quantifier-logic
+  - gv.proof-test
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Of the 200 wines entered in this year's Calder wine competition, 90 were red. Sixty wines won a medal. Every wine that won a medal had been aged in oak, exactly half of the wines that had been aged in oak won a medal, and two thirds of the red wines had been aged in oak.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: At least one red wine won a medal.
+    why: Possibly false. There are 60 oak-aged wines that are not red, so all 60 medals could have gone to them.
+    misconception: gv.inference#plausible-not-proven
+  - text: Exactly half of the red wines that had been aged in oak won a medal.
+    why: The half applies to oak-aged wines as a whole. If all 60 medals went to non-red wines, no red oak-aged wine won.
+    misconception: gv.quantifier-logic#some-not-all
+  - text: Red wines were less likely than other wines to win a medal.
+    why: 'Possibly false. All 60 medals could have gone to the 60 red oak-aged wines: two thirds of red wines would then win and no other wine would.'
+    misconception: gv.inference#plausible-not-proven
+  - text: Some wines that had not been aged in oak won a medal.
+    why: Every medal winner was aged in oak, so the passage rules this out.
+    misconception: gv.inference#contradicts-passage
+  - text: Most of the wines that had not been aged in oak were not red.
+    why: Correct. Sixty medals are half the oak-aged wines, so 120 were aged in oak and 80 were not. Red oak-aged wines are 60 of 90, so 30 red wines were not aged in oak, and the other 50 of the 80 were not red.
+    correct: true
+  why: Solve every hidden count first (120 oak, 80 not oak, 60 red oak, 30 red not oak). The medals can sit anywhere among the 120 oak wines, so nothing about red wines and medals is forced.
+  status: draft
+- id: gv3.q29
+  concepts:
+  - gv.inference-numbers
+  - gv.quantifier-logic
+  - gv.proof-test
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Quell Systems pays each of its engineers a salary and, in addition, a bonus of the same fixed amount for every patent the engineer files. Every patent is filed by a single engineer, and Quell pays no other bonuses. Last year Quell paid 2 million euros in patent bonuses for 40 patents, filed by 25 different engineers. This year it doubled the bonus paid per patent and paid 3 million euros in patent bonuses.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: Fewer of Quell's engineers filed a patent this year than last year.
+    why: Patents are not engineers. This year's 30 patents could have been filed by 30 different engineers, more than 25.
+    misconception: gv.inference#shifts-term
+  - text: Last year at least one engineer received at least 150,000 euros in patent bonuses.
+    why: Possibly false. Fifteen engineers with two patents and ten with one make 40 patents, and nobody gets more than 2 × 50,000 = 100,000 euros.
+    misconception: gv.inference-strength#too-strong
+  - text: Last year at least one engineer received at least 100,000 euros in patent bonuses.
+    why: Correct. The bonus was 2 million / 40 = 50,000 euros per patent. Forty patents among 25 engineers means at least one engineer filed two, which pays 100,000 euros.
+    correct: true
+  - text: This year at least one engineer received at least 200,000 euros in patent bonuses.
+    why: Possibly false. The bonus is now 100,000 euros per patent and there were 30 patents. If 30 engineers filed one each, nobody received more than 100,000.
+    misconception: gv.inference#plausible-not-proven
+  - text: Doubling the bonus led Quell's engineers to file fewer patents.
+    why: Patents did fall from 40 to 30, but the figures cannot show that the bonus change caused the fall.
+    misconception: gv.inference#plausible-not-proven
+  why: Derive the hidden numbers (50,000 per patent last year, 30 patents this year), then apply the pigeonhole principle only where the passage gives the number of engineers.
+  status: draft
+- id: gv3.q30
+  concepts:
+  - gv.conditional-logic
+  - gv.proof-test
+  - gv.inference
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Under the Tamsin Museum's rules, a painting from its collection may be lent to another museum only if it has been in the collection for at least five years, unless the museum's board votes to make an exception. The board makes exceptions only for paintings restored within the previous two years, and it has never voted to make an exception for a painting by a living artist. Last month the museum lent a portrait by the living painter Ines Haller to the Orsk Museum.<br>If the statements above are true, which of the following must also be true?
+  options:
+  - text: The Haller portrait had been in the Tamsin Museum's collection for at least five years when it was lent.
+    why: Correct. A loan needs five years in the collection or a board exception. The board has never made an exception for a living artist, so the five-year condition must have been met.
+    correct: true
+  - text: The Haller portrait had not been restored within the two years before it was lent.
+    why: Recent restoration is needed for an exception, not enough to get one. The portrait could have been restored last year and still received no exception, because its painter is living.
+    misconception: gv.conditional-logic#reverses-conditional
+  - text: The board did not vote on whether to make an exception for the Haller portrait.
+    why: The passage says the board has never voted to make such an exception. It could have held a vote and rejected one.
+    misconception: gv.inference#shifts-term
+  - text: Any painting that has been in the collection for at least five years may be lent to another museum.
+    why: Reverses "only if". Five years is required for a loan without an exception; it does not guarantee a loan.
+    misconception: gv.conditional-logic#reverses-conditional
+  - text: The museum lends paintings by living artists less often than paintings by other artists.
+    why: The passage gives no loan counts by type of artist.
+    misconception: gv.most-supported#speculative-leap
+  why: '"Only if X, unless Y" means a loan requires X or Y. The living-artist fact removes Y, so X is forced. The restoration rule is a dead end: it is necessary for Y, and Y is already ruled out.'
+  status: draft
+- id: gv3.q31
+  concepts:
+  - gv.paradox
+  - gv.resolver
+  - gv.resolver-patterns
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Over the past decade, new racquet materials have let professional tennis players hit the ball harder, and the average speed of serves in top tournaments has risen by about 10 percent. Yet over the same decade, the share of service games won by the server in those tournaments has fallen slightly.<br>Which of the following, if true, most helps to explain the discrepancy described above?
+  options:
+  - text: Among top players, those who serve fastest win a larger share of their service games than those who serve slowest.
+    why: If speed helps servers win, rising speeds should raise the share of service games won. This sharpens the puzzle.
+    misconception: gv.paradox#deepens
+  - text: Top players today are on average taller than those of a decade ago, and taller players can serve faster.
+    why: This explains why serves got faster, which is not in question. It gives no reason servers now win fewer games. One side only.
+    misconception: gv.paradox#one-side-only
+  - text: The new materials also let players hit harder during the rallies that follow the serve and the return.
+    why: Both players rally, so harder rallying helps the server as much as the receiver. It would explain the fall only with an added fact that it helps receivers more.
+    misconception: gv.resolver#irrelevant-difference
+  - text: Training against machines that reproduce the new serve speeds has become standard, and the share of fast serves that are returned into play has risen sharply.
+    why: Correct. Receivers have improved faster than servers, so serves can get faster while servers win a smaller share of their games.
+    correct: true
+  - text: The share of first serves that land in the service box has stayed about the same over the decade.
+    why: This rules out more faults as a way out, so the puzzle stands.
+    misconception: gv.paradox#deepens
+  why: The tension is between the server's tool improving and the server's results worsening. The answer must make the receiver improve more; an option that helps both players equally does not.
+  status: draft
+- id: gv3.q32
+  concepts:
+  - gv.paradox
+  - gv.resolver-patterns
+  - gv.inference-numbers
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: At Dovren University, first-year mathematics is taught in five sections, each taught by the same lecturer every year from 2021 to 2025. Over that period the average mark in each of the five sections fell every year. Yet the average mark of all first-year mathematics students rose every year.<br>Which of the following, if true, most helps to explain the discrepancy described above?
+  options:
+  - text: Each year, a larger share of first-year students enrolled in the sections taught by the lecturers with the longest teaching experience.
+    why: A shift in enrolment is the right kind of answer, but only toward high-marking sections. Nothing says the longest-serving lecturers give the highest marks, so this needs an added assumption.
+    misconception: gv.resolver#irrelevant-difference
+  - text: Each year, a larger share of first-year students enrolled in the sections with the highest averages, even though those averages were themselves falling.
+    why: Correct. An overall average weights each section by its size. If students move toward the high-average sections, the overall average can rise while every section's average falls.
+    correct: true
+  - text: From 2021 onward the lecturers agreed to mark a little more strictly each year.
+    why: This explains why every section's average fell but makes the rising overall average harder to understand. One side only.
+    misconception: gv.paradox#one-side-only
+  - text: The number of students taking first-year mathematics rose every year, and each section's share of them stayed the same.
+    why: With fixed shares, the overall average is a fixed mix of falling section averages, so it must fall. This rules out the way out.
+    misconception: gv.paradox#deepens
+  - text: Students who choose the highest-marking sections tend to have stronger results from school.
+    why: This explains why sections differ, a difference that existed in every year. It does not explain a change over time.
+    misconception: gv.resolver#irrelevant-difference
+  why: 'Every part falls and the whole rises: only a shift in weights toward the higher parts can do that. Check that the option names the higher-marking sections, not a feature that may or may not go with them.'
+  status: draft
+- id: gv3.q33
+  concepts:
+  - gv.paradox
+  - gv.resolver
+  - gv.two-facts
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Three months ago Ardel's only bakery, which used to sell all its bread at full price, began selling any bread left after 4 p.m. at half price; its prices before 4 p.m. did not change. Since then the amount of bread the bakery throws away at closing time has hardly changed, and most of the bread it sells after 4 p.m. goes at half price. Yet the bakery's average daily revenue has risen since the change.<br>Which of the following, if true, most helps to explain the discrepancy described above?
+  options:
+  - text: Before the change, most of the bread left at 4 p.m. went unsold and was thrown away.
+    why: This would explain a rise only if the discount now sold that bread, but the passage says the amount thrown away has hardly changed. The discount is not turning waste into revenue.
+    misconception: gv.resolver#irrelevant-difference
+  - text: Many customers who used to buy bread before 4 p.m. now wait until after 4 p.m. to buy it.
+    why: This moves full-price sales to half price, which would lower revenue. It deepens the puzzle.
+    misconception: gv.paradox#deepens
+  - text: Since the change, the bakery has baked slightly less bread each day, so its flour costs have fallen.
+    why: Lower costs raise profit, not revenue, and baking less with the same waste means selling less. The discrepancy is about revenue.
+    misconception: gv.scope#out-of-scope
+  - text: Customers say the half-price offer has made them think better of the bakery.
+    why: Goodwill would raise revenue only if it led to more spending, which the option does not say. It needs an added fact.
+    misconception: gv.resolver#irrelevant-difference
+  - text: Most people who now buy bread after 4 p.m. also buy at least one cake or pastry, and the bakery never discounts its cakes or pastries.
+    why: Correct. The half-price bread draws buyers who spend at full price on other goods, so total revenue can rise while bread after 4 p.m. sells at half price and waste stays the same.
+    correct: true
+  why: Read every fact before reaching for the familiar answer. The passage blocks the "waste now sold" story, so the extra revenue must come from something other than the discounted bread.
+  status: draft
+- id: gv3.q34
+  concepts:
+  - gv.paradox-except
+  - gv.paradox
+  - gv.resolver-patterns
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'In January the streaming service Lumio cut the price of its standard plan, which most of its subscribers were on, by 25 percent. Lumio had 10 percent more subscribers in June than in December. Yet its revenue from subscribers was higher in June than in December.<br>Each of the following, if true, helps to explain the discrepancy described above EXCEPT:'
+  options:
+  - text: In December a large share of Lumio's subscribers were on free trials and paid nothing; by June most of them were paying.
+    why: 'Explains it: many subscribers who produced no revenue in December produced revenue in June.'
+    misconception: gv.paradox-except#explains-anyway
+  - text: Most of the subscribers Lumio gained between December and June chose its premium plan, which costs twice the old standard price.
+    why: 'Helps: each of these new subscribers brings in more than an old standard subscriber did, which offsets part of the price cut. Helping to explain is enough in an EXCEPT question.'
+    misconception: gv.paradox-except#explains-anyway
+  - text: Between December and June, Lumio's income from advertisements shown to people who watch its free channels without subscribing doubled.
+    why: Correct, because it does not explain. Advertising income from non-subscribers is not revenue from subscribers, so it leaves the rise in subscriber revenue unexplained.
+    correct: true
+  - text: In January Lumio ended its student plan, which had cost a fifth of the old standard price, and moved those students, a large share of its subscribers, to the reduced standard plan.
+    why: 'Explains it: these subscribers now pay three quarters of the old standard price instead of a fifth.'
+    misconception: gv.paradox-except#explains-anyway
+  - text: In December Lumio was still refunding many subscribers for a November outage, and the refunds were deducted from that month's subscriber revenue.
+    why: 'Explains it: December''s subscriber revenue was held down by a one-off, so June can be higher even after the price cut.'
+    misconception: gv.paradox-except#explains-anyway
+  why: Check the measure. The discrepancy is about revenue from subscribers; an option about another revenue stream cannot explain it, however much it raises income.
+  status: draft
+- id: gv3.q35
+  concepts:
+  - gv.boldface
+  - gv.boldface-relation
+  - gv.boldface-roles
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Some economists argue that **the fall in Brakov's office vacancy rate over the past two years shows that demand for office space there is recovering.** The vacancy rate, however, is the share of existing office space that stands empty, and in those two years several large, mostly empty office blocks were converted into flats. **Removing empty space from the stock lowers the vacancy rate even if no new tenant arrives.** The fall in the vacancy rate is therefore weak evidence of a recovery. Rents tell a different story, since average office rents in Brakov have kept falling. So, contrary to the economists, demand for office space has probably not yet recovered.<br>In the argument above, the two portions in boldface play which of the following roles?
+  options:
+  - text: The first is a position that the argument's main conclusion contradicts; the second supports a claim that the argument then uses, together with other evidence, to reach its main conclusion.
+    why: Correct. The economists' view is the opposite of the final sentence. The point about removing empty space supports "weak evidence of a recovery", which works with the rents evidence toward the main conclusion.
+    correct: true
+  - text: The first is a position that the argument's main conclusion contradicts; the second is evidence offered in support of that position.
+    why: The second part explains the fall in vacancies without any recovery, so it works against the economists.
+    misconception: gv.boldface#wrong-relation
+  - text: The first is a position that the argument's main conclusion contradicts; the second is the argument's main conclusion.
+    why: The second part is a general principle used as a premise. The main conclusion is the last sentence.
+    misconception: gv.conclusion#premise-as-conclusion
+  - text: The first is evidence that the argument accepts but interprets differently; the second supports a claim that the argument then uses, together with other evidence, to reach its main conclusion.
+    why: The bold part is not the fall itself but the economists' claim about what it shows, and that claim is what the argument denies.
+    misconception: gv.boldface-roles#whose-position
+  - text: The first is a position that the argument's main conclusion contradicts; the second is the only reason the argument offers for its main conclusion.
+    why: The rents evidence is a second reason, and the second part supports the main conclusion only through the intermediate claim.
+    misconception: gv.boldface#role-reversed
+  why: The argument has two steps (vacancies are weak evidence; rents point the other way). Read each option to its last clause; four of the five describe the first part correctly.
+  status: draft
+- id: gv3.q36
+  concepts:
+  - gv.boldface
+  - gv.boldface-relation
+  - gv.counterpoint
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Conservation groups oppose a second wind farm in the Harro hills, noting that **turbines at the existing wind farm kill several eagles each year.** That figure is accurate, but it leaves out what the second farm would replace. **Once the second farm is running, the region can close its coal power plant**, whose emissions pollute the lakes where the eagles hunt, and surveys link that pollution to far more eagle deaths each year than the turbines cause. A second wind farm would therefore save more eagles than it kills, and so the conservation groups, whose aim is to protect the eagles, should support it.<br>In the argument above, the two portions in boldface play which of the following roles?
+  options:
+  - text: The first is evidence that the argument rejects as inaccurate; the second is a premise that supports a claim from which the main conclusion is drawn.
+    why: The argument says outright that the figure is accurate. It accepts the evidence and argues that it is incomplete.
+    misconception: gv.boldface-relation#accepts-vs-rejects
+  - text: The first is evidence cited for a position that the argument opposes; the second is the argument's main conclusion.
+    why: The second part is a premise about what the farm allows. The main conclusion is that the groups should support the farm.
+    misconception: gv.conclusion#premise-as-conclusion
+  - text: The first is evidence cited for a position that the argument opposes; the second is an intermediate conclusion supported by the surveys of eagle deaths.
+    why: The surveys support the claim that the farm would save more eagles than it kills. The second part, that the coal plant can close, is a premise that nothing in the argument supports.
+    misconception: gv.boldface#role-reversed
+  - text: The first is evidence cited for a position that the argument opposes, and the argument accepts it as accurate; the second is a premise that supports a claim from which the main conclusion is drawn.
+    why: Correct. The groups cite the eagle deaths against the farm and the author grants them. The coal-plant premise supports "would save more eagles than it kills", from which the main conclusion follows.
+    correct: true
+  - text: The first is evidence cited for a position that the argument opposes; the second is a consideration that the argument concedes weighs against its main conclusion.
+    why: Closing the coal plant is the author's main reason for the farm, not a point against it.
+    misconception: gv.boldface#wrong-relation
+  why: 'Map the chain: opponents'' evidence (granted) → coal plant can close → saves more eagles than it kills → groups should support it. Then test each label in each option.'
+  status: draft
+- id: gv3.q37
+  concepts:
+  - gv.boldface
+  - gv.boldface-relation
+  - gv.boldface-roles
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Corvale's remaining independent bookshops can expect their customer numbers to keep rising over the next few years. It is true that online retailers undercut them on price and that **four of the city's eleven independent bookshops have closed since 2023.** But each of the four that closed had refused to add a café or host events, while every one of the seven still open has done both and has gained customers in each of the last three years. **What has been killing Corvale's bookshops is a failure to give people a reason to visit, not online competition.** Since the shops that remain have already given people that reason, the closures are no sign of what lies ahead for them.<br>In the argument above, the two portions in boldface play which of the following roles?
+  options:
+  - text: The first is a consideration that seems to weigh against the argument's main conclusion; the second is that main conclusion.
+    why: The second part is supported by the comparison of shops and then used to discount the closures; the conclusion it serves is the forecast in the first sentence.
+    misconception: gv.conclusion#intermediate-as-main
+  - text: The first is a consideration that seems to weigh against the argument's main conclusion; the second is a judgement that the argument supports and then uses to discount that consideration.
+    why: Correct. The closures are conceded ("It is true that") and look bad for the forecast. The judgement about what killed the shops rests on the comparison and is used to show the closures say nothing about the survivors.
+    correct: true
+  - text: The first is a claim that the argument disputes; the second is a judgement that the argument supports and then uses to discount that claim.
+    why: The argument concedes the closures ("It is true that"); it disputes only what they imply.
+    misconception: gv.boldface-relation#accepts-vs-rejects
+  - text: The first is evidence offered in support of the argument's main conclusion; the second is a judgement that the argument supports and then uses to discount the first.
+    why: Closures do not support a forecast of rising customer numbers; they appear to count against it.
+    misconception: gv.boldface#wrong-relation
+  - text: The first is a consideration that seems to weigh against the argument's main conclusion; the second is evidence offered to show that the consideration is inaccurate.
+    why: The second part does not deny that four shops closed; it explains why they closed.
+    misconception: gv.boldface-relation#accepts-vs-rejects
+  why: The main conclusion can open the passage. A forceful claim near the end that is supported and then used is intermediate, not main.
+  status: draft
+- id: gv3.q38
+  concepts:
+  - gv.dialogue-reply
+  - gv.method
+  - gv.argument-moves
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Hadley: The orchestra should stop selling discounted tickets to students. Most students who buy them attend only once, so the discounts do not create the loyal subscribers the orchestra needs.<br>Mireya: Almost half of our current subscribers first came to one of our concerts on a discounted student ticket. And the discount costs us little, because the seats students buy would otherwise go unsold.<br>Mireya''s first statement counters Hadley''s argument by'
+  options:
+  - text: disputing Hadley's claim that most students who buy discounted tickets attend only once
+    why: Mireya's figure is consistent with most students attending once; a small share of a large number of students can still be half the subscribers.
+    misconception: gv.dialogue-reply#misreads-target
+  - text: showing that the discounts cost the orchestra little
+    why: That is what Mireya's second statement does. The question asks about the first.
+    misconception: gv.prephrase#word-match
+  - text: proving that student discounts are the orchestra's main source of new subscribers
+    why: First attending on a student ticket does not show the discount caused the subscription, and "almost half" of current subscribers is not proof about new ones.
+    misconception: gv.method#overstates-move
+  - text: offering evidence that students who buy discounted tickets are more likely than other first-time concertgoers to become subscribers
+    why: Mireya gives a share of subscribers, not a rate of conversion. If most first-time concertgoers are students, half of subscribers starting as students would mean students convert less often than others.
+    misconception: gv.method#overstates-move
+  - text: presenting evidence that the discounts may produce the very result Hadley says they fail to produce, without disputing Hadley's evidence
+    why: Correct. Most students may attend once, yet the minority who return can supply many subscribers. Mireya attacks the step from Hadley's evidence to Hadley's conclusion.
+    correct: true
+  why: 'Ask what the reply attacks: a premise, the step, or the conclusion. Here the premise survives and the step does not. Then check the strength: a share of subscribers is not a conversion rate.'
+  status: draft
+- id: gv3.q39
+  concepts:
+  - gv.method
+  - gv.argument-moves
+  - gv.abstract-language
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Ethicist: A journalist is justified in refusing to name a source if, and only if, naming the source would put the source in danger. Critics say the reporter Lena Ruiz was not justified in refusing to name her source last week, since the source faced no threat of violence. The critics accept the principle; they simply take "danger" to mean physical danger. But the principle exists to protect sources from serious harm of any kind, and the source would certainly have lost their job. So Ruiz was justified.<br>In the ethicist''s argument, the claim that the principle exists to protect sources from serious harm of any kind serves to'
+  options:
+  - text: identify the point on which the ethicist and the critics disagree
+    why: The point of disagreement is identified by the previous sentence, about how the critics read "danger". The purpose claim is the ethicist's reason for one side of it.
+    misconception: gv.method#wrong-move
+  - text: argue that the principle should be revised to cover harms other than violence
+    why: Half right. The ethicist widens what counts, but by reading the existing term, not by changing the principle.
+    misconception: gv.method#half-right
+  - text: support a reading of one of the principle's terms under which Ruiz's case falls within the principle
+    why: Correct. If the principle aims at serious harm of any kind, "danger" covers losing one's job, and Ruiz's refusal meets the condition.
+    correct: true
+  - text: show that the critics have misdescribed the threat the source faced
+    why: The ethicist accepts that there was no threat of violence and disputes only how the threat should be classified.
+    misconception: gv.dialogue-reply#misreads-target
+  - text: show that the critics' reading of "danger" is ruled out by the wording of the principle
+    why: The ethicist appeals to what the principle is for, not to its wording; nothing in the wording is said to exclude the critics' reading.
+    misconception: gv.method#wrong-move
+  why: 'When a stem asks what one claim does, separate it from its neighbours: one sentence locates the dispute, this one settles it by appeal to purpose.'
+  status: draft
+- id: gv3.q40
+  concepts:
+  - gv.method
+  - gv.dialogue-reply
+  - gv.abstract-language
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Critics of the plan to reintroduce beavers to the Molder river point to the 2015 reintroduction on the Tavy river, where beaver dams flooded nearby farmland. The flooding on the Tavy was real, and it cost farmers dearly. But the Tavy crosses a flat floodplain with farms down to its banks, whereas the Molder runs through a steep, wooded gorge with no farmland within two kilometres. Whatever else beavers might do on the Molder, the Tavy's experience gives no reason to expect them to flood farmland there.<br>The argument responds to the critics mainly by
+  options:
+  - text: undermining a comparison the critics rely on, by pointing to a difference between the two cases that bears on the harm predicted
+    why: Correct. The critics reason from the Tavy to the Molder; the author shows the rivers differ in exactly the feature that matters for flooding farmland.
+    correct: true
+  - text: using an earlier case to predict the outcome of a plan
+    why: That describes the critics' move. The author breaks their comparison.
+    misconception: gv.prephrase#word-match
+  - text: granting the critics' evidence and arguing that the harm it shows is outweighed by the plan's benefits
+    why: Half right. The author does grant the evidence, but never mentions benefits or weighs anything.
+    misconception: gv.method#half-right
+  - text: showing that reintroducing beavers to the Molder will cause no harm
+    why: The author limits the conclusion to farmland flooding ("whatever else beavers might do").
+    misconception: gv.method#overstates-move
+  - text: objecting that the critics generalise from a single earlier case
+    why: The author never complains that one case is too few. The objection would stand even with many floodplain cases, because it rests on how the rivers differ.
+    misconception: gv.method#wrong-move
+  why: When a reply grants the facts and says "but that case was different", the move is a disanalogy. A complaint about sample size is a different move.
+  status: draft

@@ -1,0 +1,377 @@
+- id: gq.word-translation
+  title: Translating words into equations
+  kind: steps
+  core: true
+  definition: Turning each sentence of a word problem into one equation, with one letter per unknown and the units written next to every number.
+  key_points:
+  - Name the unknown the question asks for, if you can. Fewer steps means fewer chances to answer the wrong quantity.
+  - '"A is 4 more than twice B" is $A = 2B + 4$. "A is 4 less than B" is $A = B - 4$, not $4 - B$.'
+  - A quadratic from a story usually has one root that breaks the story (negative time, a machine faster than the pair). Reject it explicitly.
+  misconceptions:
+  - id: misread-comparison
+    text: Writing the comparison the wrong way round or dropping a multiplier ("twice", "1.5 times").
+    fix: Read the sentence back from your equation. Plug a small number to see whether the bigger quantity comes out bigger.
+  - id: extraneous-root
+    text: Taking any root of the quadratic as the answer.
+    fix: Check each root in the story. Times, lengths and counts must be positive, and the slower machine must take longer.
+  example: 'Ana is 4 years older than twice Ben, and their ages sum to 31: $A = 2B + 4$, $A + B = 31$, so $B = 9$, $A = 22$.'
+  tip: Long stems are usually two short equations in disguise. Underline the numbers, then write one equation per sentence.
+  status: draft
+- id: gq.answer-the-question
+  title: Answering the quantity asked
+  kind: concept
+  core: true
+  definition: Hard word problems put an intermediate result (the other person's age, the relative speed, the time after someone joins, $c^2$) among the options. The last step is to reread the question.
+  key_points:
+  - Write the target quantity at the top of your scratch work before solving.
+  - Typical intermediate traps are total time versus remaining time, interest versus balance, and the other unknown of a pair.
+  misconceptions:
+  - id: intermediate-value
+    text: Marking a correct intermediate result that appears among the options.
+    fix: Before clicking, reread the last line of the stem and match the units and the person or object it names.
+  relations:
+    requires:
+    - gq.word-translation
+  example: 'Kai starts alone, Lin joins after 3 hours, and the rest takes 6 hours. If the question asks when the job ends after Kai starts, the answer is 9, not 6.'
+  status: draft
+- id: gq.rate-equation
+  title: Rate, time and amount
+  kind: formula
+  core: true
+  definition: For any constant rate, amount = rate × time. Distance, work done, items produced and liquid pumped all follow $A = rt$.
+  key_points:
+  - Rates are per unit of time. Keep the units on every number until they cancel.
+  - At a fixed distance, speed and time are inversely proportional; at a fixed time, distance is proportional to speed.
+  misconceptions:
+  - id: wrong-operation
+    text: Multiplying where you should divide (or the reverse).
+    fix: Write the units. km divided by hours is km/h; km/h times hours is km.
+  example: 'A cyclist covers 36 km in $\frac{4}{3}$ h: $r = 36 \div \frac{4}{3} = 27$ km/h.'
+  blocks:
+  - type: formula
+    tex:
+    - d = r \cdot t
+    - W = r \cdot t
+  status: draft
+- id: gq.rate-table
+  title: The rate table
+  kind: steps
+  core: true
+  definition: A grid with one row per mover or leg and columns rate, time and amount. Each row satisfies $A = rt$, and the story links the rows (same distance, same time, times differ by 1, distances add up).
+  key_points:
+  - Fill the given numbers first, put one variable in the most natural cell, then express the rest of the row.
+  - The equation comes from the link between rows, not from inside a row.
+  - Add a totals row for average speed; never add the rate column.
+  relations:
+    requires:
+    - gq.rate-equation
+  example: 'Train at $v$ and at $v + 20$ over 240 km, with times differing by 1 hour: rows $(v, \frac{240}{v}, 240)$ and $(v + 20, \frac{240}{v + 20}, 240)$, link $\frac{240}{v} - \frac{240}{v + 20} = 1$, so $v = 60$.'
+  tip: When the options are speeds, testing them in the link equation is often faster than solving a quadratic.
+  status: draft
+- id: gq.unit-conversion
+  title: Unit conversion in one chain
+  kind: steps
+  definition: Multiplying by fractions equal to 1 (such as $\frac{60 \text{ min}}{1 \text{ h}}$) so that unwanted units cancel and only the target unit remains.
+  key_points:
+  - Write the whole chain before computing; cancel units and numbers first.
+  - '1 h 20 min is $\frac{4}{3}$ h, not 1.2 h. 1 km/h $= \frac{1{,}000}{3{,}600} = \frac{5}{18}$ m/s, and 1 m/s $= 3.6$ km/h.'
+  - 'Seconds in a day: 86,400.'
+  misconceptions:
+  - id: minutes-as-decimal
+    text: Reading minutes as a decimal of an hour (20 minutes as 0.2 h, 2.5 h as 2 h 50 min).
+    fix: Divide minutes by 60. 20 min $= \frac{1}{3}$ h; 0.5 h $= 30$ min.
+  - id: unit-mismatch
+    text: Combining numbers in different units, such as a per-minute rate with a time in hours.
+    fix: Convert everything to the unit of the rate before multiplying.
+  - id: flip-factor
+    text: Using a conversion factor upside down (multiplying by 20 drops per mL when you should divide).
+    fix: Check that the unit you want to remove appears once on top and once on the bottom.
+  example: '$3 \frac{\text{drops}}{\text{s}} \cdot 86{,}400 \frac{\text{s}}{\text{day}} \cdot 30 \text{ days} \cdot \frac{1 \text{ mL}}{20 \text{ drops}} \cdot \frac{1 \text{ L}}{1{,}000 \text{ mL}} = 388.8$ L.'
+  status: draft
+- id: gq.average-speed
+  title: Average speed
+  kind: formula
+  core: true
+  definition: Average speed is total distance divided by total time. It is the mean of the speeds weighted by time, not by distance.
+  key_points:
+  - For two equal distances at $a$ and $b$, average speed $= \frac{2ab}{a + b}$, always below $\frac{a + b}{2}$.
+  - For two equal times, it is the plain mean $\frac{a + b}{2}$.
+  - The average always lies between the slowest and fastest speeds, closer to the one held longer.
+  misconceptions:
+  - id: mean-of-speeds
+    text: Averaging the speeds of legs that last different times.
+    fix: Compute total distance and total time. Use the plain mean only when the times are equal.
+  - id: time-vs-distance-weights
+    text: Reading the see-saw on speeds as distance shares.
+    fix: A weighted average of speeds gives time shares. Multiply each time share by its speed to get distances.
+  relations:
+    requires:
+    - gq.rate-table
+    - gq.mixture-weighted-average
+  example: '60 km at 30 km/h and 60 km at 60 km/h: 120 km in 3 h, so 40 km/h, not 45.'
+  blocks:
+  - type: formula
+    tex:
+    - \bar v = \frac{d_1 + d_2}{t_1 + t_2}
+    - \bar v_{\text{equal distances}} = \frac{2ab}{a + b}
+  status: draft
+- id: gq.relative-speed
+  title: Relative speed
+  kind: concept
+  core: true
+  definition: When two objects move along the same line, the gap between them changes at the sum of their speeds if they move toward or away from each other, and at the difference if they move in the same direction.
+  key_points:
+  - 'Meeting: time $= \frac{\text{gap}}{v_1 + v_2}$. Catching up: time $= \frac{\text{head start}}{v_{\text{fast}} - v_{\text{slow}}}$.'
+  - On a loop, the first pass in the same direction happens when the faster one gains a full lap.
+  - Two trains passing each other cover the sum of their lengths.
+  - After two movers meet, the remaining times $t_1, t_2$ satisfy $t_{\text{meet}} = \sqrt{t_1 t_2}$.
+  misconceptions:
+  - id: wrong-combination
+    text: Adding speeds for a chase or subtracting them for a head-on approach.
+    fix: Ask whether the gap closes from both ends (add) or one chases the other (subtract).
+  relations:
+    requires:
+    - gq.rate-equation
+  example: 'A truck has a 90 km head start at 60 km/h; a car follows at 90 km/h. The gap closes at 30 km/h, so the car needs 3 hours.'
+  status: draft
+- id: gq.current-and-wind
+  title: Current, wind and moving walkways
+  kind: formula
+  definition: A current or wind adds to the speed in one direction and subtracts in the other. With still-water speed $b$ and current $c$, downstream speed is $b + c$ and upstream speed is $b - c$.
+  key_points:
+  - 'From two observed speeds: $b$ is their midpoint and $c$ is half their difference.'
+  - Over a round trip the current always lowers the average speed, because the slow leg lasts longer.
+  relations:
+    requires:
+    - gq.relative-speed
+  example: 'Downstream 20 km/h, upstream 12 km/h: boat 16 km/h, current 4 km/h.'
+  status: draft
+- id: gq.combined-work
+  title: Combined work rates
+  kind: formula
+  core: true
+  definition: A worker who finishes a job in $t$ hours has rate $\frac{1}{t}$ job per hour. Workers on the same job add their rates; the joint time is 1 divided by the summed rate.
+  key_points:
+  - 'Two workers: joint time $= \frac{ab}{a + b}$. Missing worker: $\frac{1}{x} = \frac{1}{T} - \frac{1}{a}$.'
+  - The joint time is below the fastest worker's time, and above the fastest time divided by the number of workers.
+  - 'Pair sums: if you know the three pair times, the three-worker rate is half the sum of the pair rates.'
+  misconceptions:
+  - id: add-times
+    text: Adding, subtracting or averaging the times.
+    fix: Only rates add. Convert each time to a rate, combine, then invert.
+  relations:
+    requires:
+    - gq.rate-equation
+  example: 'Pumps that take 6 and 3 hours: $\frac{1}{6} + \frac{1}{3} = \frac{1}{2}$, so 2 hours together.'
+  blocks:
+  - type: formula
+    tex:
+    - \frac{1}{T} = \frac{1}{a} + \frac{1}{b}
+    - T = \frac{ab}{a + b}
+  status: draft
+- id: gq.pipes-and-drains
+  title: Pipes and drains
+  kind: concept
+  definition: A drain or a worker who undoes work has a negative rate. The net rate is the sum of the positive and negative rates.
+  key_points:
+  - If the net rate is zero or negative, the tank never fills; check this before dividing.
+  misconceptions:
+  - id: drain-sign
+    text: Adding the drain's rate as if it helped fill.
+    fix: Give every rate a sign before summing.
+  relations:
+    requires:
+    - gq.combined-work
+  example: 'Inlet 4 hours, drain 6 hours: $\frac{1}{4} - \frac{1}{6} = \frac{1}{12}$, so 12 hours to fill.'
+  status: draft
+- id: gq.work-in-stages
+  title: Work in stages
+  kind: steps
+  definition: When workers join or leave, split the job into stages. In each stage, work done = combined rate × time; the stages add up to one job.
+  key_points:
+  - Track the fraction of the job done at the end of each stage.
+  - Decide whether the question asks for a stage time or the total time.
+  misconceptions:
+  - id: full-time-for-late-joiner
+    text: Adding the solo period to the full joint time, as if the solo work did not count.
+    fix: Subtract the work done in the first stage before computing the second.
+  relations:
+    requires:
+    - gq.combined-work
+  example: 'Alice (10 h) and Bruno (15 h) work 3 hours together: $3 \times \frac{1}{6} = \frac{1}{2}$ done. Bruno finishes the other half in 7.5 hours.'
+  status: draft
+- id: gq.work-units
+  title: Worker-days and machine-hours
+  kind: formula
+  definition: When identical workers share a job, the job size can be measured in worker-days (workers × days). The product stays constant for the same job, and scales with the number of jobs.
+  key_points:
+  - '$\frac{W_1 D_1}{J_1} = \frac{W_2 D_2}{J_2}$, and hours per day can be added as a third factor.'
+  misconceptions:
+  - id: workers-days-direct
+    text: Treating more workers as more days.
+    fix: For a fixed job, workers and days are inversely proportional; their product is fixed.
+  relations:
+    requires:
+    - gq.proportional-rates
+  example: '8 workers build 4 walls in 12 days: 24 worker-days per wall. 9 walls with 6 workers: $216 / 6 = 36$ days.'
+  status: draft
+- id: gq.proportional-rates
+  title: Direct and inverse proportion in rate problems
+  kind: concept
+  definition: With the time fixed, the amount is proportional to the rate. With the amount fixed, the time is inversely proportional to the rate.
+  key_points:
+  - Write a ratio before computing and check its direction with common sense (more workers, fewer days).
+  - 'Same distance at speeds in ratio $2 : 3$ means times in ratio $3 : 2$.'
+  misconceptions:
+  - id: direct-instead-of-inverse
+    text: Scaling time in the same direction as the number of workers or the speed.
+    fix: Ask whether the answer should go up or down, then multiply by the ratio that moves it that way.
+  relations:
+    requires:
+    - gq.rate-equation
+  example: '6 painters take 10 days, so 4 painters take $10 \times \frac{6}{4} = 15$ days.'
+  status: draft
+- id: gq.convenient-totals
+  title: Convenient totals
+  kind: steps
+  definition: Choosing a value for an unspecified total (job size, distance, price) that makes every number an integer. The usual choice is the LCM of the given times, or 100 for percents.
+  key_points:
+  - The answer to a ratio or rate question cannot depend on the total you pick, so any total works.
+  - Use 100 for cost or price questions, the LCM of the times for work, and the LCM of the speeds for average speed.
+  example: 'Times 9, 18 and 6 hours: set the job to 18 pages. Rates 2, 1 and 3 pages per hour, so $18/6 = 3$ hours together.'
+  status: draft
+- id: gq.mixture-weighted-average
+  title: Mixtures as weighted averages
+  kind: formula
+  core: true
+  definition: The concentration of a mixture is the average of the component concentrations weighted by their amounts. Track the pure ingredient in each part, then divide by the total.
+  key_points:
+  - The result always lies between the parts, closer to the part with more weight.
+  - When something leaves (water evaporates), anchor on what stays constant.
+  misconceptions:
+  - id: unweighted-mean
+    text: Averaging the concentrations without weights, or adding them.
+    fix: Multiply each concentration by its amount, add, and divide by the total amount.
+  example: '4 L at 30% and 6 L at 10%: $\frac{1.2 + 0.6}{10} = 18\%$.'
+  blocks:
+  - type: formula
+    tex:
+    - c = \frac{c_1 q_1 + c_2 q_2}{q_1 + q_2}
+  status: draft
+- id: gq.alligation
+  title: Alligation, the see-saw
+  kind: formula
+  core: true
+  definition: In a two-part mixture, the amounts are inversely proportional to the distances of the two concentrations from the target. $\frac{q_1}{q_2} = \frac{c_2 - c}{c - c_1}$.
+  intuition: The target is a balance point. The part closer to it carries more weight.
+  key_points:
+  - Works for any weighted average of two groups (prices, speeds by time, salaries by headcount).
+  - Remove a profit margin before using the see-saw on prices.
+  misconceptions:
+  - id: ratio-flipped
+    text: Giving each part a weight equal to its own distance from the target.
+    fix: Each part gets the other part's distance. The part nearer the target is larger.
+  relations:
+    requires:
+    - gq.mixture-weighted-average
+  example: 'Target 20% from 10% and 40%: distances 10 and 20, so weak : strong $= 20 : 10 = 2 : 1$.'
+  status: draft
+- id: gq.replacement-mixture
+  title: Replacement and constant-component mixtures
+  kind: formula
+  definition: Removing $x$ of a well-mixed volume $V$ and refilling with another liquid keeps the fraction $1 - \frac{x}{V}$ of the original substance. After $n$ rounds, the fraction $(1 - \frac{x}{V})^n$ of the original remains.
+  key_points:
+  - The loss is multiplicative, not linear, because later draws are already diluted.
+  - Drying and evaporation problems use the same idea in reverse. Fix the part that does not leave.
+  misconceptions:
+  - id: linear-removal
+    text: Subtracting the same amount, or the same number of percentage points, each time.
+    fix: Multiply by the retained fraction each round, or anchor on the constant component.
+  relations:
+    requires:
+    - gq.mixture-weighted-average
+  example: '20 L of juice, 4 L replaced twice: $20 \times 0.8^2 = 12.8$ L of juice, not 12.'
+  blocks:
+  - type: formula
+    tex:
+    - Q_n = Q_0 \left(1 - \frac{x}{V}\right)^n
+  status: draft
+- id: gq.cost-revenue-profit
+  title: Cost, revenue and profit
+  kind: formula
+  definition: Profit = revenue − cost. Revenue is price × volume; cost is fixed cost plus unit cost × volume. Profit percent is quoted on cost unless the stem says otherwise.
+  key_points:
+  - Profit = volume × unit margin − fixed cost, where unit margin = price − unit cost.
+  - '"Margin" in business usually means profit as a share of price; "markup" is on cost. Use the base the stem names.'
+  misconceptions:
+  - id: wrong-base
+    text: Computing a percent on the wrong base (on price instead of cost, or the reverse).
+    fix: Identify the "of" in the question. Profit of 20 on cost 80 is 25% of cost and 20% of price.
+  - id: revenue-for-profit
+    text: Using the change in revenue as the change in profit.
+    fix: When volume changes, variable cost changes too. Recompute profit on both sides.
+  example: 'Buy at 80, sell at 100: profit 20, which is 25% of cost.'
+  status: draft
+- id: gq.markup-and-discount
+  title: Markup and successive discounts
+  kind: formula
+  definition: A rise of $p\%$ multiplies by $1 + \frac{p}{100}$; a discount of $q\%$ multiplies by $1 - \frac{q}{100}$. Successive changes multiply.
+  key_points:
+  - Up 50% then down 20% gives $1.5 \times 0.8 = 1.2$, a 20% net rise.
+  - To find a list price that leaves a target profit after a discount, divide the target factor by the discount factor.
+  misconceptions:
+  - id: add-percents
+    text: Adding or subtracting successive percents, or assuming equal ups and downs cancel.
+    fix: Multiply the factors. Up 20% then down 20% is $0.96$, a 4% loss.
+  - id: discount-base
+    text: Applying the discount to the markup or to the cost instead of to the marked price.
+    fix: A discount is a percent of the price it is taken from.
+  relations:
+    requires:
+    - gq.cost-revenue-profit
+  example: 'A 26% profit after a 10% discount needs a list price of $\frac{1.26}{0.9} = 1.4$ times cost.'
+  status: draft
+- id: gq.simple-interest
+  title: Simple interest
+  kind: formula
+  definition: Simple interest pays a fixed percent of the original principal each period. Interest $= Prt$ and the balance is $P(1 + rt)$.
+  key_points:
+  - Interest is the same every year. The balance grows linearly.
+  misconceptions:
+  - id: balance-for-interest
+    text: Reporting the balance when the question asks for the interest, or the reverse.
+    fix: Interest is the balance minus the principal.
+  example: '\$5,000 at 4% for 3 years: $5{,}000 \times 0.04 \times 3 = 600$, so \$600 of interest.'
+  blocks:
+  - type: formula
+    tex:
+    - I = Prt
+  status: draft
+- id: gq.compound-interest
+  title: Compound interest
+  kind: formula
+  core: true
+  definition: Compound interest adds each period's interest to the principal, so later interest is paid on earlier interest. Balance $= P(1 + \frac{r}{n})^{nt}$ with $n$ periods a year.
+  key_points:
+  - 'Over 2 years compound earns $Pr^2$ more than simple; over 3 years, $P(3r^2 + r^3)$ more.'
+  - 'Effective annual rate: $(1 + \frac{r}{n})^n - 1$. 6% semiannual is 6.09% a year.'
+  - Compound beats simple at the same rate for more than one period.
+  misconceptions:
+  - id: simple-vs-compound
+    text: Using simple interest where the stem says compounded (or the reverse).
+    fix: Compounded means multiply by the growth factor each period.
+  - id: period-rate
+    text: Applying the annual rate in every sub-period, or forgetting to count the periods.
+    fix: Divide the annual rate by $n$ and multiply the years by $n$.
+  - id: two-year-gap-formula
+    text: Using the 2-year gap $Pr^2$ for any number of years.
+    fix: The gap is $P[(1 + r)^t - 1 - rt]$; for 3 years it is $P(3r^2 + r^3)$.
+  relations:
+    requires:
+    - gq.simple-interest
+  example: '\$8,000 at 8% compounded quarterly for 6 months: $8{,}000 \times 1.02^2 = 8{,}323.20$, so \$8,323.20.'
+  blocks:
+  - type: formula
+    tex:
+    - A = P\left(1 + \frac{r}{n}\right)^{nt}
+  status: draft

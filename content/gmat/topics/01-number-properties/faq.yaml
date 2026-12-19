@@ -1,0 +1,12 @@
+- q: How much number property theory do I need on the current GMAT?
+  a: The theory is small and you already know it. What the exam rewards is speed with prime factorization, remainders and parity, and the habit of testing negative, zero and fractional cases. Expect two to four Quant questions and several Data Sufficiency statements built on these ideas.
+- q: When should I test numbers instead of reasoning algebraically?
+  a: Test numbers for "must be true" and "could be true" questions, and whenever the variables are unspecified. Reason algebraically when a factorization makes the answer obvious, such as $n^3 - n = (n-1)n(n+1)$. Often the best path is a quick test to remove options and a one-line reason to confirm the survivor.
+- q: Which test values should I use?
+  a: Pick values that satisfy every condition in the stem, then go from simple to awkward. A good order is a small positive integer, 0, a negative integer, a fraction, and a prime such as 2 that breaks parity patterns.
+- q: Is there a calculator in the Quant section?
+  a: No. The on-screen calculator is only available in Data Insights. Number property questions are designed so that factoring and cycles make the arithmetic small.
+- q: How do I avoid confusing GCD and LCM in word problems?
+  a: Ask whether the answer must be smaller or larger than the given numbers. Equal pieces, tiles and groups fit inside the numbers, so the answer is a GCD. Cycles that line up again happen after both periods, so the answer is an LCM.
+- q: What is the fastest way to handle remainders of huge powers?
+  a: Reduce the base by the divisor first, looking for a remainder of 1 or $-1$. If none appears, find the smallest power that leaves 1 and use the cycle. Units digits are the special case of division by 10.

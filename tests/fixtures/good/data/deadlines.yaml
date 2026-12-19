@@ -1,0 +1,44 @@
+- id: rdp-2027-application
+  title: Rafael del Pino application closes
+  date: 2027-02-15
+  track: scholarships
+  certainty: estimated
+  source: https://frdelpino.es
+  notes: From the 2026 cycle.
+- id: gmat-first-attempt
+  title: First GMAT attempt
+  date: 2027-05-20
+  track: gmat
+  certainty: estimated
+- id: gsb-r1
+  title: Stanford GSB Round 1
+  date: 2027-09-10
+  track: mba
+  certainty: estimated
+  scope: plan
+- id: hbs-r1
+  title: HBS Round 1
+  date: 2027-09-04
+  track: mba
+  certainty: estimated
+- id: sloan-r1
+  title: MIT Sloan Round 1
+  date: 2027-09-30
+  track: mba
+  certainty: estimated
+- id: caixa-2027
+  title: la Caixa postgraduate abroad closes
+  date: 2027-01-28
+  track: scholarships
+  certainty: confirmed
+  source: https://fundacionlacaixa.org
+- id: profile-cv-refresh
+  title: CV refresh done
+  date: 2026-12-10
+  track: profile
+  certainty: confirmed
+- id: barrie-2027
+  title: Barrié scholarship opens
+  date: 2027-03-01
+  track: scholarships
+  certainty: estimated

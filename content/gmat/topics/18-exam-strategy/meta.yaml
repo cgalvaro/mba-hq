@@ -1,0 +1,46 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gs1
+section: strategy
+status: planned
+study_hours: 4
+objectives:
+- 'Pace each section: about 2 minutes 9 seconds per Quant question, 1 minute 57 seconds per Verbal question and 2 minutes 15 seconds per Data Insights question, with checkpoints.'
+- 'Use Question Review and Edit: bookmark, review, change at most three answers per section.'
+- 'Guess on purpose: cut a question at about double the average time, never leave questions unanswered.'
+- Keep an error log by cause (content, careless, timing, misread, strategy) and redo errors at 7 and 30 days.
+- Choose the section order, the break and the test-day routine; practise them in official mocks.
+question_types:
+- 'Not a question type: section-level strategy, mocks and review'
+traps:
+- Spending 5 minutes on one question early
+- Leaving questions unanswered at the end
+- Changing right answers in review
+- Reviewing mocks passively
+gmat_ninja:
+- series: Start here 2
+  title: How to Start Studying for the GMAT
+  duration: '16:11'
+  url: https://www.youtube.com/watch?v=QAWZOSUE0X0
+- series: Start here 3
+  title: How to Overcome Performance Anxiety on the GMAT or GRE
+  url: https://www.youtube.com/watch?v=lzlG4Gq2o9k
+- series: Start here 4
+  title: What is happening when you panic on GMAT or GRE test day?
+  duration: '3:15'
+  url: https://www.youtube.com/watch?v=pzDAGO7wJk4
+- series: Quant bonus
+  title: How to Get Better at Studying for GMAT Quant
+  duration: '8:04'
+  url: https://www.youtube.com/watch?v=L8Qy5OexFag
+- series: Companion
+  title: How to Manage Time on an Adaptive Test Like the GMAT
+  duration: '6:40'
+  url: https://www.youtube.com/watch?v=6NejHz-JL5U
+- series: Companion
+  title: Why Your GMAT Score Isn't Improving
+  duration: '10:46'
+  url: https://www.youtube.com/watch?v=T42VBd9uoRs
+- series: Playlist
+  title: Become a Better GMAT Test-Taker
+  url: https://www.youtube.com/playlist?list=PLiaK8zyGGndla4f2oZXAJdr593jm4koAN

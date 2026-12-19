@@ -1,0 +1,14 @@
+- q: How much of the Quant section is fractions, percents and ratios?
+  a: 'Few questions are labelled that way, but the ideas sit inside most word problems, statistics questions and Data Insights tables. Treat this topic as the arithmetic layer of the whole exam: the goal is to never spend thought on a conversion or a percent change.'
+- q: Should I set up equations or pick numbers?
+  a: 'Pick numbers when the question gives only percents, fractions or ratios: 100 for percents, the LCM of the denominators for fractions. Set up an equation, with a multiplier $k$ for ratios, when the question gives at least one actual value. Either way, check by running the story forward from your answer.'
+- q: How do I avoid the wrong-base error?
+  a: 'Say the base out loud before you divide: change over before, more than whom, profit on what. ''Percent more than $B$'' uses $B$; ''percent of the sale price'' uses the sale price. Most wrong options in this topic are the right arithmetic on the wrong base.'
+- q: Which benchmarks are worth memorising?
+  a: 'Halves to eighths, sixths, twelfths, $\frac17 \approx 14.29\%$, $\frac19 \approx 11.1\%$, $\frac{1}{11} \approx 9.09\%$, and the reversal pairs: 25% up and 20% down, 50% up and $33\frac13\%$ down, 100% up and 50% down. They turn most percent steps into one line.'
+- q: What does a ratio statement give me in Data Sufficiency?
+  a: 'Proportions, never sizes. If the question asks for a ratio, fraction or percent, a ratio statement can be sufficient alone. If it asks for a count, you also need one actual number: a count, a total or a difference. Rephrase the question first.'
+- q: Is it worth learning the weighted average distance shortcut?
+  a: Yes. Two groups with rates $p_1$ and $p_2$ and a combined rate between them have sizes in the inverse ratio of the distances. It solves group-size, profit-and-loss and mixture questions in one step, and it shows at a glance which group must be larger.
+- q: How precise do I need to be with percents like 14.9%?
+  a: Only as precise as the options. When options are close, bracket the answer with a value you can square or multiply easily, for example $1.15^2 = 1.3225$, and decide which side the true value falls on.

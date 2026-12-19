@@ -1,0 +1,1146 @@
+- id: gv1.q01
+  concepts:
+  - gv.necessary-assumption
+  - gv.plan-gap
+  - gv.term-shift
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Velta Logistics plans to replace its diesel delivery vans with electric vans next year. Charging an electric van for a typical day's route costs about a third as much as the diesel the same route requires. Therefore, the switch will lower the total cost of operating Velta's delivery fleet.<br>The argument depends on which of the following assumptions?
+  options:
+  - text: Most of Velta's competitors still operate diesel vans.
+    why: Competitors are outside the argument, which is only about Velta's own costs.
+    misconception: gv.scope#out-of-scope
+  - text: Electric vans can be fully charged overnight at Velta's depot.
+    why: 'Helpful for the plan, but not required: the vans could be charged elsewhere and still save money. Negated, the argument survives.'
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: The price of diesel will rise over the next year.
+    why: A rise would widen the saving, but the argument works even if diesel prices stay flat.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: The costs of operating electric vans other than energy will not exceed those of diesel vans by more than the fuel savings.
+    why: Correct. The premise covers energy only and the conclusion covers total cost. If the other costs rose by more than the fuel saved, the total would go up.
+    correct: true
+  - text: Electric vans cost less to buy than diesel vans.
+    why: Too strong. Electric vans could cost more to buy and the switch could still lower total costs if the fuel saving is larger.
+    misconception: gv.necessary-assumption#too-strong
+  why: The gap is from energy cost to total cost. The argument needs the other costs not to cancel the energy saving.
+  status: draft
+- id: gv1.q02
+  concepts:
+  - gv.conclusion
+  - gv.counterpoint
+  - gv.premise
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Critics claim that the pedestrian zone created last year in the old town has hurt local shops, pointing out that three shops on the main street have closed since the zone opened. But those closures do not support the critics' claim. All three shops had announced their closures before the zone was approved, and the number of people walking along the main street has risen since the zone opened.<br>Which of the following most accurately expresses the main conclusion of the argument?
+  options:
+  - text: The number of people walking along the main street has risen since the pedestrian zone opened.
+    why: This is a premise offered as evidence.
+    misconception: gv.conclusion#premise-as-conclusion
+  - text: The closure of three shops on the main street does not support the claim that the pedestrian zone has hurt local shops.
+    why: Correct. It follows the contrast word "But", and both facts in the last sentence are offered to support it.
+    correct: true
+  - text: The pedestrian zone has hurt local shops.
+    why: This is the critics' view, which the author answers.
+    misconception: gv.counterpoint#counterpoint-as-conclusion
+  - text: The three shops closed for reasons announced before the pedestrian zone was approved.
+    why: This is the first premise, not the point it supports.
+    misconception: gv.conclusion#premise-as-conclusion
+  - text: The pedestrian zone has not hurt any shop in the old town.
+    why: Too strong. The author only says the closures are not evidence of harm, not that no shop has been hurt.
+    misconception: gv.answer-strength#extreme-language
+  why: The structure is opposing view, then "But" plus the conclusion, then two premises.
+  status: draft
+- id: gv1.q03
+  concepts:
+  - gv.necessary-assumption
+  - gv.causal-gap
+  - gv.defender-assumption
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: After the town of Bressac installed speed cameras on its ring road, the number of collisions on the ring road fell by 30 percent over the following year. The town council concluded that the speed cameras caused the decline in collisions.<br>The council's conclusion relies on which of the following assumptions?
+  options:
+  - text: Speed cameras have reduced collisions in every town that has installed them.
+    why: Too strong, and about other towns. The argument needs nothing about every other town.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Most drivers on the ring road were aware that the cameras had been installed.
+    why: 'Plausible and helpful, but not required: the cameras could cut speeds through fines even if many drivers were unaware at first.'
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: The number of collisions on other roads in Bressac also fell during the year.
+    why: This would suggest a town-wide cause, which weakens the claim about the cameras.
+    misconception: gv.assumption#weakens-instead
+  - text: The cameras were more expensive than other ways of reducing speeding.
+    why: Cost is outside a causal argument about collisions.
+    misconception: gv.scope#out-of-scope
+  - text: Traffic on the ring road did not fall substantially during the year for reasons unrelated to the cameras.
+    why: Correct. If far fewer cars used the road, that alone could explain fewer collisions. Negated, the argument loses its support.
+    correct: true
+  why: A before-and-after change assumes no other cause. A large drop in traffic is the most obvious alternative, and the right answer rules it out.
+  status: draft
+- id: gv1.q04
+  concepts:
+  - gv.necessary-assumption
+  - gv.term-shift
+  - gv.linking-assumption
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Last year a regional bakery chain began selling its bread through a grocery delivery app. Since then, the number of loaves the chain sells each week has risen by 18 percent. The chain's managers concluded that the app has made the chain more profitable.<br>The managers' conclusion depends on which of the following assumptions?
+  options:
+  - text: The app is the most popular grocery delivery app in the region.
+    why: Its popularity relative to other apps does not affect whether the chain profits.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Customers who buy through the app also visit the chain's shops.
+    why: Not needed. The extra loaves could all be sold through the app and still add profit.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: The fees and discounts associated with selling through the app do not outweigh the profit on the additional loaves.
+    why: Correct. The premise is about volume and the conclusion about profit. If app costs wiped out the extra margin, the chain would not be more profitable.
+    correct: true
+  - text: The chain's sales would have risen even without the app.
+    why: This would undercut the claim that the app made the difference.
+    misconception: gv.assumption#weakens-instead
+  - text: The chain's bread is cheaper than the bread of other bakeries on the app.
+    why: A price comparison with rivals is not required for the chain to profit.
+    misconception: gv.scope#irrelevant-comparison
+  why: Sales are not profit. The argument assumes the extra volume is not eaten up by the cost of selling it.
+  status: draft
+- id: gv1.q05
+  concepts:
+  - gv.necessary-assumption
+  - gv.sample-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: To learn what its 12,000 members think of a proposed fee increase, a sports club surveyed the 400 members who attended its annual general meeting. Most of those surveyed supported the increase, so the club's board concluded that most members support it.<br>The board's reasoning assumes which of the following?
+  options:
+  - text: The members who attended the meeting do not differ from the other members in their views on the fee increase.
+    why: Correct. The conclusion moves from 400 attendees to 12,000 members, which requires the attendees to be representative on this issue.
+    correct: true
+  - text: Members who attended the meeting are more interested in the club than other members.
+    why: If true, this would make the sample less representative, which weakens the conclusion.
+    misconception: gv.assumption#weakens-instead
+  - text: A fee increase is needed to keep the club solvent.
+    why: Whether the increase is needed is a different question from whether members support it.
+    misconception: gv.scope#out-of-scope
+  - text: Every member who attended the meeting answered the survey.
+    why: Too strong. A high response rate among attendees would be enough; not every one has to answer.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Most members of other sports clubs would also support a fee increase.
+    why: Other clubs are outside the argument.
+    misconception: gv.scope#out-of-scope
+  why: A sample only supports a conclusion about the whole group if it is representative of that group on the question asked.
+  status: draft
+- id: gv1.q06
+  concepts:
+  - gv.flaw-question
+  - gv.causal-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A study of 2,000 office workers found that those who used a standing desk reported fewer back problems than those who did not. A furniture retailer concluded that standing desks prevent back problems.<br>Which of the following most accurately describes a flaw in the retailer's reasoning?
+  options:
+  - text: It relies on a sample that is too small to support any conclusion.
+    why: 2,000 workers is a reasonable sample; size is not the problem here.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: It assumes that all office workers spend the same number of hours at their desks.
+    why: The argument does not depend on equal hours, and nothing in it says so.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: It treats a claim about office workers as if it applied to furniture retailers.
+    why: The conclusion is about desks and back problems, not about retailers.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: It fails to consider that workers with back problems may have been less likely to choose standing desks.
+    why: 'Correct. The link may run the other way: back problems could lead people to avoid standing desks, which produces the same correlation.'
+    correct: true
+  - text: It ignores the cost of standing desks.
+    why: Cost is irrelevant to whether the desks prevent back problems.
+    misconception: gv.scope#out-of-scope
+  why: Correlation to cause. Reverse causation (people with bad backs avoid standing) explains the data equally well.
+  status: draft
+- id: gv1.q07
+  concepts:
+  - gv.complete-the-argument
+  - gv.plan-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A water utility proposes installing smart meters in every home in Arlenza to reduce water lost to leaks in the town's supply system. The proposal is unlikely to achieve its aim, since ______.<br>Which of the following most logically completes the argument?
+  options:
+  - text: smart meters cost more than conventional meters
+    why: Cost does not show that the meters will fail to reduce leaks.
+    misconception: gv.scope#out-of-scope
+  - text: most of the water lost in Arlenza leaks from the main pipes before it reaches any home's meter
+    why: Correct. Meters in homes only measure what arrives at the home, so they cannot detect most of the losses the proposal targets.
+    correct: true
+  - text: many residents of Arlenza already try to conserve water
+    why: Household conservation is about usage, not leaks in the supply system.
+    misconception: gv.scope#out-of-scope
+  - text: smart meters have reduced leaks in some other towns
+    why: This supports the proposal rather than the conclusion that it will fail.
+    misconception: gv.assumption#weakens-instead
+  - text: the utility has not yet chosen a supplier for the meters
+    why: A delay in choosing a supplier does not show the plan will not work once installed.
+    misconception: gv.flaw-question#real-but-other-flaw
+  why: The blank must give a reason the plan will not reduce leaks. Losses before the meter are invisible to it.
+  status: draft
+- id: gv1.q08
+  concepts:
+  - gv.necessary-assumption
+  - gv.analogy-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The Vireo coffee chain opened its first branch inside a university library two years ago, and that branch is now the chain's most profitable. The chain therefore plans to open branches in the libraries of three other universities, expecting them to be similarly profitable.<br>The plan's expected outcome depends on which of the following?
+  options:
+  - text: University libraries are open longer than most coffee shops.
+    why: Opening hours are not mentioned and are not required for profitability.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: The first branch has no competitor within its university.
+    why: Not required. The plan depends on conditions at the new libraries; the first branch could have had competitors and still be a good model.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: The three other universities have more students than the first one.
+    why: Too strong. They could have fewer students and still be profitable.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Coffee sales in the chain's other branches have fallen.
+    why: This concerns the rest of the chain, not whether library branches will be profitable.
+    misconception: gv.scope#out-of-scope
+  - text: The conditions that made the first branch profitable are not absent at the three other libraries.
+    why: Correct. The plan reasons by analogy from one library to three others. If the key conditions are missing there, the analogy fails.
+    correct: true
+  why: 'One case to others: the argument assumes the cases do not differ in a way that matters.'
+  status: draft
+- id: gv1.q09
+  concepts:
+  - gv.sufficient-assumption
+  - gv.linking-assumption
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Every proposal submitted to the city's innovation fund this year asked for more than 50,000 euros. Therefore, none of this year's proposals can be funded in full.<br>The conclusion follows logically if which of the following is assumed?
+  options:
+  - text: Some proposals that ask for more than 50,000 euros are funded in part.
+    why: This is about partial funding and does not rule out full funding.
+    misconception: gv.sufficient-assumption#necessary-not-sufficient
+  - text: Last year most proposals asked for less than 50,000 euros.
+    why: Last year's proposals are irrelevant to this year's.
+    misconception: gv.scope#out-of-scope
+  - text: The fund cannot fund in full any proposal that asks for more than 50,000 euros.
+    why: Correct. Combined with the premise that every proposal asked for more than 50,000 euros, it makes the conclusion certain.
+    correct: true
+  - text: The fund has rejected some proposals that asked for more than 50,000 euros.
+    why: Rejecting some such proposals does not show that every one of them must be refused full funding.
+    misconception: gv.sufficient-assumption#necessary-not-sufficient
+  - text: Proposals that ask for less money are more likely to be funded.
+    why: A tendency cannot make the conclusion certain.
+    misconception: gv.sufficient-assumption#necessary-not-sufficient
+  why: A sufficient assumption links the premise term (more than 50,000) to the conclusion term (cannot be funded in full) as a rule.
+  status: draft
+- id: gv1.q10
+  concepts:
+  - gv.necessary-assumption
+  - gv.numbers-vs-percents
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In Kerren County, the share of road accidents that involved cyclists fell from 12 percent in 2024 to 9 percent in 2025. A county official concluded that fewer cyclists were involved in road accidents in 2025 than in 2024.<br>The official's conclusion depends on which of the following assumptions?
+  options:
+  - text: The total number of road accidents in Kerren County did not rise enough to offset the lower share.
+    why: Correct. 9 percent of a much larger total can be more than 12 percent of a smaller one. Negated, the conclusion fails.
+    correct: true
+  - text: The number of cyclists in Kerren County did not fall from 2024 to 2025.
+    why: The conclusion is about accidents involving cyclists, not about the number of cyclists; a fall in cyclists would even support it.
+    misconception: gv.scope#out-of-scope
+  - text: Cyclists in Kerren County wore helmets more often in 2025 than in 2024.
+    why: Helmets affect injuries, not how many cyclists are in accidents.
+    misconception: gv.scope#out-of-scope
+  - text: The share of accidents involving pedestrians also fell.
+    why: Pedestrians are irrelevant to the count of cyclist accidents.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Most road accidents in Kerren County involve cars.
+    why: True or not, it does not connect the share to the number.
+    misconception: gv.necessary-assumption#helps-not-required
+  why: A falling share means a falling number only if the total did not grow enough to compensate.
+  status: draft
+- id: gv1.q11
+  concepts:
+  - gv.intermediate-conclusion
+  - gv.conclusion
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Bus ridership on the Lerro corridor will rise sharply next year, because the city is closing the corridor's main parking garage for reconstruction. So the transit agency should add buses to the corridor before the garage closes.<br>In the argument, the claim that bus ridership on the Lerro corridor will rise sharply next year plays which role?
+  options:
+  - text: It is the main conclusion of the argument.
+    why: The recommendation to add buses is what the whole argument is for, and the ridership claim supports it.
+    misconception: gv.conclusion#intermediate-as-main
+  - text: It is a premise offered without support.
+    why: It is supported, by the garage closure.
+    misconception: gv.conclusion#premise-as-conclusion
+  - text: It is a view the argument rejects.
+    why: The author asserts it.
+    misconception: gv.counterpoint#counterpoint-as-conclusion
+  - text: It is a conclusion supported by one claim that in turn supports the main conclusion.
+    why: 'Correct. It is supported by the garage closure and supports the recommendation to add buses: an intermediate conclusion.'
+    correct: true
+  - text: It is background information that neither supports nor is supported by anything.
+    why: It both receives and gives support.
+    misconception: gv.conclusion#premise-as-conclusion
+  why: Garage closes, so ridership rises (intermediate), so add buses (main).
+  status: draft
+- id: gv1.q12
+  concepts:
+  - gv.necessary-assumption
+  - gv.plan-gap
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: To reduce the number of patients who miss appointments, a dental clinic will begin sending a text message reminder to each patient the day before the appointment.<br>The clinic's plan assumes which of the following?
+  options:
+  - text: Patients who miss appointments usually reschedule them.
+    why: Rescheduling is a different issue from missing appointments in the first place.
+    misconception: gv.scope#out-of-scope
+  - text: At least some missed appointments happen because patients forget them.
+    why: Correct. A reminder can only help with forgetting. If no missed appointment were due to forgetting, reminders would change nothing.
+    correct: true
+  - text: Most patients prefer text messages to phone calls.
+    why: Preference for one channel over another is an irrelevant comparison.
+    misconception: gv.scope#irrelevant-comparison
+  - text: All patients have mobile phones that can receive text messages.
+    why: Too strong. The plan can reduce missed appointments if some patients get the texts.
+    misconception: gv.necessary-assumption#too-strong
+  - text: The clinic has more missed appointments than other clinics.
+    why: A comparison with other clinics is not needed for the plan to work.
+    misconception: gv.scope#irrelevant-comparison
+  why: The plan targets forgetting. It needs forgetting to be at least part of the problem; a weak "at least some" is typical of necessary assumptions.
+  status: draft
+- id: gv1.q13
+  concepts:
+  - gv.necessary-assumption
+  - gv.causal-gap
+  - gv.defender-assumption
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A survey of the members of the Aldmoor public library found that members who borrow at least twenty books a year read, on average, far more books than the national average. The library's director concluded that the library's lending program leads its members to read more.<br>Which of the following is an assumption on which the director's conclusion depends?
+  options:
+  - text: Members who borrow at least twenty books a year also borrow films and music.
+    why: Other borrowing does not bear on whether lending causes more reading.
+    misconception: gv.scope#out-of-scope
+  - text: The national average includes people who do not read at all.
+    why: This might explain part of the difference but is not something the conclusion needs.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: The library's collection is larger than those of most public libraries.
+    why: A comparison with other libraries is not needed.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Members who borrow fewer than twenty books a year read less than the national average.
+    why: Not required. The conclusion concerns the effect of lending, and light borrowers could read about the average.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: It is not the case that the members who borrow the most were already heavy readers who joined the library mainly to feed that habit.
+    why: Correct. If heavy readers simply join and borrow, the lending program reflects their reading rather than causing it. Negated, the conclusion collapses.
+    correct: true
+  why: Correlation between borrowing and reading. The reverse direction (reading leads to borrowing) has to be ruled out.
+  status: draft
+- id: gv1.q14
+  concepts:
+  - gv.necessary-assumption
+  - gv.term-shift
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Hollin Software's new customer portal lets clients solve common problems without contacting support. In the six months since its launch, calls to Hollin's support line have fallen by 40 percent. Hollin's managers concluded that the portal has reduced the support workload of the company's staff.<br>The managers' conclusion relies on which of the following assumptions?
+  options:
+  - text: Clients who use the portal rate it highly.
+    why: Satisfaction is a different measure from staff workload.
+    misconception: gv.scope#out-of-scope
+  - text: Hollin's competitors have not launched similar portals.
+    why: Competitors do not affect Hollin's staff workload.
+    misconception: gv.scope#out-of-scope
+  - text: The fall in calls has not been offset by an increase in support requests that staff handle through other channels.
+    why: Correct. The premise counts phone calls and the conclusion is about total workload. If requests shifted to email or chat handled by the same staff, the workload might not fall.
+    correct: true
+  - text: The portal answers every problem a client could have.
+    why: Too strong. It need only remove part of the work.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Before the portal, most support calls concerned common problems.
+    why: Helpful, but the drop in calls is already given; the argument does not need to know what the old calls were about.
+    misconception: gv.necessary-assumption#helps-not-required
+  why: Calls are one channel; workload is everything staff handle. The argument assumes the work did not just move.
+  status: draft
+- id: gv1.q15
+  concepts:
+  - gv.necessary-assumption
+  - gv.plan-gap
+  - gv.defender-assumption
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: To reduce traffic congestion in its city centre, the city of Monteval will charge drivers a fee to enter the centre on weekdays between 7 a.m. and 7 p.m. City planners expect congestion in the centre to fall during those hours.<br>The planners' expectation depends on which of the following?
+  options:
+  - text: A significant number of drivers who now enter the centre during those hours will choose not to pay the fee.
+    why: Correct. If almost every driver simply paid and drove in as before, congestion would not fall. Negated, the plan fails.
+    correct: true
+  - text: Most drivers who enter the centre live outside the city.
+    why: Where drivers live does not matter; what matters is whether the fee changes how many drive in.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Public transport into the centre will be expanded before the fee starts.
+    why: It would help, but drivers could also respond by changing their timing, sharing cars or not travelling. Not required.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: The fee will raise enough money to pay for its administration.
+    why: Revenue is a separate goal; the expectation is about congestion.
+    misconception: gv.scope#out-of-scope
+  - text: Congestion charges have succeeded in every city that has introduced them.
+    why: Too strong and about other cities.
+    misconception: gv.necessary-assumption#too-strong
+  why: A price-based plan assumes behaviour responds to the price. If drivers pay and keep coming, nothing changes.
+  status: draft
+- id: gv1.q16
+  concepts:
+  - gv.flaw-question
+  - gv.sample-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A food delivery start-up asked users of its app to rate their satisfaction after each delivery. Of the ratings received, 92 percent were "satisfied" or "very satisfied". The start-up's founders concluded that more than 90 percent of the people who have used the app are satisfied with it.<br>The reasoning is most vulnerable to criticism on the grounds that it
+  options:
+  - text: treats the opinions of satisfied users as more reliable than those of dissatisfied users
+    why: The argument does not weigh opinions differently; it counts them.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: assumes that the app's delivery times are shorter than those of its competitors
+    why: Nothing in the argument compares delivery times.
+    misconception: gv.scope#irrelevant-comparison
+  - text: confuses the number of deliveries with the number of restaurants
+    why: Restaurants are not part of the argument.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: overlooks the possibility that dissatisfied users are less likely to keep using the app and to submit ratings
+    why: Correct. Ratings come per delivery from people who keep ordering. Users who had a bad experience and stopped would be underrepresented.
+    correct: true
+  - text: relies on a rating scale that has only two positive categories
+    why: The scale is not the issue; who provides the ratings is.
+    misconception: gv.flaw-question#real-but-other-flaw
+  why: Self-selected sample. Ratings per delivery overweight repeat users, who are the satisfied ones.
+  status: draft
+- id: gv1.q17
+  concepts:
+  - gv.necessary-assumption
+  - gv.causal-gap
+  - gv.negation-test
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In a two-year study, farms in the Tessin valley that planted wildflower strips beside their fields had larger populations of pollinating insects than farms that did not. The study's authors concluded that the wildflower strips increased pollinator populations.<br>The authors' conclusion depends on which of the following assumptions?
+  options:
+  - text: Pollinating insects prefer wildflowers to crop flowers.
+    why: Too strong. Strips could increase populations by offering food at other times of year, whatever the insects' preference.
+    misconception: gv.necessary-assumption#too-strong
+  - text: The farms that planted strips did not already have larger pollinator populations before planting them, for example because they also used fewer pesticides.
+    why: Correct. If the strip farms differed from the start, the difference could predate the strips. Negated, the comparison no longer shows an effect.
+    correct: true
+  - text: Pollinator populations in the valley rose over the two years.
+    why: Not required. The conclusion compares farms with and without strips; the valley as a whole could be stable or falling.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Planting wildflower strips reduces the area available for crops.
+    why: This is a cost of strips, irrelevant to their effect on pollinators.
+    misconception: gv.scope#out-of-scope
+  - text: Farms that planted strips are larger than farms that did not.
+    why: If true, size could be an alternative cause, which weakens the argument.
+    misconception: gv.assumption#weakens-instead
+  why: 'Comparing two groups that chose differently: the argument assumes the groups did not differ in a way that explains the result.'
+  status: draft
+- id: gv1.q18
+  concepts:
+  - gv.necessary-assumption
+  - gv.analogy-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Over the past ten years, the price of a ton of recycled aluminium has never fallen below 1,400 dollars. Metlow Recycling is therefore confident that it can sell its next year's output at 1,400 dollars a ton or more, and it has planned its budget on that basis.<br>Metlow's confidence relies on which of the following assumptions?
+  options:
+  - text: Metlow's output will be larger next year than this year.
+    why: The volume of output does not affect whether the price stays above 1,400 dollars.
+    misconception: gv.scope#out-of-scope
+  - text: The price of new aluminium has also stayed above 1,400 dollars.
+    why: New aluminium is a related but different market; the argument does not need it.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Demand for recycled aluminium will rise next year.
+    why: Rising demand would help but is not required; stable demand could keep the price where it has been.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Metlow's costs per ton will not rise next year.
+    why: Costs matter for profit, but the confidence is about the selling price.
+    misconception: gv.scope#out-of-scope
+  - text: Conditions in the recycled aluminium market next year will not differ from those of the past decade in a way that pushes the price below 1,400 dollars.
+    why: Correct. The argument projects the past onto the future. It needs no break in the conditions that kept the price up.
+    correct: true
+  why: Past to future is an analogy across time. The assumption is that nothing important changes.
+  status: draft
+- id: gv1.q19
+  concepts:
+  - gv.complete-the-argument
+  - gv.causal-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Some nutritionists argue that the rise in the number of people in Norland who are diagnosed with iron deficiency shows that Norlanders' diets have become poorer in iron. But this conclusion is premature, because ______.<br>Which of the following most logically completes the argument?
+  options:
+  - text: iron supplements have become cheaper in Norland
+    why: Cheaper supplements would, if anything, reduce deficiency; it does not explain the rise in diagnoses.
+    misconception: gv.scope#out-of-scope
+  - text: iron deficiency is more common among women than among men
+    why: A difference between groups does not explain a rise over time.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Norland's doctors began routinely testing for iron deficiency only recently, whereas they used to test only patients with symptoms
+    why: Correct. More testing finds more cases, so diagnoses can rise without any change in diets.
+    correct: true
+  - text: foods rich in iron are more expensive than other foods
+    why: This could even support the nutritionists' view.
+    misconception: gv.assumption#weakens-instead
+  - text: the diets of Norlanders have changed in many ways over the past decade
+    why: 'Too vague: it does not say the changes are unrelated to iron, so it does not undercut the conclusion.'
+    misconception: gv.flaw-question#real-but-other-flaw
+  why: A rise in diagnoses can reflect a rise in detection. The blank needs that alternative explanation.
+  status: draft
+- id: gv1.q20
+  concepts:
+  - gv.necessary-assumption
+  - gv.term-shift
+  - gv.linking-assumption
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A one-week intensive course for new sales staff at Brandt Electronics raises their scores on the company's product knowledge test by an average of 25 points. Brandt's training manager concluded that the course will make new staff more effective at selling.<br>The manager's conclusion assumes which of the following?
+  options:
+  - text: Greater knowledge of the kind measured by the test contributes at least somewhat to effectiveness at selling.
+    why: Correct. The premise is about test scores and the conclusion about selling. Without this link, higher scores say nothing about sales.
+    correct: true
+  - text: New staff who take the course enjoy it more than other training.
+    why: Enjoyment is not effectiveness at selling.
+    misconception: gv.scope#out-of-scope
+  - text: The product knowledge test is the hardest test that new staff take.
+    why: Difficulty relative to other tests is irrelevant.
+    misconception: gv.scope#irrelevant-comparison
+  - text: New staff who take the course stay with Brandt longer.
+    why: Retention is a different outcome.
+    misconception: gv.scope#out-of-scope
+  - text: Experienced staff would gain more points from the course than new staff.
+    why: A comparison with experienced staff is not part of the argument.
+    misconception: gv.scope#irrelevant-comparison
+  why: 'Term shift from test score to sales effectiveness. The link only needs to be partial: "at least somewhat".'
+  status: draft
+- id: gv1.q21
+  concepts:
+  - gv.conclusion
+  - gv.counterpoint
+  - gv.intermediate-conclusion
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Some economists predict that the new tax on sugary drinks in Dalmia will do little to improve public health, since people will simply buy sugary drinks across the border. However, the nearest border crossing is more than two hours' drive from most of Dalmia's population. So most Dalmians will not avoid the tax that way, and the tax is likely to reduce their consumption of sugary drinks.<br>Which of the following most accurately expresses the main conclusion of the argument?
+  options:
+  - text: The nearest border crossing is more than two hours' drive from most of Dalmia's population.
+    why: This is the premise used against the economists.
+    misconception: gv.conclusion#premise-as-conclusion
+  - text: The new tax will do little to improve public health in Dalmia.
+    why: This is the economists' prediction, which the author disputes.
+    misconception: gv.counterpoint#counterpoint-as-conclusion
+  - text: Most Dalmians will not avoid the tax by buying sugary drinks across the border.
+    why: 'This is an intermediate conclusion: it supports the final claim about consumption.'
+    misconception: gv.conclusion#intermediate-as-main
+  - text: The tax is likely to reduce Dalmians' consumption of sugary drinks.
+    why: Correct. Everything else in the passage builds towards it.
+    correct: true
+  - text: Reducing consumption of sugary drinks will improve public health.
+    why: The author never states this.
+    misconception: gv.scope#out-of-scope
+  why: Opposing view, then "However" plus a premise, then an intermediate conclusion and the main conclusion joined by "and".
+  status: draft
+- id: gv1.q22
+  concepts:
+  - gv.necessary-assumption
+  - gv.negation-test
+  - gv.answer-strength
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Ferrol Airlines will remove one row of seats from each of its short-haul aircraft to give passengers more legroom. The airline's managers argue that the change will increase the airline's revenue, because passengers who value legroom will be willing to pay higher fares for Ferrol's flights.<br>The managers' argument depends on which of the following?
+  options:
+  - text: Most passengers on short-haul flights care more about legroom than about fares.
+    why: Too strong. The argument needs enough passengers willing to pay more, not most passengers.
+    misconception: gv.necessary-assumption#too-strong
+  - text: The higher fares that passengers will pay will more than make up for the revenue lost from the removed seats.
+    why: Correct. Fewer seats means fewer tickets. If the higher fares do not compensate, revenue falls. Negated, the conclusion fails.
+    correct: true
+  - text: Ferrol's competitors will not also remove seats.
+    why: Helpful, but the airline could still gain revenue even if competitors copied it.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Removing a row of seats will not change the aircraft's fuel consumption.
+    why: Fuel is a cost; the conclusion is about revenue.
+    misconception: gv.scope#out-of-scope
+  - text: Passengers who value legroom fly more often than other passengers.
+    why: Not required. Their willingness to pay higher fares is what matters.
+    misconception: gv.necessary-assumption#helps-not-required
+  why: Revenue = price times seats sold. Raising one and cutting the other requires the gain to beat the loss.
+  status: draft
+- id: gv1.q23
+  concepts:
+  - gv.flaw-question
+  - gv.term-shift
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Since the city of Pellan introduced free museum entry on Sundays, the number of visits to its museums on Sundays has doubled. The city's culture department concluded that free entry has doubled the number of Pellan residents who visit museums.<br>Which of the following describes a flaw in the department's reasoning?
+  options:
+  - text: It assumes that free entry is the only way to increase museum visits.
+    why: The argument does not claim this; it only credits free entry with the increase it observed.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: It ignores the cost of free entry to the city's budget.
+    why: Cost is outside a claim about visitor numbers.
+    misconception: gv.scope#out-of-scope
+  - text: It assumes that museums in other cities do not offer free entry.
+    why: The argument makes no comparison with other cities and needs none.
+    misconception: gv.scope#irrelevant-comparison
+  - text: It relies on figures from too short a period.
+    why: No period is given, so this criticism has no basis in the text.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: It treats an increase in the number of visits as if it were an increase in the number of distinct residents who visit, ignoring repeat visits and visitors from elsewhere.
+    why: Correct. Visits can double because the same people come more often or because tourists come, without doubling the residents who visit.
+    correct: true
+  why: Visits are not visitors, and visitors are not residents. Two term shifts in one sentence.
+  status: draft
+- id: gv1.q24
+  concepts:
+  - gv.necessary-assumption
+  - gv.defender-assumption
+  - gv.plan-gap
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A clothing retailer plans to cut its losses from shoplifting by placing security tags on its most frequently stolen items, which are jackets and jeans. The tags set off an alarm at the exit unless removed at the till.<br>The plan's success depends on which of the following?
+  options:
+  - text: Jackets and jeans are the retailer's most profitable items.
+    why: Profitability is irrelevant to whether tags reduce theft.
+    misconception: gv.scope#out-of-scope
+  - text: Other retailers that use security tags have no shoplifting losses.
+    why: Too strong and about other shops.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Shoplifters who are deterred from stealing tagged items will not simply steal enough untagged items to offset the reduction.
+    why: Correct. If thieves switch to untagged goods with the same value, losses do not fall. Negated, the plan fails.
+    correct: true
+  - text: The tags cannot be removed by anyone other than the retailer's staff.
+    why: Too strong. Some thieves removing tags would not stop the plan from reducing losses overall.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Most shoplifting at the retailer is done by organised groups.
+    why: Who steals is not required; tags can deter individuals too.
+    misconception: gv.necessary-assumption#helps-not-required
+  why: Plans that target one behaviour assume people will not just substitute another behaviour with the same effect.
+  status: draft
+- id: gv1.q25
+  concepts:
+  - gv.sufficient-assumption
+  - gv.linking-assumption
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Any company that has launched, within the past year, a product that uses a patented technology the company developed itself qualifies for the regional innovation award. Torvik Labs launched a new sensor eight months ago. Therefore, Torvik Labs qualifies for the award.<br>The conclusion follows logically if which of the following is assumed?
+  options:
+  - text: Torvik's new sensor uses a patented technology that Torvik developed itself.
+    why: Correct. The sensor was launched within the past year, so with this option every part of the qualifying condition is met and the conclusion is certain.
+    correct: true
+  - text: Torvik Labs has won the award in a previous year.
+    why: Past wins do not satisfy this year's condition.
+    misconception: gv.scope#out-of-scope
+  - text: Torvik's new sensor uses a patented technology.
+    why: 'Not enough: the condition requires a technology Torvik developed itself, and a licensed patent would not count.'
+    misconception: gv.sufficient-assumption#necessary-not-sufficient
+  - text: Most companies that apply for the award have launched a new product in the past year.
+    why: Other applicants do not decide whether Torvik qualifies.
+    misconception: gv.scope#out-of-scope
+  - text: The award has been given to companies of every size.
+    why: Past winners' sizes do not show that Torvik meets the condition.
+    misconception: gv.scope#out-of-scope
+  why: The rule says what is enough to qualify. The premises give the launch date; the missing piece is that the sensor's technology is Torvik's own patent.
+  status: draft
+- id: gv1.q26
+  concepts:
+  - gv.necessary-assumption
+  - gv.negation-test
+  - gv.answer-strength
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Researchers found that in a large sample of adults, those who reported regularly playing a musical instrument scored higher on tests of verbal memory than those who did not. The researchers argued that learning an instrument in adulthood could improve verbal memory, and recommended adult music classes as a low-cost intervention for people concerned about memory decline.<br>The researchers' recommendation depends on which of the following assumptions?
+  options:
+  - text: Playing a musical instrument improves verbal memory more than any other leisure activity does.
+    why: Too strong. The recommendation needs only some benefit at low cost, not the largest benefit.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Most of the adults in the sample who play an instrument started as children.
+    why: If true, this suggests the effect may come from childhood learning, which weakens a recommendation about adult learning.
+    misconception: gv.assumption#weakens-instead
+  - text: Adult music classes are less expensive than other memory interventions.
+    why: Being "low-cost" does not require being cheaper than every alternative.
+    misconception: gv.scope#irrelevant-comparison
+  - text: The players' memory advantage does not arise only from learning an instrument in childhood.
+    why: Correct. The recommendation is for adults learning now. If the whole advantage came from childhood learning, adult classes would not produce it. Negated, the recommendation loses its basis.
+    correct: true
+  - text: People concerned about memory decline are willing to attend music classes.
+    why: Plausible, but the argument is about whether the classes could help, not whether people will attend. Negated, the classes could still improve memory for those who do attend.
+    misconception: gv.necessary-assumption#helps-not-required
+  why: The data mix people who learned at any age; the recommendation targets adult learners. The assumption defends against the childhood-only explanation, phrased weakly ("not entirely").
+  status: draft
+- id: gv1.q27
+  concepts:
+  - gv.necessary-assumption
+  - gv.defender-assumption
+  - gv.causal-gap
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Over the last decade, the number of hedgehogs killed on roads in the province of Lindau has fallen by half, even though traffic has increased. Some conservationists claim that the fall shows that the wildlife tunnels built under the province''s main roads are working. But it shows no such thing: surveys of gardens across the province indicate that the hedgehog population has also fallen by about half over the same period.<br>The argument against the conservationists'' claim assumes which of the following?'
+  options:
+  - text: The wildlife tunnels were built in the past decade.
+    why: This is a premise the conservationists need, not one the author needs.
+    misconception: gv.scope#out-of-scope
+  - text: The garden surveys reflect the change in the hedgehog population of the province as a whole, including the areas near the main roads.
+    why: Correct. The author uses garden surveys to explain the fall in road deaths. If the surveys missed the population near roads, they could not account for the fall. Negated, the rebuttal fails.
+    correct: true
+  - text: Traffic in Lindau will continue to increase.
+    why: The future of traffic is irrelevant to whether the past fall shows anything.
+    misconception: gv.scope#out-of-scope
+  - text: Wildlife tunnels have not reduced road deaths of any animal species in Lindau.
+    why: Too strong. The author needs only that this fall in hedgehog deaths does not show the tunnels work.
+    misconception: gv.necessary-assumption#too-strong
+  - text: The hedgehog population fell because of the loss of hedgerows.
+    why: The cause of the population decline does not matter, only its size.
+    misconception: gv.necessary-assumption#helps-not-required
+  why: The author offers an alternative cause (fewer hedgehogs). That explanation relies on the survey being representative of the relevant population.
+  status: draft
+- id: gv1.q28
+  concepts:
+  - gv.necessary-assumption
+  - gv.numbers-vs-percents
+  - gv.negation-test
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Grenmark Bank found that 30 percent of the loans it made to small businesses in 2025 were repaid late, compared with only 10 percent of the loans it made to large businesses. The bank's risk committee concluded that, in 2025, loans to small businesses accounted for at least as many of the bank's late repayments as loans to large businesses did.<br>The committee's conclusion depends on which of the following assumptions?
+  options:
+  - text: Small businesses are more likely than large businesses to fail within five years.
+    why: Failure rates are outside a comparison of the bank's 2025 late repayments.
+    misconception: gv.scope#out-of-scope
+  - text: Loans to small businesses are smaller on average than loans to large businesses.
+    why: The conclusion counts late repayments; the size of the loans does not change the count.
+    misconception: gv.scope#out-of-scope
+  - text: The bank made more loans to small businesses than to large businesses in 2025.
+    why: Too strong. Even with fewer small loans, say half as many, small businesses would still account for more late repayments ($0.3 \times 50 > 0.1 \times 100$).
+    misconception: gv.necessary-assumption#too-strong
+  - text: The rate of late repayment among small businesses will fall in 2026.
+    why: The future rate is irrelevant to 2025.
+    misconception: gv.scope#out-of-scope
+  - text: The bank made at least one third as many loans to small businesses as to large businesses in 2025.
+    why: Correct. Late small loans are 0.3 times the small-loan count and late large loans 0.1 times the large-loan count. Small is at least large exactly when the small-loan count is at least one third of the large-loan count. Negated (fewer than one third as many), the conclusion fails.
+    correct: true
+  why: Rates do not give counts. With $S$ small and $L$ large loans, the conclusion says $0.3S \ge 0.1L$, that is, $S \ge L/3$.
+  status: draft
+- id: gv1.q29
+  concepts:
+  - gv.necessary-assumption
+  - gv.plan-gap
+  - gv.defender-assumption
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Because many of its employees struggle to find childcare, Kessel Manufacturing will open a free childcare centre at its factory. Kessel's managers expect the centre to reduce the number of working days lost to employee absence, since employees with children under five miss far more working days than other employees, mainly because of problems with childcare.<br>The managers' expectation relies on which of the following?
+  options:
+  - text: Employees without children will not resent the new benefit.
+    why: Resentment might matter for morale, but the expectation concerns absence, and resentment would not obviously raise absence.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Kessel's competitors do not offer childcare at their workplaces.
+    why: Competitors are irrelevant to absence at Kessel.
+    misconception: gv.scope#out-of-scope
+  - text: At least some of the childcare problems behind the extra absences are problems that a workplace childcare centre would solve.
+    why: Correct. If every one of those problems were of a kind the centre cannot fix, such as caring for sick children, who could not attend, the centre would not reduce absence. Negated, the expectation fails.
+    correct: true
+  - text: The centre will be able to care for every employee's children.
+    why: Too strong. Caring for many of the children would be enough to reduce lost days.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Employees with children under five are less productive than other employees.
+    why: Productivity is a different measure from absence.
+    misconception: gv.scope#out-of-scope
+  why: The plan solves one kind of childcare problem. It assumes that kind, not a kind the plan cannot touch, drives the absences.
+  status: draft
+- id: gv1.q30
+  concepts:
+  - gv.flaw-question
+  - gv.analogy-gap
+  - gv.sample-gap
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The online grocer Fresko tested a new home page design on users in its two largest cities for a month. Users who saw the new design spent 8 percent more per order than users who saw the old design. Fresko's product team concluded that rolling the new design out to all users nationwide would raise average spending per order by about 8 percent.<br>Which of the following identifies a weakness in the product team's reasoning?
+  options:
+  - text: It takes for granted that the response of users in the two largest cities is typical of the response of users elsewhere in the country.
+    why: Correct. City users may differ in income, basket size or habits. Generalising from the test cities to the whole country assumes they do not.
+    correct: true
+  - text: It assumes that the new design costs nothing to build.
+    why: Costs do not bear on spending per order.
+    misconception: gv.scope#out-of-scope
+  - text: It fails to consider that users who saw the old design may have spent less than usual.
+    why: In a test with a control group, any month-wide effect hits both groups; this is not the weakness.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: It treats an increase in spending per order as if it were an increase in the number of orders.
+    why: The conclusion stays with spending per order, so this term shift does not occur.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: It relies on a test that compared two designs rather than three or more.
+    why: Two arms are enough to compare the designs.
+    misconception: gv.flaw-question#real-but-other-flaw
+  why: The test controls for timing but not for place. Extending a result from two cities to a country assumes they are alike.
+  status: draft
+- id: gv1.q31
+  concepts:
+  - gv.necessary-assumption
+  - gv.term-shift
+  - gv.negation-test
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In clinical trials, patients who took the drug Aventol after a mild stroke were less likely to have a second stroke within a year than patients who took a placebo. The drug's maker argues that doctors should prescribe Aventol to all patients who have had a mild stroke, since it will lengthen their lives.<br>The maker's argument assumes which of the following?
+  options:
+  - text: Aventol is less expensive than other drugs given after strokes.
+    why: Price comparisons do not bear on whether it lengthens lives.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Patients in the trials took Aventol for longer than a year.
+    why: The trial result is given; the duration is not needed for the argument.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: A second stroke is the most common cause of death after a mild stroke.
+    why: Too strong. A second stroke only has to be one significant risk.
+    misconception: gv.necessary-assumption#too-strong
+  - text: The effects of Aventol do not raise patients' risk of dying from other causes enough to cancel the benefit of fewer second strokes.
+    why: Correct. Fewer strokes leads to longer lives only if the drug does not shorten lives some other way. Negated, the claim about life span fails.
+    correct: true
+  - text: Every patient in the trials who took Aventol avoided a second stroke.
+    why: Too strong. The trial result is about likelihood, and a reduced rate is enough.
+    misconception: gv.necessary-assumption#too-strong
+  why: The premise is about second strokes and the conclusion about life span. A shift from one outcome to a broader one assumes no offsetting harm.
+  status: draft
+- id: gv1.q32
+  concepts:
+  - gv.necessary-assumption
+  - gv.defender-assumption
+  - gv.scope
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Over the past five years, the proportion of graduates of Corvin Business School who found jobs within three months of graduating rose from 70 percent to 88 percent. During the same period, the school doubled the size of its careers office. The school's dean concluded that the expansion of the careers office is responsible for most of the improvement.<br>The dean's conclusion depends on which of the following?
+  options:
+  - text: Corvin's tuition fees did not rise during the five years.
+    why: Fees do not bear on how graduates found jobs.
+    misconception: gv.scope#out-of-scope
+  - text: The improvement was not mainly due to a general rise in demand for business graduates over the five years.
+    why: Correct. A strong job market would raise placement rates at every school. If that explained most of the rise, the careers office could not be responsible for most of it.
+    correct: true
+  - text: The careers office now has more staff than the careers office of any competing school.
+    why: The conclusion needs no comparison with other schools.
+    misconception: gv.scope#irrelevant-comparison
+  - text: All graduates who found jobs used the careers office.
+    why: Too strong. Most of the improvement could come from the office even if some graduates found jobs on their own.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Students chose Corvin because of its careers office.
+    why: Why students chose the school does not show what caused the placement rise.
+    misconception: gv.scope#out-of-scope
+  why: Two things changed together. The dean must rule out a third factor, a better job market, as the main driver.
+  status: draft
+- id: gv1.q33
+  concepts:
+  - gv.sufficient-assumption
+  - gv.linking-assumption
+  - gv.answer-strength
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Only firms that have been audited by an independent body in the last two years may bid for the city's maintenance contracts. Every firm that bid this year has been audited by Klaver & Partners in the last two years. So every firm that bid this year was eligible to bid.<br>The conclusion follows logically if which of the following is assumed?
+  options:
+  - text: Klaver & Partners has audited more firms than any other auditor.
+    why: Its size says nothing about its independence.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Klaver & Partners is an independent body.
+    why: 'Necessary for the argument, but not sufficient: the passage only says audited firms are the only ones that may bid, not that every audited firm may bid.'
+    misconception: gv.sufficient-assumption#necessary-not-sufficient
+  - text: Firms that were not audited did not try to bid.
+    why: This is about firms that did not bid; it does not show the bidders were eligible.
+    misconception: gv.scope#out-of-scope
+  - text: Every firm that bid last year was also eligible.
+    why: Last year's bidders are irrelevant.
+    misconception: gv.scope#out-of-scope
+  - text: Klaver & Partners is an independent body, and being audited by an independent body in the last two years is enough to make a firm eligible to bid.
+    why: Correct. The passage gives only a necessary condition ("only firms that..."). The conclusion needs the condition to be sufficient and Klaver to meet it. With both, eligibility follows.
+    correct: true
+  why: 'Two gaps: Klaver''s independence and the move from "only if" to "if". A sufficient assumption must close both.'
+  status: draft
+- id: gv1.q34
+  concepts:
+  - gv.necessary-assumption
+  - gv.causal-gap
+  - gv.answer-strength
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Across Rhenland's 40 largest cities, those with more bicycle lanes per resident also have lower rates of obesity. Citing this pattern, a city councillor in Rhenland argued that building more bicycle lanes in her city would reduce its obesity rate.<br>The councillor's argument requires which of the following assumptions?
+  options:
+  - text: Bicycle lanes cost less to build than other public health measures.
+    why: Cost comparisons do not bear on whether lanes reduce obesity.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Cycling is the most effective form of exercise for reducing obesity.
+    why: Too strong. Cycling needs only to help.
+    misconception: gv.necessary-assumption#too-strong
+  - text: The pattern is not entirely the result of cities with healthier populations having chosen to build more bicycle lanes.
+    why: Correct. If healthier populations simply demand more lanes, lanes do not cause lower obesity and adding them would not help. Negated, the argument fails.
+    correct: true
+  - text: The councillor's city has fewer bicycle lanes per resident than most of the 40 cities.
+    why: Not required. Even a city with many lanes could add more and benefit.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Obesity rates in Rhenland have fallen over the past decade.
+    why: Trends over time are irrelevant to the cross-city comparison.
+    misconception: gv.scope#out-of-scope
+  why: A cross-sectional correlation is used for a causal plan. The assumption blocks reverse causation, stated weakly ("not entirely").
+  status: draft
+- id: gv1.q35
+  concepts:
+  - gv.flaw-question
+  - gv.necessary-assumption
+  - gv.scope
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'Defending her company''s decision to move its customer service centre abroad, a manager argued: "Our customers will not be harmed by the move. In a test last month, calls handled by the new centre were answered in an average of 40 seconds, compared with 95 seconds at our current centre."<br>Which of the following most accurately describes a flaw in the manager''s argument?'
+  options:
+  - text: It treats a measure of how quickly calls are answered as if it were sufficient to show that customers will not be harmed in any respect, such as whether their problems are solved.
+    why: Correct. Speed is one aspect of service. The conclusion is about harm in general, so it shifts from one measure to all of them.
+    correct: true
+  - text: It assumes without justification that last month was a typical month for call volume.
+    why: A possible weakness, but the test compares two centres in the same month, so call volume affects both. The deeper problem lies elsewhere.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: It relies on the opinion of a manager who has an interest in the decision.
+    why: The argument presents data; attacking the speaker does not describe a flaw in the reasoning.
+    misconception: gv.flaw-question#real-but-other-flaw
+  - text: It fails to show that moving the centre will reduce the company's costs.
+    why: Costs are not part of the claim that customers will not be harmed.
+    misconception: gv.scope#out-of-scope
+  - text: It compares two centres that handle different numbers of calls.
+    why: The text does not say the volumes differ.
+    misconception: gv.flaw-question#real-but-other-flaw
+  why: One favourable metric does not prove the absence of harm on every metric.
+  status: draft
+- id: gv1.q36
+  concepts:
+  - gv.necessary-assumption
+  - gv.plan-gap
+  - gv.negation-test
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The government of Oskaria plans to reduce household energy use by giving each household a grant that covers half the cost of insulating its home. Officials expect most of the energy saved by insulation to translate into lower total household energy use.<br>The officials' expectation depends on which of the following?
+  options:
+  - text: Most households in Oskaria can afford to pay the other half of the cost of insulation.
+    why: Too strong. The plan can cut energy use if enough households insulate, not necessarily most.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Insulation is the cheapest way for a household to reduce its energy use.
+    why: Being the cheapest way is not needed.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Energy prices in Oskaria will rise over the next few years.
+    why: Rising prices would encourage saving but are not required.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Households that insulate will not, as a result of their homes becoming cheaper to heat, raise their indoor temperatures enough to use up most of the energy saved.
+    why: Correct. This is the rebound effect. If households spend the saving on more warmth, total energy use does not fall much. Negated, the expectation fails.
+    correct: true
+  - text: The grant will be paid before the next winter.
+    why: Timing affects when, not whether, energy use falls.
+    misconception: gv.necessary-assumption#helps-not-required
+  why: Efficiency plans assume people will not consume the savings. The negation of the right answer is exactly the rebound effect.
+  status: draft
+- id: gv1.q37
+  concepts:
+  - gv.complete-the-argument
+  - gv.numbers-vs-percents
+  - gv.gap
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A newspaper reported that the proportion of new restaurants in the city of Varnis that close within their first year fell from 25 percent in 2023 to 18 percent in 2025, and presented this as evidence that it has become less risky to open a restaurant in Varnis. That interpretation is questionable, however, since ______.<br>Which of the following most logically completes the argument?
+  options:
+  - text: the number of new restaurants opened in Varnis rose between 2023 and 2025
+    why: The number of openings does not change what the closure rate measures, so it does not undercut the interpretation.
+    misconception: gv.scope#out-of-scope
+  - text: in 2024 the city began requiring new restaurants to sign leases of at least two years, so that many restaurants keep trading through their first year even when they are losing money
+    why: Correct. The closure rate fell because closing early became harder, not because restaurants became less likely to fail. The measure no longer tracks risk.
+    correct: true
+  - text: restaurants in neighbouring cities had similar closure rates
+    why: Neighbouring cities do not bear on the risk in Varnis.
+    misconception: gv.scope#irrelevant-comparison
+  - text: the average price of a restaurant meal in Varnis rose between 2023 and 2025
+    why: Prices alone do not show whether failures are more or less common.
+    misconception: gv.scope#out-of-scope
+  - text: most new restaurants in Varnis that close do so in their second year
+    why: This was not shown to have changed, and the timing of closures in general does not explain the fall in first-year closures.
+    misconception: gv.flaw-question#real-but-other-flaw
+  why: A measure can fall for reasons unrelated to what it is meant to track. The blank must show that the first-year closure rate stopped reflecting risk.
+  status: draft
+- id: gv1.q38
+  concepts:
+  - gv.necessary-assumption
+  - gv.sample-gap
+  - gv.defender-assumption
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A study tracked 5,000 employees who chose to join their companies' voluntary mentoring programmes and 5,000 employees at the same companies who did not join. Five years later, the mentored employees had been promoted at nearly twice the rate of the others. The study's authors concluded that mentoring programmes help employees get promoted.<br>The authors' conclusion requires which of the following assumptions?
+  options:
+  - text: Mentors in the programmes were more senior than the employees they mentored.
+    why: This describes how mentoring might work, but the conclusion does not depend on mentors' seniority.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Mentoring programmes cost companies less than other training.
+    why: Cost comparisons are irrelevant.
+    misconception: gv.scope#irrelevant-comparison
+  - text: All companies in the study run mentoring programmes of the same length.
+    why: Too strong. Programmes could differ and still help on average.
+    misconception: gv.necessary-assumption#too-strong
+  - text: Employees who did not join the programmes were offered a place.
+    why: Not needed. Whether they were offered a place does not affect whether mentoring helped those who joined.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Employees who chose to join the programmes were not, as a group, already much more likely to be promoted than those who did not join.
+    why: Correct. Joining was voluntary, so ambitious or highly rated employees may have self-selected. If they were already on track for promotion, the programmes need not have helped.
+    correct: true
+  why: Voluntary participation creates selection bias. The assumption rules out pre-existing differences between the groups.
+  status: draft
+- id: gv1.q39
+  concepts:
+  - gv.necessary-assumption
+  - gv.term-shift
+  - gv.analogy-gap
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Bormio's regional health authority found that, of its patients who were offered appointments by video call, 85 percent accepted. The authority concluded that if all routine follow-up appointments were offered by video call, at least 85 percent of patients would accept them.<br>The conclusion depends on which of the following assumptions?
+  options:
+  - text: Patients prefer video calls to phone calls.
+    why: A comparison with phone calls is irrelevant.
+    misconception: gv.scope#irrelevant-comparison
+  - text: Video appointments are cheaper for the authority than in-person appointments.
+    why: Cost is outside a claim about attendance.
+    misconception: gv.scope#out-of-scope
+  - text: The patients who were offered video calls were not chosen in a way that made them more willing than other patients to use video calls.
+    why: Correct. If the offer went mainly to patients known to be comfortable with technology, the 85 percent would overstate acceptance across all patients. Negated, the generalisation fails.
+    correct: true
+  - text: Patients who accept a video appointment are less likely to miss it than patients with in-person appointments.
+    why: The conclusion is about acceptance, not about missed appointments.
+    misconception: gv.scope#out-of-scope
+  - text: Most patients who were offered video calls had used them before.
+    why: If true, it suggests the sample was unusually experienced, which weakens the conclusion.
+    misconception: gv.assumption#weakens-instead
+  why: The argument generalises from those offered video calls to all patients. It needs the offered group to be representative.
+  status: draft
+- id: gv1.q40
+  concepts:
+  - gv.necessary-assumption
+  - gv.defender-assumption
+  - gv.negation-test
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Wild salmon numbers in the river Aske have fallen sharply since a fish farm opened at the river's mouth. Parasitic sea lice, which are common in fish farms, can kill young wild salmon swimming past on their way to sea. Environmental groups conclude that the fish farm is the main cause of the decline.<br>The environmental groups' conclusion relies on which of the following assumptions?
+  options:
+  - text: Wild salmon numbers did not fall by a similar amount over the same period in nearby rivers that have no fish farm.
+    why: Correct. If nearby rivers with no farm saw the same decline, a regional cause such as warmer seas would be the better explanation, and the farm could not be the main cause. Negated, the conclusion collapses.
+    correct: true
+  - text: Sea lice cannot survive in fresh water.
+    why: This explains where lice live but is not needed for the conclusion.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Fish farms have caused declines in wild salmon in every river where they have been built.
+    why: Too strong, and about other rivers.
+    misconception: gv.necessary-assumption#too-strong
+  - text: The fish farm treats its fish for sea lice less often than other farms do.
+    why: Not required. The farm could cause the decline even with average treatment.
+    misconception: gv.necessary-assumption#helps-not-required
+  - text: Sea lice from the farm also infect other species of wild fish.
+    why: Other species are irrelevant to the salmon decline.
+    misconception: gv.scope#out-of-scope
+  why: To credit one local cause, the argument must rule out a wider cause. A similar decline elsewhere would point to one.
+  status: draft

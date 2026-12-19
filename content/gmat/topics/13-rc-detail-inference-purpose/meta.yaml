@@ -1,0 +1,37 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gv5
+section: verbal
+status: planned
+study_hours: 9
+objectives:
+- Locate the relevant lines from the map and read them closely before answering.
+- Choose inferences that the text supports without extra assumptions.
+- Answer application and analogy questions by matching the logic, not the topic.
+- Answer strengthen and weaken questions inside passages.
+- Work through long and dense science passages without losing the thread.
+question_types:
+- 'RC: detail'
+- 'RC: inference'
+- 'RC: application'
+- 'RC: strengthen or weaken inside a passage'
+traps:
+- 'Word matching: right words, wrong meaning'
+- Paraphrasing the passage until it says something else
+- Extreme language not in the passage
+- Half right, half wrong options
+gmat_ninja:
+- series: RC 5
+  title: Long Reading Comprehension Passages on the GMAT Focus & EA
+  duration: '1:02:12'
+  url: https://www.youtube.com/watch?v=rBRbQ-Ta30A
+- series: RC 6
+  title: Hard Reading Passages on the GMAT Focus & EA
+  duration: '1:08:20'
+  url: https://www.youtube.com/watch?v=4vdB0g9ke0M
+- series: Companion
+  title: Beware of Word Matching
+  url: https://www.youtube.com/watch?v=IDXtJIJR1tY
+- series: Companion
+  title: Paraphrasing Will Destroy Your Verbal Performance
+  url: https://www.youtube.com/watch?v=0ZfWUdXKOKA

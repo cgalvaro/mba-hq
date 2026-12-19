@@ -1,0 +1,36 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gq5
+section: quant
+status: planned
+study_hours: 5
+objectives:
+- Set up distance = rate x time tables, including relative speed and average speed over two legs.
+- Solve combined work problems by adding rates.
+- Solve mixtures with weighted averages or the alligation see-saw.
+- Handle profit, discount, simple and compound interest.
+- Convert units in one chain.
+question_types:
+- 'Problem solving: long word problems'
+- Two-Part Analysis quant variants (see gd4)
+traps:
+- Averaging speeds instead of total distance over total time
+- Adding times instead of rates in work problems
+- Compound versus simple interest
+- Answering an intermediate quantity
+gmat_ninja:
+- series: Quant 6
+  title: Word Problems
+  duration: '48:54'
+  url: https://www.youtube.com/watch?v=rskGgtKWeTA
+- series: Quant 12
+  title: Conversions & Rates I
+  duration: '58:40'
+  url: https://www.youtube.com/watch?v=bGI8xQhpEsY
+- series: Quant 13
+  title: Rates II
+  duration: '1:09:44'
+  url: https://www.youtube.com/watch?v=erk_2Wng0fE
+- series: Companion
+  title: Why Long GMAT Quant Questions Are Easier Than They Look
+  url: https://www.youtube.com/watch?v=sQAoNVcd07c

@@ -1,0 +1,1000 @@
+# gs1 scenario questions. Each tests judgement; explanations say whether the answer is an official rule or recommended practice.
+- id: gs1.q01
+  concepts:
+  - gs.section-timing
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Quant has 21 questions in 45 minutes. What is the average time per question?
+  options:
+  - text: About 1 minute 57 seconds
+    why: 'That is the Verbal average: 45 minutes over 23 questions.'
+  - text: About 2 minutes 9 seconds
+    why: Correct. 45 / 21 = 2.14 minutes, about 2 minutes 9 seconds. Section length and question count are official (mba.com).
+    correct: true
+  - text: Exactly 2 minutes 15 seconds
+    why: 'That is the Data Insights average: 45 minutes over 20 questions.'
+  - text: About 2 minutes 30 seconds
+    why: That would need 18 questions in 45 minutes. Quant has 21.
+  - text: Exactly 3 minutes
+    why: That is 15 questions in 45 minutes, far fewer than the real section.
+  why: '45 minutes / 21 questions = 2.14 minutes. Know all three: Quant about 2:09, Verbal about 1:57, Data Insights 2:15.'
+  status: draft
+- id: gs1.q02
+  concepts:
+  - gs.review-edit
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: In Question Review and Edit, how many answers can you change in one section?
+  options:
+  - text: None; every answer is final
+    why: That was true of the classic exam. The current exam allows review and edit at the end of each section.
+  - text: One
+    why: The limit is three per section, not one.
+  - text: Up to three
+    why: Correct. You can bookmark and review as many questions as you like, but change at most three answers per section. Official rule (mba.com).
+    correct: true
+  - text: Up to five
+    why: The limit is three per section.
+  - text: As many as you bookmarked
+    why: Bookmarks are unlimited, but changes are capped at three per section.
+    misconception: gs.review-edit#review-as-rescue
+  why: 'Bookmarks: unlimited. Review: as many as you want, if time remains. Changes: at most three per section.'
+  status: draft
+- id: gs1.q03
+  concepts:
+  - gs.unanswered-penalty
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: 'Verbal: 60 seconds left and two questions you have not read yet. What do you do?'
+  options:
+  - text: Leave both blank so you do not add wrong answers
+    why: Blanks are penalised by rule. A guess can be right; a blank cannot.
+    misconception: gs.unanswered-penalty#leave-blank
+  - text: Spend the whole minute solving the first properly and leave the second
+    why: One careful answer does not justify a blank. Give the second at least a guess.
+    misconception: gs.unanswered-penalty#leave-blank
+  - text: Go to the review screen and use the minute on a bookmarked question
+    why: The review screen comes after the last question. You must answer both first, and a blank costs more than a doubtful bookmark.
+    misconception: gs.review-edit#review-as-rescue
+  - text: Answer the first and let the timer run out on the second, since time-outs are not counted
+    why: Time running out leaves the question unanswered, and unanswered questions are penalised.
+    misconception: gs.unanswered-penalty#leave-blank
+  - text: 'Answer both: a fast read and elimination on the first, a quick choice on the second, so neither is blank'
+    why: Correct. Unanswered questions are penalised (official), so every question gets an answer. Splitting the minute is the practical way to do it.
+    correct: true
+  why: Never leave a question blank. At the end, switch from solving to answering.
+  status: draft
+- id: gs1.q04
+  concepts:
+  - gs.edit-rule
+  - gs.review-edit
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: In review you open a bookmarked Critical Reasoning question. Another option now feels better, but you cannot point to anything you misread or missed. What do you do?
+  options:
+  - text: Change it, because second thoughts in review are usually better
+    why: Second thoughts without a reason are not evidence. Change only for a named error.
+    misconception: gs.edit-rule#feeling-change
+  - text: Change it, because a changed answer counts more than the first answer
+    why: GMAC lists this as a myth. All answers count the same.
+    misconception: gs.edit-rule#late-edit-counts-more
+  - text: Keep the original answer
+    why: Correct. Without a named error, the change is a coin flip against an answer you chose with full context. Recommended practice, not an official rule.
+    correct: true
+  - text: Change it, because unused edits are wasted
+    why: Edits are a cap, not a quota. An edit used without a reason risks a right answer.
+    misconception: gs.edit-rule#feeling-change
+  - text: Re-solve it from scratch and spend all remaining review time on it
+    why: Re-solving a question you already reasoned through rarely finds a new error, and it takes time from checkable bookmarks.
+    misconception: gs.bookmark-rule#bookmark-everything
+  why: Change an answer only when you can name the error. A feeling is not an error.
+  status: draft
+- id: gs1.q05
+  concepts:
+  - gs.strategic-guess
+  - gs.checkpoints
+  - gs.cut-rule
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Quant, you have just answered question 14 and the clock shows 11:30. Your checkpoint was 15:00. What do you do?
+  options:
+  - text: Keep normal care, and the first time a remaining question looks long or is a weak type for you, eliminate quickly, guess and bookmark
+    why: Correct. One controlled loss buys back the 3:30 for the six other questions. With 7 questions left you need about 1:39 each without the guess. Recommended practice, not an official rule.
+    correct: true
+  - text: Speed up on all seven remaining questions
+    why: Rushing every question spreads errors across many items you could answer.
+    misconception: gs.cut-rule#rush-everything
+  - text: Ignore the checkpoint and carry on as before; it is only three minutes
+    why: At the current pace you will run out of time and lose the review screen, or end with panic guesses.
+    misconception: gs.strategic-guess#panic-guess
+  - text: Guess the last four questions now to bank time
+    why: That gives away several questions you could answer to fix a 3:30 deficit. One planned guess is enough.
+    misconception: gs.strategic-guess#panic-guess
+  - text: Spend extra time on question 15 so it is surely right, because a miss now would drop the difficulty
+    why: GMAC says a single miss is not decisive in this way, and the extra time deepens the deficit.
+    misconception: gs.question-adaptive#read-difficulty
+  why: 'Behind at a checkpoint: plan one strategic guess on a question you choose, keep normal care on the rest.'
+  status: draft
+- id: gs1.q06
+  concepts:
+  - gs.cut-rule
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Data Insights question 5 opens a Multi-Source Reasoning set. After 2:40 you still do not see how the second tab connects to the question, and you have an idea that would take 2 or 3 more minutes. What do you do?
+  options:
+  - text: Pursue the idea, since you have already invested 2:40
+    why: Time already spent is gone either way. The decision depends on the time still needed, which is uncertain and large.
+    misconception: gs.cut-rule#sunk-time
+  - text: Pursue the idea, because early questions decide the score
+    why: GMAC lists the early-miss belief as a myth. The real cost of five more minutes is a rushed end of section.
+    misconception: gs.question-adaptive#first-ten
+  - text: Guess without eliminating anything and do not bookmark it
+    why: Fifteen seconds of elimination improves the odds, and the bookmark keeps the option of coming back.
+  - text: Eliminate any option you can rule out, guess, bookmark it with the options left, and move on
+    why: Correct. You do not know the next step and the hard stop for this section is near 4:30. A bookmarked guess can be revisited if you finish with time. Recommended practice, not an official rule.
+    correct: true
+  - text: Use the calculator to compute every figure in the tabs until something fits
+    why: Computing without a plan is how Multi-Source sets eat time. You need the connection first, not more numbers.
+    misconception: gs.cut-rule#sunk-time
+  why: At about 2 minutes, ask whether you know the next step. If not, eliminate, guess, bookmark, move.
+  status: draft
+- id: gs1.q07
+  concepts:
+  - gs.section-order
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Who decides the order of the three sections?
+  options:
+  - text: 'It is fixed: Quant, then Verbal, then Data Insights'
+    why: That is a fixed order some third-party mocks use. The real exam lets you choose.
+  - text: 'You do: you choose the order of the three sections'
+    why: Correct. The section order is your choice. Official rule (mba.com).
+    correct: true
+  - text: GMAC sets a random order for each candidate
+    why: The order is chosen by the candidate.
+  - text: The test centre decides it at check-in
+    why: The order is the candidate's choice, not the centre's.
+  - text: The exam picks the next section from your score in the first one
+    why: Adaptivity works within a section, question by question. The section order is the candidate's choice.
+  why: You choose the order. Make the choice in your mocks, not on the day.
+  status: draft
+- id: gs1.q08
+  concepts:
+  - gs.optional-break
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Which describes the break?
+  options:
+  - text: Two optional 8-minute breaks, one after each of the first two sections
+    why: There is one break, not two.
+  - text: One compulsory 10-minute break after the second section
+    why: The break is optional, and it can also come after the first section.
+    misconception: gs.optional-break#skip-break
+  - text: No break; the 2 hours 15 minutes run without a pause
+    why: There is one optional 10-minute break.
+  - text: One optional break after the first and after the second section, 10 minutes in total
+    why: You take it after the first or the second section, not split over both.
+  - text: One optional 10-minute break, after the first or after the second section
+    why: Correct. Official rule (mba.com).
+    correct: true
+  why: One optional break of 10 minutes, after section 1 or section 2.
+  status: draft
+- id: gs1.q09
+  concepts:
+  - gs.test-day-logistics
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Where can you use a calculator?
+  options:
+  - text: On screen in all three sections
+    why: Only Data Insights has it.
+  - text: On screen in Quant only
+    why: Quant has no calculator. Quant questions are built for mental arithmetic and estimation.
+  - text: On screen in Data Insights only
+    why: Correct. The on-screen calculator is available in the Data Insights section only. Official rule (mba.com).
+    correct: true
+  - text: Your own basic calculator in Quant and Data Insights
+    why: Calculators go in the locker at a test centre. The only calculator is the on-screen one in Data Insights.
+  - text: Nowhere; the exam has no calculator
+    why: There is an on-screen calculator in Data Insights.
+  why: 'Calculator: on screen, Data Insights only.'
+  status: draft
+- id: gs1.q10
+  concepts:
+  - gs.score-scale
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Which is the scale of the current GMAT?
+  options:
+  - text: Total 205 to 805, each section 60 to 90
+    why: Correct. Totals end in 5 and the three sections count equally. Official rule (mba.com).
+    correct: true
+  - text: Total 200 to 800, Quant and Verbal 6 to 51
+    why: That is the classic exam's scale, replaced in February 2024.
+    misconception: gs.score-scale#classic-scale
+  - text: Total 205 to 805, each section 0 to 60
+    why: The total range is right, but sections run from 60 to 90.
+  - text: Each section 130 to 170
+    why: That is the GRE scale.
+  - text: Total 205 to 805 from Quant and Verbal only, with Data Insights reported separately
+    why: All three sections count equally towards the total.
+  why: 205 to 805 in steps of 10; sections 60 to 90; all three count equally.
+  status: draft
+- id: gs1.q11
+  concepts:
+  - gs.question-adaptive
+  - gs.unanswered-penalty
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Which statement matches what GMAC says about scoring?
+  options:
+  - text: A miss on one of the first questions hurts more than a miss later in the section
+    why: GMAC lists this as a myth.
+    misconception: gs.question-adaptive#first-ten
+  - text: An answer changed in review counts more than a first answer
+    why: GMAC lists this as a myth.
+    misconception: gs.edit-rule#late-edit-counts-more
+  - text: Data Sufficiency questions carry more weight than other Data Insights types
+    why: GMAC lists "some question types weigh more" as a myth.
+  - text: Unanswered questions lower your section score
+    why: Correct. GMAC says unanswered questions are penalised. Official rule (mba.com).
+    correct: true
+  - text: A correct answer given slowly earns less than the same answer given quickly
+    why: GMAC lists the slow-answer belief as a myth. Slowness costs time, not points on that question.
+  why: The three common myths (early miss, changed answer, question type weight) are named as myths by GMAC. Blanks are penalised.
+  status: draft
+- id: gs1.q12
+  concepts:
+  - gs.time-buffer
+  - gs.review-edit
+  - gs.unanswered-penalty
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: 'Verbal: you planned to fix two bookmarked answers at the end, but time runs out while you are reading question 22. What follows?'
+  options:
+  - text: The review screen opens with two minutes of extra time
+    why: There is no extra time. Running out of time skips the review screen.
+    misconception: gs.review-edit#review-as-rescue
+  - text: You skip the review screen, the two bookmarked answers stay as they are, and questions 22 and 23 count as unanswered
+    why: Correct. If time runs out in a section, you skip review (official), and unanswered questions are penalised (official). The lesson is the finishing buffer.
+    correct: true
+  - text: The bookmarked questions are reverted to blank so you can answer them in the break
+    why: Nothing is reverted, and the break is not for answering questions.
+  - text: Questions 22 and 23 are not scored, because you did not see them
+    why: Unanswered questions are penalised, whatever the reason.
+    misconception: gs.unanswered-penalty#leave-blank
+  - text: You can finish questions 22 and 23 at the start of the next section
+    why: Each section has its own 45 minutes. There is no carry-over.
+  why: Finish every section with a small buffer. Running out of time costs the review screen and the unanswered questions.
+  status: draft
+- id: gs1.q13
+  concepts:
+  - gs.bookmark-rule
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Which question is most worth bookmarking?
+  options:
+  - text: Every Verbal question with a long passage, in case the review time allows a second look
+    why: That fills the review list with items you cannot revisit in two or three minutes.
+    misconception: gs.bookmark-rule#bookmark-everything
+  - text: A Quant question you solved in a minute and checked
+    why: Nothing to gain. Review time should go to doubts and guesses.
+  - text: The question you found hardest, to re-solve it from scratch in review
+    why: You already gave it your best attempt with full context. A re-solve in two minutes rarely improves it.
+    misconception: gs.review-edit#review-as-rescue
+  - text: Every question that felt uncomfortable, so you remember how the section went
+    why: At 705 level that is most hard questions. Bookmark only what you can act on.
+    misconception: gs.bookmark-rule#bookmark-everything
+  - text: A Data Sufficiency question you guessed after eliminating three options, with the two left noted on the whiteboard
+    why: Correct. A guess with a narrowed choice is exactly what a short review can improve. Recommended practice, not an official rule.
+    correct: true
+  why: Bookmark guesses and checkable doubts, not discomfort.
+  status: draft
+- id: gs1.q14
+  concepts:
+  - gs.error-log
+  - gs.behaviour-rule
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Which error log entry is most likely to change what you do next time?
+  options:
+  - text: '"DS question, wrong, answer was E."'
+    why: It records the answer, not the cause or a rule. Nothing changes next time.
+    misconception: gs.error-log#answer-only
+  - text: '"Careless mistake on a DS question, be more careful."'
+    why: Careless names no fix, and be more careful is not an action.
+    misconception: gs.error-causes#careless-label
+  - text: '"gd1 DS, 3:40, wrong. Cause: trap (C trap). Rule: before choosing C, test statement (1) alone and (2) alone with two cases each."'
+    why: Correct. It records the cause, the trap and a rule with a trigger and an action. Recommended practice, not an official rule.
+    correct: true
+  - text: The full official explanation pasted in, with the right answer highlighted
+    why: Copying the solution records its reasoning, not your error.
+    misconception: gs.mock-review#read-solutions-first
+  - text: '"DI section score 81, need more DS practice."'
+    why: A score and a vague plan say nothing about which error to stop making.
+    misconception: gs.mock-review#score-only
+  why: An entry is finished when it has a cause, the trap if any, and a rule of the form "when I see X, I do Y".
+  status: draft
+- id: gs1.q15
+  concepts:
+  - gs.error-log
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: After a timed set, which questions go into the error log?
+  options:
+  - text: Wrong answers, right answers that were guesses, and right answers that took more than about double the average
+    why: Correct. Lucky guesses and slow right answers are tomorrow's misses and rushed finishes. Recommended practice, not an official rule.
+    correct: true
+  - text: Only wrong answers
+    why: That misses lucky guesses and slow right answers, both of which cost points later.
+    misconception: gs.error-log#only-wrong
+  - text: Only wrong answers on hard questions
+    why: Misses on easy and medium questions are often the cheapest points to recover.
+    misconception: gs.error-log#only-wrong
+  - text: Every question in the set
+    why: Logging right, fast answers costs time and hides the pattern.
+  - text: Only questions where the cause was a content gap
+    why: Execution, misread, trap and timing errors cost as many points and have their own fixes.
+    misconception: gs.error-causes#careless-label
+  why: Log wrong, guessed and slow. Leave out right, fast and sure.
+  status: draft
+- id: gs1.q16
+  concepts:
+  - gs.error-causes
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: In a Data Sufficiency question you chose "both statements together". In review you see that statement (1) alone fixes the value. You knew the rule that each statement must be tested alone, but statement (2) looked so useful that you combined them at once. Which cause do you log?
+  options:
+  - text: 'Content: you did not know the rule'
+    why: You knew the rule. The log should say what actually went wrong.
+    misconception: gs.error-causes#careless-label
+  - text: 'Execution: an arithmetic slip'
+    why: No arithmetic went wrong. The process skipped a step that a trap invites you to skip.
+    misconception: gs.error-causes#careless-label
+  - text: 'Timing: you rushed because of the clock'
+    why: Nothing in the scenario says the clock drove the choice.
+  - text: 'Trap: you understood the question and picked the designed together-only answer'
+    why: Correct. This is the classic C trap. You knew the content and read the question correctly; a distractor pulled you. Recommended practice, not an official rule.
+    correct: true
+  - text: 'Misread: you answered a different question'
+    why: You answered the question asked; the error was in testing the statements.
+  why: Cause categories only help if they are exact. A designed distractor that you chose with full understanding is a trap.
+  status: draft
+- id: gs1.q17
+  concepts:
+  - gs.error-causes
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: 'Quant: you solved correctly for $x$, but the question asked for $x + 2$, and you chose the option equal to $x$. Which cause do you log, under the categories of this topic?'
+  options:
+  - text: 'Content: you do not know algebra well enough'
+    why: Your algebra was right. The error was in what you answered.
+    misconception: gs.error-causes#careless-label
+  - text: 'Misread: you answered a different question from the one asked'
+    why: Correct. The category for answering something other than what was asked is misread. The fix is to write what is asked before solving. Recommended practice, not an official rule.
+    correct: true
+  - text: 'Execution: an arithmetic slip'
+    why: The arithmetic was right.
+    misconception: gs.error-causes#careless-label
+  - text: 'Trap: the option equal to $x$ was a designed distractor'
+    why: The distractor exists, but the category for answering a different question is misread. Log the trap name too, in its own field.
+  - text: 'Timing: you rushed'
+    why: Nothing says you were short of time; the error was reading the target.
+  why: 'Misread errors have a cheap fix: write the target ("$x + 2$") on the whiteboard before solving.'
+  status: draft
+- id: gs1.q18
+  concepts:
+  - gs.error-causes
+  - gs.error-log
+  - gs.checkpoints
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: 'Your Verbal error log over two weeks: 12 entries. Seven are timing (all on the last six questions of a set), three are traps, two are content. What is the best next step?'
+  options:
+  - text: Study more Critical Reasoning content
+    why: Content explains only two of twelve entries.
+    misconception: gs.error-causes#careless-label
+  - text: Do untimed sets to raise accuracy
+    why: Accuracy without the clock is not the problem here; the errors appear under time pressure.
+  - text: Read every passage faster
+    why: Faster reading everywhere usually lowers accuracy. The fix is earlier, deliberate cuts.
+    misconception: gs.cut-rule#rush-everything
+  - text: Take an official mock every weekend to build stamina
+    why: Official mocks are scarce; burning them does not fix a pacing habit that timed sets can fix.
+    misconception: gs.official-mocks#burn-early
+  - text: 'Fix pacing: Verbal checkpoints at questions 8 and 16, one earlier strategic guess when behind, and timed practice on Reading Comprehension passages as blocks'
+    why: Correct. The top cause is timing and the errors cluster at the end, so the fix is pacing, not knowledge. The checkpoints and drills are recommended practice, not an official rule.
+    correct: true
+  why: Read the log by cause and position. A cluster at the end of sets is a pacing signal.
+  status: draft
+- id: gs1.q19
+  concepts:
+  - gs.mock-review
+  - gs.section-timing
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: 'Mock result: Quant 86, Verbal 79, Data Insights 84. Six of nine Verbal errors are in questions 17 to 23, you finished Verbal at 0:00 and guessed the last two. What do you analyse first?'
+  options:
+  - text: 'Verbal content: start the Reading Comprehension series again'
+    why: The errors cluster where time ran out, which points to pacing, not content.
+    misconception: gs.mock-review#score-only
+  - text: 'Nothing: hard questions at the end mean you did well, so the score will rise'
+    why: Feelings about difficulty are unreliable, and two guesses plus a 0:00 finish are a pacing problem in any case.
+    misconception: gs.question-adaptive#read-difficulty
+  - text: 'Where the Verbal time went: list every question above about 4 minutes in questions 1 to 16 and find the passage or type that caused the deficit'
+    why: Correct. The cluster at the end points to time lost earlier. The timing review finds the cause. Recommended practice, not an official rule.
+    correct: true
+  - text: Retake the same mock next week to compare
+    why: Repeated items inflate the result and tell you nothing new.
+    misconception: gs.official-mocks#burn-early
+  - text: Push Quant to 90, since it is your strongest section
+    why: Verbal at 79 is below the working floor of 80; a higher Quant does not cover an unbalanced profile.
+  why: 'Errors in the last third plus a 0:00 finish: look for the time sink in the first two thirds.'
+  status: draft
+- id: gs1.q20
+  concepts:
+  - gs.mock-review
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: You have just finished a full mock. What do you do first with the questions you got wrong or guessed?
+  options:
+  - text: Re-solve each one untimed before reading any explanation, and record your new answer
+    why: Correct. The re-solve separates timing and method errors (you get it untimed) from content and trap errors (you still miss it). Recommended practice, not an official rule.
+    correct: true
+  - text: Read the official explanations right away while the questions are fresh
+    why: You then log the explanation's reasoning, not your own error.
+    misconception: gs.mock-review#read-solutions-first
+  - text: Look only at the score report
+    why: The total moves within the measurement error; the questions show what to change.
+    misconception: gs.mock-review#score-only
+  - text: Retake the whole mock the next day
+    why: Repeated items measure memory, not skill.
+    misconception: gs.official-mocks#burn-early
+  - text: Log each one under its section and move on
+    why: Without a cause and a rule, the log changes nothing.
+    misconception: gs.error-log#answer-only
+  why: Re-solve first, then read, then log with cause and rule.
+  status: draft
+- id: gs1.q21
+  concepts:
+  - gs.official-mocks
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: The free Starter Kit gives you Official Practice Exams 1 and 2. How does the plan use them?
+  options:
+  - text: Both on the first weekend, to get an average
+    why: The second exam then measures the same level twice and wastes a reading.
+    misconception: gs.official-mocks#burn-early
+  - text: Both in the final week, as a dress rehearsal
+    why: You would start without a diagnostic and have no time to act on the results.
+    misconception: gs.official-mocks#burn-early
+  - text: Exam 2 untimed, as practice questions
+    why: Untimed use throws away the only free full-length reading with the real algorithm.
+  - text: Exam 1 as the diagnostic now, Exam 2 after about four weeks of study as the first real progress reading
+    why: Correct. GMAC says these exams use the real algorithm, scoring and timing, so each one is a scarce reading. Spacing them is the plan's advice.
+    correct: true
+  - text: Neither; third-party mocks are good enough
+    why: GMAC says only official practice exams replicate the official algorithm and difficulty.
+    misconception: gs.official-mocks#third-party-predicts
+  why: Official exams are readings, not practice material. Space them so each follows real study.
+  status: draft
+- id: gs1.q22
+  concepts:
+  - gs.official-mocks
+  - gs.score-scale
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: A third-party mock scores 30 points below your last official practice exam. What do you conclude?
+  options:
+  - text: Postpone the exam by a month
+    why: One third-party total is not a reading of your level.
+    misconception: gs.official-mocks#third-party-predicts
+  - text: Treat the total as noise and use the mock's timing and section accuracy data
+    why: Correct. Third-party tests do not share GMAC's items, and even the real exam has a standard error of 30 to 40 points. Recommended practice, not an official rule.
+    correct: true
+  - text: Switch your practice to that provider because it is harder
+    why: Difficulty that does not match the real exam is not a reason to switch.
+    misconception: gs.official-mocks#third-party-predicts
+  - text: Assume the official practice exams overestimate you
+    why: GMAC says its practice exams use the real algorithm. The third-party score is the weaker evidence.
+    misconception: gs.official-mocks#third-party-predicts
+  - text: Take another third-party mock in the last week to check
+    why: 'Advice in `gmat/free-practice.md`: no third-party mock in the last week; its score only shakes confidence.'
+    misconception: gs.official-mocks#third-party-predicts
+  why: Read the score trend from official exams. Use third-party mocks for stamina, pacing and review practice.
+  status: draft
+- id: gs1.q23
+  concepts:
+  - gs.section-order
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Your mocks show Quant 87 to 88, Verbal 79 to 82, and you feel tired in the third section. How should you choose the section order?
+  options:
+  - text: Always Quant first, because the first section counts more
+    why: The three sections count equally whatever the order.
+    misconception: gs.section-order#decide-on-day
+  - text: Verbal last, because the adaptive start is easier at the end of the exam
+    why: Adaptivity works inside each section; the order does not change it.
+    misconception: gs.question-adaptive#first-ten
+  - text: Decide on the morning, by how you feel
+    why: An unrehearsed order adds a new variable on the day that matters most.
+    misconception: gs.section-order#decide-on-day
+  - text: Data Insights first, because the calculator makes it easier
+    why: The calculator exists whatever the order; it is no reason to place the section.
+  - text: Try Verbal first in one mock and Quant first in another, compare Verbal and third-section results, and fix the order two weeks before the exam
+    why: Correct. There is no published best order, so your own data decides, and rehearsing the final choice removes a variable on the day. Recommended practice, not an official rule.
+    correct: true
+  why: Choose the order with mock data, then rehearse it.
+  status: draft
+- id: gs1.q24
+  concepts:
+  - gs.optional-break
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Should you take the optional break?
+  options:
+  - text: No, skipping it finishes the exam sooner and keeps momentum
+    why: Skipping the break does not shorten the sections, and fatigue shows in the last one.
+    misconception: gs.optional-break#skip-break
+  - text: Yes, and use it to re-solve the hardest questions of the last section in your head
+    why: The finished section cannot change, and replaying it costs attention for the next.
+    misconception: gs.reset-routine#carry-over
+  - text: Yes, in the position you rehearsed in mocks, treating 10 minutes as a hard limit
+    why: Correct. Food, water and movement help the remaining section, and a rehearsed break is predictable. Taking it is recommended practice, not a rule.
+    correct: true
+  - text: Yes, after the third section
+    why: The break is offered after the first or second section only.
+  - text: Take it only if the first section went badly
+    why: Deciding on mood adds a variable on the day. Plan it and rehearse it.
+    misconception: gs.section-order#decide-on-day
+  why: Take the break you rehearsed, and leave the last section behind.
+  status: draft
+- id: gs1.q25
+  concepts:
+  - gs.question-adaptive
+  - gs.reset-routine
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: 'Verbal question 9: the last four questions felt far harder than questions 1 to 5. What is the best reading and action?'
+  options:
+  - text: You cannot reliably judge your score from difficulty; harder questions often follow correct answers. Keep the plan and check at question 16
+    why: Correct. You cannot see item difficulty, and feelings about it are unreliable. Acting on them changes nothing but your pace. This is recommended practice, not an official rule.
+    correct: true
+  - text: You have been missing questions; slow down to make sure the easier ones come back right
+    why: The premise is a guess, and slowing down on a guess creates a real time deficit.
+    misconception: gs.question-adaptive#read-difficulty
+  - text: You are clearly doing well; guess some of the rest to save energy
+    why: Guesses lose points whatever the difficulty, and the feeling is not evidence of a score.
+    misconception: gs.question-adaptive#read-difficulty
+  - text: Open the review now to recheck question 3
+    why: Review happens at the end of the section, after the last question.
+    misconception: gs.review-edit#review-as-rescue
+  - text: Accept that the section is lost and save effort for the next one
+    why: Sections count equally and nothing is lost at question 9. Unanswered or careless questions would make it worse.
+    misconception: gs.reset-routine#carry-over
+  why: Do not read your score from the questions. Follow the checkpoints.
+  status: draft
+- id: gs1.q26
+  concepts:
+  - gs.cut-rule
+  - gs.question-adaptive
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Quant question 2, a counting problem. You have spent 3:00 and think you need about 3 more minutes. A friend told you never to guess early because the first questions decide the score. What do you do?
+  options:
+  - text: Follow the friend's rule and finish it whatever it takes
+    why: The rule rests on a belief GMAC calls a myth, and the cost lands on later questions.
+    misconception: gs.question-adaptive#first-ten
+  - text: Keep going, because three minutes already spent would be wasted
+    why: Spent time is gone either way. Decide on the time still needed.
+    misconception: gs.cut-rule#sunk-time
+  - text: Keep going, but promise to make the time up by rushing the next five
+    why: Rushing five questions spreads errors over items you could answer.
+    misconception: gs.cut-rule#rush-everything
+  - text: Eliminate what you can, guess, bookmark it, and move on
+    why: Correct. GMAC lists the early-miss belief as a myth, and three more minutes is a large uncertain cost taken from the end of the section. Cutting is recommended practice, not an official rule.
+    correct: true
+  - text: Guess immediately at random and do not bookmark it
+    why: A short elimination improves the odds, and the bookmark keeps a later look possible.
+  why: Early questions get normal care, not unlimited time.
+  status: draft
+- id: gs1.q27
+  concepts:
+  - gs.time-buffer
+  - gs.bookmark-rule
+  - gs.edit-rule
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: 'Data Insights: you answer question 20 with 3:10 left and no edits used. Bookmarks: question 4 (a guess, two options left), question 11 (you may have read the wrong table column), question 16 (hard, felt unsure, no specific doubt). How do you use the time?'
+  options:
+  - text: Question 16 first, because it was the hardest
+    why: It has no specific doubt to check; a re-solve in a minute rarely beats your first attempt.
+    misconception: gs.bookmark-rule#bookmark-everything
+  - text: Question 11 first (a quick check), then question 4 (re-work the two options), and leave question 16 unless time remains
+    why: 'Correct. Spend review time in order of value per second: a checkable doubt, then a narrowed guess. A vague doubt last, if at all. Recommended practice, not an official rule.'
+    correct: true
+  - text: Change all three to use the three edits
+    why: Edits are a cap, not a quota. Change only for a named error.
+    misconception: gs.edit-rule#feeling-change
+  - text: Go back through all 20 questions from the start
+    why: Three minutes cannot cover twenty questions; you would revisit none properly.
+    misconception: gs.review-edit#review-as-rescue
+  - text: End the section now to have more time for the next one
+    why: Each section has its own 45 minutes; leaving early gains nothing for the next.
+    misconception: gs.time-buffer#big-buffer
+  why: 'Order review by value: checkable doubt, then narrowed guess, then nothing.'
+  status: draft
+- id: gs1.q28
+  concepts:
+  - gs.edit-rule
+  - gs.review-edit
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: 'Quant review: you have already changed three answers in this section. Now you see that on question 7 you read "at least" as "at most", and the correct answer is different. What can you do?'
+  options:
+  - text: Change it; a clear misread overrides the limit
+    why: The cap applies to every change, whatever the reason.
+  - text: Change it, which cancels your earliest change
+    why: The interface does not swap edits; the cap is three changes.
+  - text: Change it after the break, when the limit resets
+    why: The limit is per section and the section is closed at the end of review.
+  - text: Ask the proctor to record the correction
+    why: The three-change limit is part of the exam itself; the official pages describe no other way to change an answer.
+  - text: 'Nothing: the cap is three changes per section, so question 7 stays as it is'
+    why: Correct. At most three answer changes per section (official). The lesson for practice is to spend edits only on named errors, in order of confidence.
+    correct: true
+  why: Three changes per section. Use them on the clearest errors first.
+  status: draft
+- id: gs1.q29
+  concepts:
+  - gs.strategic-guess
+  - gs.time-buffer
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: 'A Quant mock: you made five strategic guesses, finished with 6:30 left, and scored 84. What does this suggest?'
+  options:
+  - text: Pacing was ideal; a big buffer is always safe
+    why: Unused time does not help the next section. A large buffer means points left on the table.
+    misconception: gs.time-buffer#big-buffer
+  - text: Guess even more to finish earlier
+    why: That moves further in the wrong direction.
+    misconception: gs.strategic-guess#panic-guess
+  - text: You cut too early or too often; aim for fewer guesses and a buffer of about 2 to 3 minutes
+    why: Correct. 6:30 unused is time that could have solved one or two of the guessed questions. Recommended practice, not an official rule.
+    correct: true
+  - text: Only the first questions matter, so slow down on those
+    why: GMAC lists the early-miss belief as a myth; the problem is the number of cuts.
+    misconception: gs.question-adaptive#first-ten
+  - text: Nothing to learn, since 84 is close to target
+    why: 84 is below the working Quant target of 85 and the timing data shows a cheap fix.
+    misconception: gs.mock-review#score-only
+  why: Too much time left is a pacing error too. Calibrate the cut rule with mock timing data.
+  status: draft
+- id: gs1.q30
+  concepts:
+  - gs.taper
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Four days before the exam you feel weak on probability. What is the best use of those days?
+  options:
+  - text: Light review of logged probability errors and short sets of familiar types, no new topics in the last two days, and normal sleep
+    why: Correct. Four days are too few to build a new skill and enough to tire you. Recommended practice, not an official rule.
+    correct: true
+  - text: Three to four hours a day on probability theory
+    why: A topic crammed in days is fragile under time pressure, and the hours cost sleep.
+    misconception: gs.taper#cram
+  - text: A third-party mock to check your level
+    why: 'Advice in `gmat/free-practice.md`: no third-party mock in the last week.'
+    misconception: gs.official-mocks#third-party-predicts
+  - text: Two full mocks in the last three days
+    why: Two full mocks tire you before the exam and leave no time to review them.
+    misconception: gs.taper#cram
+  - text: Change the section order to put Quant last
+    why: An unrehearsed change adds a variable on the day.
+    misconception: gs.section-order#decide-on-day
+  why: The last week protects what you have. It does not add new material.
+  status: draft
+- id: gs1.q31
+  concepts:
+  - gs.test-day-logistics
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Ten days before the exam you notice that your mba.com profile shows one surname and your passport shows two. What do you do?
+  options:
+  - text: Nothing; small differences are accepted at check-in
+    why: The match must be exact. There are no exceptions.
+    misconception: gs.test-day-logistics#id-mismatch
+  - text: Bring a utility bill with your full name as backup
+    why: A utility bill is not an accepted ID.
+    misconception: gs.test-day-logistics#id-mismatch
+  - text: Ask the test centre to correct it on the day
+    why: Account changes must be made at least 72 hours before the exam.
+    misconception: gs.test-day-logistics#id-mismatch
+  - text: Correct the profile now so the name matches the ID exactly
+    why: Correct. The ID name must match the profile exactly, changes must be made at least 72 hours before the exam, and without a valid ID you forfeit the fee. Official rule (mba.com).
+    correct: true
+  - text: Switch to the online exam, where names are not checked
+    why: ID rules apply online too.
+    misconception: gs.delivery-mode#online-different
+  why: Check the ID against the profile at least a week before the exam.
+  status: draft
+- id: gs1.q32
+  concepts:
+  - gs.test-day-logistics
+  kind: case
+  level: easy
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: At a test centre, what do you get for working?
+  options:
+  - text: Scrap paper and a pencil
+    why: Test centres give laminated pages and markers, not paper.
+  - text: 5 laminated pages and 2 dry-erase markers
+    why: Correct. Official rule (mba.com).
+    correct: true
+  - text: Nothing; all work is done mentally
+    why: You get 5 laminated pages and 2 markers.
+  - text: Your own whiteboard, brought from home
+    why: Personal items go in the locker. A personal whiteboard is an online-exam item.
+    misconception: gs.delivery-mode#online-different
+  - text: A tablet with a note app
+    why: The materials for working at a test centre are 5 laminated pages and 2 markers.
+  why: Practise on laminated pages or a whiteboard so the format is familiar.
+  status: draft
+- id: gs1.q33
+  concepts:
+  - gs.delivery-mode
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Which is true about the online exam compared with a test centre?
+  options:
+  - text: Online allows the calculator in every section
+    why: The calculator is in Data Insights only, in both formats.
+    misconception: gs.delivery-mode#online-different
+  - text: Online scores cannot be sent to schools
+    why: Online and test centre deliver the same exam and the same score.
+    misconception: gs.delivery-mode#online-different
+  - text: Online attempts do not count toward the five attempts in 12 months
+    why: Both formats count toward the same limit.
+    misconception: gs.delivery-mode#online-different
+  - text: Online you may use scrap paper and a second monitor
+    why: A second monitor is not allowed; you use a physical or digital whiteboard.
+    misconception: gs.delivery-mode#online-different
+  - text: Same exam and score; you need a physical or digital whiteboard, cannot use a work computer, VPN or second monitor, and proctoring is in English only
+    why: Correct. Official rule (mba.com).
+    correct: true
+  why: Same exam, same score, stricter set-up rules at home.
+  status: draft
+- id: gs1.q34
+  concepts:
+  - gs.retake-decision
+  - gs.score-scale
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Saturday exam, unofficial score 685, target 705. What is the sound plan?
+  options:
+  - text: Retake next Saturday while the preparation is fresh
+    why: You must wait at least 16 days.
+    misconception: gs.retake-decision#prebook
+  - text: Send the 685 to all schools now, because the five free reports expire 48 hours after the exam
+    why: The 48 hours run from the official report's availability, not from the exam.
+  - text: Decide the retake that day, book it within a day or two for a date at least 16 days later, and use a remaining official exam to find the fixable cause
+    why: Correct. The 16-day wait is official; deciding on the day and not pre-booking is the plan's advice in `gmat/plan.md`.
+    correct: true
+  - text: Assume a retake will give about the same score, since one sitting measures your level exactly
+    why: One sitting has a standard error of 30 to 40 points on the total.
+  - text: Wait a few months, because the next attempt replaces the 685 on your record
+    why: Nothing is replaced. GMAC computes a Superscore from the best section scores across valid attempts, and schools decide how to use it.
+  why: Decide on the day, book quickly, respect the 16 days.
+  status: draft
+- id: gs1.q35
+  concepts:
+  - gs.reset-routine
+  - gs.optional-break
+  - gs.score-scale
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: You chose Data Insights first. It felt terrible and you guessed three questions. The break comes next. What do you do?
+  options:
+  - text: Take the break, eat and drink, and start the next section at zero without replaying Data Insights
+    why: Correct. The finished section cannot change, sections count equally, and the next one is scored on its own. The routine is recommended practice.
+    correct: true
+  - text: Skip the break and start the next section at once to keep momentum
+    why: Skipping the break saves nothing and adds fatigue to the last section.
+    misconception: gs.optional-break#skip-break
+  - text: Use the break to work out which three you guessed and why
+    why: Replaying it costs attention for the next 90 minutes and changes nothing.
+    misconception: gs.reset-routine#carry-over
+  - text: Go slower in the next sections to make up for it
+    why: Each section has its own clock and score; slowing down only creates a deficit there.
+    misconception: gs.cut-rule#rush-everything
+  - text: Leave the exam, since the score is ruined
+    why: You cannot read your score from how a section felt, and the other two sections count equally.
+    misconception: gs.question-adaptive#read-difficulty
+  why: 'Bad section: reset, take the break, next section from zero.'
+  status: draft
+- id: gs1.q36
+  concepts:
+  - gs.checkpoints
+  - gs.strategic-guess
+  kind: case
+  level: hard
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: 'Verbal: after question 8 the clock shows 27:30 instead of the 30:00 checkpoint. The next question opens a long Reading Comprehension passage. What do you do?'
+  options:
+  - text: Guess all questions of this passage to recover time
+    why: That gives away several answerable questions for a 2:30 deficit.
+    misconception: gs.strategic-guess#panic-guess
+  - text: Ignore it; 2:30 is too small to matter
+    why: At this pace you finish at 0:00 and lose the review screen.
+    misconception: gs.time-buffer#big-buffer
+  - text: Skim this passage and every later one faster
+    why: Faster reading everywhere spreads errors across many questions.
+    misconception: gs.cut-rule#rush-everything
+  - text: Read the passage with normal care, look for one slow-looking question before question 16 to guess strategically, and recheck at question 16
+    why: Correct. 27:30 for 15 questions is 1:50 each, which finishes at 0:00. You need about 2 to 3 minutes back, which one strategic guess usually provides. Recommended practice, not an official rule.
+    correct: true
+  - text: Guess the first question of the passage, since reading takes time
+    why: You must read the passage anyway for the next questions, so the guess saves little time and loses a point.
+  why: A small deficit needs a small, planned fix and a recheck, not a change of speed.
+  status: draft
+- id: gs1.q37
+  concepts:
+  - gs.checkpoints
+  - gs.time-buffer
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: Which pacing plan for Data Insights fits a 705 target best?
+  options:
+  - text: Exactly 2:15 on every question
+    why: Questions differ a lot in length. A per-question limit forces cuts on long items and wastes time on short ones.
+    misconception: gs.section-timing#average-per-question
+  - text: At least 30:00 left after question 7 and 15:00 after question 14, finishing with about 3 minutes left
+    why: Correct. Two checkpoints with a buffer control the running total without constant clock-watching. Recommended practice, not an official rule.
+    correct: true
+  - text: Three minutes on each of the first ten, then speed up
+    why: Overinvesting early rests on the early-miss myth and forces a rushed second half.
+    misconception: gs.question-adaptive#first-ten
+  - text: Check the clock after every question
+    why: It costs attention and raises anxiety.
+    misconception: gs.checkpoints#every-question
+  - text: No plan; react to how the section feels
+    why: Without checkpoints a deficit grows unseen until the last minutes.
+    misconception: gs.question-adaptive#read-difficulty
+  why: Checkpoints at thirds, buffer at the end.
+  status: draft
+- id: gs1.q38
+  concepts:
+  - gs.spaced-redo
+  - gs.behaviour-rule
+  kind: case
+  level: medium
+  source:
+    type: gen
+    note: Original scenario question written for this subject
+  q: On the 7-day redo you get 8 of 10 logged questions right. The two misses are execution slips in Quant. What do you do?
+  options:
+  - text: Delete all ten from the log; 80% is good enough
+    why: The two misses are precisely the errors that will repeat.
+    misconception: gs.spaced-redo#delete-when-understood
+  - text: Redo the two every day until you get them right
+    why: Daily repetition tests memory of the answer, not the skill.
+  - text: Accept execution slips as random
+    why: Slips have patterns, such as copying numbers or signs, and a check step targets them.
+    misconception: gs.error-causes#careless-label
+  - text: Move on to new content and drop the redo
+    why: Without the redo you never learn whether the fix worked.
+    misconception: gs.spaced-redo#delete-when-understood
+  - text: Put the two misses back in the log with new redo dates and add a specific check step to their rules
+    why: Correct. A missed redo shows the fix did not hold; a sharper rule and another redo test it again. Recommended practice, not an official rule.
+    correct: true
+  why: A failed redo goes back in the log with a better rule.
+  status: draft

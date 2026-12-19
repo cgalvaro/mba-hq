@@ -1,0 +1,12 @@
+- q: Will I ever have to compute a standard deviation by hand?
+  a: Rarely, and only with small, friendly sets. Most questions ask you to compare spreads or to say how the SD changes when values are added, shifted or scaled. Know the definition (square root of the average squared deviation, dividing by $n$) well enough to compute a four or five value set, and spend your practice on the change rules.
+- q: Does the GMAT divide by $n$ or by $n - 1$ for the standard deviation?
+  a: Questions that need an exact value use the population definition, dividing by $n$. Comparison and change questions give the same answer under either definition, so the choice rarely matters.
+- q: When should I use a 2 by 2 matrix instead of a Venn diagram?
+  a: Use the matrix when every item is either in or out of each of two groups, and especially with percents or "of the X, a fraction are Y". Use the formula or a Venn diagram for three groups. For two groups both work; the matrix is safer when "neither" or conditional shares are involved.
+- q: How do I tell "both" from "exactly two" in three-set questions?
+  a: '"Both A and B" or "at least two" includes the people in all three groups. "Exactly two" excludes them. Pairwise counts go with $A + B + C - (\text{pairs}) + \text{all three}$; exactly-two counts go with $A + B + C - E_2 - 2E_3$. If you are unsure, fill the seven Venn regions from the centre outward.'
+- q: Are statistics questions common on the current exam?
+  a: Yes. Mean, median and overlapping sets appear in Quant Problem Solving and in Data Sufficiency, and medians, ranges and percent shares are central to Table Analysis and Graphics Interpretation in Data Insights. Standard deviation appears less often, usually as a concept question.
+- q: What is the fastest way to handle "maximise one value" questions?
+  a: Write the sorted slots, fix the sum from the mean, and push every other value to its limit in the opposite direction, respecting positive, integer, different, median and mode conditions. Then give the leftover to the target and check the final list against every condition.

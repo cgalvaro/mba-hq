@@ -1,0 +1,488 @@
+- id: gq.multiplication-principle
+  title: Multiplication principle
+  kind: concept
+  core: true
+  definition: If a task is done in stages and stage $i$ can be done in $n_i$ ways whatever happened before, the whole task can be done in $n_1 \cdot n_2 \cdots n_k$ ways.
+  key_points:
+  - '''And then'' between stages means multiply.'
+  - The count at each stage may depend on earlier stages (no repeats), but the number of options must not.
+  - Draw one slot per stage and write its count above it.
+  misconceptions:
+  - id: add-instead
+    text: Adding the options of different stages.
+    fix: 'Stages that happen together combine every option with every other: multiply. Add only for separate cases.'
+  - id: forgot-stage
+    text: Leaving out a stage, or part of the selection, from the product.
+    fix: List every slot before multiplying and check that the product fills all of them.
+  example: 'Outfits from 3 jackets, 4 shirts and 2 hats, one of each: $3 \cdot 4 \cdot 2 = 24$.'
+  status: draft
+- id: gq.addition-principle
+  title: Addition principle for separate cases
+  kind: concept
+  core: true
+  definition: If the outcomes split into cases that do not overlap, the total is the sum of the case counts.
+  key_points:
+  - '''Or'' between non-overlapping cases means add.'
+  - Split into cases when one rule cannot describe all outcomes, such as 'exactly 2 or exactly 3'.
+  - If cases overlap, subtract the overlap (inclusion and exclusion).
+  misconceptions:
+  - id: overlapping-cases
+    text: Adding cases that share outcomes.
+    fix: Check that no outcome belongs to two cases, or subtract the shared ones.
+  relations:
+    requires:
+    - gq.multiplication-principle
+  example: 'Codes of 1 or 2 letters from 26: $26 + 26^2 = 702$.'
+  status: draft
+- id: gq.factorial-arrangements
+  title: 'Arranging n different items: n!'
+  kind: formula
+  core: true
+  definition: $n$ different items can be put in a row in $n! = n(n - 1) \cdots 1$ ways.
+  key_points:
+  - Know $5! = 120$, $6! = 720$, $7! = 5040$, $8! = 40{,}320$.
+  - $0! = 1$.
+  - A reversed order is a different arrangement.
+  misconceptions:
+  - id: fixed-first
+    text: Using $(n - 1)!$ for a row, as if one item had a fixed place.
+    fix: Only round tables fix one item. In a row every item moves.
+  - id: halved
+    text: Dividing by 2 because an order and its reverse look alike.
+    fix: Divide only when the question says mirror orders count as the same.
+  - id: repetition-allowed
+    text: Using $n^n$, letting one item fill several places.
+    fix: Each item is used once, so the options drop by one per slot.
+  example: 'Five books on a shelf: $5! = 120$.'
+  status: draft
+- id: gq.permutations
+  title: 'Permutations: ordered selections'
+  kind: formula
+  core: true
+  definition: The number of ordered selections of $r$ items from $n$ different items is $_nP_r = \dfrac{n!}{(n - r)!} = n(n - 1) \cdots (n - r + 1)$.
+  key_points:
+  - Use when the chosen items get different roles, places or ranks.
+  - Write it as a falling product of $r$ factors; no need for the factorial formula.
+  misconceptions:
+  - id: used-combination
+    text: Counting a selection with roles as a plain group.
+    fix: 'If swapping two chosen items gives a different outcome, order matters: do not divide by $r!$.'
+  - id: repetition-allowed
+    text: Using $n^r$ when each item can be chosen only once.
+    fix: Use $n^r$ only when repeats are allowed, as with digits or letters in codes.
+  relations:
+    requires:
+    - gq.multiplication-principle
+    confused_with:
+    - gq.combinations
+  example: 'President, treasurer and secretary from 9 members: $9 \cdot 8 \cdot 7 = 504$.'
+  status: draft
+- id: gq.combinations
+  title: 'Combinations: unordered selections'
+  kind: formula
+  core: true
+  definition: The number of ways to choose $r$ items from $n$ different items, ignoring order, is $\binom{n}{r} = \dfrac{n!}{r!(n - r)!} = \dfrac{_nP_r}{r!}$.
+  key_points:
+  - '$\binom{n}{r} = \binom{n}{n - r}$: choosing who goes fixes who stays.'
+  - Know $\binom{n}{2} = \dfrac{n(n - 1)}{2}$ for pairs, handshakes and games.
+  - 'Selections from several groups: choose from each group and multiply.'
+  misconceptions:
+  - id: order-counted
+    text: Using the ordered count for a group, committee or hand.
+    fix: 'Divide the ordered count by $r!$: each group appears $r!$ times.'
+  - id: partial-divide
+    text: Dividing by $r$ or by 2 instead of $r!$.
+    fix: $r$ chosen items can be ordered in $r!$ ways, so that is the divisor.
+  - id: n-times-r
+    text: Multiplying the pool size by the number chosen.
+    fix: $n \cdot r$ is not a counting rule; use $\binom{n}{r}$ or $_nP_r$.
+  relations:
+    requires:
+    - gq.permutations
+    confused_with:
+    - gq.permutations
+  example: '4 of 7 volunteers: $\binom74 = \dfrac{7 \cdot 6 \cdot 5 \cdot 4}{24} = 35$.'
+  status: draft
+- id: gq.order-matters
+  title: The order test
+  kind: compare
+  core: true
+  definition: Swap two of the chosen items. If the outcome changes, order matters (permutation); if not, it does not (combination).
+  key_points:
+  - Roles, ranks, positions and sequences mean order matters.
+  - Teams, committees, hands and handshakes mean it does not.
+  - Slots that are already different (bread, filling, sauce) carry their own order; do not multiply by another $r!$.
+  misconceptions:
+  - id: extra-order
+    text: Multiplying by $r!$ when the slots are already distinct.
+    fix: If each stage picks from a different set, the product already counts each outcome once.
+  relations:
+    confused_with:
+    - gq.permutations
+    - gq.combinations
+  example: 'Two winners of identical prizes: swap them, same result, $\binom{n}{2}$. A winner and a runner-up: swap them, different result, $n(n - 1)$.'
+  status: draft
+- id: gq.identical-items
+  title: Arrangements with identical items
+  kind: formula
+  core: true
+  definition: $n$ items with groups of $a, b, c, \ldots$ identical ones can be arranged in $\dfrac{n!}{a!\,b!\,c! \cdots}$ distinct ways.
+  key_points:
+  - Divide by the factorial of every repeated group, not only the largest.
+  - 'Grid routes and binary strings are this formula with two groups: $\dfrac{n!}{a!\,b!} = \binom{n}{a}$.'
+  misconceptions:
+  - id: wrong-factorial
+    text: Dividing by the factorial of only one group of identical items.
+    fix: Each group of identical items needs its own factorial in the denominator.
+  - id: no-division
+    text: Using $n!$ when some items are identical.
+    fix: Identical items swapped give the same arrangement; divide them out.
+  relations:
+    requires:
+    - gq.factorial-arrangements
+  example: 'The letters of NOON: $\dfrac{4!}{2!\,2!} = 6$.'
+  status: draft
+- id: gq.together-block
+  title: 'Items that must be together: the block method'
+  kind: steps
+  core: true
+  definition: Glue the items that must be adjacent into one block, arrange the block with the other items, then multiply by the arrangements inside the block.
+  key_points:
+  - 'Units to arrange: $n - k + 1$ for a block of $k$.'
+  - 'Inside the block: $k!$ orders, unless the block''s items are identical.'
+  misconceptions:
+  - id: forgot-internal-order
+    text: Forgetting the orders inside the block.
+    fix: Multiply by $k!$ for $k$ different items in the block.
+  - id: swap-identical
+    text: Multiplying by $k!$ for a block of identical items.
+    fix: Swapping identical items changes nothing; the block has one internal order.
+  relations:
+    requires:
+    - gq.factorial-arrangements
+  example: '7 people, 2 together: $6! \cdot 2! = 1440$.'
+  status: draft
+- id: gq.apart-gaps
+  title: 'Items that must be apart: complement or gaps'
+  kind: steps
+  core: true
+  definition: Count 'apart' as all arrangements minus 'together', or place the other items first and put the separated items into different gaps between them.
+  key_points:
+  - For two items, all minus together is fastest.
+  - 'For three or more items that must all be apart, use gaps: $m$ placed items create $m + 1$ gaps.'
+  - Use $_{m+1}P_k$ for different separated items and $\binom{m+1}{k}$ for identical ones.
+  misconceptions:
+  - id: half-guess
+    text: Assuming 'together' or 'apart' covers half of the arrangements.
+    fix: Compute it. Two given people in a row of $n$ are adjacent in a fraction $\dfrac{2}{n}$ of arrangements.
+  relations:
+    requires:
+    - gq.together-block
+    confused_with:
+    - gq.complement-counting
+  example: '5 different chairs and 3 different stools, no two stools adjacent: $5! \cdot {}_6P_3 = 120 \cdot 120 = 14{,}400$.'
+  status: draft
+- id: gq.restricted-positions
+  title: 'Restricted positions: fill the strictest slot first'
+  kind: steps
+  core: true
+  definition: When some slots have limits (first digit not 0, last digit odd, a person not at an end), fill the most restricted slot first, then the rest.
+  key_points:
+  - If two restrictions interact (0 is even and cannot lead), split into cases.
+  - For 'not at an end', count the allowed places directly.
+  misconceptions:
+  - id: unrestricted-first
+    text: Filling the free slots first, then using the full count for the restricted one.
+    fix: Earlier choices may have used up the allowed values. Fill restricted slots first or split into cases.
+  - id: leading-zero
+    text: Letting 0 be the first digit of a number.
+    fix: A number with a leading 0 has fewer digits; remove those cases.
+  - id: restriction-everywhere
+    text: Applying a restriction that holds for one slot to all slots.
+    fix: Only the first digit is barred from 0; other places can hold it.
+  - id: one-end-only
+    text: Removing the forbidden cases at one end only.
+    fix: '''Not at either end'' removes both ends.'
+  relations:
+    requires:
+    - gq.multiplication-principle
+  example: 'Three-digit even numbers with different digits: split by the last digit. Last 0: $9 \cdot 8 = 72$. Last 2, 4, 6 or 8: $4 \cdot 8 \cdot 8 = 256$. Total 328.'
+  status: draft
+- id: gq.circular-arrangements
+  title: Circular arrangements
+  kind: formula
+  core: true
+  definition: $n$ different people around a round table, where rotations count as the same, can be seated in $(n - 1)!$ ways.
+  key_points:
+  - Fix one person to remove the rotations, then arrange the rest in a row.
+  - Divide by 2 more only if mirror images also count as the same (necklaces, key rings).
+  - 'If the seats are numbered or different, it is a row problem: $n!$.'
+  misconceptions:
+  - id: linear-count
+    text: Using the row count $n!$ for a round table.
+    fix: A round table has no first seat; fix one person and arrange the other $n - 1$.
+  - id: reflection-divide
+    text: Dividing by 2 for mirror images when clockwise and anticlockwise orders differ.
+    fix: Divide by 2 only when flipping the circle over is allowed.
+  relations:
+    requires:
+    - gq.factorial-arrangements
+  example: '6 people at a round table: $5! = 120$.'
+  status: draft
+- id: gq.complement-counting
+  title: Counting by complement
+  kind: steps
+  core: true
+  definition: When 'at least one' or 'not' makes the direct count long, count all outcomes and subtract the outcomes that fail.
+  key_points:
+  - 'Signals: ''at least one'', ''not all'', ''not adjacent'', ''at least two of the same''.'
+  - The complement of 'at least one' is 'none'.
+  misconceptions:
+  - id: kept-the-complement
+    text: Reporting the count of the complement instead of subtracting it.
+    fix: Write 'answer = total $-$ bad' before computing.
+  - id: overcount-at-least-one
+    text: Choosing 'the one' first and then filling the rest freely.
+    fix: Outcomes with two or more counted twice or more. Use total minus none.
+  relations:
+    requires:
+    - gq.multiplication-principle
+    confused_with:
+    - gq.apart-gaps
+  example: '4-digit PINs with at least one 7: $10^4 - 9^4 = 3439$.'
+  status: draft
+- id: gq.group-division
+  title: Splitting into unlabelled groups
+  kind: formula
+  core: true
+  definition: To split $n$ people into $k$ groups of equal size that have no names, choose the groups one after another and divide by $k!$.
+  key_points:
+  - Divide by $k!$ only for groups of the same size without labels.
+  - 'Groups of different sizes are told apart by size: no division.'
+  - Labelled groups (Team Red, Team Blue, rooms) need no division.
+  misconceptions:
+  - id: labeled-groups
+    text: Treating unnamed groups as first, second and third.
+    fix: Each split appears $k!$ times in the sequential count; divide by $k!$.
+  - id: divide-by-wrong
+    text: Dividing by $k$ or by 2 instead of $k!$.
+    fix: $k$ groups can be listed in $k!$ orders.
+  relations:
+    requires:
+    - gq.combinations
+  example: '6 people into 3 pairs: $\dfrac{\binom62\binom42\binom22}{3!} = \dfrac{90}{6} = 15$.'
+  status: draft
+- id: gq.stars-and-bars
+  title: Identical items into distinct boxes
+  kind: formula
+  core: true
+  definition: $n$ identical items can be shared among $k$ different people in $\binom{n + k - 1}{k - 1}$ ways if some may get none, and $\binom{n - 1}{k - 1}$ ways if each gets at least one.
+  key_points:
+  - Think of $n$ stars and $k - 1$ bars in a row.
+  - For a minimum $m$ each, hand out $mk$ items first, then share the rest freely.
+  - 'Nonnegative solutions of $a + b + c = n$ are the same count: digit-sum questions.'
+  misconceptions:
+  - id: wrong-formula
+    text: Using $\binom{n}{k - 1}$, $\binom{n + k}{k - 1}$ or $k - 1$ wrong.
+    fix: 'Rebuild it: $n$ stars and $k - 1$ bars give $n + k - 1$ positions, choose the bars.'
+  - id: minimum-ignored
+    text: Allowing empty shares when each must get at least one.
+    fix: Hand out the minimum first.
+  - id: minimum-misapplied
+    text: Handing out more or fewer than the stated minimum before sharing.
+    fix: Subtract exactly $m$ per person.
+  - id: distinct-items
+    text: Using $k^n$, which treats identical items as different.
+    fix: $k^n$ is for different items; identical items use stars and bars.
+  relations:
+    requires:
+    - gq.combinations
+  example: '7 identical sweets among 3 children, each at least one: $\binom62 = 15$.'
+  status: draft
+- id: gq.grid-paths
+  title: Shortest grid routes
+  kind: formula
+  core: true
+  definition: A shortest route of $a$ steps east and $b$ steps north is a sequence of $a + b$ moves, so there are $\binom{a + b}{a}$ routes. Through a checkpoint, multiply the counts of the two legs.
+  key_points:
+  - 'Avoiding a point: all routes minus routes through it.'
+  - Each leg is counted from its own start.
+  misconceptions:
+  - id: add-legs
+    text: Adding the counts of the two legs.
+    fix: 'Every first leg pairs with every second leg: multiply.'
+  relations:
+    requires:
+    - gq.identical-items
+    - gq.combinations
+  example: '4 east and 2 north: $\binom62 = 15$ routes.'
+  status: draft
+- id: gq.probability-basics
+  title: Probability by counting
+  kind: formula
+  core: true
+  definition: If all outcomes are equally likely, $P(E) = \dfrac{\text{favourable outcomes}}{\text{all outcomes}}$, with both counted the same way.
+  key_points:
+  - 'Count numerator and denominator with the same method: both ordered or both unordered.'
+  - $P(\text{not } E) = 1 - P(E)$.
+  - A probability is between 0 and 1; anything outside is a wrong method.
+  misconceptions:
+  - id: unordered-outcomes
+    text: Listing unordered results, such as dice pairs, as if they were equally likely.
+    fix: 'Use ordered outcomes: (2,6) and (6,2) are two outcomes, (4,4) is one.'
+  - id: complement-flipped
+    text: Answering the complement of what is asked.
+    fix: Reread the event ('not', 'neither', 'at least') before choosing.
+  - id: wrong-denominator
+    text: Using a sample space larger or smaller than the one stated.
+    fix: The denominator is the set the random choice is made from, with all its conditions.
+  example: 'A card from 1 to 20 is a multiple of 3: $\dfrac{6}{20} = \dfrac{3}{10}$.'
+  status: draft
+- id: gq.independent-events
+  title: 'Independent events: multiply'
+  kind: formula
+  core: true
+  definition: If $A$ and $B$ are independent, $P(A \text{ and } B) = P(A) \cdot P(B)$. Repeated tosses, rolls and spins are independent.
+  key_points:
+  - '''And'' with independent events: multiply.'
+  - 'A sequence of $n$ independent trials with probability $p$ each succeeding every time: $p^n$.'
+  misconceptions:
+  - id: add-and
+    text: Adding probabilities for 'both' events.
+    fix: '''And'' shrinks the probability: multiply.'
+  - id: one-stage
+    text: Giving the probability of one trial when several are asked.
+    fix: Multiply across all trials.
+  relations:
+    confused_with:
+    - gq.without-replacement
+  example: 'Two dice both above 4: $\dfrac13 \cdot \dfrac13 = \dfrac19$.'
+  status: draft
+- id: gq.without-replacement
+  title: Draws without replacement
+  kind: steps
+  core: true
+  definition: When items are not put back, each draw changes the counts, so the later probabilities are conditional. Multiply the changing fractions, or count with combinations.
+  key_points:
+  - For 'exactly one of each', multiply by the number of orders, or use combinations.
+  - 'Combinations avoid order mistakes: $\dfrac{\binom{a}{i}\binom{b}{j}}{\binom{a + b}{i + j}}$.'
+  misconceptions:
+  - id: replaced
+    text: Using the same fraction for every draw, as if items were put back.
+    fix: Lower the counts after each draw.
+  - id: removed-when-replaced
+    text: Lowering the counts when the trial repeats with nothing removed (spins, rolls, draws with replacement).
+    fix: Check whether anything is actually taken away.
+  - id: one-order-only
+    text: Multiplying fractions for one order of a mixed outcome.
+    fix: 'Good-then-bad and bad-then-good are both favourable: add them, or use combinations.'
+  relations:
+    requires:
+    - gq.probability-basics
+    confused_with:
+    - gq.independent-events
+  example: 'Two aces from a 10-card pile with 3 aces: $\dfrac{3}{10} \cdot \dfrac29 = \dfrac{1}{15}$, or $\dfrac{\binom32}{\binom{10}{2}}$.'
+  status: draft
+- id: gq.or-rule
+  title: 'Or: inclusion and exclusion'
+  kind: formula
+  core: true
+  definition: $P(A \text{ or } B) = P(A) + P(B) - P(A \text{ and } B)$. For mutually exclusive events the last term is 0.
+  key_points:
+  - Mutually exclusive (cannot both happen) is different from independent (one does not affect the other).
+  - $P(\text{neither}) = 1 - P(A \text{ or } B)$.
+  misconceptions:
+  - id: no-overlap-subtraction
+    text: Adding $P(A)$ and $P(B)$ when they can both happen.
+    fix: Subtract the overlap once.
+  - id: independence-assumed
+    text: Using $P(A)P(B)$ for the overlap without independence, or for exclusive events.
+    fix: 'Find the overlap from the problem: count it, or use 0 for exclusive events.'
+  relations:
+    requires:
+    - gq.probability-basics
+  example: 'A card from 1 to 30 is a multiple of 2 or 5: $\dfrac{15 + 6 - 3}{30} = \dfrac35$.'
+  status: draft
+- id: gq.at-least-one
+  title: 'At least one: 1 minus P(none)'
+  kind: formula
+  core: true
+  definition: '$P(\text{at least one}) = 1 - P(\text{none})$. For $n$ independent trials with success probability $p$: $1 - (1 - p)^n$.'
+  key_points:
+  - 'Use it for ''at least one'', ''at least two of the same'' (complement: all different) and minimum-$n$ questions.'
+  - Keep 'exactly' and 'at least' apart; reread the stem.
+  misconceptions:
+  - id: p-none-confused
+    text: Reporting $P(\text{none})$, or setting the condition on it, instead of its complement.
+    fix: Write $1 - P(\text{none})$ first.
+  - id: exactly-vs-at-least
+    text: Answering 'exactly $k$' for 'at least $k$', or the reverse.
+    fix: '''At least $k$'' adds all cases from $k$ upward.'
+  - id: add-probabilities
+    text: Adding the probability of each trial, $n \cdot p$.
+    fix: That counts overlaps several times and can exceed 1. Use the complement.
+  relations:
+    requires:
+    - gq.independent-events
+  example: 'At least one head in 3 tosses: $1 - \dfrac18 = \dfrac78$.'
+  status: draft
+- id: gq.conditional-probability
+  title: Conditional probability
+  kind: formula
+  core: true
+  definition: '$P(A \mid B) = \dfrac{P(A \text{ and } B)}{P(B)}$: restrict the sample space to the outcomes where $B$ happened, then count $A$ inside it.'
+  key_points:
+  - '''Given that'' or ''if it is known'' signals a condition.'
+  - For two-stage set-ups (which machine, then defective), imagine 1,000 items and count.
+  - $P(A \mid B)$ and $P(B \mid A)$ are different numbers.
+  misconceptions:
+  - id: unconditional
+    text: Using the whole sample space and ignoring the condition.
+    fix: Shrink the sample space to the outcomes where the condition holds.
+  - id: prior-only
+    text: Giving the probability before the evidence.
+    fix: Weigh each source by how likely it is to produce the evidence.
+  - id: base-rate-ignored
+    text: Comparing rates without weighting by how common each source is.
+    fix: Multiply each rate by its source's share before comparing.
+  relations:
+    requires:
+    - gq.probability-basics
+  example: 'A family with two children has at least one girl. P(two girls) = $\dfrac13$: the outcomes GG, GB, BG remain.'
+  status: draft
+- id: gq.binomial-probability
+  title: Exactly k successes in n trials
+  kind: formula
+  core: true
+  definition: 'For $n$ independent trials with success probability $p$: $P(\text{exactly } k) = \binom{n}{k} p^k (1 - p)^{n - k}$.'
+  key_points:
+  - $\binom{n}{k}$ counts the positions of the successes.
+  - With a fair coin, $P = \dfrac{\binom{n}{k}}{2^n}$.
+  misconceptions:
+  - id: one-arrangement
+    text: Computing $p^k(1 - p)^{n - k}$ for one sequence only.
+    fix: Multiply by $\binom{n}{k}$, the number of sequences.
+  relations:
+    requires:
+    - gq.independent-events
+    - gq.combinations
+  example: 'Exactly 2 sixes in 4 rolls: $6 \cdot \dfrac{1}{36} \cdot \dfrac{25}{36} = \dfrac{25}{216}$.'
+  status: draft
+- id: gq.symmetry-probability
+  title: Probability by symmetry
+  kind: concept
+  core: true
+  definition: When the items play identical roles, each ordering of them is equally likely, so the probability can be read without counting.
+  key_points:
+  - 'Among $k$ given items, each is equally likely to come first: $\dfrac1k$.'
+  - A fixed relative order of $k$ given items has probability $\dfrac{1}{k!}$.
+  - In counting, 'A before B' halves the count.
+  misconceptions:
+  - id: independent-pairwise
+    text: Multiplying pairwise chances, such as $\dfrac12 \cdot \dfrac12$ for 'before both'.
+    fix: The comparisons share an item and are not independent; use $\dfrac1k$.
+  relations:
+    requires:
+    - gq.probability-basics
+  example: Among 5 shuffled cards, card A comes before card B with probability $\dfrac12$; A is first among A, B, C, D with probability $\dfrac14$.
+  status: draft

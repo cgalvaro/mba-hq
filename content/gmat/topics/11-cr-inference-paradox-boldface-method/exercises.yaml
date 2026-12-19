@@ -1,0 +1,236 @@
+- id: gv3.x01
+  concepts:
+  - gv.inference
+  - gv.proof-test
+  - gv.inference-strength
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Run the proof test on five candidate inferences
+  statement: 'Passage: "All of the Hollow Creek orchard''s apples are picked by hand. Hand-picked apples are never sold to juice factories. Some of the orchard''s apples are exported." Classify each statement as must be true, could be true or cannot be true. (1) None of the orchard''s apples is sold to a juice factory. (2) Some exported apples were picked by hand. (3) Most of the orchard''s apples are exported. (4) Every hand-picked apple comes from Hollow Creek. (5) Some of the orchard''s apples are sold to juice factories.'
+  hints:
+  - 'Write each sentence as an arrow: orchard → hand-picked; hand-picked → not juice.'
+  - '"Some" gives you existence; arrows do not.'
+  steps:
+  - 'Safe method, step 1: orchard → hand-picked → not juice. So orchard → not juice.'
+  - 'Step 2: (1) follows from the chain. Must be true.'
+  - 'Step 3: (2) some orchard apples are exported, and every orchard apple is hand-picked, so those exported apples are hand-picked. Must be true.'
+  - 'Step 4: (3) "some" exported does not give "most". Could be true, not forced.'
+  - 'Step 5: (4) reverses orchard → hand-picked. Could be true, not forced.'
+  - 'Step 6: (5) contradicts the chain. Cannot be true.'
+  result: (1) and (2) must be true; (3) and (4) could be true; (5) cannot be true.
+  alternatives: 'Fast method: chain the arrows first, then read the options. Any option that is a link of the chain, or a "some" fact pushed through the chain, is provable. Anything that reverses an arrow or upgrades "some" is a trap.'
+  status: draft
+- id: gv3.x02
+  concepts:
+  - gv.paradox
+  - gv.two-facts
+  - gv.resolver-patterns
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: State the two facts and predict the resolution
+  statement: 'Passage: "After the Lissa ski resort installed snow cannons that guarantee snow on every slope all season, the number of skiers it received fell." Write the discrepancy in one line, name the assumption behind it, and list three kinds of fact that would resolve it.'
+  hints:
+  - What did you expect guaranteed snow to do to visitor numbers?
+  steps:
+  - 'Safe method, step 1: "Snow is guaranteed, yet fewer skiers came."'
+  - 'Step 2: hidden assumption: nothing else that affects skiers changed, and the cannons had no cost to skiers.'
+  - 'Step 3: resolution by hidden cost: lift prices rose to pay for the cannons.'
+  - 'Step 4: resolution by a change elsewhere: a natural snow winter made nearby resorts, closer to the cities, fully skiable.'
+  - 'Step 5: resolution by a side effect: the cannons run at night and their noise drove away guests staying at the slope-side hotels.'
+  result: 'Discrepancy: guaranteed snow, fewer skiers. Resolutions: a hidden cost passed on, a change at competitors, or a side effect of the cannons.'
+  alternatives: 'Fast method: before reading options, say "what assumption makes these clash?" and look for the option that breaks it. Options that only praise the cannons deepen the puzzle.'
+  status: draft
+- id: gv3.x03
+  concepts:
+  - gv.boldface
+  - gv.boldface-roles
+  - gv.conclusion
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Map an argument for a boldface question
+  statement: 'Label each sentence: (1) Many retailers believe that loyalty apps raise how often customers visit. (2) But a study of 60 grocery chains found that visit frequency was the same before and after each chain launched its app. (3) Customers who download such apps were already the most frequent visitors. (4) So the apps mostly reward visits that would have happened anyway, (5) and chains should not expect them to pay for themselves.'
+  hints:
+  - Find the contrast word and the last claim that nothing else supports.
+  steps:
+  - 'Safe method, step 1: (1) is the view the author answers: opposing position.'
+  - 'Step 2: (2) and (3) are facts offered as reasons: premises.'
+  - 'Step 3: (4) follows from (2) and (3) ("So") and supports (5): intermediate conclusion.'
+  - 'Step 4: (5) is the recommendation everything builds to: main conclusion.'
+  - 'Step 5: if (1) and (4) were in bold, the answer would read: the first is a position the argument opposes; the second is a conclusion offered in support of the main conclusion.'
+  result: (1) opposing position, (2) and (3) premises, (4) intermediate conclusion, (5) main conclusion.
+  alternatives: 'Fast method: write a two-word tag over each sentence ("their view", "my fact", "my sub-point", "my point") before looking at the options. Then eliminate on the first bold part alone; usually only two options survive.'
+  status: draft
+- id: gv3.x04
+  concepts:
+  - gv.conditional-logic
+  - gv.proof-test
+  - gv.inference
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Chain conditionals and avoid the reversals
+  statement: 'Passage: "A loan application at Fenwick Bank goes to the credit committee only if the amount exceeds 500,000 euros. Every application that goes to the committee requires an independent valuation. No application from a first-time borrower has ever been approved without a guarantor." An application by a first-time borrower for 300,000 euros was approved last week. Which of these must be true? (1) It did not go to the committee. (2) It did not require an independent valuation. (3) It had a guarantor. (4) Applications above 500,000 euros always go to the committee.'
+  hints:
+  - 'Write: committee → above 500,000 → nothing; committee → valuation.'
+  - Which statements use the contrapositive and which reverse an arrow?
+  steps:
+  - 'Safe method, step 1: committee → amount above 500,000. The amount is 300,000, so not committee. (1) must be true.'
+  - 'Step 2: committee → valuation. Not committee does not give not valuation; that negates the conditional. (2) is not forced.'
+  - 'Step 3: approved first-time application → guarantor. (3) must be true.'
+  - 'Step 4: (4) reverses "only if". Not forced.'
+  result: (1) and (3) must be true; (2) negates a conditional and (4) reverses one.
+  alternatives: 'Fast method: translate "only if" by putting an arrow toward the word after "only if". Then the only legal moves are forward along an arrow and backward with both sides negated.'
+  status: draft
+- id: gv3.x05
+  concepts:
+  - gv.inference-numbers
+  - gv.quantifier-logic
+  - gv.proof-test
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Shares, totals and overlaps
+  statement: 'Passage: "In 2024, 40 percent of the 500 films submitted to the Arvo festival were documentaries. In 2025, 25 percent of the 900 films submitted were documentaries. Every year, at least 60 percent of the films selected for screening are documentaries." Which must be true? (1) More documentaries were submitted in 2025 than in 2024. (2) A documentary had a better chance of being selected in 2025 than in 2024. (3) In each year, documentaries made up a larger share of the films selected than of the films submitted.'
+  hints:
+  - Turn every share into a count.
+  - For (2) and (3), do you know how many films were selected?
+  steps:
+  - 'Safe method, step 1: 2024 documentaries = 0.4 × 500 = 200. 2025 = 0.25 × 900 = 225. (1) must be true.'
+  - 'Step 2: (2) needs the number of documentaries selected each year, which is not given. If 2025 selected far fewer films, documentaries'' chances fell. Not forced.'
+  - 'Step 3: (3) documentaries are at least 60 percent of selected films and 40 percent or 25 percent of submissions. 60 is more than both. Must be true.'
+  result: (1) and (3) must be true; (2) is not forced.
+  alternatives: 'Fast method: write the count next to each percentage in the margin. Most number traps disappear once counts are written down. Treat any claim about chances or rates that needs a missing total as unforced.'
+  status: draft
+- id: gv3.x06
+  concepts:
+  - gv.paradox
+  - gv.resolver
+  - gv.two-facts
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Sort paradox options into four piles
+  statement: 'Passage: "Since the Varden museum began requiring visitors to book a timed ticket online, the number of visitors per day has fallen, yet ticket revenue per day has risen. Ticket prices did not change." Sort each option: explains both, explains one side, deepens, irrelevant. (A) Before the change, many visitors entered free by claiming discounts that staff could not check; the online system verifies them. (B) Some older visitors find online booking difficult. (C) The museum''s café earns more per visitor than before. (D) The number of visitors who claim free entry has stayed the same. (E) Nearby museums kept walk-in entry.'
+  hints:
+  - 'Write the two facts: fewer visitors, more ticket revenue, same prices.'
+  - What hidden assumption makes them clash?
+  steps:
+  - 'Safe method, step 1: the clash assumes every visitor pays the same, so revenue should follow visitor numbers.'
+  - 'Step 2: (A) breaks that assumption: fewer free entries means more paying visitors among fewer visitors. Explains both.'
+  - 'Step 3: (B) explains fewer visitors only. One side.'
+  - 'Step 4: (D) removes the explanation that (A) offers, so revenue per visitor should not have changed. Deepens.'
+  - 'Step 5: (C) is about café revenue, not tickets. Irrelevant.'
+  - 'Step 6: (E) could explain fewer visitors (people go elsewhere) but not higher revenue. One side.'
+  result: (A) explains both; (B) and (E) one side; (D) deepens; (C) irrelevant.
+  alternatives: 'Fast method: after reading each option, ask one question: "now can both facts be true together?" If the answer is only "one of them is more likely", the option covers one side.'
+  status: draft
+- id: gv3.x07
+  concepts:
+  - gv.paradox-except
+  - gv.paradox
+  - gv.resolver-patterns
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Handle an EXCEPT paradox
+  statement: 'Passage: "The city of Orlen doubled the fine for parking in bus lanes. Over the next year, the number of fines issued for parking in bus lanes rose." The question asks which option does NOT help explain this. Options: (A) Orlen also installed cameras that photograph every vehicle in a bus lane. (B) The city extended bus lanes to twenty more streets. (C) Parking enforcement officers now receive a bonus for each fine issued. (D) The number of cars registered in Orlen rose by a quarter over the year. (E) Many drivers said in a survey that they think the higher fine is fair.'
+  hints:
+  - Four options should give a reason more fines were issued despite the stronger deterrent.
+  steps:
+  - 'Safe method, step 1: discrepancy: stronger deterrent, yet more fines.'
+  - 'Step 2: (A) better detection: more offences caught. Explains.'
+  - 'Step 3: (B) more bus lanes: more chances to offend. Explains.'
+  - 'Step 4: (C) more enforcement effort. Explains.'
+  - 'Step 5: (D) many more cars on the road: more potential offenders. Explains.'
+  - 'Step 6: (E) drivers approving of the fine says nothing about why more fines were issued. Does not explain.'
+  result: (E) is the answer; (A) to (D) each give a reason more fines were issued.
+  alternatives: 'Fast method: in an EXCEPT question, mark each option Y or N for "helps explain". Stop when you have four Ys. The odd option is often about attitudes or opinions rather than behaviour.'
+  status: draft
+- id: gv3.x08
+  concepts:
+  - gv.boldface
+  - gv.boldface-relation
+  - gv.counterpoint
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Concession versus rejection in boldface
+  statement: 'Argument: "**Electric scooters cause more injuries per kilometre than bicycles.** Admittedly, that is a reason for caution. But **scooter rental schemes have cut short car trips in every city that has adopted them**, and car crashes injure far more people than scooters do. The city should allow a rental scheme." Describe the role of each bold part, then judge two options: (A) The first is a claim the argument rejects; the second supports the main conclusion. (B) The first is a consideration weighing against the main conclusion; the second is evidence for it.'
+  hints:
+  - Look at "Admittedly". Does the author deny the injury fact?
+  steps:
+  - 'Safe method, step 1: main conclusion: the city should allow a rental scheme.'
+  - 'Step 2: the first bold part is conceded ("Admittedly ... a reason for caution"). It counts against the conclusion but is accepted as true.'
+  - 'Step 3: the second bold part is evidence that scooters replace car trips, supporting the conclusion.'
+  - 'Step 4: (A) says the argument rejects the first; it accepts it. Wrong.'
+  - 'Step 5: (B) matches both roles.'
+  result: (B). The first is a conceded consideration against the conclusion; the second supports the conclusion.
+  alternatives: 'Fast method: concession words (admittedly, it is true that, although, granted) mark a point the author accepts. Any option that says the argument disputes or denies it is wrong.'
+  status: draft
+- id: gv3.x09
+  concepts:
+  - gv.method
+  - gv.argument-moves
+  - gv.abstract-language
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Translate a reply into abstract terms
+  statement: 'Dialogue: "Rafa: Our new hiring test predicts performance well. Every one of the twenty people we hired using it has received a good review. Lucia: We only hired people who scored highly, so we have no idea how the low scorers would have performed." Write Lucia''s move in abstract words, then judge three options: (A) Lucia denies that the twenty hires received good reviews. (B) Lucia points out that the evidence comes only from one group, so it cannot show the test separates good from poor performers. (C) Lucia proves that the test does not predict performance.'
+  hints:
+  - Does Lucia accept Rafa's facts?
+  - What would Rafa need to know to show the test predicts?
+  steps:
+  - 'Safe method, step 1: Lucia accepts that all twenty received good reviews.'
+  - 'Step 2: to show prediction, Rafa would need to compare high and low scorers; only high scorers were observed.'
+  - 'Step 3: abstract move: the evidence lacks a comparison group, so it cannot support the conclusion.'
+  - 'Step 4: (A) misreads the target: Lucia accepts the reviews.'
+  - 'Step 5: (B) matches.'
+  - 'Step 6: (C) overstates: Lucia shows the evidence is insufficient, not that the test fails.'
+  result: (B). Lucia accepts the evidence and shows it cannot support the conclusion.
+  alternatives: 'Fast method: for every reply ask "premise, step or conclusion?" Most GMAT replies grant the premise and attack the step. Then check the strength of the verb (proves, shows, suggests).'
+  status: draft
+- id: gv3.x10
+  concepts:
+  - gv.most-supported
+  - gv.inference
+  - gv.inference-strength
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Rate five options from certain to speculative
+  statement: 'Passage: "In the Morra valley, every farm that grows saffron also keeps bees. Most farms in the valley grow saffron. The valley''s honey cooperative accepts honey only from farms in the valley." Rate each option as proven, likely but unproven, or unsupported, then choose the most strongly supported. (A) Most farms in the valley keep bees. (B) The cooperative sells saffron-flavoured honey. (C) Most honey the cooperative accepts comes from saffron farms. (D) Keeping bees helps saffron grow. (E) Some farms that keep bees do not grow saffron.'
+  hints:
+  - Combine the first two sentences.
+  - Which options add a cause or an explanation?
+  steps:
+  - 'Safe method, step 1: saffron → bees, and most farms grow saffron, so most farms keep bees. (A) proven.'
+  - 'Step 2: (C) likely, since most bee-keeping farms may be saffron farms, but the amount each farm supplies is unknown. Unproven.'
+  - 'Step 3: (E) possible, but nothing shows any bee-keeping farm without saffron. Unproven.'
+  - 'Step 4: (B) and (D) add products or causes never mentioned. Unsupported.'
+  result: (A) is proven and is the most strongly supported; (C) and (E) are unproven; (B) and (D) are unsupported.
+  alternatives: 'Fast method: treat "most strongly supported" as "must be true" until no option passes the proof test. Only then fall back to the option with the smallest leap.'
+  status: draft

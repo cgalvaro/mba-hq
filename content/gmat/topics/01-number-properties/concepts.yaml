@@ -1,0 +1,336 @@
+- id: gq.divisibility
+  title: Divisibility and the divisibility rules
+  kind: concept
+  core: true
+  definition: An integer $a$ is divisible by a nonzero integer $b$ when $a = bk$ for some integer $k$. Then $b$ is a factor of $a$ and $a$ is a multiple of $b$.
+  intuition: Divisibility is about building blocks. If $b$ divides $a$, every prime block of $b$ is inside $a$.
+  key_points:
+  - 2 divides numbers ending in an even digit; 4 when the last two digits form a multiple of 4; 8 when the last three digits do.
+  - 3 and 9 divide a number when they divide its digit sum.
+  - 5 when it ends in 0 or 5; 10 when it ends in 0.
+  - 6 needs both 2 and 3; 12 needs both 3 and 4 (not 2 and 6).
+  - If $d$ divides $a$ and $b$, it divides $a + b$, $a - b$ and $ma + nb$. The reverse is false.
+  misconceptions:
+  - id: sum-implies-each
+    text: If $d$ divides $a + b$, then $d$ divides $a$ and $b$.
+    fix: $3$ divides $1 + 2$ but divides neither. Only the forward direction holds.
+  - id: must-vs-could
+    text: Treating "could be true" as "must be true" (or the reverse).
+    fix: For "must", one counterexample kills an option. For "could", one working example saves it.
+  example: '7,452: digit sum 18, so divisible by 9; last two digits 52 are a multiple of 4, so divisible by 36.'
+  tip: For 12, 18, 36 or 72, split into coprime parts (4 and 3, 2 and 9, 4 and 9, 8 and 9) and test each part.
+  status: draft
+- id: gq.primes
+  title: Prime numbers
+  kind: concept
+  core: true
+  definition: A prime is an integer greater than 1 whose only positive divisors are 1 and itself. 2 is the only even prime.
+  key_points:
+  - The primes below 50 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47.
+  - To test $n$, try primes up to $\sqrt{n}$.
+  - Every prime above 3 has the form $6k \pm 1$, but not every $6k \pm 1$ is prime (25, 35, 49).
+  misconceptions:
+  - id: one-is-prime
+    text: 1 is a prime.
+    fix: 1 has only one positive divisor, so it is not prime. The smallest prime is 2.
+  - id: all-primes-odd
+    text: All primes are odd.
+    fix: 2 is prime and even. Any parity argument about primes must check 2 separately.
+  example: '91 looks prime but is $7 \times 13$. 89 is prime: it is not divisible by 2, 3, 5 or 7, and $\sqrt{89} < 10$.'
+  tip: The sum of two primes is odd only if one of them is 2.
+  status: draft
+- id: gq.prime-factorization
+  title: Prime factorization
+  kind: concept
+  core: true
+  definition: Every integer greater than 1 is a product of primes in exactly one way, up to order. Writing it as $2^a 3^b 5^c \cdots$ is the master key for factors, multiples, squares and divisibility.
+  relations:
+    requires:
+    - gq.primes
+  example: $360 = 2^3 \cdot 3^2 \cdot 5$.
+  tip: Factor every number in a question before you do anything else. Most hard number property questions become counting exponents.
+  status: draft
+- id: gq.factor-count
+  title: Number of positive factors
+  kind: formula
+  core: true
+  definition: If $n = p^a q^b r^c$ with distinct primes $p, q, r$, then $n$ has $(a+1)(b+1)(c+1)$ positive divisors.
+  intuition: 'A divisor chooses how many copies of each prime to take: 0 to $a$ copies of $p$, 0 to $b$ of $q$, and so on.'
+  misconceptions:
+  - id: sum-exponents
+    text: Adding the exponents (or adding 1 to their sum).
+    fix: Multiply $(a+1)(b+1)\cdots$. For $2^3 3^2$ it is $4 \times 3 = 12$, not 5 or 6.
+  - id: distinct-primes-only
+    text: Counting only the distinct prime factors.
+    fix: '"Factors" means all positive divisors, including 1, composites and the number itself.'
+  - id: forgot-endpoints
+    text: Forgetting 1 or the number itself when listing divisors.
+    fix: Both 1 and $n$ are divisors. Use the formula to check a list.
+  relations:
+    requires:
+    - gq.prime-factorization
+  example: '$72 = 2^3 \cdot 3^2$ has $4 \cdot 3 = 12$ divisors. Its odd divisors are the divisors of $3^2$: 3 of them.'
+  tip: To count odd divisors, drop the power of 2. To count divisors that are multiples of $k$, divide $n$ by $k$ and count divisors of $n/k$.
+  blocks:
+  - type: formula
+    tex:
+    - (a+1)(b+1)(c+1)
+  status: draft
+- id: gq.perfect-squares
+  title: Perfect squares and cubes
+  kind: concept
+  core: true
+  definition: A positive integer is a perfect square exactly when every exponent in its prime factorization is even, and a perfect cube when every exponent is a multiple of 3.
+  key_points:
+  - A perfect square has an odd number of divisors; every other positive integer has an even number.
+  - If $n^2$ is divisible by a prime $p$, then $n$ is divisible by $p$.
+  misconceptions:
+  - id: square-divisor-shortcut
+    text: If $n^2$ is divisible by $k$, then $n$ is divisible by $k$.
+    fix: True only when $k$ is squarefree. $n^2$ divisible by 8 forces only $4 \mid n$.
+  relations:
+    requires:
+    - gq.prime-factorization
+    - gq.factor-count
+  example: 'The smallest $k$ that makes $360k$ a perfect square: $360 = 2^3 3^2 5$, so $k = 2 \cdot 5 = 10$.'
+  status: draft
+- id: gq.gcd-lcm
+  title: Greatest common divisor and least common multiple
+  kind: concept
+  core: true
+  definition: The GCD of two integers takes each shared prime to its lower exponent. The LCM takes every prime to its higher exponent.
+  key_points:
+  - $\gcd(a,b) \cdot \mathrm{lcm}(a,b) = ab$ for positive integers.
+  - GCD answers "largest equal pieces" questions; LCM answers "when do cycles line up again" questions.
+  misconceptions:
+  - id: gcd-lcm-swap
+    text: Using the GCD where the LCM is needed (or the reverse).
+    fix: Splitting into the largest equal parts is a GCD. Repeating events meeting again is an LCM.
+  relations:
+    requires:
+    - gq.prime-factorization
+  example: '$84 = 2^2 \cdot 3 \cdot 7$ and $120 = 2^3 \cdot 3 \cdot 5$: GCD $= 2^2 \cdot 3 = 12$, LCM $= 2^3 \cdot 3 \cdot 5 \cdot 7 = 840$, and $12 \cdot 840 = 84 \cdot 120$.'
+  status: draft
+- id: gq.remainders
+  title: Remainders
+  kind: formula
+  core: true
+  definition: Dividing an integer $n$ by a positive integer $d$ gives $n = dq + r$ with integer quotient $q$ and remainder $0 \le r < d$.
+  key_points:
+  - The numbers with remainder $r$ on division by $d$ are $r, r + d, r + 2d, \ldots$ List a few and look.
+  - If $d$ divides $D$, the remainder on division by $D$ fixes the remainder on division by $d$, not the reverse.
+  - 'A decimal quotient tells you the remainder: if $x/y = q.f$ then the remainder is $f \cdot y$.'
+  misconceptions:
+  - id: remainder-too-big
+    text: Giving a remainder equal to or larger than the divisor.
+    fix: 'Reduce it: a remainder of 9 on division by 8 is really 1.'
+  - id: quotient-for-remainder
+    text: Answering with the quotient instead of the remainder.
+    fix: Write $n = dq + r$ and point to $r$ before you choose.
+  - id: remainder-unknown
+    text: Assuming the remainder on a smaller divisor tells you the remainder on a larger one.
+    fix: $n = 4$ and $n = 10$ both leave 4 on division by 6 but leave 4 and 10 on division by 12.
+  example: $1{,}000 = 7 \cdot 142 + 6$, so the remainder is 6 and the quotient is 142.
+  status: draft
+- id: gq.remainder-arithmetic
+  title: Arithmetic with remainders
+  kind: concept
+  core: true
+  definition: 'Remainders add, subtract and multiply: the remainder of $a + b$ or $ab$ on division by $d$ equals that of the sum or product of the separate remainders, reduced again.'
+  key_points:
+  - 'Replace a big base by its remainder: $17 \equiv -1 \pmod 9$, so $17^{43}$ behaves like $(-1)^{43}$.'
+  - A negative remainder $-1$ means $d - 1$.
+  misconceptions:
+  - id: negative-remainder
+    text: Leaving a remainder negative.
+    fix: 'Add the divisor: a remainder of $-1$ on division by 9 is 8.'
+  relations:
+    requires:
+    - gq.remainders
+  example: $n$ leaves 3 on division by 8, so $3n$ leaves $9$, which reduces to 1.
+  tip: Look for a power that leaves remainder 1 ($2^3 = 8 \equiv 1 \pmod 7$); everything repeats from there.
+  status: draft
+- id: gq.units-digit-cycles
+  title: Units digit cycles
+  kind: concept
+  definition: The units digit of $a^n$ depends only on the units digit of $a$ and repeats with period 1, 2 or 4.
+  key_points:
+  - 'Cycles: 2, 4, 8, 6; 3, 9, 7, 1; 7, 9, 3, 1; 8, 4, 2, 6. Period 2: 4, 6 and 9, 1. Period 1: 0, 1, 5, 6.'
+  - Use the remainder of $n$ on division by 4; a remainder of 0 means the 4th term of the cycle.
+  misconceptions:
+  - id: cycle-offset
+    text: Using the remainder as the position but counting from 0, or treating remainder 0 as the first term.
+    fix: Remainder 1 is the first term and remainder 0 is the last (4th) term.
+  relations:
+    requires:
+    - gq.remainder-arithmetic
+  example: '$7^{23}$: $23 = 4 \cdot 5 + 3$, so take the 3rd term of 7, 9, 3, 1, which is 3.'
+  status: draft
+- id: gq.odd-even
+  title: Odd and even
+  kind: compare
+  core: true
+  definition: Even integers are multiples of 2 (including 0 and negatives); odd integers are not. Sums follow even + even = even, odd + odd = even, odd + even = odd; a product is odd only if every factor is odd.
+  key_points:
+  - $n(n+1)$ is always even.
+  - $a + b$ and $a - b$ always have the same parity.
+  - 'A power has the parity of its base: $n^k$ is odd exactly when $n$ is odd.'
+  misconceptions:
+  - id: parity-of-division
+    text: Applying parity rules to division.
+    fix: $6/2 = 3$ is odd and $8/2 = 4$ is even; quotients have no parity rule.
+  example: If $xy$ is odd, both are odd, so $x + y$ is even.
+  tip: For parity, test one odd and one even case; two cases settle most questions.
+  status: draft
+- id: gq.positive-negative
+  title: Signs of products and quotients
+  kind: concept
+  definition: A product or quotient of nonzero numbers is negative when it has an odd number of negative factors. Even powers are never negative.
+  key_points:
+  - $xy < 0$ means $x$ and $y$ have opposite signs; $xy > 0$ means the same sign.
+  - 'Squares hide signs: $x^2 = 9$ allows $x = 3$ and $x = -3$.'
+  misconceptions:
+  - id: assume-positive
+    text: Assuming an unknown is positive.
+    fix: Unless the question says "positive", test a negative and zero.
+  example: If $xy < 0$ and $yz > 0$, then $x$ and $z$ have opposite signs, so $xz < 0$, whatever the sign of $y$.
+  status: draft
+- id: gq.zero-and-one
+  title: Zero and one
+  kind: concept
+  definition: 0 is an even integer, neither positive nor negative, and a multiple of every integer. 1 is a divisor of every integer and is not prime.
+  key_points:
+  - 0 divided by any nonzero number is 0; division by 0 is undefined.
+  - $0 = 7 \cdot 0$, so 0 is a multiple of 7, and of every integer.
+  misconceptions:
+  - id: zero-not-even
+    text: 0 is neither even nor odd.
+    fix: $0 = 2 \cdot 0$, so it is even.
+  - id: zero-positive
+    text: 0 is positive (or "nonnegative" means positive).
+    fix: 0 is neither positive nor negative. "Nonnegative" includes 0.
+  example: '"How many even integers from 0 to 10?" includes 0: there are 6.'
+  status: draft
+- id: gq.consecutive-integers
+  title: Consecutive integers
+  kind: concept
+  core: true
+  definition: Consecutive integers are $n, n+1, n+2, \ldots$. Among any $k$ consecutive integers exactly one is a multiple of $k$, and their product is divisible by $k!$.
+  key_points:
+  - The product of 3 consecutive integers is divisible by 6; of 4, by 24.
+  - $n^3 - n = (n-1)n(n+1)$ is always divisible by 6.
+  - The sum of an odd number of consecutive integers is the count times the middle term.
+  relations:
+    requires:
+    - gq.divisibility
+  example: 'Three consecutive integers add to 102: the middle one is $102/3 = 34$, so they are 33, 34, 35.'
+  status: draft
+- id: gq.counting-multiples
+  title: Counting multiples in a range
+  kind: formula
+  core: true
+  definition: The number of multiples of $k$ from $a$ to $b$ inclusive is $\lfloor b/k \rfloor - \lceil a/k \rceil + 1$. For an evenly spaced list, the count is (last minus first) divided by the step, plus 1.
+  key_points:
+  - 'Multiples of 4 or 6: add both counts and subtract the multiples of the LCM, 12.'
+  misconceptions:
+  - id: fencepost
+    text: Forgetting the "+1" when both ends are included.
+    fix: 'From 30 to 90 in steps of 6: $(90-30)/6 + 1 = 11$.'
+  - id: union-double-count
+    text: Adding the two counts without removing the overlap.
+    fix: Subtract the multiples of the LCM, which were counted twice.
+  - id: overlap-product
+    text: Removing multiples of the product instead of the LCM.
+    fix: For 4 and 6 the overlap is multiples of 12, not 24.
+  relations:
+    requires:
+    - gq.divisibility
+    - gq.gcd-lcm
+  example: 'Positive integers below 200 divisible by 4 or 6: $49 + 33 - 16 = 66$.'
+  status: draft
+- id: gq.factorial-powers
+  title: Prime powers in a factorial and trailing zeros
+  kind: formula
+  definition: The exponent of a prime $p$ in $n!$ is $\lfloor n/p \rfloor + \lfloor n/p^2 \rfloor + \lfloor n/p^3 \rfloor + \cdots$. Trailing zeros of $n!$ equal the exponent of 5, because 2s are more plentiful.
+  key_points:
+  - For a composite like 6 or 12, find the exponent of each prime it needs and take the limiting one.
+  misconceptions:
+  - id: single-division
+    text: Dividing only once by $p$.
+    fix: '25, 125 and so on contribute extra factors: $50!$ has $10 + 2 = 12$ fives.'
+  relations:
+    requires:
+    - gq.prime-factorization
+  example: 'The largest $k$ with $6^k$ dividing $30!$: fives are irrelevant; threes give $10 + 3 + 1 = 14$ and twos give 26, so $k = 14$.'
+  status: draft
+- id: gq.terminating-decimals
+  title: Terminating decimals
+  kind: concept
+  definition: A fraction in lowest terms has a terminating decimal exactly when its denominator has no prime factor other than 2 and 5.
+  misconceptions:
+  - id: not-reduced
+    text: Judging the denominator before reducing the fraction.
+    fix: $21/240$ reduces to $7/80$, which terminates, even though 240 has a factor 3.
+  relations:
+    requires:
+    - gq.prime-factorization
+  example: $7/80 = 0.0875$ terminates; $5/6$ does not, because of the 3.
+  status: draft
+- id: gq.digits
+  title: Digits and place value
+  kind: concept
+  definition: A two-digit number with tens digit $a$ and units digit $b$ is $10a + b$; reversing its digits gives $10b + a$, and the difference is $9(a - b)$.
+  key_points:
+  - Digits are integers from 0 to 9, and a leading digit cannot be 0.
+  misconceptions:
+  - id: digits-as-values
+    text: Treating "the number ab" as $a \cdot b$ or $a + b$.
+    fix: Write it as $10a + b$.
+  example: 'Reversing increases the number by 27 and the digits add to 9: $b - a = 3$, $a + b = 9$, so the number is 36.'
+  status: draft
+- id: gq.difference-of-squares
+  title: Factoring to count integer solutions
+  kind: concept
+  definition: An equation like $x^2 - y^2 = N$ becomes $(x - y)(x + y) = N$; integer solutions come from factor pairs of $N$ whose two factors have the same parity.
+  key_points:
+  - $2^{2k} - 1 = (2^k - 1)(2^k + 1)$ splits big numbers fast.
+  misconceptions:
+  - id: parity-of-pair
+    text: Counting every factor pair.
+    fix: $x - y$ and $x + y$ differ by $2y$, so they must be both odd or both even.
+  relations:
+    requires:
+    - gq.prime-factorization
+    - gq.odd-even
+  example: '$2^{12} - 1 = 63 \cdot 65 = 3^2 \cdot 7 \cdot 5 \cdot 13$: four distinct primes.'
+  status: draft
+- id: gq.integer-constraints
+  title: Hidden integer constraints
+  kind: concept
+  definition: When a quantity must be a whole number (people, items, digits) or an integer by statement, the constraint often limits the answer to one case.
+  key_points:
+  - 'Read every word in the stem: "integer", "positive", "distinct", "different".'
+  misconceptions:
+  - id: ignore-constraint
+    text: Solving as if the variables could be any real number.
+    fix: List integer cases; often only one survives.
+  example: '$12m = n^3$ with positive integers: $n^3$ needs $2^2 \cdot 3$, so $n$ needs 2 and 3, smallest $n = 6$, $m = 18$.'
+  status: draft
+- id: gq.test-cases
+  title: Testing cases
+  kind: steps
+  core: true
+  definition: Picking concrete numbers to check a general claim. For "must be true", hunt for a counterexample; for "could be true", find one example.
+  key_points:
+  - 'Good test sets: 0, 1, $-1$, a fraction, a small prime, a large number.'
+  - Choose numbers that satisfy every condition in the stem, then test each option.
+  misconceptions:
+  - id: one-case-proof
+    text: Accepting a "must" statement after one case works.
+    fix: One case can only reject a "must" statement. To accept, you need a reason or the remaining options eliminated.
+  relations:
+    requires:
+    - gq.odd-even
+    - gq.positive-negative
+  example: '"If $n$ is odd, which must be even?" With $n = 1$: $n + 2 = 3$, $3n = 3$, $n^2 + n = 2$. Only $n^2 + n$ survives, and $n(n+1)$ explains why.'
+  status: draft

@@ -1,0 +1,205 @@
+[
+  {
+    "key": "hbs",
+    "file": "hbs-baker-library.webp",
+    "source": "hbs-0.jpg",
+    "width": 640,
+    "height": 400,
+    "alt": "Baker Library on the Harvard Business School campus",
+    "match": [
+      "harvard",
+      "hbs"
+    ],
+    "pos": "50% 45%",
+    "credit": {
+      "title": "Baker library.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File%3ABaker_library.jpg",
+      "author": "Dariusz Jemielniak (\"Pundit\")",
+      "licence": "CC BY-SA 3.0"
+    }
+  },
+  {
+    "key": "gsb",
+    "file": "stanford-knight-center.webp",
+    "source": "gsb-0.jpg",
+    "width": 640,
+    "height": 400,
+    "alt": "Knight Management Center, Stanford Graduate School of Business",
+    "match": [
+      "stanford",
+      "gsb"
+    ],
+    "crop": [
+      0,
+      0,
+      1,
+      0.78
+    ],
+    "credit": {
+      "title": "Knight Management Center.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File%3AKnight_Management_Center.jpg",
+      "author": "Steve Castillo",
+      "licence": "CC BY 3.0"
+    }
+  },
+  {
+    "key": "sloan",
+    "file": "mit-great-dome.webp",
+    "source": "mit-0.jpg",
+    "width": 640,
+    "height": 400,
+    "alt": "The Great Dome over Killian Court at MIT",
+    "match": [
+      "mit",
+      "sloan"
+    ],
+    "crop": [
+      0.18,
+      0,
+      0.64,
+      1
+    ],
+    "credit": {
+      "title": "Great Dome, Massachusetts Institute of Technology, Aug 2019.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File%3AGreat_Dome%2C_Massachusetts_Institute_of_Technology%2C_Aug_2019.jpg",
+      "author": "Mys 721tx",
+      "licence": "CC BY-SA 3.0"
+    }
+  },
+  {
+    "key": "wharton",
+    "file": "wharton-huntsman-hall.webp",
+    "source": "wh-0.jpg",
+    "width": 640,
+    "height": 400,
+    "alt": "Jon M. Huntsman Hall, home of the Wharton School",
+    "match": [
+      "wharton"
+    ],
+    "crop": [
+      0,
+      0.22,
+      1,
+      0.6
+    ],
+    "credit": {
+      "title": "Huntsman Hall (Philadelphia).JPG",
+      "page": "https://commons.wikimedia.org/wiki/File%3AHuntsman_Hall_%28Philadelphia%29.JPG",
+      "author": "Jeffrey M. Vinocur",
+      "licence": "CC BY 2.5"
+    }
+  },
+  {
+    "key": "columbia",
+    "file": "columbia-low-library.webp",
+    "source": "col-0.jpg",
+    "width": 640,
+    "height": 400,
+    "alt": "Low Memorial Library at Columbia University",
+    "match": [
+      "columbia",
+      "cbs"
+    ],
+    "crop": [
+      0,
+      0.04,
+      1,
+      0.72
+    ],
+    "credit": {
+      "title": "Low Memorial Library, Columbia University, New York City, October 2024.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File%3ALow_Memorial_Library%2C_Columbia_University%2C_New_York_City%2C_October_2024.jpg",
+      "author": "NevinThompson",
+      "licence": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "key": "gmat",
+    "file": "banner-gmat-reading-room.webp",
+    "source": "lib-0.jpg",
+    "width": 1280,
+    "height": 520,
+    "alt": "A library reading room with long study desks",
+    "crop": [
+      0,
+      0.22,
+      1,
+      0.6
+    ],
+    "credit": {
+      "title": "BCL Sala Lectura.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File%3ABCL_Sala_Lectura.jpg",
+      "author": "Biblioteca CyL",
+      "licence": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "key": "scholarships",
+    "file": "banner-scholarships-salamanca.webp",
+    "source": "sal-0.jpg",
+    "width": 1280,
+    "height": 520,
+    "alt": "The old library of the University of Salamanca, with its globe",
+    "credit": {
+      "title": "Old Library in University of Salamanca 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File%3AOld_Library_in_University_of_Salamanca_01.jpg",
+      "author": "Antoine Taveneaux",
+      "licence": "CC BY-SA 3.0"
+    },
+    "crop": [
+      0,
+      0.12,
+      1,
+      0.62
+    ]
+  },
+  {
+    "key": "mba",
+    "file": "banner-mba-baker-dusk.webp",
+    "source": "hbs-1.jpg",
+    "width": 1280,
+    "height": 520,
+    "alt": "Baker Library at Harvard Business School at dusk",
+    "pos": "50% 60%",
+    "credit": {
+      "title": "Baker Library, Harvard Business School, Allston MA.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File%3ABaker_Library%2C_Harvard_Business_School%2C_Allston_MA.jpg",
+      "author": "John Phelan",
+      "licence": "CC BY 3.0"
+    }
+  },
+  {
+    "key": "profile",
+    "file": "banner-profile-icai.webp",
+    "source": "icai-0.jpg",
+    "width": 1280,
+    "height": 520,
+    "alt": "The ICAI building of Universidad Pontificia Comillas in Madrid",
+    "crop": [
+      0,
+      0.04,
+      1,
+      0.62
+    ],
+    "credit": {
+      "title": "ICAI.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File%3AICAI.JPG",
+      "author": "Ilfirin",
+      "licence": "CC BY-SA 2.5"
+    }
+  },
+  {
+    "key": "plan",
+    "file": "banner-plan-locust-walk.webp",
+    "source": "wh-1.jpg",
+    "width": 1280,
+    "height": 520,
+    "alt": "Locust Walk, a long tree-lined path through the University of Pennsylvania",
+    "credit": {
+      "title": "Locust Walk by Wharton.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File%3ALocust_Walk_by_Wharton.jpg",
+      "author": "Teutonia25",
+      "licence": "CC BY-SA 4.0"
+    }
+  }
+]

@@ -1,0 +1,12 @@
+- q: How much exponent work is on the current GMAT?
+  a: Exponents and roots rarely stand alone in many questions, but they sit inside a large share of Quant and Data Insights items, from simplifications and exponent equations to number properties and growth questions. Expect one or two questions a section that turn on these rules directly, and more where a fast rewrite saves a minute.
+- q: Do I need logarithms?
+  a: No. The GMAT does not test logarithms. Questions that look like they need one, such as $2^a = 3$ and $3^b = 16$, are built so that a power-of-a-power substitution gives the answer. If you reach for a log, look for a common base or a chain instead.
+- q: Can the base be negative or zero?
+  a: Yes, unless the stem says positive. Negative bases with integer exponents are fair game, and even powers then hide the sign. The exam avoids undefined cases such as $0^0$, $0^{-1}$ and fractional powers of negative numbers, except for odd roots like $\sqrt[3]{-8} = -2$.
+- q: Is $\sqrt{16}$ equal to 4 or to $\pm 4$?
+  a: The radical sign means the non-negative root, so $\sqrt{16} = 4$. The equation $x^2 = 16$ has two solutions, $\pm 4$. Keep the two ideas apart; many hard options come from mixing them.
+- q: Which powers should I memorise?
+  a: Powers of 2 up to $2^{10} = 1024$, of 3 up to $3^6 = 729$, of 5 up to $5^4 = 625$, the squares to $20^2$ and the cubes to $10^3$. With these you can rewrite any base in the exam and compare powers with a common exponent in seconds. There is no calculator in Quant.
+- q: How do I check an answer to an expression question without redoing the algebra?
+  a: Substitute a simple value such as $x = 2$, or a perfect power that makes every root clean (for example $x = 64$ for square, cube and sixth roots), into the stem and into each option. Two different test values settle almost every expression question, and they catch sign errors that a quick algebra pass misses.

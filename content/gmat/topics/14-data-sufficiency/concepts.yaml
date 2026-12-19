@@ -1,0 +1,243 @@
+- id: gd.answer-choices
+  title: The five answer choices
+  kind: steps
+  core: true
+  definition: Every Data Sufficiency question has the same five choices in the same order. (A) statement 1 alone is sufficient and 2 alone is not; (B) 2 alone is sufficient and 1 alone is not; (C) both together are sufficient and neither alone is; (D) each alone is sufficient; (E) together they are still not sufficient.
+  key_points:
+  - Learn them so well that you never read them on test day.
+  - Decide (1) alone, then (2) alone, and combine only if both fail alone.
+  example: '(1) gives $x = 5$ and (2) gives $x = \pm 5$: the answer is (A).'
+  status: draft
+- id: gd.ad-bce-grid
+  title: The AD / BCE grid
+  kind: flow
+  core: true
+  definition: If statement (1) is sufficient, the answer is A or D; if it is not, the answer is B, C or E. Deciding statement (2) then picks one letter from the remaining group.
+  key_points:
+  - '(1) sufficient: (2) sufficient gives D, otherwise A.'
+  - '(1) not sufficient: (2) sufficient gives B; otherwise combine, which gives C or E.'
+  relations:
+    requires:
+    - gd.answer-choices
+  tip: 'If statement (2) looks easier, start with it: (2) sufficient means B or D; not sufficient means A, C or E.'
+  status: draft
+- id: gd.sufficiency
+  title: What sufficient means
+  kind: concept
+  core: true
+  definition: Information is sufficient when it leads to exactly one answer to the question asked. For a value question, one value; for a yes/no question, always yes or always no.
+  misconceptions:
+  - id: no-is-insufficient
+    text: Treating a definite "no" as insufficient.
+    fix: '"Always no" answers the question. It is as sufficient as "always yes".'
+  - id: solve-instead
+    text: Solving for the number when you only need to know that it can be found.
+    fix: Stop as soon as you know there is a single answer. The value itself is not asked.
+  relations:
+    requires:
+    - gd.answer-choices
+  example: '"Is $x > 3$?" with "$x < 0$": always no, so sufficient.'
+  status: draft
+- id: gd.value-vs-yes-no
+  title: Value questions and yes/no questions
+  kind: compare
+  core: true
+  definition: A value question asks for a quantity (What is $x$?) and needs one value. A yes/no question asks whether something is true (Is $x$ even?) and needs a definite answer, even if the underlying values are not fixed.
+  misconceptions:
+  - id: value-for-yes-no
+    text: Requiring a unique value of $x$ for a yes/no question.
+    fix: '"Is $x > 0$?" is answered by $x^3 > 0$ even though $x$ is not known.'
+  relations:
+    requires:
+    - gd.sufficiency
+  example: '"Is $n$ even?" with "$n + 3$ is odd": $n$ is any even number, yet the answer is always yes.'
+  status: draft
+- id: gd.rephrase
+  title: Rephrase the question
+  kind: steps
+  core: true
+  definition: 'Before reading the statements, simplify the question into what you really need to know: an expression, a condition or a smaller fact.'
+  key_points:
+  - '"Is $\tfrac{x}{y} > 0$?" becomes "do $x$ and $y$ have the same sign?".'
+  - '"What is the remainder when $x$ is divided by 6?" becomes "what are $x$ mod 2 and $x$ mod 3?".'
+  - A question about a ratio or fraction needs a ratio, not the separate values.
+  relations:
+    requires:
+    - gd.value-vs-yes-no
+  example: '"Is $x^2 > x$?" becomes "is $x < 0$ or $x > 1$?".'
+  status: draft
+- id: gd.independence
+  title: Judge each statement alone
+  kind: concept
+  core: true
+  definition: When you judge statement (2) alone, forget everything statement (1) said. Information carries over only in the combined step.
+  misconceptions:
+  - id: carry-over
+    text: Using a fact from statement (1) while judging statement (2) alone.
+    fix: Cover statement (1) with your hand, mentally. GMAT Ninja calls this washing your brain.
+  relations:
+    requires:
+    - gd.answer-choices
+  example: (1) says $x > 0$ and (2) says $x^2 = 9$. Alone, (2) allows $x = -3$; only together is $x = 3$.
+  status: draft
+- id: gd.test-cases
+  title: Testing cases in Data Sufficiency
+  kind: steps
+  core: true
+  definition: To show a statement is not sufficient, find two cases that satisfy the stem and the statement but give different answers. To trust it is sufficient, try to break it with awkward cases and then see why it holds.
+  key_points:
+  - 'Good cases: 0, 1, $-1$, fractions such as $\tfrac12$, large numbers, equal values, the boundary values.'
+  - Every case must satisfy the stem and the statement you are testing.
+  misconceptions:
+  - id: one-case
+    text: Concluding "sufficient" after one or two friendly cases.
+    fix: Aim to break the statement on purpose with negative, zero and fractional cases.
+  relations:
+    requires:
+    - gd.sufficiency
+  example: '"Is $x^2 > x$?" with "$x > \tfrac12$": $x = 2$ gives yes, $x = \tfrac34$ gives no. Not sufficient.'
+  status: draft
+- id: gd.hidden-constraints
+  title: Constraints in the stem
+  kind: concept
+  core: true
+  definition: Words in the stem such as integer, positive, distinct, consecutive, or a context (people, prices, items) restrict the cases you may test and often make a statement sufficient.
+  misconceptions:
+  - id: invented-constraint
+    text: Assuming a constraint the question does not give, such as integers or positive values.
+    fix: Unless the stem says so, a number can be negative, zero or a fraction.
+  - id: ignored-constraint
+    text: Testing cases that the stem rules out.
+    fix: Check each case against every word of the stem.
+  relations:
+    requires:
+    - gd.test-cases
+  example: If $x$ and $y$ are positive integers with $x > y$ and $x^2 - y^2 = 13$, then $x = 7$; without the integer constraint there would be infinitely many solutions.
+  status: draft
+- id: gd.equations-count
+  title: Equations and unknowns
+  kind: concept
+  core: true
+  definition: Two different linear equations in two unknowns usually fix both, but not when one equation is a multiple of the other or when the equations are not linear. Check, do not count.
+  misconceptions:
+  - id: same-equation
+    text: Treating two statements as two equations when one is a multiple of the other.
+    fix: $4n + 2p = 10$ and $2n + p = 5$ are the same equation.
+  - id: nonlinear-two-roots
+    text: Assuming a quadratic or product equation gives one value.
+    fix: $x^2 = 25$ gives two values; $xy = 0$ gives two families.
+  relations:
+    requires:
+    - gd.sufficiency
+  example: '"$a = 2b$" and "$3a + 3b = 21$" together give $a = \tfrac{14}{3}$, but the question $a + b$ is answered by the second alone: $7$.'
+  status: draft
+- id: gd.combined-expressions
+  title: Asked for an expression, not the variables
+  kind: concept
+  core: true
+  definition: When the question asks for a combination such as $x + y$, $\tfrac{x}{y}$ or the mean, a statement can be sufficient even though the separate variables stay unknown.
+  relations:
+    requires:
+    - gd.rephrase
+    - gd.equations-count
+  example: '"What is $\tfrac{x}{y}$?" with "$2x = 5y$": the ratio is $\tfrac52$ though $x$ and $y$ are unknown.'
+  status: draft
+- id: gd.c-trap
+  title: The C trap
+  kind: concept
+  core: true
+  definition: When the two statements obviously fit together (two equations, a price and a quantity), many candidates jump to (C). The trap is that one statement alone may already be sufficient.
+  misconceptions:
+  - id: obvious-c
+    text: Answering (C) because the statements combine neatly.
+    fix: Always test each statement alone first, as if the other did not exist.
+  relations:
+    requires:
+    - gd.ad-bce-grid
+    - gd.independence
+  example: A and B together take 6 hours. (1) B alone takes 10 hours. (2) A is twice as fast as B. Each statement alone fixes A's time, so the answer is (D), not (C).
+  status: draft
+- id: gd.e-trap
+  title: The E trap and the reverse
+  kind: concept
+  core: true
+  definition: 'Two statements that look complete together can still leave two cases, for example two equations that have two solutions or data that omit a category. The reverse also happens: statements that look weak become sufficient once the stem''s constraints are used.'
+  misconceptions:
+  - id: false-c
+    text: Choosing (C) without checking that the combined information gives one answer.
+    fix: Combine, then try to find two cases again.
+  relations:
+    requires:
+    - gd.test-cases
+    - gd.hidden-constraints
+  example: 100 employees, 60 use the gym and 70 the canteen. The number using both can be anything from 30 to 60, so the answer is (E).
+  status: draft
+- id: gd.yes-no-strategy
+  title: Proving yes/no questions
+  kind: steps
+  definition: For a yes/no question, look for one case that gives yes and one that gives no. Finding both proves the statement is not sufficient. If every attempt gives the same answer, look for the reason that forces it.
+  relations:
+    requires:
+    - gd.value-vs-yes-no
+    - gd.test-cases
+  example: '"Is $xy > 0$?" with "$\tfrac{x}{y} > 0$": $x$ and $y$ must have the same sign and be nonzero, so the answer is always yes.'
+  status: draft
+- id: gd.number-properties-ds
+  title: Number properties in Data Sufficiency
+  kind: concept
+  definition: Divisibility, remainder and parity statements are tested by listing the numbers that satisfy them and checking the question on the list.
+  key_points:
+  - '"$n^2$ is a multiple of 72" means $n$ is a multiple of 12.'
+  - A remainder on 6 needs both the remainder on 2 and the remainder on 3.
+  relations:
+    requires:
+    - gd.test-cases
+  example: '"What is the remainder of $n$ on 5?" with "$2n$ leaves 1 on 5": only $n \equiv 3$ works, so sufficient.'
+  status: draft
+- id: gd.inequalities-ds
+  title: Inequalities and absolute values in Data Sufficiency
+  kind: concept
+  definition: Statements about inequalities rarely fix a value but often settle a yes/no question. Draw the number line, mark the regions each statement allows, and compare them with the region the question asks about.
+  misconceptions:
+  - id: squares-keep-sign
+    text: Reading $x^2 > y^2$ as $x > y$.
+    fix: 'Squares compare absolute values: $x^2 > y^2$ means $|x| > |y|$.'
+  relations:
+    requires:
+    - gd.test-cases
+  example: '"Is $x > y$?" with "$x^2 > y^2$" and "$x > 0$": together $x > |y| \ge y$, so yes.'
+  status: draft
+- id: gd.word-ds
+  title: Word-problem and business Data Sufficiency
+  kind: concept
+  core: true
+  definition: Data Insights includes DS questions about prices, revenue, costs, surveys and rates. Translate the story into variables and equations, then apply the same sufficiency tests.
+  misconceptions:
+  - id: profit-sign
+    text: Assuming profit is positive when only revenue and costs change by the same percent.
+    fix: If both grow 10 percent, profit grows 10 percent when positive but a loss grows too.
+  relations:
+    requires:
+    - gd.rephrase
+    - gd.equations-count
+  example: '200 items, croissants at 3 and muffins at 2, revenue 520: $3c + 2(200 - c) = 520$ gives $c = 120$.'
+  status: draft
+- id: gd.statistics-ds
+  title: Statistics in Data Sufficiency
+  kind: concept
+  definition: Means need sums and counts; medians need order; standard deviation is zero exactly when all values are equal. Many statements fix the median or the spread without fixing the values.
+  relations:
+    requires:
+    - gd.test-cases
+  example: 'The median of $\{x, 3, 7, 9, 12\}$ is 9 if $x > 9$ and 7 if $x < 7$: each condition alone fixes it.'
+  status: draft
+- id: gd.consistency
+  title: Statements never contradict
+  kind: concept
+  definition: On the real exam the two statements are always true together. If your reading makes them contradict, you have made an error.
+  relations:
+    requires:
+    - gd.answer-choices
+  example: 'If (1) seems to give $x = 7$ and (2) seems to give $x = 9$, recheck: one of your deductions is wrong.'
+  tip: 'Use this as a check: the value from a sufficient statement must also satisfy the other statement.'
+  status: draft

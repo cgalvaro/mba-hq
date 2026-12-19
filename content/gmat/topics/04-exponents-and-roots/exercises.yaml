@@ -1,0 +1,211 @@
+- id: gq4.x01
+  concepts:
+  - gq.fractional-exponents
+  - gq.common-base
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Three fractional exponents in one fraction
+  statement: Evaluate $\dfrac{8^{2/3} \cdot 4^{-1/2}}{16^{-3/4}}$.
+  hints:
+  - Each fractional exponent is a root and a power. Take the root first so the numbers stay small.
+  - Or write every base as a power of 2 and add exponents.
+  steps:
+  - 'Safe method, step 1: one factor at a time. $8^{2/3} = (\sqrt[3]{8})^2 = 4$.'
+  - 'Step 2: $4^{-1/2} = \frac{1}{\sqrt{4}} = \frac{1}{2}$.'
+  - 'Step 3: $16^{-3/4} = \frac{1}{(\sqrt[4]{16})^3} = \frac{1}{8}$. Dividing by $\frac{1}{8}$ multiplies by 8.'
+  - 'Step 4: $4 \cdot \frac{1}{2} \cdot 8 = 16$.'
+  result: '16'
+  alternatives: 'Fast method: base 2 throughout. $8^{2/3} = 2^2$, $4^{-1/2} = 2^{-1}$, $16^{-3/4} = 2^{-3}$. Exponent $2 - 1 - (-3) = 4$, so $2^4 = 16$. Check the sign of the last step: dividing by a negative power raises the exponent.'
+  status: draft
+- id: gq4.x02
+  concepts:
+  - gq.simplifying-radicals
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Collecting like radicals
+  statement: Simplify $\sqrt{98} - \sqrt{32} + \sqrt{18}$.
+  hints:
+  - Find the largest perfect square inside each root.
+  - All three share the same leftover factor.
+  steps:
+  - 'Safe method, step 1: $98 = 49 \cdot 2$, so $\sqrt{98} = 7\sqrt{2}$.'
+  - 'Step 2: $32 = 16 \cdot 2$, so $\sqrt{32} = 4\sqrt{2}$.'
+  - 'Step 3: $18 = 9 \cdot 2$, so $\sqrt{18} = 3\sqrt{2}$.'
+  - 'Step 4: $(7 - 4 + 3)\sqrt{2} = 6\sqrt{2}$.'
+  result: $6\sqrt{2}$
+  alternatives: 'Fast method: divide each radicand by 2 and see 49, 16 and 9 at once, so the coefficients are 7, 4 and 3. Check by size: $\sqrt{98} \approx 9.9$, $\sqrt{32} \approx 5.7$, $\sqrt{18} \approx 4.2$, total about 8.5, and $6 \times 1.41 \approx 8.5$.'
+  status: draft
+- id: gq4.x03
+  concepts:
+  - gq.common-base
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Solving for an exponent with a common base
+  statement: Solve $25^x = 125^{x - 2} \cdot 5$.
+  hints:
+  - 25, 125 and 5 are all powers of 5.
+  - Multiply the whole exponent, not only the $x$.
+  steps:
+  - 'Safe method, step 1: $25^x = 5^{2x}$.'
+  - 'Step 2: $125^{x - 2} \cdot 5 = 5^{3(x - 2)} \cdot 5^1 = 5^{3x - 5}$.'
+  - 'Step 3: equal bases, so $2x = 3x - 5$ and $x = 5$.'
+  - 'Step 4: check: $25^5 = 5^{10}$ and $125^3 \cdot 5 = 5^9 \cdot 5 = 5^{10}$.'
+  result: $x = 5$
+  alternatives: 'Fast method: write only the exponents of 5 and solve $2x = 3(x - 2) + 1$ in one line. The check that makes it safe is the substitution in step 4, which takes five seconds with powers of 5.'
+  status: draft
+- id: gq4.x04
+  concepts:
+  - gq.sum-of-powers
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Greatest prime factor of a sum of powers
+  statement: What is the greatest prime factor of $7^8 + 7^9 - 7^7$?
+  hints:
+  - A sum of powers of the same base factors as the smallest power times a bracket.
+  - The bracket is a small number you can factor by hand.
+  steps:
+  - 'Safe method, step 1: factor out $7^7$: $7^7(7 + 7^2 - 1)$.'
+  - 'Step 2: the bracket is $7 + 49 - 1 = 55$.'
+  - 'Step 3: $55 = 5 \cdot 11$, so the number is $5 \cdot 7^7 \cdot 11$.'
+  - 'Step 4: the primes are 5, 7 and 11. The greatest is 11.'
+  result: '11'
+  alternatives: 'Fast method: exponent gaps from the smallest power are 1, 2 and 0, so the bracket is $7^1 + 7^2 - 7^0 = 55$ by sight. Check the trap: 7 is a factor, but the question asks for the greatest prime, and the bracket can hold larger ones.'
+  status: draft
+- id: gq4.x05
+  concepts:
+  - gq.comparing-powers
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Ordering powers with different bases and exponents
+  statement: Put $2^{55}$, $3^{35}$ and $5^{20}$ in increasing order.
+  hints:
+  - The exponents 55, 35 and 20 share a factor.
+  - Write each as something to the fifth power.
+  steps:
+  - 'Safe method, step 1: the exponents are all multiples of 5.'
+  - 'Step 2: $2^{55} = (2^{11})^5 = 2048^5$, $3^{35} = (3^7)^5 = 2187^5$, $5^{20} = (5^4)^5 = 625^5$.'
+  - 'Step 3: for positive bases, the fifth power keeps the order: $625 < 2048 < 2187$.'
+  result: $5^{20} < 2^{55} < 3^{35}$
+  alternatives: 'Fast method: use $2^{10} \approx 10^3$ to place each power of 10 roughly. $2^{55} \approx 3.6 \times 10^{16}$, $5^{20} = 10^{20}/2^{20} \approx 10^{14}$. The estimate settles $5^{20}$ quickly; for the close pair, $2^{11} = 2048$ against $3^7 = 2187$ needs the exact common exponent, so do not trust the estimate when two values are within 10%.'
+  status: draft
+- id: gq4.x06
+  concepts:
+  - gq.rationalising
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Rationalising with a conjugate
+  statement: Write $\dfrac{6}{3 - \sqrt{7}}$ without a root in the denominator.
+  hints:
+  - Multiply top and bottom by $3 + \sqrt{7}$.
+  - $(a - b)(a + b) = a^2 - b^2$.
+  steps:
+  - 'Safe method, step 1: multiply by $\frac{3 + \sqrt{7}}{3 + \sqrt{7}}$.'
+  - 'Step 2: denominator $3^2 - (\sqrt{7})^2 = 9 - 7 = 2$.'
+  - 'Step 3: numerator $6(3 + \sqrt{7})$; divide by 2: $3(3 + \sqrt{7}) = 9 + 3\sqrt{7}$.'
+  - 'Step 4: check: $3 - \sqrt{7} \approx 0.354$ and $6 / 0.354 \approx 16.9$; $9 + 3 \times 2.646 \approx 16.9$.'
+  result: $9 + 3\sqrt{7}$
+  alternatives: 'Fast method: the conjugate denominator is always $a^2 - b$, here 2, so write the answer straight away as $\frac{6}{2}(3 + \sqrt{7})$. The sign check: the conjugate flips the sign between the terms, and the answer must be larger than 6 because the original denominator is below 1.'
+  status: draft
+- id: gq4.x07
+  concepts:
+  - gq.reciprocal-power-sums
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Going down from a square to a square root
+  statement: If $x > 0$ and $x^2 + x^{-2} = 14$, find $x^{1/2} + x^{-1/2}$.
+  hints:
+  - $(t + t^{-1})^2 = t^2 + 2 + t^{-2}$ for any positive $t$.
+  - Go down one level at a time and keep the positive root because $x > 0$.
+  steps:
+  - 'Safe method, step 1: $(x + x^{-1})^2 = x^2 + 2 + x^{-2} = 16$, so $x + x^{-1} = 4$ (positive, since $x > 0$).'
+  - 'Step 2: $(x^{1/2} + x^{-1/2})^2 = x + 2 + x^{-1} = 6$.'
+  - 'Step 3: $x^{1/2} + x^{-1/2} = \sqrt{6}$, again the positive root.'
+  result: $\sqrt{6}$
+  alternatives: 'Fast method: going down a level means add 2 and take the square root: $14 \to \sqrt{16} = 4 \to \sqrt{6}$. Going up means square and subtract 2. Check: by AM-GM $t + t^{-1} \ge 2$ for $t > 0$, and $\sqrt{6} \approx 2.45$ passes.'
+  status: draft
+- id: gq4.x08
+  concepts:
+  - gq.digits-of-powers
+  - gq.prime-base-rewrite
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Digits of a product of powers
+  statement: How many digits does $25^9 \cdot 8^7$ have, and what is the sum of its digits?
+  hints:
+  - Rewrite in primes and pair each 2 with a 5.
+  - Whatever is left over sits in front of a block of zeros.
+  steps:
+  - 'Safe method, step 1: $25^9 = 5^{18}$ and $8^7 = 2^{21}$.'
+  - 'Step 2: pair 18 twos with the 18 fives: $10^{18}$. Left over: $2^3 = 8$.'
+  - 'Step 3: the number is $8 \times 10^{18}$, an 8 followed by 18 zeros.'
+  - 'Step 4: 19 digits; digit sum 8.'
+  result: 19 digits, digit sum 8.
+  alternatives: 'Fast method: the scarcer prime sets the number of zeros (18 fives), and the leftover power of the other prime gives the leading digits. Check: if the leftover had two digits (for example $2^4 = 16$) the count would rise by one more.'
+  status: draft
+- id: gq4.x09
+  concepts:
+  - gq.exponent-substitution
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: An exponential equation that is a quadratic
+  statement: Solve $2^{2x + 1} - 9 \cdot 2^x + 4 = 0$.
+  hints:
+  - $2^{2x + 1} = 2 \cdot (2^x)^2$.
+  - Set $u = 2^x$, which must be positive.
+  steps:
+  - 'Safe method, step 1: with $u = 2^x$, the equation is $2u^2 - 9u + 4 = 0$.'
+  - 'Step 2: factor: $(2u - 1)(u - 4) = 0$, so $u = \frac{1}{2}$ or $u = 4$.'
+  - 'Step 3: both are positive, so both are valid: $2^x = \frac{1}{2}$ gives $x = -1$; $2^x = 4$ gives $x = 2$.'
+  - 'Step 4: check $x = -1$: $2^{-1} - 9 \cdot \frac{1}{2} + 4 = 0.5 - 4.5 + 4 = 0$.'
+  result: $x = -1$ or $x = 2$
+  alternatives: 'Fast method: Vieta on $2u^2 - 9u + 4$: the product of the $u$ values is 2, so the sum of the $x$ values is $\log_2 2 = 1$. That answers "sum of solutions" questions without solving. Check that each $u$ is positive; a negative $u$ gives no real $x$.'
+  status: draft
+- id: gq4.x10
+  concepts:
+  - gq.nested-radicals
+  - gq.rationalising
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Denesting a root and adding its reciprocal
+  statement: Find the value of $\sqrt{7 - 4\sqrt{3}} + \dfrac{1}{\sqrt{7 - 4\sqrt{3}}}$.
+  hints:
+  - Look for $a$ and $b$ with $a^2 + b^2 = 7$ and $2ab = 4\sqrt{3}$.
+  - The square root sign gives the positive value.
+  steps:
+  - 'Safe method, step 1: $(2 - \sqrt{3})^2 = 4 - 4\sqrt{3} + 3 = 7 - 4\sqrt{3}$.'
+  - 'Step 2: $2 - \sqrt{3} > 0$, so $\sqrt{7 - 4\sqrt{3}} = 2 - \sqrt{3}$.'
+  - 'Step 3: $\frac{1}{2 - \sqrt{3}} = \frac{2 + \sqrt{3}}{4 - 3} = 2 + \sqrt{3}$.'
+  - 'Step 4: the sum is $(2 - \sqrt{3}) + (2 + \sqrt{3}) = 4$.'
+  result: '4'
+  alternatives: 'Fast method: call the root $r$. Then $r^2 = 7 - 4\sqrt{3}$ and $r^{-2} = 7 + 4\sqrt{3}$ (conjugate, product 1), so $r^2 + r^{-2} = 14$ and $(r + r^{-1})^2 = 16$, giving 4. Check the sign: $r > 0$, so the sum is $+4$.'
+  status: draft

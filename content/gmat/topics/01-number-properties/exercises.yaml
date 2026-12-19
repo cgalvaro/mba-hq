@@ -1,0 +1,210 @@
+- id: gq1.x01
+  concepts:
+  - gq.factor-count
+  - gq.prime-factorization
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Divisors of 360, all of them and some of them
+  statement: How many positive divisors does 360 have? How many of them are odd, and how many are multiples of 6?
+  hints:
+  - Factor 360 into primes first.
+  - An odd divisor uses no 2. A multiple of 6 is $6 \times$ a divisor of $360/6$.
+  steps:
+  - 'Safe method, step 1: $360 = 2^3 \cdot 3^2 \cdot 5$.'
+  - 'Step 2: all divisors: $(3+1)(2+1)(1+1) = 24$.'
+  - 'Step 3: odd divisors are the divisors of $3^2 \cdot 5 = 45$: $(2+1)(1+1) = 6$.'
+  - 'Step 4: multiples of 6 are $6d$ where $d$ divides $360/6 = 60 = 2^2 \cdot 3 \cdot 5$: $3 \cdot 2 \cdot 2 = 12$.'
+  result: 24 divisors, 6 odd, 12 multiples of 6.
+  alternatives: 'Fast method: once you have the exponents (3, 2, 1), every count is a product. Odd: drop the 2, giving $3 \times 2$. Multiples of 6: lower the exponents of 2 and 3 by one, giving $(2+1)(1+1)(1+1) = 12$. Check: even divisors are $24 - 6 = 18$, and 12 of them also carry a 3.'
+  status: draft
+- id: gq1.x02
+  concepts:
+  - gq.remainders
+  - gq.gcd-lcm
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Two remainder conditions
+  statement: A positive integer $n$ leaves remainder 2 when divided by 5 and remainder 3 when divided by 7. What is the smallest three-digit value of $n$?
+  hints:
+  - List numbers of the form $7k + 3$ until one leaves 2 on division by 5.
+  - Once you have one solution, the next ones are spaced by $\mathrm{lcm}(5, 7)$.
+  steps:
+  - 'Safe method, step 1: numbers that leave 3 on division by 7: 3, 10, 17, 24, ...'
+  - 'Step 2: test each on 5: 3 leaves 3, 10 leaves 0, 17 leaves 2. So 17 is the first solution.'
+  - 'Step 3: solutions repeat every $\mathrm{lcm}(5,7) = 35$: 17, 52, 87, 122.'
+  - 'Step 4: the first three-digit one is 122. Check: $122 = 5 \cdot 24 + 2$ and $122 = 7 \cdot 17 + 3$.'
+  result: $n = 122$.
+  alternatives: 'Fast method: list the larger divisor''s sequence (fewer terms to test), find the first hit, then jump by the LCM straight to the range you need: $17 + 35 \cdot 3 = 122$.'
+  status: draft
+- id: gq1.x03
+  concepts:
+  - gq.units-digit-cycles
+  - gq.remainder-arithmetic
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Units digit of a product of powers
+  statement: What is the units digit of $13^{57} \cdot 27^{34}$?
+  hints:
+  - Only the units digits 3 and 7 matter.
+  - Both cycles have length 4.
+  steps:
+  - 'Safe method, step 1: the units digit of $13^{57}$ is that of $3^{57}$. Cycle 3, 9, 7, 1; $57 = 4 \cdot 14 + 1$, so the 1st term: 3.'
+  - 'Step 2: the units digit of $27^{34}$ is that of $7^{34}$. Cycle 7, 9, 3, 1; $34 = 4 \cdot 8 + 2$, so the 2nd term: 9.'
+  - 'Step 3: $3 \times 9 = 27$, units digit 7.'
+  result: The units digit is 7.
+  alternatives: 'Fast method: work with remainders mod 10 throughout. $3 \cdot 7 = 21 \equiv 1$, so $3^{34} 7^{34} \equiv 1$ and the product is $3^{57-34} = 3^{23}$, which ends like $3^3 = 27$: 7.'
+  status: draft
+- id: gq1.x04
+  concepts:
+  - gq.factorial-powers
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: How many times does 12 divide 40!
+  statement: What is the largest integer $k$ such that $12^k$ divides $40!$?
+  hints:
+  - $12 = 2^2 \cdot 3$. Count the 2s and the 3s in $40!$.
+  - Each 12 uses two 2s and one 3.
+  steps:
+  - 'Safe method, step 1: twos in $40!$: $20 + 10 + 5 + 2 + 1 = 38$.'
+  - 'Step 2: threes in $40!$: $13 + 4 + 1 = 18$.'
+  - 'Step 3: pairs of 2s available: $\lfloor 38/2 \rfloor = 19$. Threes available: 18.'
+  - 'Step 4: the smaller is 18.'
+  result: $k = 18$.
+  alternatives: 'Fast method: for a composite base, find the limiting prime power. Here $2^2$ gives 19 and $3$ gives 18; the answer is the minimum. Do not stop at the 3s by instinct: with $12^k$ the squared prime can be the limiting one in other cases.'
+  status: draft
+- id: gq1.x05
+  concepts:
+  - gq.odd-even
+  - gq.positive-negative
+  - gq.test-cases
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Parity and sign from conditions
+  statement: The integers $x$, $y$ and $z$ satisfy $xy < 0$, $yz > 0$ and $x + z$ is odd. Decide for each statement whether it must be true, could be true or cannot be true. (a) $xz < 0$. (b) $x$ and $z$ are both odd. (c) $xyz > 0$.
+  hints:
+  - Translate each condition into signs and parities before testing.
+  - $xy < 0$ means opposite signs; $yz > 0$ means the same sign.
+  steps:
+  - 'Step 1: $y$ and $z$ share a sign and $x$ has the opposite sign. So $xz < 0$ always: (a) must be true.'
+  - 'Step 2: $x + z$ odd means one of them is even and the other odd. So (b) cannot be true.'
+  - 'Step 3: $xyz = (xy) z$. $xy < 0$, so the sign of $xyz$ is the opposite of the sign of $z$. Test $x = -1, y = 2, z = 2$: $xyz = -4$. Test $x = 1, y = -2, z = -2$: $xyz = 4$. So (c) could be true but need not be.'
+  result: (a) must be true, (b) cannot be true, (c) could be true.
+  alternatives: 'Fast method: build a sign table with two rows, ($x$ negative, $y$ and $z$ positive) and ($x$ positive, $y$ and $z$ negative). Two rows answer every sign question at once.'
+  status: draft
+- id: gq1.x06
+  concepts:
+  - gq.gcd-lcm
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Largest square tiles
+  statement: A rectangular floor measures 84 cm by 120 cm. It must be covered exactly by identical square tiles with whole-centimetre sides, as large as possible. How large is each tile, and how many tiles are needed?
+  hints:
+  - The side must divide both 84 and 120.
+  steps:
+  - 'Step 1: the tile side is the largest number that divides both sides: $\gcd(84, 120) = 12$.'
+  - 'Step 2: tiles along each side: $84/12 = 7$ and $120/12 = 10$.'
+  - 'Step 3: total tiles: $7 \times 10 = 70$.'
+  result: Tiles of 12 cm; 70 tiles.
+  alternatives: 'Fast method: "largest equal pieces" is always a GCD question. If the question asked when two repeating cycles meet again, it would be an LCM question.'
+  status: draft
+- id: gq1.x07
+  concepts:
+  - gq.gcd-lcm
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Two buses meet again
+  statement: Bus A leaves the station every 18 minutes and bus B every 24 minutes. Both leave at 7:00. When do they next leave together?
+  hints:
+  - Repeating events line up again after a common multiple of their periods.
+  steps:
+  - 'Step 1: $18 = 2 \cdot 3^2$ and $24 = 2^3 \cdot 3$.'
+  - 'Step 2: $\mathrm{lcm} = 2^3 \cdot 3^2 = 72$ minutes.'
+  - 'Step 3: 7:00 plus 72 minutes is 8:12.'
+  result: At 8:12.
+  alternatives: 'Fast method: list multiples of the larger period (24, 48, 72) and stop at the first one the smaller period divides. Three steps here.'
+  status: draft
+- id: gq1.x08
+  concepts:
+  - gq.difference-of-squares
+  - gq.odd-even
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Integer solutions of a difference of squares
+  statement: How many pairs of positive integers $(x, y)$ satisfy $x^2 - y^2 = 60$?
+  hints:
+  - Factor the left side.
+  - $x - y$ and $x + y$ must have the same parity.
+  steps:
+  - 'Step 1: $(x - y)(x + y) = 60$ with $0 < x - y < x + y$.'
+  - 'Step 2: factor pairs of 60: (1, 60), (2, 30), (3, 20), (4, 15), (5, 12), (6, 10).'
+  - 'Step 3: keep the pairs whose factors have the same parity. The product 60 is even, so both factors must be even: (2, 30) and (6, 10).'
+  - 'Step 4: (2, 30) gives $x = 16$, $y = 14$. (6, 10) gives $x = 8$, $y = 2$.'
+  result: 'Two pairs: (16, 14) and (8, 2).'
+  alternatives: 'Fast method: if both factors are even, write them as $2a$ and $2b$ with $ab = 15$. Pairs (1, 15) and (3, 5) give the two solutions. This halving trick counts solutions without listing all factor pairs.'
+  status: draft
+- id: gq1.x09
+  concepts:
+  - gq.perfect-squares
+  - gq.prime-factorization
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Smallest multiplier for a square and a cube
+  statement: What is the smallest positive integer $k$ such that $360k$ is a perfect square? What is the smallest positive integer $m$ such that $360m$ is a perfect cube?
+  hints:
+  - $360 = 2^3 \cdot 3^2 \cdot 5$.
+  steps:
+  - 'Step 1: for a square, every exponent must be even. Raise $2^3$ to $2^4$ and $5^1$ to $5^2$: $k = 2 \cdot 5 = 10$.'
+  - 'Step 2: check: $3{,}600 = 60^2$.'
+  - 'Step 3: for a cube, every exponent must be a multiple of 3. $2^3$ is fine; raise $3^2$ to $3^3$ and $5^1$ to $5^3$: $m = 3 \cdot 5^2 = 75$.'
+  - 'Step 4: check: $360 \cdot 75 = 27{,}000 = 30^3$.'
+  result: $k = 10$ and $m = 75$.
+  alternatives: 'Fast method: write the exponents (3, 2, 1) and round each up to the next even number (4, 2, 2) or the next multiple of 3 (3, 3, 3). The multiplier is the product of the missing powers.'
+  status: draft
+- id: gq1.x10
+  concepts:
+  - gq.remainders
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Remainders from a decimal quotient
+  statement: When the positive integer $x$ is divided by the positive integer $y$, the quotient is 7.24. Which values can the remainder take? Is 15 one of them?
+  hints:
+  - The decimal part times the divisor is the remainder.
+  - The remainder must be an integer.
+  steps:
+  - 'Step 1: $x/y = 7 + r/y$, so $r = 0.24y = 6y/25$.'
+  - 'Step 2: $r$ is an integer and 6 and 25 share no factor, so $y$ is a multiple of 25: $y = 25t$.'
+  - 'Step 3: then $r = 6t$ for $t = 1, 2, 3, \ldots$ So the remainder is a positive multiple of 6.'
+  - 'Step 4: 15 is not a multiple of 6, so it is impossible. 6 ($y = 25$, $x = 181$) and 12 ($y = 50$, $x = 362$) are possible.'
+  result: Any positive multiple of 6; 15 is impossible.
+  alternatives: 'Fast method: write the decimal part as a reduced fraction, $0.24 = 6/25$. The remainder is always a multiple of the numerator and the divisor a multiple of the denominator.'
+  status: draft

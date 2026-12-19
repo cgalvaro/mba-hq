@@ -1,0 +1,15 @@
+- id: good-task
+  title: Fine
+  track: gmat
+  status: todo
+  priority: high
+- id: Bad_Id
+  title: Wrong id and track
+  track: finance
+  status: todo
+  priority: high
+- id: good-task
+  title: Duplicate
+  track: gmat
+  status: done
+  priority: low

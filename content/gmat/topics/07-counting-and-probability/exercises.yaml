@@ -1,0 +1,206 @@
+- id: gq7.x01
+  concepts:
+  - gq.multiplication-principle
+  - gq.permutations
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Stages with and without repetition
+  statement: A parking permit code is 2 different letters (from 26) followed by 3 digits, which may repeat. How many codes are possible?
+  hints:
+  - Treat each character as a stage and ask how many options it has once the earlier ones are fixed.
+  steps:
+  - 'Safe method, step 1: first letter 26 options; second letter 25, because it must differ.'
+  - 'Step 2: each digit has 10 options, repeats allowed: $10^3 = 1000$.'
+  - 'Step 3: multiply the stages: $26 \cdot 25 \cdot 1000 = 650{,}000$.'
+  result: $650{,}000$ codes.
+  alternatives: 'Fast method: write one slot per character with its count above it, $26 \cdot 25 \cdot 10 \cdot 10 \cdot 10$, and multiply. Check: ''different'' lowers the count of later slots only; ''may repeat'' keeps it.'
+  status: draft
+- id: gq7.x02
+  concepts:
+  - gq.permutations
+  - gq.combinations
+  - gq.order-matters
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Cone versus cup
+  statement: An ice-cream stand has 7 flavours. A cone holds 2 scoops of different flavours, one on top of the other, and the order is visible. A cup holds 2 scoops of different flavours side by side, and order does not matter. How many different cones and how many different cups are there?
+  hints:
+  - 'Ask the order test: does swapping the two scoops give a different product?'
+  steps:
+  - 'Safe method, step 1: cone. Bottom scoop 7 ways, top scoop 6 ways: $7 \cdot 6 = 42$.'
+  - 'Step 2: cup. Each pair of flavours appears twice in the 42 ordered choices, so divide by $2!$: $\dfrac{42}{2} = 21 = \binom72$.'
+  - 'Step 3: check with a small case: flavours A and B give cones AB and BA but one cup.'
+  result: 42 cones and 21 cups.
+  alternatives: 'Fast method: ordered count first ($_7P_2 = 42$), then divide by $r!$ when order does not matter. Check: the combination count is always the permutation count divided by $r!$.'
+  status: draft
+- id: gq7.x03
+  concepts:
+  - gq.at-least-one
+  - gq.independent-events
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: At least one six in three rolls
+  statement: A fair die is rolled 3 times. What is the probability of at least one six?
+  hints:
+  - '''At least one'' is the complement of ''none''.'
+  - The rolls are independent, so multiply.
+  steps:
+  - 'Safe method, step 1: probability of no six on one roll: $\dfrac56$.'
+  - 'Step 2: no six on all three: $\left(\dfrac56\right)^3 = \dfrac{125}{216}$.'
+  - 'Step 3: at least one six: $1 - \dfrac{125}{216} = \dfrac{91}{216}$.'
+  result: $\dfrac{91}{216} \approx 0.42$.
+  alternatives: 'Fast method: the complement in one line, $1 - \left(\dfrac56\right)^3$. Check: adding $3 \cdot \dfrac16 = \dfrac12$ is too large because it counts two-six and three-six rolls more than once.'
+  status: draft
+- id: gq7.x04
+  concepts:
+  - gq.together-block
+  - gq.factorial-arrangements
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Three friends together in a row
+  statement: Eight people, including three friends, stand in a row for a photo. The three friends must stand next to each other, in any order. How many arrangements are possible?
+  hints:
+  - Glue the three friends into one block.
+  - The block has its own internal order.
+  steps:
+  - 'Safe method, step 1: the block plus the 5 others make 6 units: $6! = 720$ orders.'
+  - 'Step 2: the friends can be ordered inside the block in $3! = 6$ ways.'
+  - 'Step 3: $720 \cdot 6 = 4320$.'
+  result: $4320$ arrangements.
+  alternatives: 'Fast method: block count $= (n - k + 1)! \cdot k!$ $= 6! \cdot 3!$. Check: as a probability, $\dfrac{4320}{8!} = \dfrac{3}{28}$, which is small, as expected for three people in a row of eight.'
+  status: draft
+- id: gq7.x05
+  concepts:
+  - gq.complement-counting
+  - gq.combinations
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: At least two men on a committee
+  statement: A committee of 5 is chosen from 7 women and 5 men. How many committees include at least 2 men? Explain why '$\binom52$ men, then any 3 of the remaining 10' is wrong.
+  hints:
+  - Count all committees and subtract those with 0 or 1 man.
+  - In the wrong method, a committee with 3 men is reached from several different 'first two men'.
+  steps:
+  - 'Safe method, step 1: all committees: $\binom{12}{5} = 792$.'
+  - 'Step 2: no men: $\binom75 = 21$. Exactly one man: $\binom51\binom74 = 5 \cdot 35 = 175$.'
+  - 'Step 3: at least 2 men: $792 - 21 - 175 = 596$.'
+  - 'Step 4: the wrong method gives $\binom52\binom{10}{3} = 10 \cdot 120 = 1200$. A committee with 3 men is counted $\binom32 = 3$ times, depending on which two men were picked ''first''.'
+  result: 596 committees. The 'two first, then any' method overcounts and gives 1200.
+  alternatives: 'Fast method: subtract the small cases (0 and 1 man) from the total. Check by direct sum: $\binom52\binom73 + \binom53\binom72 + \binom54\binom71 + \binom55 = 350 + 210 + 35 + 1 = 596$.'
+  status: draft
+- id: gq7.x06
+  concepts:
+  - gq.without-replacement
+  - gq.combinations
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: An even sum from two cards
+  statement: Cards numbered 1 to 10 are shuffled, and two are drawn without replacement. What is the probability that their sum is even?
+  hints:
+  - A sum is even when both numbers have the same parity.
+  steps:
+  - 'Safe method, step 1: there are 5 odd and 5 even cards; total pairs $\binom{10}{2} = 45$.'
+  - 'Step 2: two odd: $\binom52 = 10$. Two even: $\binom52 = 10$.'
+  - 'Step 3: $\dfrac{10 + 10}{45} = \dfrac{20}{45} = \dfrac49$.'
+  result: $\dfrac49$.
+  alternatives: 'Fast method: the first card has some parity; the second must match it, and 4 of the 9 remaining cards do: $\dfrac49$. Check: with replacement the answer would be $\dfrac12$; removing a card of the same parity makes a match less likely.'
+  status: draft
+- id: gq7.x07
+  concepts:
+  - gq.apart-gaps
+  - gq.identical-items
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: No two O's together
+  statement: Four identical X tiles and three identical O tiles are laid in a row. In how many rows are no two O tiles next to each other? What fraction of all rows is that?
+  hints:
+  - Place the X tiles first and look at the gaps they create.
+  steps:
+  - 'Safe method, step 1: the 4 X tiles in a row create 5 gaps (two ends and three inside).'
+  - 'Step 2: each O goes into a different gap. The O tiles are identical, so choose 3 of the 5 gaps: $\binom53 = 10$.'
+  - 'Step 3: all rows: $\dfrac{7!}{4!\,3!} = 35$. Fraction: $\dfrac{10}{35} = \dfrac27$.'
+  result: 10 rows, $\dfrac27$ of the 35 possible rows.
+  alternatives: 'Fast method: gaps $= (\text{other items}) + 1$; choose gaps for the items that must stay apart. Check: the complement route (all minus rows with at least one OO) needs inclusion and exclusion here, which is why the gap method is safer.'
+  status: draft
+- id: gq7.x08
+  concepts:
+  - gq.binomial-probability
+  - gq.independent-events
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Winning a best-of-three match
+  statement: A player wins each game against a rival with probability 0.6, independently. The match ends as soon as one of them wins 2 games. What is the probability that the player wins the match?
+  hints:
+  - 'List the ways to win: in 2 games, or in 3 games.'
+  - In 3 games, the last game must be a win.
+  steps:
+  - 'Safe method, step 1: win the first two: $0.6^2 = 0.36$.'
+  - 'Step 2: win in three: one win and one loss in the first two games, in either order, then a win: $2 \cdot 0.6 \cdot 0.4 \cdot 0.6 = 0.288$.'
+  - 'Step 3: $0.36 + 0.288 = 0.648$.'
+  result: $0.648$.
+  alternatives: 'Fast method: pretend all three games are always played; the player wins the match exactly when they win at least 2 of 3: $\binom32 0.6^2 0.4 + 0.6^3 = 0.432 + 0.216 = 0.648$. Check: the answer is above 0.6, as it should be for the stronger player in a longer match.'
+  status: draft
+- id: gq7.x09
+  concepts:
+  - gq.group-division
+  - gq.combinations
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Splitting into two groups
+  statement: Eight colleagues are split into two groups. (a) In how many ways if the groups have 4 people each and no names? (b) In how many ways if one group has 5 people and the other 3?
+  hints:
+  - Choosing one group fixes the other.
+  - With equal unnamed groups, every split is counted twice.
+  steps:
+  - 'Safe method, step 1 (a): choose the first group of 4: $\binom84 = 70$. The split {A} / {B} is also counted as {B} / {A}, so divide by $2!$: 35.'
+  - 'Step 2 (b): choose the group of 5: $\binom85 = 56$. The group sizes differ, so no split is counted twice.'
+  result: (a) 35. (b) 56.
+  alternatives: 'Fast method: divide by $k!$ only for groups of the same size that have no labels. Check (a) by fixing one person: choose the 3 colleagues who join that person, $\binom73 = 35$.'
+  status: draft
+- id: gq7.x10
+  concepts:
+  - gq.stars-and-bars
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Identical books with a minimum
+  statement: Ten identical books are given to 4 students so that each student gets at least 2. In how many ways can this be done?
+  hints:
+  - Hand out the minimum first.
+  - Then share the rest with no restriction.
+  steps:
+  - 'Safe method, step 1: give each student 2 books; $10 - 8 = 2$ books remain.'
+  - 'Step 2: share 2 identical books among 4 students with no minimum: $\binom{2 + 3}{3} = \binom53 = 10$.'
+  - 'Step 3: check by listing: both books to one student (4 ways) or to two different students ($\binom42 = 6$ ways): $4 + 6 = 10$.'
+  result: 10 ways.
+  alternatives: 'Fast method: subtract the minimums, then $\binom{n + k - 1}{k - 1}$ with what is left. Check: if the remainder is small, list the cases as in step 3.'
+  status: draft

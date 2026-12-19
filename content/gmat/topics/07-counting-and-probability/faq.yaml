@@ -1,0 +1,12 @@
+- q: How often do counting and probability appear on the GMAT?
+  a: Usually one or two Quant questions, sometimes a Data Sufficiency item in Data Insights. They tend to appear when you are already doing well, so they are worth the study time for a 705 target even though they are few.
+- q: Should I memorise the formulas or reason with slots?
+  a: Reason with slots and the order test, and use the formulas as shortcuts. Slots handle restrictions, repeats and mixed stages that no single formula covers; $\binom{n}{r}$ and $\dfrac{n!}{a!\,b!}$ save time once you know which situation you are in.
+- q: How do I know whether order matters?
+  a: Swap two of the chosen items. If the outcome changes (different roles, places, ranks or a different code), order matters. If it does not (same team, same hand, same pair), it does not. Slots that are already different, such as a letter then a digit, carry their own order.
+- q: When should I count the complement?
+  a: When the condition says at least one, not all, not next to each other, or at least two the same. The complement of each is one clean case (none, all, together, all different), so total minus that case is faster and safer.
+- q: Probability with or without replacement, how do I keep them apart?
+  a: Ask whether anything is taken away. Dice, coins, spinners and draws with replacement keep the same fractions; cards, balls and people drawn without replacement lower the counts each time. For a mixed result without replacement, count all orders or switch to combinations.
+- q: What should I do when the numbers are small but the method is unclear?
+  a: List the outcomes. Two dice have 36, four coin tosses have 16, five people in a row have 120 but a short pattern usually shows after a few. Listing also checks a formula answer when time allows.

@@ -1,0 +1,1066 @@
+- id: gq6.q01
+  concepts:
+  - gq.mean-sum-count
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The mean of six numbers is 14. One number is removed and the mean of the remaining five numbers is 12. What number was removed?
+  options:
+  - text: '2'
+    why: 'This is the drop in the mean, $14 - 12$. The removed value is the drop in the sum: $84 - 60$.'
+    misconception: gq.mean-sum-count#mean-difference-as-value
+  - text: '12'
+    why: This is the new mean. Removing a value equal to the new mean would not move the mean from 14 to 12.
+    misconception: gq.mean-sum-count#new-mean-as-value
+  - text: '14'
+    why: Removing a value equal to the old mean leaves the mean at 14, so the mean could not have fallen.
+    misconception: gq.mean-sum-count#new-mean-as-value
+  - text: '24'
+    why: 'Correct. The sum falls from $6 \times 14 = 84$ to $5 \times 12 = 60$, so the removed number is 24.'
+    correct: true
+  - text: '26'
+    why: This adds the two means. Means do not combine into a value; sums do.
+  why: 'Work on sums: $84 - 60 = 24$. Check: 24 is above the old mean, so removing it must lower the mean.'
+  status: draft
+- id: gq6.q02
+  concepts:
+  - gq.median
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the median of the list 17, 4, 23, 9, 12, 30, 8, 15?
+  options:
+  - text: '10.5'
+    why: This averages the 4th and 5th numbers as written, 9 and 12. The list must be sorted first.
+    misconception: gq.median#unsorted-median
+  - text: '12'
+    why: 12 is the lower of the two middle values of the sorted list. With eight values the median is the mean of both.
+    misconception: gq.median#one-middle-value
+  - text: '13.5'
+    why: 'Correct. Sorted: 4, 8, 9, 12, 15, 17, 23, 30. The two middle values are 12 and 15, and their mean is 13.5.'
+    correct: true
+  - text: '14.75'
+    why: This is the mean, $118 / 8$. The question asks for the median.
+    misconception: gq.mean-vs-median#mean-for-median
+  - text: '15'
+    why: 15 is the upper of the two middle values. With an even count, average the two.
+    misconception: gq.median#one-middle-value
+  why: Sort, then take the mean of the 4th and 5th values, $\frac{12 + 15}{2} = 13.5$.
+  status: draft
+- id: gq6.q03
+  concepts:
+  - gq.evenly-spaced-sets
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the mean of all the multiples of 6 from 18 to 96, inclusive?
+  options:
+  - text: '14'
+    why: 14 is the number of terms, $\frac{96 - 18}{6} + 1$, not their mean.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '48'
+    why: This averages 0 and 96. The set starts at 18, not at 0.
+    misconception: gq.evenly-spaced-sets#wrong-endpoints
+  - text: '57'
+    why: 'Correct. The set is evenly spaced, so its mean is the average of the first and last terms: $\frac{18 + 96}{2} = 57$.'
+    correct: true
+  - text: '78'
+    why: This is the range, $96 - 18$.
+    misconception: gq.range#endpoint-for-range
+  - text: '798'
+    why: This is the sum, $14 \times 57$. The question asks for the mean.
+    misconception: gq.answer-the-question#intermediate-value
+  why: In an evenly spaced set, mean $=$ median $= \frac{\text{first} + \text{last}}{2} = 57$. No need to count the terms.
+  status: draft
+- id: gq6.q04
+  concepts:
+  - gq.weighted-mean
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A class of 12 students has a mean test score of 70, and a class of 18 students has a mean score of 80 on the same test. What is the mean score of all 30 students?
+  options:
+  - text: '74'
+    why: 'This swaps the weights: $\frac{12 \times 80 + 18 \times 70}{30} = 74$. The larger class has the higher mean, so the answer must be above 75.'
+    misconception: gq.weighted-mean#weights-swapped
+  - text: '75'
+    why: This is the plain average of 70 and 80. It ignores that the second class is larger.
+    misconception: gq.weighted-mean#unweighted-mean
+  - text: '76'
+    why: 'Correct. $\frac{12 \times 70 + 18 \times 80}{30} = \frac{840 + 1{,}440}{30} = 76$.'
+    correct: true
+  - text: '80'
+    why: This is the larger class's mean alone. The smaller class pulls the combined mean below 80.
+  - text: '150'
+    why: This adds the two means. A mean of combined groups lies between the group means.
+    misconception: gq.weighted-mean#unweighted-mean
+  why: 'Weights 12 and 18, that is $2 : 3$. See-saw: the mean sits $\frac{2}{5}$ of the way from 80 to 70, at 76.'
+  status: draft
+- id: gq6.q05
+  concepts:
+  - gq.sd-transformations
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A data set has a standard deviation of 4. Each value in the set is multiplied by 3 and then increased by 5. What is the standard deviation of the new set?
+  options:
+  - text: '4'
+    why: Multiplying every value by 3 stretches every gap by 3, so the SD cannot stay at 4.
+    misconception: gq.sd-transformations#scale-ignored
+  - text: '9'
+    why: This adds the constant 5 to the SD and ignores the factor 3. Adding a constant does not change the SD.
+    misconception: gq.sd-transformations#shift-changes-sd
+  - text: '12'
+    why: 'Correct. Multiplying by 3 triples the SD; adding 5 moves every value together and changes nothing. $3 \times 4 = 12$.'
+    correct: true
+  - text: '17'
+    why: This is $3 \times 4 + 5$. The added 5 shifts the mean, not the spread.
+    misconception: gq.sd-transformations#shift-changes-sd
+  - text: '36'
+    why: 'This multiplies the SD by $3^2$. The variance scales by $k^2$; the SD scales by $|k|$.'
+    misconception: gq.sd-transformations#variance-factor
+  why: 'For $y = 3x + 5$, $\sigma_y = 3\sigma_x = 12$.'
+  status: draft
+- id: gq6.q06
+  concepts:
+  - gq.two-set-overlap
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In a group of 60 employees, 35 speak English, 28 speak French and 9 speak neither language. How many speak both?
+  options:
+  - text: '3'
+    why: 'This ignores the 9 who speak neither: $35 + 28 - 60$.'
+    misconception: gq.two-set-overlap#neither-forgotten
+  - text: '9'
+    why: 9 is the number who speak neither. It is a different region of the diagram.
+  - text: '12'
+    why: 'Correct. $60 = 35 + 28 - \text{both} + 9$, so both $= 12$.'
+    correct: true
+  - text: '16'
+    why: This is the number who speak only French, $28 - 12$.
+    misconception: gq.two-set-overlap#only-vs-total
+  - text: '23'
+    why: This is the number who speak only English, $35 - 12$.
+    misconception: gq.two-set-overlap#only-vs-total
+  why: '51 people speak at least one language. $35 + 28 = 63$ counts the overlap twice, so the overlap is $63 - 51 = 12$.'
+  status: draft
+- id: gq6.q07
+  concepts:
+  - gq.mean-vs-median
+  - gq.median
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: For the list 8, 5, 13, 3, 6, 5, 9, by how much does the mean exceed the median?
+  options:
+  - text: '0'
+    why: This assumes the mean and median of an odd-sized list coincide. Here the 13 pulls the mean above the median.
+    misconception: gq.mean-vs-median#mean-equals-median
+  - text: '1'
+    why: 'Correct. The sum is 49, so the mean is 7. Sorted: 3, 5, 5, 6, 8, 9, 13, so the median is 6. $7 - 6 = 1$.'
+    correct: true
+  - text: '2'
+    why: This subtracts the mode, 5, instead of the median.
+    misconception: gq.mode#mode-for-other-stat
+  - text: '3'
+    why: This is the range minus the mean, $10 - 7$.
+  - text: '4'
+    why: This takes the middle value of the unsorted list, 3, as the median.
+    misconception: gq.median#unsorted-median
+  why: Mean 7, median 6 after sorting, difference 1.
+  status: draft
+- id: gq6.q08
+  concepts:
+  - gq.mean-sum-count
+  - gq.median
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The mean of the three numbers $x$, $2x$ and 15 is 11. What is the median of the three numbers?
+  options:
+  - text: '6'
+    why: 6 is $x$, the smallest of the three numbers, not the median.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '11'
+    why: 11 is the mean. The three numbers are 6, 12 and 15, so the median is not the mean here.
+    misconception: gq.mean-vs-median#mean-for-median
+  - text: '12'
+    why: 'Correct. $x + 2x + 15 = 33$ gives $x = 6$. The numbers are 6, 12, 15 and the middle one is 12.'
+    correct: true
+  - text: '15'
+    why: 15 is the largest of the three numbers once $x = 6$.
+  - text: '18'
+    why: 18 is $3x$, the step before dividing by 3.
+    misconception: gq.answer-the-question#intermediate-value
+  why: 'Sum $= 3 \times 11 = 33$, so $3x = 18$ and $x = 6$. Sorted: 6, 12, 15.'
+  status: draft
+- id: gq6.q09
+  concepts:
+  - gq.frequency-tables
+  - gq.median
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'In a survey of 25 households, the number of cars per household was recorded.<br>0 cars: 4 households; 1 car: 9; 2 cars: 8; 3 cars: 4.<br>What is the median number of cars per household?'
+  options:
+  - text: '1'
+    why: 'Correct. The median is the 13th of 25 values. Positions 1 to 4 are 0 cars and positions 5 to 13 are 1 car, so the 13th value is 1.'
+    correct: true
+  - text: '1.48'
+    why: This is the mean, $\frac{0 + 9 + 16 + 12}{25} = \frac{37}{25}$. The question asks for the median.
+    misconception: gq.mean-vs-median#mean-for-median
+  - text: '1.5'
+    why: This is the middle of the four possible values 0, 1, 2, 3, ignoring how many households have each.
+    misconception: gq.frequency-tables#median-of-categories
+  - text: '6'
+    why: This is the median of the frequencies 4, 4, 8, 9. The median is a number of cars, not a number of households.
+    misconception: gq.frequency-tables#stats-of-frequencies
+  - text: '6.25'
+    why: This is the mean of the frequencies, $25 / 4$.
+    misconception: gq.frequency-tables#stats-of-frequencies
+  why: Walk the cumulative counts 4, 13, 21, 25. Position 13 is the last household with 1 car.
+  status: draft
+- id: gq6.q10
+  concepts:
+  - gq.double-set-matrix
+  - gq.weighted-mean
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: At a firm, 60% of the employees work in sales. Of the sales employees, 40% work remotely; of the other employees, 25% work remotely. What percent of all employees work remotely?
+  options:
+  - text: 24%
+    why: This counts only the remote sales employees, $0.6 \times 40\%$.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: 31%
+    why: 'This swaps the rates between the groups: $0.6 \times 25\% + 0.4 \times 40\%$.'
+    misconception: gq.weighted-mean#weights-swapped
+  - text: 32.5%
+    why: This is the plain average of 40% and 25%. Sales is the larger group.
+    misconception: gq.weighted-mean#unweighted-mean
+  - text: 34%
+    why: 'Correct. $0.6 \times 40\% + 0.4 \times 25\% = 24\% + 10\% = 34\%$.'
+    correct: true
+  - text: 65%
+    why: This adds the two rates. A share of everyone must lie between the two group shares.
+    misconception: gq.weighted-mean#unweighted-mean
+  why: 'Take 100 employees: 60 in sales, 24 of them remote; 40 others, 10 of them remote. 34 of 100.'
+  status: draft
+- id: gq6.q11
+  concepts:
+  - gq.range
+  kind: calc
+  level: easy
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Six test scores have a range of 25, and the highest score is 94. A seventh score of 61 is added. What is the range of the seven scores?
+  options:
+  - text: '8'
+    why: This is the gap between the new score and the old lowest score, $69 - 61$. It is how much the range grows, not the new range.
+  - text: '25'
+    why: The range changes, because 61 is below the old lowest score of 69.
+  - text: '33'
+    why: 'Correct. The old lowest score is $94 - 25 = 69$. Now the lowest is 61, so the range is $94 - 61 = 33$.'
+    correct: true
+  - text: '69'
+    why: 69 is the old lowest score, an endpoint rather than a range.
+    misconception: gq.range#endpoint-for-range
+  - text: '94'
+    why: 94 is the highest score, an endpoint rather than a range.
+    misconception: gq.range#endpoint-for-range
+  why: Range depends only on the extremes. The new minimum is 61, the maximum stays 94.
+  status: draft
+- id: gq6.q12
+  concepts:
+  - gq.change-in-mean
+  - gq.mean-sum-count
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The mean of eight numbers is 25. When a ninth number is added, the mean of the nine numbers is 27. What is the ninth number?
+  options:
+  - text: '27'
+    why: A value equal to the new mean cannot raise the mean of the other eight from 25 to 27.
+    misconception: gq.mean-sum-count#new-mean-as-value
+  - text: '41'
+    why: 'This lifts only the eight old values: $25 + 8 \times 2$. The new value must also lift itself, so multiply by 9.'
+    misconception: gq.change-in-mean#old-count
+  - text: '43'
+    why: 'Correct. $9 \times 27 - 8 \times 25 = 243 - 200 = 43$.'
+    correct: true
+  - text: '45'
+    why: 'This adds $9 \times 2$ to the new mean instead of the old one. Start from the mean before the addition: $25 + 18$.'
+  - text: '52'
+    why: This adds the two means. Means do not add; sums subtract.
+    misconception: gq.mean-sum-count#mean-difference-as-value
+  why: 'Fast: the new value is the old mean plus enough to raise nine values by 2: $25 + 18 = 43$.'
+  status: draft
+- id: gq6.q13
+  concepts:
+  - gq.evenly-spaced-sets
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: What is the sum of all the even integers from 24 to 86, inclusive?
+  options:
+  - text: '1,705'
+    why: 'This counts 31 terms, $\frac{86 - 24}{2}$, and forgets the first one.'
+    misconception: gq.evenly-spaced-sets#count-off-by-one
+  - text: '1,760'
+    why: 'Correct. Count $\frac{86 - 24}{2} + 1 = 32$, mean $\frac{24 + 86}{2} = 55$, sum $32 \times 55 = 1{,}760$.'
+    correct: true
+  - text: '1,815'
+    why: This uses 33 terms. There are 32 even integers from 24 to 86.
+    misconception: gq.evenly-spaced-sets#count-off-by-one
+  - text: '3,410'
+    why: This multiplies the mean by the difference $86 - 24 = 62$, as if every integer counted with a gap of 1 and the first were left out.
+    misconception: gq.evenly-spaced-sets#count-off-by-one
+  - text: '3,465'
+    why: This is the sum of all 63 integers from 24 to 86, odd ones included.
+  why: Sum $=$ count × mean $= 32 \times 55$.
+  status: draft
+- id: gq6.q14
+  concepts:
+  - gq.sd-comparison
+  - gq.standard-deviation
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Which of the following sets has the greatest standard deviation?
+  options:
+  - text: '$\{1000, 1001, 1002, 1003\}$'
+    why: Large values do not mean a large spread. The values sit within 1.5 of their mean, so the SD is small (variance 1.25).
+    misconception: gq.standard-deviation#size-not-spread
+  - text: '$\{0, 5, 5, 11\}$'
+    why: 'This set has the largest range, 11, but two values sit near the mean of 5.25. Its variance is about 15.2, below the 17 of $\{0, 2, 8, 10\}$.'
+    misconception: gq.standard-deviation#range-as-sd
+  - text: '$\{4, 4, 4, 4\}$'
+    why: All values are equal, so the SD is 0, the smallest possible.
+  - text: '$\{0, 2, 8, 10\}$'
+    why: 'Correct. The mean is 5 and every value is 3 or 5 away from it: variance $\frac{25 + 9 + 9 + 25}{4} = 17$, the largest of the five.'
+    correct: true
+  - text: '$\{1, 3, 5, 7\}$'
+    why: 'Deviations from the mean 4 are $\pm 1$ and $\pm 3$, variance 5. The set $\{0, 2, 8, 10\}$ has every value farther from its mean.'
+  why: 'Compare deviations from each set''s own mean, not the size or the range. $\{0, 2, 8, 10\}$ pushes all four values away from the centre.'
+  status: draft
+- id: gq6.q15
+  concepts:
+  - gq.three-set-overlap
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Of 100 students, 45 take art, 38 take music and 30 take drama. 12 take both art and music, 10 take both art and drama, and 8 take both music and drama; these counts include the 5 students who take all three. How many students take none of the three?
+  options:
+  - text: '7'
+    why: 'This adds the all-three group back twice: $113 - 30 + 10 = 93$ students in at least one.'
+    misconception: gq.three-set-overlap#triple-sign
+  - text: '12'
+    why: 'Correct. At least one subject: $45 + 38 + 30 - (12 + 10 + 8) + 5 = 88$. None: $100 - 88 = 12$.'
+    correct: true
+  - text: '17'
+    why: 'This forgets to add the all-three group back: $113 - 30 = 83$.'
+    misconception: gq.three-set-overlap#triple-not-added-back
+  - text: '22'
+    why: 'This subtracts the all-three group instead of adding it: $113 - 30 - 5 = 78$.'
+    misconception: gq.three-set-overlap#triple-sign
+  - text: '27'
+    why: 'This treats the pair counts as "exactly two" and uses that formula: $113 - 30 - 2 \times 5 = 73$. The pair counts include the centre.'
+    misconception: gq.exactly-two#pairs-as-exactly-two
+  why: 'Pairs that include the centre subtract it three times, so add it back once: union 88, none 12.'
+  status: draft
+- id: gq6.q16
+  concepts:
+  - gq.two-set-overlap
+  - gq.word-translation
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: At a reception of 120 guests, 70 drank tea and 65 drank coffee. The number of guests who drank both was twice the number who drank neither. How many guests drank neither?
+  options:
+  - text: '7.5'
+    why: 'This first drops "neither" from the formula ($70 + 65 - 120 = 15$ for both) and then halves it. Neither must be in the equation from the start.'
+    misconception: gq.two-set-overlap#neither-forgotten
+  - text: '15'
+    why: 'Correct. With neither $= n$ and both $= 2n$: $120 = 70 + 65 - 2n + n$, so $n = 15$.'
+    correct: true
+  - text: '30'
+    why: 30 is the number who drank both, $2n$.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '35'
+    why: This is the number who drank only coffee, $65 - 30$.
+    misconception: gq.two-set-overlap#only-vs-total
+  - text: '40'
+    why: This is the number who drank only tea, $70 - 30$.
+    misconception: gq.two-set-overlap#only-vs-total
+  why: 'Check: both 30, tea only 40, coffee only 35, neither 15. $30 + 40 + 35 + 15 = 120$.'
+  status: draft
+- id: gq6.q17
+  concepts:
+  - gq.two-set-overlap
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In a town, 70% of households own a car, 55% own a bicycle and 15% own neither. What percent of households own a car but not a bicycle?
+  options:
+  - text: 15%
+    why: 15% own neither, a different region.
+  - text: 25%
+    why: 'This is the overlap computed without the 15% who own neither: $70 + 55 - 100$.'
+    misconception: gq.two-set-overlap#neither-forgotten
+  - text: 30%
+    why: 'Correct. 85% own at least one, so both $= 70 + 55 - 85 = 40\%$, and car only $= 70 - 40 = 30\%$.'
+    correct: true
+  - text: 40%
+    why: 40% own both. The question excludes bicycle owners.
+    misconception: gq.two-set-overlap#only-vs-total
+  - text: 45%
+    why: 'This subtracts the overlap that ignores "neither" (25%) from 70%. With neither included the overlap is 40%.'
+    misconception: gq.two-set-overlap#neither-forgotten
+  why: 'Faster: car only $=$ at least one $-$ bicycle $= 85 - 55 = 30$.'
+  status: draft
+- id: gq6.q18
+  concepts:
+  - gq.change-in-mean
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The 11 players of a team have a mean weight of 74 kg. One player who weighs 82 kg is replaced by a new player, and the mean weight falls to 72.5 kg. How much does the new player weigh, in kg?
+  options:
+  - text: '64'
+    why: 'This multiplies the drop by 12, as if a player had been added: $82 - 12 \times 1.5$.'
+    misconception: gq.change-in-mean#old-count
+  - text: '65.5'
+    why: 'Correct. The sum falls by $11 \times 1.5 = 16.5$, so the new player weighs $82 - 16.5 = 65.5$.'
+    correct: true
+  - text: '67'
+    why: 'This multiplies the drop by 10. In a replacement the count stays 11: $82 - 11 \times 1.5$.'
+    misconception: gq.change-in-mean#old-count
+  - text: '72.5'
+    why: This is the new mean. A player at the new mean could not have pulled the mean down by 1.5.
+    misconception: gq.mean-sum-count#new-mean-as-value
+  - text: '80.5'
+    why: This subtracts only the 1.5 kg drop in the mean, not the drop in the sum.
+    misconception: gq.change-in-mean#change-not-scaled
+  why: 'Sums: $11 \times 74 = 814$ and $11 \times 72.5 = 797.5$. The difference, 16.5, is the weight gap between the two players.'
+  status: draft
+- id: gq6.q19
+  concepts:
+  - gq.double-set-matrix
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Of the 240 attendees at a conference, $\frac{3}{8}$ are attending for the first time. Of the first-time attendees, $\frac{1}{3}$ are students; of the other attendees, 20% are students. What fraction of the students are first-time attendees?
+  options:
+  - text: $\frac{1}{8}$
+    why: This is first-time students as a share of all attendees, $\frac{30}{240}$. The question asks for a share of the students.
+    misconception: gq.double-set-matrix#wrong-base
+  - text: $\frac{1}{4}$
+    why: This is the share of all attendees who are students, $\frac{60}{240}$.
+    misconception: gq.double-set-matrix#wrong-base
+  - text: $\frac{1}{3}$
+    why: This is the share of first-time attendees who are students. The question reverses it.
+    misconception: gq.double-set-matrix#wrong-base
+  - text: $\frac{3}{8}$
+    why: This is the share of all attendees who are first-timers. Students are not split in the same proportion.
+    misconception: gq.double-set-matrix#wrong-base
+  - text: $\frac{1}{2}$
+    why: 'Correct. First-timers: 90, of whom 30 are students. Others: 150, of whom 30 are students. 30 of the 60 students are first-timers.'
+    correct: true
+  why: Fill the matrix with counts, then divide within the student column.
+  status: draft
+- id: gq6.q20
+  concepts:
+  - gq.weighted-mean
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In a department, the engineers' mean salary is 47 thousand euros and the analysts' mean salary is 37 thousand euros. The mean salary of the whole department is 41 thousand euros. If there are 12 more analysts than engineers, how many people work in the department?
+  options:
+  - text: '12'
+    why: 12 is the difference between the two groups, which is one part of the ratio, not the total.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '24'
+    why: 24 is the number of engineers.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '36'
+    why: 36 is the number of analysts.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '60'
+    why: 'Correct. The overall mean is 6 from the engineers and 4 from the analysts, so engineers : analysts $= 4 : 6 = 2 : 3$. One part is 12, so the total is $5 \times 12 = 60$.'
+    correct: true
+  - text: '120'
+    why: 'This multiplies 12 by the sum of the distances, $6 + 4$. The distances give the ratio, and in lowest terms $2 : 3$ has parts of 12.'
+  why: 'Check: $\frac{24 \times 47 + 36 \times 37}{60} = \frac{1{,}128 + 1{,}332}{60} = 41$.'
+  status: draft
+- id: gq6.q21
+  concepts:
+  - gq.weighted-mean
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A course grade is 20% homework, 30% midterm and 50% final exam. A student scored 80 on homework and 60 on the midterm. What score on the final gives a course grade of exactly 75?
+  options:
+  - text: '41'
+    why: This is the 41 points the final must contribute, $75 - 16 - 18$. The score is that divided by the weight 0.5.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '75'
+    why: A final of 75 gives $16 + 18 + 37.5 = 71.5$. The final must make up for the weak midterm.
+  - text: '82'
+    why: 'Correct. $0.2 \times 80 + 0.3 \times 60 + 0.5 f = 75$ gives $34 + 0.5f = 75$, so $f = 82$.'
+    correct: true
+  - text: '85'
+    why: 'This treats the three scores as equally weighted: $3 \times 75 - 80 - 60$.'
+    misconception: gq.weighted-mean#unweighted-mean
+  - text: '90'
+    why: A final of 90 gives $16 + 18 + 45 = 79$, above the target.
+  why: Weighted grade $= \sum$ weight × score. The two known parts give 34 points; the final supplies 41 at weight 0.5.
+  status: draft
+- id: gq6.q22
+  concepts:
+  - gq.sd-comparison
+  - gq.sd-transformations
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Set $A$ is $\{14, 18, 22, 26, 30\}$ and set $B$ is $\{101, 102, 103, 104, 105\}$. The standard deviation of $A$ is how many times the standard deviation of $B$?
+  options:
+  - text: $\frac{1}{4}$
+    why: This is the ratio upside down. $A$ is the more spread out set.
+    misconception: gq.sd-comparison#ratio-inverted
+  - text: '1'
+    why: Both sets have five evenly spaced values, but the gaps differ (4 against 1). Same pattern, different scale.
+  - text: '2'
+    why: This takes the square root of the gap ratio, as if SDs scaled like the square root of the spacing. SDs scale linearly with the gaps.
+    misconception: gq.sd-comparison#ratio-inverted
+  - text: '4'
+    why: 'Correct. $A = 4 \times \{0, 1, 2, 3, 4\} + 14$ and $B = \{0, 1, 2, 3, 4\} + 101$. Shifts do not matter; the factor 4 multiplies the SD by 4.'
+    correct: true
+  - text: '16'
+    why: This is the ratio of the variances, $4^2$. The SDs differ by a factor of 4.
+    misconception: gq.sd-transformations#variance-factor
+  why: Strip the shift and the common gap. Both sets reduce to 0, 1, 2, 3, 4, with gaps 4 and 1.
+  status: draft
+- id: gq6.q23
+  concepts:
+  - gq.sd-adding-values
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A list of 9 numbers, not all equal, has mean 20 and standard deviation $s$. Two numbers, each equal to 20, are added to the list. Which of the following describes the standard deviation of the 11 numbers?
+  options:
+  - text: It equals 0.
+    why: The original numbers are not all equal, so some deviations are nonzero and the SD stays positive.
+  - text: It is less than $s$.
+    why: 'Correct. The mean stays 20, and the sum of squared deviations, $9s^2$, does not change. It is now averaged over 11 values, so the SD becomes $s\sqrt{\frac{9}{11}} < s$.'
+    correct: true
+  - text: It equals $s$.
+    why: Values at the mean add nothing to the squared deviations but add to the count, so the average squared deviation falls.
+    misconception: gq.sd-adding-values#adding-mean-keeps-sd
+  - text: It is greater than $s$.
+    why: Adding values that sit exactly at the mean cannot spread the data out.
+  - text: It cannot be determined from the information given.
+    why: 'It can: the new SD is exactly $s\sqrt{\frac{9}{11}}$, which is less than $s$ because $s > 0$.'
+  why: 'New variance $= \frac{9s^2 + 0 + 0}{11}$. The condition "not all equal" rules out $s = 0$, where the SD would stay 0.'
+  status: draft
+- id: gq6.q24
+  concepts:
+  - gq.mean-sum-count
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The mean of five numbers listed in a row is 12. The mean of the first three numbers is 10 and the mean of the last three numbers is 16. What is the third number?
+  options:
+  - text: '6'
+    why: This is the difference between the two partial means, $16 - 10$. Work with sums.
+    misconception: gq.mean-sum-count#mean-difference-as-value
+  - text: '12'
+    why: 12 is the mean of all five numbers. The third number is a specific value, not the mean.
+    misconception: gq.mean-sum-count#new-mean-as-value
+  - text: '13'
+    why: This averages the two partial means, 10 and 16.
+    misconception: gq.weighted-mean#unweighted-mean
+  - text: '18'
+    why: 'Correct. The first three sum to 30 and the last three to 48. Together they count the third number twice: $30 + 48 - 60 = 18$.'
+    correct: true
+  - text: '78'
+    why: This is $30 + 48$, which counts all five numbers plus the third one again. Subtract the total of 60.
+    misconception: gq.answer-the-question#intermediate-value
+  why: 'Example list: 6, 6, 18, 15, 15. First three 30, last three 48, all five 60.'
+  status: draft
+- id: gq6.q25
+  concepts:
+  - gq.overlap-bounds
+  kind: calc
+  level: medium
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In a class of 50 students, 32 like chess and 27 like go. What is the difference between the greatest possible and the least possible number of students who like both games?
+  options:
+  - text: '5'
+    why: This is $32 - 27$, the difference between the two groups, not between two overlaps.
+  - text: '9'
+    why: 9 is the least possible overlap, $32 + 27 - 50$. The question asks for the gap between the largest and the least.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: '18'
+    why: 'Correct. Greatest overlap: all 27 go players like chess. Least: $32 + 27 - 50 = 9$. Difference $27 - 9 = 18$.'
+    correct: true
+  - text: '27'
+    why: 27 is the greatest overlap alone. This assumes the least overlap is 0, but $32 + 27$ exceeds 50.
+    misconception: gq.overlap-bounds#min-overlap-zero
+  - text: '59'
+    why: This is $32 + 27$, the count of chess fans plus go fans, which double counts the overlap.
+  why: Overlap ranges from $\max(0, A + B - T) = 9$ to $\min(A, B) = 27$.
+  status: draft
+- id: gq6.q26
+  concepts:
+  - gq.mean-vs-median
+  - gq.median
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: The list 3, 6, 8, 11, $x$ has a mean equal to its median. What is the sum of all possible values of $x$?
+  options:
+  - text: '7'
+    why: 7 is the only solution when $x$ is the median. It misses the cases where $x$ is below 6 or above 8.
+    misconception: gq.mean-vs-median#missing-case
+  - text: '9'
+    why: 'This is $2 + 7$. It misses the case $x \ge 8$, where the median is 8 and $x = 12$.'
+    misconception: gq.mean-vs-median#missing-case
+  - text: '14'
+    why: 'This is $2 + 12$. It misses $x = 7$, where $x$ itself is the median.'
+    misconception: gq.mean-vs-median#missing-case
+  - text: '19'
+    why: 'This is $7 + 12$. It misses $x = 2$, where the median is 6.'
+    misconception: gq.mean-vs-median#missing-case
+  - text: '21'
+    why: 'Correct. The mean is $\frac{28 + x}{5}$. If $x \le 6$, the median is 6 and $x = 2$. If $6 \le x \le 8$, the median is $x$ and $x = 7$. If $x \ge 8$, the median is 8 and $x = 12$. $2 + 7 + 12 = 21$.'
+    correct: true
+  why: Split by the position of $x$ and keep each root that lies in its own range. All three do.
+  status: draft
+- id: gq6.q27
+  concepts:
+  - gq.exactly-two
+  - gq.three-set-overlap
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In a survey of 200 people, 90 read magazine A, 80 read magazine B and 70 read magazine C. 35 people read exactly two of the magazines and 10 read all three. How many read none of the three?
+  options:
+  - text: '5'
+    why: 'This subtracts the all-three group once instead of twice: $240 - 35 - 10 = 195$ readers.'
+    misconception: gq.exactly-two#triple-weight
+  - text: '15'
+    why: 'Correct. $A + B + C$ counts exactly-two readers twice and all-three readers three times. Readers $= 240 - 35 - 2 \times 10 = 185$, so 15 read none.'
+    correct: true
+  - text: '20'
+    why: 'This subtracts the exactly-two group twice and adds the all-three group: $240 - 70 + 10 = 180$. Each exactly-two reader is counted twice and needs one subtraction.'
+    misconception: gq.exactly-two#pairs-as-exactly-two
+  - text: '25'
+    why: 'This subtracts the all-three group three times: $240 - 35 - 30 = 175$.'
+    misconception: gq.exactly-two#triple-weight
+  - text: '30'
+    why: 'This subtracts the exactly-two group twice and ignores the all-three group: $240 - 70 = 170$.'
+    misconception: gq.exactly-two#pairs-as-exactly-two
+  why: '$A + B + C = E_1 + 2E_2 + 3E_3$, so $240 = E_1 + 70 + 30$, $E_1 = 140$. Readers $140 + 35 + 10 = 185$.'
+  status: draft
+- id: gq6.q28
+  concepts:
+  - gq.extreme-value-construction
+  - gq.range
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Five different positive integers have a mean of 12 and a median of 13. What is the greatest possible range of the five integers?
+  options:
+  - text: '27'
+    why: 'A larger range is possible: 1, 2, 13, 14, 30 meets every condition and has range 29.'
+    misconception: gq.extreme-value-construction#others-not-minimised
+  - text: '29'
+    why: 'Correct. The sum is 60. Make the others as small as allowed: 1, 2 below the median and 14 just above it. The largest is $60 - 1 - 2 - 13 - 14 = 30$, and the range is $30 - 1 = 29$.'
+    correct: true
+  - text: '30'
+    why: 30 is the largest value, not the range. Subtract the smallest, 1.
+    misconception: gq.range#endpoint-for-range
+  - text: '31'
+    why: 'This repeats values (1, 1, 13, 13, 32). The integers must be different.'
+    misconception: gq.extreme-value-construction#distinct-ignored
+  - text: '32'
+    why: 32 is the largest value when repeats are allowed, and it is neither a range nor allowed.
+    misconception: gq.extreme-value-construction#distinct-ignored
+  why: Fix the sum at 60, push the two smallest to 1 and 2 and the fourth to 14, then give the rest to the largest.
+  status: draft
+- id: gq6.q29
+  concepts:
+  - gq.sd-adding-values
+  - gq.variance
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A set of 6 numbers has mean 10 and standard deviation 2. The numbers 4 and 16 are added to the set. What is the standard deviation of the 8 numbers?
+  options:
+  - text: '2'
+    why: The new values are 6 away from the mean, three SDs out, so they must raise the SD.
+    misconception: gq.sd-adding-values#adding-mean-keeps-sd
+  - text: '3'
+    why: 'This averages the SDs as if they were means: $\frac{6 \times 2 + 2 \times 6}{8} = 3$. Combine squared deviations instead.'
+    misconception: gq.sd-adding-values#sd-averaged
+  - text: $2\sqrt{3}$
+    why: 'Correct. The mean stays 10. Squared deviations: $6 \times 2^2 = 24$ plus $36 + 36$, total 96. Variance $\frac{96}{8} = 12$, SD $2\sqrt{3}$.'
+    correct: true
+  - text: '4'
+    why: 'This divides 96 by the old count, 6, giving variance 16. There are 8 numbers now.'
+    misconception: gq.change-in-mean#old-count
+  - text: '6'
+    why: 6 is the SD of the two new numbers alone. The six original numbers sit much closer to the mean.
+  why: 'Sum of squared deviations is additive when the mean does not move: $24 + 72 = 96$ over 8 values.'
+  status: draft
+- id: gq6.q30
+  concepts:
+  - gq.exactly-two
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Each of the 120 employees of a company enrolled in at least one of three training courses, X, Y and Z. 60 enrolled in X, 50 in Y and 45 in Z, and 8 enrolled in all three. How many employees enrolled in exactly two of the courses?
+  options:
+  - text: '11'
+    why: 'This subtracts the all-three group three times from the 35 extra enrolments: $35 - 24$.'
+    misconception: gq.exactly-two#triple-weight
+  - text: '19'
+    why: 'Correct. $155 = E_1 + 2E_2 + 3E_3$ and $120 = E_1 + E_2 + E_3$. Subtracting, $35 = E_2 + 2E_3 = E_2 + 16$, so $E_2 = 19$.'
+    correct: true
+  - text: '27'
+    why: 'This subtracts the all-three group only once: $35 - 8$. Each all-three employee has two extra enrolments.'
+    misconception: gq.exactly-two#triple-weight
+  - text: '35'
+    why: '35 is the number of extra enrolments, $155 - 120$. It includes two for each of the 8 all-three employees.'
+    misconception: gq.exactly-two#pairs-as-exactly-two
+  - text: '93'
+    why: 93 is the number enrolled in exactly one course, $120 - 19 - 8$.
+    misconception: gq.answer-the-question#intermediate-value
+  why: 'Extra enrolments beyond one per person: one for each exactly-two employee, two for each all-three employee.'
+  status: draft
+- id: gq6.q31
+  concepts:
+  - gq.sd-adding-values
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Two numbers, $12 - d$ and $12 + d$ with $d > 0$, are added to the set $\{4, 8, 12, 16, 20\}$. The standard deviation of the new set equals the standard deviation of the original set. What is $d$?
+  options:
+  - text: '4'
+    why: 'Values 8 and 16 sit inside one SD of the mean ($\sqrt{32} \approx 5.7$), so adding them lowers the SD.'
+  - text: $4\sqrt{2}$
+    why: 'Correct. The original variance is $\frac{64 + 16 + 0 + 16 + 64}{5} = 32$. The mean stays 12, so $\frac{160 + 2d^2}{7} = 32$, giving $d^2 = 32$. Values exactly one SD from the mean keep the SD.'
+    correct: true
+  - text: '8'
+    why: 'Values 4 and 20 are farther than one SD from the mean: the new variance would be $\frac{160 + 128}{7} \approx 41.1$.'
+  - text: '16'
+    why: 16 is the range of the set. Values at $12 \pm 16$ would raise the SD sharply.
+  - text: '32'
+    why: 32 is the variance, $d^2$. Take the square root.
+    misconception: gq.variance#variance-for-sd
+  why: A symmetric pair keeps the mean; it keeps the SD only if each value lies exactly one SD away.
+  status: draft
+- id: gq6.q32
+  concepts:
+  - gq.change-in-mean
+  - gq.mean-sum-count
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A list of numbers has mean 18. When the number 32 is added, the mean rises to 20. Which number must then be removed from the new list so that the mean of the remaining numbers is 18.5?
+  options:
+  - text: '20'
+    why: 20 is the mean of the new list. Removing a value equal to the mean leaves the mean at 20.
+    misconception: gq.mean-sum-count#new-mean-as-value
+  - text: '24'
+    why: 'This finds $n$ from $18n + 32 = 20n$, forgetting that the count rose to $n + 1$. That gives $n = 16$, a sum of 320, and $320 - 16 \times 18.5 = 24$.'
+    misconception: gq.change-in-mean#old-count
+  - text: '29'
+    why: 'Correct. $18n + 32 = 20(n + 1)$ gives $n = 6$. The 7 numbers sum to 140; removing $x$ leaves $140 - x = 6 \times 18.5 = 111$, so $x = 29$.'
+    correct: true
+  - text: '32'
+    why: Removing the 32 just added returns the mean to 18, not 18.5.
+  - text: '38'
+    why: Removing 38 leaves $\frac{102}{6} = 17$, below 18.5.
+  why: 'The added 32 is 14 above the old mean and lifts $n + 1$ values by 2, so $n + 1 = 7$. Then work on sums.'
+  status: draft
+- id: gq6.q33
+  concepts:
+  - gq.extreme-value-construction
+  - gq.mode
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A list of 7 positive integers has a mean of 10, and 4 is its only mode. What is the greatest possible median of the list?
+  options:
+  - text: '12'
+    why: 'A larger median is possible: 4, 4, 4, 14, 14, 15, 15 has mean 10, only mode 4 and median 14.'
+    misconception: gq.extreme-value-construction#others-not-minimised
+  - text: '13'
+    why: 'This uses two 4s and forces every other value to be different, for example 1, 4, 4, 13, 14, 15, 19. With three 4s, other values may appear twice, which frees room for a median of 14.'
+    misconception: gq.extreme-value-construction#distinct-ignored
+  - text: '14'
+    why: 'Correct. The sum is 70. Three 4s in the lower half let the four upper values repeat in pairs: $4, 4, 4, m, m, m + 1, m + 1$ gives $14 + 4m = 70$, $m = 14$. A median of 15 fails: with three 4s the smallest list is 4, 4, 4, 15, 15, 16, 16 (sum 74), and with two 4s it is 1, 4, 4, 15, 16, 17, 18 (sum 75). Both exceed 70.'
+    correct: true
+  - text: '15'
+    why: 'This sets the four upper values equal (1, 4, 4, 15, 15, 15, 16). Then 15 appears more often than 4, so 4 is not the only mode.'
+    misconception: gq.mode#mode-not-unique
+  - text: '16'
+    why: 'This ignores the mode: 1, 1, 1, 16, 17, 17, 17 has median 16 but no 4 at all.'
+    misconception: gq.mode#mode-not-unique
+  why: The lower three values are the cheapest place for the 4s. Three of them allow the upper values to come in pairs, which lowers their minimum total.
+  status: draft
+- id: gq6.q34
+  concepts:
+  - gq.overlap-bounds
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Each of 100 runners entered three races. 80 runners finished the first race, 75 finished the second and 70 finished the third. What is the least possible number of runners who finished all three races?
+  options:
+  - text: '0'
+    why: 'Not possible. There are only $20 + 25 + 30 = 75$ missed finishes, so at most 75 runners can miss a race.'
+    misconception: gq.overlap-bounds#min-overlap-zero
+  - text: '25'
+    why: 'Correct. Each runner who did not finish all three missed at least one race, and only 75 misses exist. So at least $100 - 75 = 25$ finished all three, and giving each miss to a different runner reaches 25.'
+    correct: true
+  - text: '45'
+    why: 'This is the least overlap of the two smaller groups, $75 + 70 - 100$. It ignores the first race.'
+    misconception: gq.overlap-bounds#two-set-bound-for-three
+  - text: '55'
+    why: 'This is the least overlap of the two larger groups, $80 + 75 - 100$.'
+    misconception: gq.overlap-bounds#two-set-bound-for-three
+  - text: '70'
+    why: 70 is the greatest possible number, reached when every finisher of the third race also finished the other two.
+  why: 'Least all-three $= A + B + C - 2T = 225 - 200 = 25$.'
+  status: draft
+- id: gq6.q35
+  concepts:
+  - gq.variance
+  - gq.sd-adding-values
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: Group P has 4 values with mean 10 and standard deviation 3. Group Q has 4 values with mean 16 and standard deviation 3. What is the standard deviation of the 8 values together?
+  options:
+  - text: '3'
+    why: 'This averages the two SDs. The groups sit apart (means 10 and 16), which adds spread.'
+    misconception: gq.sd-adding-values#sd-averaged
+  - text: $3\sqrt{2}$
+    why: 'Correct. The combined mean is 13. Each group''s squared deviations from 13 are $4 \times 9 + 4 \times 3^2 = 72$. Total 144 over 8 values: variance 18, SD $3\sqrt{2}$.'
+    correct: true
+  - text: '6'
+    why: 6 is the gap between the two means, or the sum of the two SDs. Neither is the combined SD.
+    misconception: gq.sd-adding-values#sd-averaged
+  - text: '9'
+    why: 9 is the variance within each group. The combined variance adds the spread between the groups, and the SD is a square root.
+    misconception: gq.variance#variance-for-sd
+  - text: '18'
+    why: 18 is the combined variance. Take the square root.
+    misconception: gq.variance#variance-for-sd
+  why: 'Combined variance $=$ mean within-group variance (9) $+$ variance of the group means about 13 ($3^2 = 9$).'
+  status: draft
+- id: gq6.q36
+  concepts:
+  - gq.double-set-matrix
+  - gq.weighted-mean
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: In a sports club, 60% of the members are women. 45% of the women and 30% of the men play tennis. What fraction of the club's tennis players are women?
+  options:
+  - text: $\frac{27}{100}$
+    why: This is the share of all members who are women playing tennis, $0.6 \times 0.45$.
+    misconception: gq.double-set-matrix#wrong-base
+  - text: $\frac{39}{100}$
+    why: This is the share of all members who play tennis, $0.27 + 0.12$.
+    misconception: gq.answer-the-question#intermediate-value
+  - text: $\frac{9}{20}$
+    why: This is the share of women who play tennis, 45%. The question asks the reverse.
+    misconception: gq.double-set-matrix#wrong-base
+  - text: $\frac{3}{5}$
+    why: 'This is the share of women in the club, or $\frac{45}{45 + 30}$, which ignores the group sizes. Women play more, so their share of the players is above 60%.'
+    misconception: gq.weighted-mean#unweighted-mean
+  - text: $\frac{9}{13}$
+    why: 'Correct. Per 100 members: 27 women and 12 men play tennis. Women are $\frac{27}{39} = \frac{9}{13}$ of the players.'
+    correct: true
+  why: Build counts per 100 members, then divide inside the tennis column.
+  status: draft
+- id: gq6.q37
+  concepts:
+  - gq.sd-transformations
+  - gq.sd-adding-values
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: 'The set $\{a, b, c, d, e\}$ has mean $m$ and standard deviation $s > 0$. Which of the following sets must have standard deviation $s$?<br>I. $\{a + 3, b + 3, c + 3, d + 3, e + 3\}$<br>II. $\{-a, -b, -c, -d, -e\}$<br>III. $\{a, b, c, d, e, m\}$'
+  options:
+  - text: I only
+    why: II also keeps the SD. Negation reflects every value about 0; the deviations change sign and keep their size.
+    misconception: gq.sd-transformations#sign-flip
+  - text: II only
+    why: I also keeps the SD. Adding 3 to every value shifts the set without changing any gap.
+    misconception: gq.sd-transformations#shift-changes-sd
+  - text: I and II only
+    why: 'Correct. A shift keeps the SD and multiplying by $-1$ multiplies it by $|-1| = 1$. Adding the mean as a sixth value keeps the squared deviations but raises the count, so III has SD $s\sqrt{\frac{5}{6}} < s$.'
+    correct: true
+  - text: I and III only
+    why: 'III fails: a value at the mean lowers the SD because $s > 0$. II, which this leaves out, keeps it.'
+    misconception: gq.sd-adding-values#adding-mean-keeps-sd
+  - text: I, II and III
+    why: 'III fails: the sixth value adds 0 to the squared deviations and 1 to the count, so the SD falls.'
+    misconception: gq.sd-adding-values#adding-mean-keeps-sd
+  why: 'SD of $ax + b$ is $|a|s$. Adding the mean gives variance $\frac{5s^2}{6}$.'
+  status: draft
+- id: gq6.q38
+  concepts:
+  - gq.median
+  - gq.extreme-value-construction
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: List A has 9 numbers with median 20, and list B has 11 numbers with median 30. The two lists are combined into one list of 20 numbers. Which of the following CANNOT be the median of the combined list?
+  options:
+  - text: '20'
+    why: 'Possible. If the upper four numbers of A are all 20 and the lower five of B are below 20, the 10th and 11th values are both 20.'
+  - text: '24'
+    why: 'Possible. For example, A has five numbers at most 20 and four numbers equal to 28, and B has five numbers below 20: the 10th value is 20 and the 11th is 28, mean 24.'
+  - text: '27.5'
+    why: 'Possible. For example, A is four 10s, 20 and four 25s, and B is 25, six 30s and four 40s: ten values are at most 25, so the 10th and 11th values are 25 and 30, mean 27.5.'
+  - text: '30'
+    why: 'Possible. Make every number of A at most 20 except four numbers of 30, and B''s lower half equal to 30: the 10th and 11th values are both 30.'
+  - text: '32'
+    why: 'Correct. At least 5 numbers of A and 6 of B are at most 30, so at least 11 values are at most 30. The 10th and 11th values are therefore both at most 30, and so is the median.'
+    correct: true
+  why: 'Count values on each side: at least 11 values are at least 20 and at least 11 are at most 30, so the 10th and 11th values, and the median, lie between 20 and 30.'
+  status: draft
+- id: gq6.q39
+  concepts:
+  - gq.sd-adding-values
+  - gq.variance
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A list of 10 numbers has mean 40 and standard deviation 6. The numbers 40 and 52 are added to the list. What is the standard deviation of the 12 numbers?
+  options:
+  - text: '5'
+    why: The 52 lies 12 from the mean, two SDs out, and outweighs the 40 at the mean. The SD rises above 6.
+    misconception: gq.sd-adding-values#adding-mean-keeps-sd
+  - text: '6'
+    why: 'The SD changes: about the new mean 41 the squared deviations grow from 360 to 492 while the count grows only from 10 to 12, so the variance rises from 36 to 41.'
+  - text: $\sqrt{41}$
+    why: 'Correct. The new mean is $\frac{400 + 92}{12} = 41$. Squared deviations from 41: the old ten give $360 + 10 \times 1^2 = 370$, the new values give $1 + 121$. Total 492, variance 41.'
+    correct: true
+  - text: $\sqrt{42}$
+    why: 'This keeps measuring from the old mean 40: $\frac{360 + 0 + 144}{12} = 42$. The added numbers moved the mean to 41.'
+    misconception: gq.sd-adding-values#old-mean-kept
+  - text: '7'
+    why: An SD of 7 would need squared deviations of $12 \times 49 = 588$. The total is 492.
+  why: 'When the mean shifts by $h$, the old squared deviations grow by $nh^2$. Here $h = 1$ and $n = 10$.'
+  status: draft
+- id: gq6.q40
+  concepts:
+  - gq.z-score
+  - gq.sd-transformations
+  kind: calc
+  level: hard
+  source:
+    type: gen
+    note: Original question written for this subject
+  q: A data set has mean 50 and standard deviation 8. Every value $x$ is replaced by $100 - \frac{x}{2}$. In the new set, where does the value that came from 62 lie?
+  options:
+  - text: 6 below the new mean
+    why: 'The distance is 6 in the data''s units: $69$ against a new mean of $75$. In standard deviations it is $\frac{6}{4} = 1.5$.'
+    misconception: gq.z-score#raw-distance
+  - text: 3 standard deviations below the new mean
+    why: This divides 6 by 2, as if the SD had been multiplied by $\frac{1}{4}$ (the variance factor). The SD is halved, to 4.
+    misconception: gq.sd-transformations#variance-factor
+  - text: 1.5 standard deviations below the new mean
+    why: 'Correct. 62 becomes $100 - 31 = 69$. The new mean is $100 - 25 = 75$ and the new SD is $\frac{8}{2} = 4$. $\frac{69 - 75}{4} = -1.5$.'
+    correct: true
+  - text: 0.75 standard deviations below the new mean
+    why: This divides the new distance, 6, by the old SD, 8. Use the SD of the new set, 4.
+    misconception: gq.z-score#old-sd-unit
+  - text: 1.5 standard deviations above the new mean
+    why: The size is right but the sign is wrong. The factor $-\frac{1}{2}$ reverses the order, so a value above the old mean ends below the new one.
+    misconception: gq.sd-transformations#sign-flip
+  why: 'Under $y = ax + b$ the distance in SDs keeps its size, $\frac{62 - 50}{8} = 1.5$, and flips sign because $a < 0$.'
+  status: draft

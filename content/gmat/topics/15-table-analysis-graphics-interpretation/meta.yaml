@@ -1,0 +1,39 @@
+# Topic metadata the study-icai Topic schema cannot hold yet (see docs/GMAT-STUDY.md, Engine changes needed).
+# Not read by the current validator. Lesson titles and links copied from gmat/gmat-ninja-course.md.
+id: gd2
+section: di
+status: planned
+study_hours: 6
+objectives:
+- Sort tables by the right column and read the question's condition before sorting.
+- Compute medians, percent changes, ratios and correlations from tables and graphs.
+- Read axes, scales, legends and units of unusual graphs (bubble, scatter, stacked, dual axis).
+- Decide when to estimate and when to use the calculator.
+question_types:
+- 'Table Analysis: three true/false or yes/no statements'
+- 'Graphics Interpretation: two drop-down blanks'
+traps:
+- Reading the wrong row or unit
+- Percent versus percentage points
+- Truncated or log axes
+- Over-computing when an estimate decides
+gmat_ninja:
+- series: DI 1
+  title: Graphical Interpretation -- Just Read the Bleeping Graph
+  duration: '42:17'
+  url: https://www.youtube.com/watch?v=hM4nVtaNcc0
+- series: DI 2
+  title: Graphical Interpretation -- Fun with Unusual Graphs
+  duration: '47:51'
+  url: https://www.youtube.com/watch?v=tE0_JvDsRqc
+- series: DI 3
+  title: Key Quant Skills for Graphical Interpretation
+  duration: '49:07'
+  url: https://www.youtube.com/watch?v=RvM2-IpYJK4
+- series: DI 4
+  title: Table Analysis -- This is Pretty Much Excel
+  duration: '27:00'
+  url: https://www.youtube.com/watch?v=4T4fCHrWX6U
+- series: Companion
+  title: 'Data Insights: When Should I Estimate?'
+  url: https://www.youtube.com/watch?v=752VzcsUeu8

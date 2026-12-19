@@ -1,0 +1,7 @@
+- { id: gmat-diag, track: gmat, title: Diagnostic mock, when: 2026-12-20, status: now }
+- { id: gmat-exam, track: gmat, title: GMAT exam, when: 2027-05, status: later }
+- { id: gmat-retake, track: gmat, title: Retake exam, when: 2027-07, status: later, optional: true }
+- { id: life-grad, track: life, title: Graduate, when: 2027-05, status: later }
+- { id: life-work, track: life, title: Start work, when: 2027-09, status: later }
+- { id: mba-r1, track: mba, title: Round 1 applications, when: 2028-09, status: later }
+- { id: life-mba, track: life, title: MBA starts, when: 2029, status: later }

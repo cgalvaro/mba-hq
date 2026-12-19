@@ -1,0 +1,957 @@
+- id: gq2.q01
+  concepts:
+  - gq.fdp-conversions
+  kind: calc
+  level: easy
+  source: &id001
+    type: gen
+    note: Original question written for this subject
+  q: What is $\dfrac{3}{8}$ expressed as a percent?
+  options:
+  - text: 0.375%
+    why: That is the decimal 0.375 with a percent sign attached. A decimal becomes a percent by moving the point two places right.
+    misconception: gq.fdp-conversions#percent-decimal-shift
+  - text: 3.75%
+    why: The point moved one place instead of two. $3.75\% = 0.0375$.
+    misconception: gq.fdp-conversions#percent-decimal-shift
+  - text: 30%
+    why: That reads $\frac38$ as if it were $\frac{3}{10}$.
+  - text: 37.5%
+    why: Correct. $\frac18 = 12.5\%$, so $\frac38 = 3 \times 12.5\% = 37.5\%$.
+    correct: true
+  - text: 62.5%
+    why: That is $\frac58$, the complement of the fraction asked for.
+  why: $\frac18 = 0.125 = 12.5\%$, and three eighths are $37.5\%$.
+  status: draft
+- id: gq2.q02
+  concepts:
+  - gq.percent-of
+  kind: calc
+  level: easy
+  source: *id001
+  q: What is 40% of 25% of 360?
+  options:
+  - text: '36'
+    why: Correct. $0.4 \times 0.25 = 0.1$, and $0.1 \times 360 = 36$.
+    correct: true
+  - text: '54'
+    why: That is 15% of 360, from subtracting the percents. A percent of a percent multiplies.
+    misconception: gq.percent-of#add-not-multiply
+  - text: '90'
+    why: That is 25% of 360. The 40% step is missing.
+  - text: '144'
+    why: That is 40% of 360. The 25% step is missing.
+  - text: '234'
+    why: That is 65% of 360, from adding the percents. A percent of a percent multiplies.
+    misconception: gq.percent-of#add-not-multiply
+  why: 'Multiply the multipliers: $0.4 \times 0.25 \times 360 = 0.1 \times 360 = 36$.'
+  status: draft
+- id: gq2.q03
+  concepts:
+  - gq.percent-change
+  kind: calc
+  level: easy
+  source: *id001
+  q: The price of a ticket rises from \$80 to \$92. By what percent did the price increase?
+  options:
+  - text: 12%
+    why: 12 is the change in dollars, not the percent change.
+    misconception: gq.percent-change#absolute-for-percent
+  - text: about 13%
+    why: That divides the change by the new price, $12/92$. The base of a percent change is the original value.
+    misconception: gq.percent-change#new-value-base
+  - text: 15%
+    why: 'Correct. The change is \$12 on a base of \$80: $12/80 = 0.15$.'
+    correct: true
+  - text: about 87%
+    why: That is $80/92$, the old price as a share of the new one.
+  - text: 115%
+    why: That is the new price as a percent of the old one. The increase is $115\% - 100\% = 15\%$.
+    misconception: gq.percent-change#ratio-for-change
+  why: 'Percent change is change over original: $12/80 = 15\%$.'
+  status: draft
+- id: gq2.q04
+  concepts:
+  - gq.ratio-basics
+  kind: calc
+  level: easy
+  source: *id001
+  q: A bag holds only red and blue marbles, in the ratio 3 to 5. There are 48 marbles in total. How many are red?
+  options:
+  - text: '16'
+    why: That divides 48 by 3. The total splits into $3 + 5 = 8$ parts, not 3.
+  - text: '18'
+    why: 'Correct. 8 parts of 6 marbles each, and red has 3 parts: 18.'
+    correct: true
+  - text: '24'
+    why: Half of 48 assumes equal shares. The ratio is 3 to 5.
+  - text: '28.8'
+    why: That is $\frac35 \times 48$, reading 3 to 5 as red to total. 5 is blue's share, and a count of marbles cannot be a decimal.
+    misconception: gq.ratio-basics#part-to-part-as-whole
+  - text: '30'
+    why: 30 is the number of blue marbles.
+    misconception: gq.ratio-basics#wrong-part
+  why: 'Red is $\frac{3}{3+5} = \frac38$ of the total: $\frac38 \times 48 = 18$.'
+  status: draft
+- id: gq2.q05
+  concepts:
+  - gq.comparing-fractions
+  kind: calc
+  level: easy
+  source: *id001
+  q: Which of the following is the greatest?
+  options:
+  - text: $\dfrac{5}{7}$
+    why: $\frac57 \approx 0.714$. Its complement $\frac27 \approx 0.286$ is larger than $\frac{3}{11} \approx 0.273$.
+  - text: $\dfrac{7}{10}$
+    why: Exactly 0.7, below $\frac{8}{11} \approx 0.727$.
+  - text: $\dfrac{8}{11}$
+    why: Correct. Its complement $\frac{3}{11} \approx 0.273$ is the smallest of the five complements, so the fraction is the greatest.
+    correct: true
+  - text: $\dfrac{13}{18}$
+    why: '$\frac{13}{18} \approx 0.722$, close but below: $13 \times 11 = 143 < 144 = 8 \times 18$.'
+  - text: $\dfrac{9}{13}$
+    why: $\frac{9}{13} \approx 0.692$, the smallest of the five. Larger terms do not make a larger fraction.
+    misconception: gq.comparing-fractions#bigger-terms-bigger-fraction
+  why: 'All five are just below 1, so compare what each is missing: $\frac27, \frac{3}{10}, \frac{3}{11}, \frac{5}{18}, \frac{4}{13}$. The smallest gap, $\frac{3}{11}$, belongs to the greatest fraction, $\frac{8}{11}$.'
+  status: draft
+- id: gq2.q06
+  concepts:
+  - gq.percentage-points
+  - gq.percent-change
+  kind: calc
+  level: easy
+  source: *id001
+  q: A savings rate rises from 4% to 5%. By what percent did the rate increase?
+  options:
+  - text: 1%
+    why: The rate rose by 1 percentage point. The question asks for the percent change.
+    misconception: gq.percentage-points#points-vs-percent
+  - text: 5%
+    why: 5% is the new rate, not the change.
+  - text: 20%
+    why: That divides the 1-point change by the new rate. The base is the old rate, 4.
+    misconception: gq.percent-change#new-value-base
+  - text: 25%
+    why: Correct. $(5 - 4)/4 = 25\%$.
+    correct: true
+  - text: 125%
+    why: That is the new rate as a percent of the old one.
+    misconception: gq.percent-change#ratio-for-change
+  why: A change of 1 percentage point on a base of 4 is a 25% increase.
+  status: draft
+- id: gq2.q07
+  concepts:
+  - gq.fraction-of-remainder
+  kind: calc
+  level: easy
+  source: *id001
+  q: Maya spends $\frac{1}{3}$ of her monthly income on rent and $\frac{1}{4}$ of what is left on food. What fraction of her income is left after rent and food?
+  options:
+  - text: $\dfrac{1}{6}$
+    why: That is the share spent on food, $\frac14 \times \frac23$. The question asks what is left.
+    misconception: gq.fraction-of-remainder#answer-wrong-quantity
+  - text: $\dfrac{5}{12}$
+    why: That is $1 - \frac13 - \frac14$, taking a quarter of the whole income. Food takes a quarter of what is left after rent.
+    misconception: gq.fraction-of-remainder#fraction-of-whole
+  - text: $\dfrac{1}{2}$
+    why: Correct. After rent $\frac23$ is left. Food takes a quarter of that, leaving $\frac34 \times \frac23 = \frac12$.
+    correct: true
+  - text: $\dfrac{7}{12}$
+    why: 'That is $\frac13 + \frac14$: money spent, not money left, and with both fractions taken of the whole income.'
+    misconception: gq.fraction-of-remainder#fraction-of-whole
+  - text: $\dfrac{2}{3}$
+    why: That is what is left after rent only.
+  why: 'Multiply what each step leaves: $\frac23 \times \frac34 = \frac12$.'
+  status: draft
+- id: gq2.q08
+  concepts:
+  - gq.reverse-percent
+  kind: calc
+  level: easy
+  source: *id001
+  q: After a 20% discount, a jacket costs \$96. What was the price before the discount?
+  options:
+  - text: \$76.80
+    why: That takes another 20% off the sale price.
+  - text: \$115.20
+    why: That adds 20% of \$96. The 20% was taken off the original price, not the sale price.
+    misconception: gq.reverse-percent#apply-percent-to-final
+  - text: \$116
+    why: That adds \$20, as if the discount were 20 dollars.
+  - text: \$120
+    why: Correct. $0.8P = 96$, so $P = 96/0.8 = 120$.
+    correct: true
+  - text: \$480
+    why: That divides by 0.2, the discount rate. The sale price is 80% of the original.
+  why: 'The sale price is 80% of the original: $96 / 0.8 = 120$.'
+  status: draft
+- id: gq2.q09
+  concepts:
+  - gq.decimal-place-value
+  kind: calc
+  level: easy
+  source: *id001
+  q: What is $\dfrac{0.003 \times 0.02}{0.0006}$?
+  options:
+  - text: '0.001'
+    why: Two powers of ten too small. Write each number as a digit times a power of ten and the error disappears.
+    misconception: gq.decimal-place-value#decimal-point-count
+  - text: '0.01'
+    why: One power of ten too small. $0.00006 / 0.0006$ moves the point one place, giving 0.1.
+    misconception: gq.decimal-place-value#decimal-point-count
+  - text: '0.1'
+    why: Correct. The numerator is $6 \times 10^{-5}$ and the denominator $6 \times 10^{-4}$, so the quotient is $10^{-1}$.
+    correct: true
+  - text: '1'
+    why: That takes the product as 0.0006, with four decimal places. The factors have $3 + 2 = 5$ decimal places, so the product is 0.00006.
+    misconception: gq.decimal-place-value#decimal-point-count
+  - text: '10'
+    why: 'That divides the wrong way round: $0.0006 / 0.00006 = 10$.'
+  why: $\dfrac{6 \times 10^{-5}}{6 \times 10^{-4}} = 10^{-1} = 0.1$.
+  status: draft
+- id: gq2.q10
+  concepts:
+  - gq.percent-more-less
+  - gq.smart-numbers
+  kind: calc
+  level: easy
+  source: *id001
+  q: $A$ is 25% greater than $B$. By what percent is $B$ less than $A$?
+  options:
+  - text: 20%
+    why: Correct. Take $B = 100$ and $A = 125$. $B$ is 25 less than $A$, and $25/125 = 20\%$.
+    correct: true
+  - text: 25%
+    why: The gap is the same 25 units, but the base is now $A = 125$, not $B$.
+    misconception: gq.percent-more-less#symmetric-more-less
+  - text: 75%
+    why: That is $100\% - 25\%$, which describes neither number.
+  - text: 80%
+    why: $B$ is 80% of $A$, so it is 20% less than $A$, not 80% less.
+    misconception: gq.percent-change#ratio-for-change
+  - text: 125%
+    why: That is $A$ as a percent of $B$.
+  why: 'With $B = 100$ and $A = 125$: $25/125 = 20\%$. In general, $\frac{p}{100 + p}$.'
+  status: draft
+- id: gq2.q11
+  concepts:
+  - gq.combining-ratios
+  kind: calc
+  level: easy
+  source: *id001
+  q: If $a:b = 2:3$ and $b:c = 4:5$, what is $a:c$?
+  options:
+  - text: '2:5'
+    why: That joins the outer numbers of the two ratios. The two values of $b$, 3 and 4, are different units, so the ratios need a common $b$ first.
+    misconception: gq.combining-ratios#no-common-term
+  - text: '8:15'
+    why: 'Correct. Make $b$ equal to 12: $a:b = 8:12$ and $b:c = 12:15$, so $a:c = 8:15$.'
+    correct: true
+  - text: '2:3'
+    why: That is $a:b$, given in the question.
+  - text: '4:5'
+    why: That is $b:c$, given in the question.
+  - text: '5:6'
+    why: 'That multiplies across the wrong way: $2 \times 5 : 3 \times 4 = 10:12$.'
+    misconception: gq.combining-ratios#no-common-term
+  why: $\frac{a}{c} = \frac{a}{b} \times \frac{b}{c} = \frac23 \times \frac45 = \frac{8}{15}$.
+  status: draft
+- id: gq2.q12
+  concepts:
+  - gq.successive-percent
+  kind: calc
+  level: medium
+  source: *id001
+  q: The price of a share rises 30%, then falls 30%, then rises 10%. What is the overall percent change from the starting price?
+  options:
+  - text: $-9\%$
+    why: That is the change after the first two moves only, $1.3 \times 0.7 = 0.91$. The last 10% rise still applies.
+  - text: $-0.1\%$
+    why: 'The size is right but the sign is wrong: $0.91 \times 1.1 = 1.001$, slightly above the start.'
+  - text: $0\%$
+    why: 'That treats a 30% rise and a 30% fall as cancelling. They do not: the fall applies to a larger base.'
+    misconception: gq.successive-percent#up-down-cancel
+  - text: $+0.1\%$
+    why: Correct. $1.3 \times 0.7 \times 1.1 = 1.001$, a 0.1% increase.
+    correct: true
+  - text: $+10\%$
+    why: That adds the percents, $30 - 30 + 10$. Successive changes multiply.
+    misconception: gq.successive-percent#add-successive
+  why: 'Multiply the multipliers: $1.3 \times 0.7 = 0.91$, and $0.91 \times 1.1 = 1.001$.'
+  status: draft
+- id: gq2.q13
+  concepts:
+  - gq.reverse-percent
+  - gq.successive-percent
+  kind: calc
+  level: medium
+  source: *id001
+  q: A price is raised by 25%, and the new price is then cut by 10%. The final price is \$54. What was the starting price?
+  options:
+  - text: \$45.90
+    why: That takes a net 15% off \$54. The changes were applied to the starting price, so divide by their multiplier instead.
+    misconception: gq.reverse-percent#apply-percent-to-final
+  - text: \$46.96
+    why: That divides by 1.15, adding the changes into a net 15%. The net multiplier is $1.25 \times 0.9 = 1.125$.
+    misconception: gq.successive-percent#add-successive
+  - text: \$48
+    why: Correct. $P \times 1.25 \times 0.9 = 1.125P = 54$, so $P = 48$.
+    correct: true
+  - text: \$60
+    why: 'That undoes only the 10% cut: $54 / 0.9 = 60$.'
+  - text: \$67.50
+    why: That applies the 25% rise to \$54 again instead of undoing the changes.
+    misconception: gq.reverse-percent#apply-percent-to-final
+  why: '$54 / (1.25 \times 0.9) = 54 / 1.125 = 48$. Check: $48 \to 60 \to 54$.'
+  status: draft
+- id: gq2.q14
+  concepts:
+  - gq.percent-more-less
+  - gq.successive-percent
+  - gq.smart-numbers
+  kind: calc
+  level: medium
+  source: *id001
+  q: Ana earns 60% more than Ben, and Carla earns 20% less than Ana. By what percent does Carla's salary exceed Ben's?
+  options:
+  - text: 28%
+    why: Correct. With Ben at 100, Ana earns 160 and Carla $0.8 \times 160 = 128$.
+    correct: true
+  - text: 32%
+    why: That is the size of Carla's cut, $0.2 \times 160 = 32$, on a base of Ben at 100.
+  - text: 40%
+    why: That subtracts the percents, $60 - 20$. The 20% has a different base, Ana's salary.
+    misconception: gq.successive-percent#add-successive
+  - text: 48%
+    why: 'That is $0.8 \times 60\%$: it shrinks only Ana''s extra over Ben. The 20% applies to Ana''s whole salary.'
+  - text: 128%
+    why: Carla earns 128% of Ben's salary, so she earns 28% more.
+    misconception: gq.percent-change#ratio-for-change
+  why: '$1.6 \times 0.8 = 1.28$: Carla earns 28% more than Ben.'
+  status: draft
+- id: gq2.q15
+  concepts:
+  - gq.changing-ratios
+  kind: calc
+  level: medium
+  source: *id001
+  q: In a club the ratio of boys to girls is 5 to 3. After 8 more girls join and no one leaves, the ratio is 5 to 4. How many boys are in the club?
+  options:
+  - text: '24'
+    why: 24 is the number of girls before the 8 joined.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '32'
+    why: 32 is the number of girls after the 8 joined.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '40'
+    why: Correct. Boys $5k$, girls $3k$. $\frac{5k}{3k + 8} = \frac54$ gives $20k = 15k + 40$, so $k = 8$ and there are 40 boys.
+    correct: true
+  - text: '64'
+    why: 64 is the total at first.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '72'
+    why: 72 is the total after the girls joined.
+    misconception: gq.ratio-basics#wrong-part
+  why: The boys do not change, so the 5 stays 5 in both ratios. Girls go from 3 parts to 4 parts, so 8 girls are one part of 8, and boys are $5 \times 8 = 40$.
+  status: draft
+- id: gq2.q16
+  concepts:
+  - gq.percentage-points
+  - gq.percent-change
+  kind: calc
+  level: medium
+  source: *id001
+  q: A region's unemployment rate falls from 8% to 6% while its labour force grows from 50,000 to 55,000. By what percent does the number of unemployed people fall?
+  options:
+  - text: 2%
+    why: The rate fell by 2 percentage points. The question asks about the number of people.
+    misconception: gq.percentage-points#points-vs-percent
+  - text: 15%
+    why: 'That subtracts the 10% growth of the labour force from the 25% fall in the rate. The changes multiply: $0.75 \times 1.1 = 0.825$.'
+    misconception: gq.successive-percent#add-successive
+  - text: 17.5%
+    why: Correct. The unemployed go from $0.08 \times 50{,}000 = 4{,}000$ to $0.06 \times 55{,}000 = 3{,}300$, a fall of $700/4{,}000 = 17.5\%$.
+    correct: true
+  - text: 25%
+    why: That is the fall in the rate, $2/8$. The labour force grew, so the count fell by less.
+  - text: 82.5%
+    why: That is the new number as a percent of the old one.
+    misconception: gq.percent-change#ratio-for-change
+  why: 'Count = rate times labour force: $0.75 \times 1.1 = 0.825$, a 17.5% fall.'
+  status: draft
+- id: gq2.q17
+  concepts:
+  - gq.profit-markup-discount
+  kind: calc
+  level: medium
+  source: *id001
+  q: A shop marks its goods up 50% above cost, then sells an item at 20% off the marked price. The profit is what percent of the cost?
+  options:
+  - text: about 16.7%
+    why: That is the profit as a percent of the selling price, $0.2/1.2$. The question asks for a percent of the cost.
+    misconception: gq.profit-markup-discount#wrong-base-profit
+  - text: 20%
+    why: Correct. The selling price is $1.5 \times 0.8 = 1.2$ times the cost.
+    correct: true
+  - text: 30%
+    why: That subtracts the percents, $50 - 20$. The discount applies to the marked price, not the cost.
+    misconception: gq.successive-percent#add-successive
+  - text: 40%
+    why: 'That is $0.8 \times 50\%$: the discount applied only to the markup. It applies to the whole marked price.'
+  - text: 120%
+    why: That is the selling price as a percent of the cost.
+    misconception: gq.percent-change#ratio-for-change
+  why: 'Cost 100, marked 150, sold at 120: profit 20 on a cost of 100.'
+  status: draft
+- id: gq2.q18
+  concepts:
+  - gq.fraction-of-remainder
+  kind: calc
+  level: medium
+  source: *id001
+  q: A tank is drained in three stages. The first removes $\frac{2}{5}$ of the water, the second removes $\frac{1}{3}$ of what remains, and the third removes $\frac{1}{4}$ of what then remains. 60 litres are left. How many litres were in the tank at the start?
+  options:
+  - text: '80'
+    why: That is the water before the third stage, $60 / \frac34$.
+    misconception: gq.fraction-of-remainder#answer-wrong-quantity
+  - text: '150'
+    why: 'That ignores the third stage: $\frac35 \times \frac23 = \frac25$ and $60 / \frac25 = 150$.'
+  - text: '200'
+    why: Correct. The stages leave $\frac35 \times \frac23 \times \frac34 = \frac{3}{10}$ of the water, and $60 / \frac{3}{10} = 200$.
+    correct: true
+  - text: '240'
+    why: That treats the 60 litres as the amount removed in the third stage.
+  - text: 3,600
+    why: That subtracts each fraction from the whole, $1 - \frac25 - \frac13 - \frac14 = \frac{1}{60}$. Each fraction applies to what remains.
+    misconception: gq.fraction-of-remainder#fraction-of-whole
+  why: 'Multiply what each stage leaves: $\frac35 \times \frac23 \times \frac34 = \frac{3}{10}$. Then $200 \to 120 \to 80 \to 60$.'
+  status: draft
+- id: gq2.q19
+  concepts:
+  - gq.combining-ratios
+  kind: calc
+  level: medium
+  source: *id001
+  q: The ratio of $a$ to $b$ is 3 to 4, and the ratio of $b$ to $c$ is 6 to 5. If $a + b + c = 186$, what is $c$?
+  options:
+  - text: '54'
+    why: 54 is $a$.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '60'
+    why: 'Correct. With a common $b$ of 12, $a:b:c = 9:12:10$: 31 parts of 6, so $c = 60$.'
+    correct: true
+  - text: '62'
+    why: That splits 186 equally into three.
+  - text: '72'
+    why: 72 is $b$.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '77.5'
+    why: That reads the ratios as $3:4:5$ without matching $b$, giving $186 \times \frac{5}{12}$.
+    misconception: gq.combining-ratios#no-common-term
+  why: '$b$ is 4 parts in one ratio and 6 in the other. Scale both to $b = 12$: $9:12:10$, total 31 parts, one part is 6, $c = 60$.'
+  status: draft
+- id: gq2.q20
+  concepts:
+  - gq.weighted-percent
+  kind: calc
+  level: medium
+  source: *id001
+  q: Department A has 40 employees, 30% of them women. Department B has 60 employees, 55% of them women. What percent of the employees of the two departments together are women?
+  options:
+  - text: 25%
+    why: That is the gap between the two percents.
+  - text: 40%
+    why: 'That weights 30% by B''s size and 55% by A''s: the weights are swapped.'
+    misconception: gq.weighted-percent#swapped-weights
+  - text: 42.5%
+    why: That is the simple average of 30% and 55%. The departments differ in size, so the larger one counts more.
+    misconception: gq.weighted-percent#simple-average
+  - text: 45%
+    why: Correct. $12 + 33 = 45$ women out of 100 employees.
+    correct: true
+  - text: 85%
+    why: That adds the two percents.
+  why: 'Count the women: $0.3 \times 40 + 0.55 \times 60 = 12 + 33 = 45$ out of 100.'
+  status: draft
+- id: gq2.q21
+  concepts:
+  - gq.fraction-behaviour
+  - gq.test-cases
+  kind: calc
+  level: medium
+  source: *id001
+  q: If $0 < x < y$, which of the following must be greater than $\dfrac{x}{y}$?
+  options:
+  - text: $\dfrac{x}{y + 1}$
+    why: 'Same numerator, larger denominator: always smaller than $\frac{x}{y}$.'
+  - text: $\dfrac{x^2}{y^2}$
+    why: $\frac{x}{y}$ is between 0 and 1, and squaring such a number makes it smaller.
+  - text: $\dfrac{x + 1}{y + 1}$
+    why: Correct. $\frac{x+1}{y+1} - \frac{x}{y} = \frac{y - x}{y(y+1)} > 0$, because $y > x > 0$.
+    correct: true
+  - text: $\dfrac{2x}{2y}$
+    why: Equal to $\frac{x}{y}$, not greater.
+    misconception: gq.fraction-behaviour#same-change-keeps-value
+  - text: $\dfrac{x - 1}{y - 1}$
+    why: 'Not always: $x = 2$, $y = 3$ gives $\frac12 < \frac23$, and $y = 1$ makes it undefined. Subtracting from both terms pushes a fraction below 1 away from 1.'
+    misconception: gq.fraction-behaviour#same-change-keeps-value
+  why: A positive fraction below 1 moves toward 1 when the same positive amount is added to both terms.
+  status: draft
+- id: gq2.q22
+  concepts:
+  - gq.repeating-decimals
+  kind: calc
+  level: medium
+  source: *id001
+  q: Which fraction equals $0.\overline{36}$, where the digits 36 repeat forever?
+  options:
+  - text: $\dfrac{9}{25}$
+    why: $\frac{9}{25} = 0.36$ exactly, a terminating decimal. The repeating part was dropped.
+    misconception: gq.repeating-decimals#truncate-repeat
+  - text: $\dfrac{4}{11}$
+    why: 'Correct. A two-digit repeating block sits over 99: $\frac{36}{99} = \frac{4}{11}$.'
+    correct: true
+  - text: $\dfrac{11}{30}$
+    why: $\frac{11}{30} = \frac{33}{90} = 0.3\overline{6}$, where only the 6 repeats.
+    misconception: gq.repeating-decimals#wrong-denominator
+  - text: $\dfrac{3}{8}$
+    why: $\frac38 = 0.375$, a terminating decimal.
+  - text: $\dfrac{2}{5}$
+    why: That is $\frac{36}{90}$. A two-digit repeating block needs 99, not 90.
+    misconception: gq.repeating-decimals#wrong-denominator
+  why: Let $d = 0.\overline{36}$. Then $100d - d = 36$, so $d = \frac{36}{99} = \frac{4}{11}$.
+  status: draft
+- id: gq2.q23
+  concepts:
+  - gq.percent-more-less
+  - gq.percent-of
+  - gq.smart-numbers
+  kind: calc
+  level: medium
+  source: *id001
+  q: $x$ is 150% of $y$, and $z$ is 40% less than $y$. By what percent is $x$ greater than $z$?
+  options:
+  - text: 40%
+    why: $z$ is 40% of $x$. That is a ratio, not the percent by which $x$ exceeds $z$.
+    misconception: gq.percent-change#ratio-for-change
+  - text: 110%
+    why: That subtracts 40 from 150, mixing percents with different bases.
+    misconception: gq.successive-percent#add-successive
+  - text: 150%
+    why: 'Correct. With $y = 100$: $x = 150$ and $z = 60$, so $x$ exceeds $z$ by $90/60 = 150\%$.'
+    correct: true
+  - text: 190%
+    why: That adds 150 and 40, mixing percents with different bases.
+    misconception: gq.successive-percent#add-successive
+  - text: 250%
+    why: $x$ is 250% of $z$, so it is 150% greater.
+    misconception: gq.percent-change#ratio-for-change
+  why: $y = 100$, $x = 150$, $z = 60$. $x/z = 2.5$, so $x$ is 150% greater than $z$.
+  status: draft
+- id: gq2.q24
+  concepts:
+  - gq.ratio-basics
+  kind: calc
+  level: medium
+  source: *id001
+  q: In an exam, the ratio of students who passed to students who failed is 7 to 2. Among those who passed, the ratio of distinctions to ordinary passes is 3 to 4. What fraction of all the students earned a distinction?
+  options:
+  - text: $\dfrac{2}{9}$
+    why: That is the fraction who failed.
+    misconception: gq.ratio-basics#wrong-part
+  - text: $\dfrac{1}{3}$
+    why: 'Correct. $\frac79$ passed and $\frac37$ of those earned a distinction: $\frac79 \times \frac37 = \frac13$.'
+    correct: true
+  - text: $\dfrac{3}{7}$
+    why: That is the fraction of the students who passed, not of all students.
+    misconception: gq.ratio-basics#wrong-part
+  - text: $\dfrac{3}{4}$
+    why: That reads the part-to-part ratio 3 to 4 as a fraction.
+    misconception: gq.ratio-basics#part-to-part-as-whole
+  - text: $\dfrac{7}{9}$
+    why: That is the fraction who passed.
+    misconception: gq.ratio-basics#wrong-part
+  why: 'Turn each ratio into a fraction of its own whole and multiply: $\frac{7}{9} \times \frac{3}{7} = \frac13$. With 63 students: 49 pass, 21 distinctions.'
+  status: draft
+- id: gq2.q25
+  concepts:
+  - gq.inverse-proportion
+  kind: calc
+  level: medium
+  source: *id001
+  q: A café cuts the price of a coffee by 25%. By what percent must the number of coffees sold rise for daily coffee revenue to stay the same?
+  options:
+  - text: 20%
+    why: That fits a 25% price rise, where quantity must fall to $\frac{1}{1.25} = 0.8$. Here the price falls.
+  - text: 25%
+    why: 'A 25% rise on a smaller price does not restore revenue: $0.75 \times 1.25 = 0.9375$.'
+    misconception: gq.inverse-proportion#mirror-percent
+  - text: $33\frac{1}{3}\%$
+    why: Correct. With the price at 0.75 of before, quantity must be $\frac{1}{0.75} = \frac43$ of before.
+    correct: true
+  - text: 75%
+    why: That is the new price as a share of the old one.
+  - text: $133\frac{1}{3}\%$
+    why: That is the new quantity as a percent of the old. The rise is $33\frac13\%$.
+    misconception: gq.percent-change#ratio-for-change
+  why: Revenue is price times quantity. A price multiplier of $\frac34$ needs a quantity multiplier of $\frac43$.
+  status: draft
+- id: gq2.q26
+  concepts:
+  - gq.successive-percent
+  kind: calc
+  level: hard
+  source: *id001
+  q: A price is raised by $p\%$, and the new price is then cut by $p\%$. The final price is 9% below the original price. What is $p$?
+  options:
+  - text: '3'
+    why: That solves $p^2 = 9$ and loses the scale. The loss is $(p/100)^2 = 0.09$, so $p^2 = 900$.
+  - text: '4.5'
+    why: That splits the 9% loss evenly between the two moves. A rise and an equal cut lose $(p/100)^2$ of the price.
+  - text: '9'
+    why: A 9% rise and a 9% cut lose only $0.09^2 = 0.81\%$.
+    misconception: gq.successive-percent#up-down-cancel
+  - text: '18'
+    why: Doubling the loss has no basis. The loss is the square of the rate.
+  - text: '30'
+    why: 'Correct. $(1 + \frac{p}{100})(1 - \frac{p}{100}) = 1 - \frac{p^2}{10{,}000} = 0.91$, so $p = 30$. Check: $1.3 \times 0.7 = 0.91$.'
+    correct: true
+  why: Up $r$ then down $r$ always leaves $1 - r^2$. Here $r^2 = 0.09$, so $r = 0.3$.
+  status: draft
+- id: gq2.q27
+  concepts:
+  - gq.weighted-percent
+  - gq.profit-markup-discount
+  kind: calc
+  level: hard
+  source: *id001
+  q: A dealer sold 200 items that each cost the same. Some were sold at a 30% profit and the rest at a 10% loss. The overall profit was 12% of the total cost. How many items were sold at a profit?
+  options:
+  - text: '80'
+    why: That is $\frac{0.12}{0.30}$ of 200, which ignores the items sold at a loss.
+  - text: '90'
+    why: 'That is the number sold at a loss. The weights were swapped: 12% is closer to 30% than to $-10\%$, so the profit group is the larger one.'
+    misconception: gq.weighted-percent#swapped-weights
+  - text: '100'
+    why: Half and half gives an overall profit of $\frac{30 - 10}{2} = 10\%$, not 12%.
+    misconception: gq.weighted-percent#simple-average
+  - text: '110'
+    why: 'Correct. $0.3n - 0.1(200 - n) = 0.12 \times 200 = 24$, so $0.4n = 44$ and $n = 110$. Check: $33 - 9 = 24$ cost units.'
+    correct: true
+  - text: '120'
+    why: That divides 12% by $30\% - 10\% = 20\%$. The two rates must be weighted by the counts, not netted.
+  why: 'Weighted average: 12% sits 22 points above $-10\%$ and 18 points below 30%, so profit to loss items is $22 : 18 = 11 : 9$, and $\frac{11}{20} \times 200 = 110$.'
+  status: draft
+- id: gq2.q28
+  concepts:
+  - gq.changing-ratios
+  kind: calc
+  level: hard
+  source: *id001
+  q: A jar holds red and green beads in the ratio 4 to 7. After 9 red beads are removed and 3 green beads are added, the ratio of red to green is 1 to 3. How many green beads were in the jar at first?
+  options:
+  - text: '24'
+    why: 24 is the number of red beads at first.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '42'
+    why: 'Correct. Red $4k$, green $7k$. $3(4k - 9) = 7k + 3$ gives $5k = 30$, so $k = 6$: 24 red and 42 green. Check: $15 : 45 = 1 : 3$.'
+    correct: true
+  - text: '45'
+    why: 45 is the number of green beads after 3 were added.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '60'
+    why: 60 is the total after the changes.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '66'
+    why: 66 is the total at first.
+    misconception: gq.ratio-basics#wrong-part
+  why: Both terms change, so neither ratio part stays fixed. Write each count as a multiple of $k$, apply the changes, and solve the new ratio for $k$.
+  status: draft
+- id: gq2.q29
+  concepts:
+  - gq.percentage-points
+  - gq.percent-change
+  - gq.successive-percent
+  kind: calc
+  level: hard
+  source: *id001
+  q: Last year 30% of a firm's 400 employees worked remotely. This year the number of employees grew by 25%, and the share working remotely rose by 6 percentage points. By what percent did the number of remote employees increase?
+  options:
+  - text: 6%
+    why: 6 is the change in percentage points of the share.
+    misconception: gq.percentage-points#points-vs-percent
+  - text: 20%
+    why: That is the percent change in the share, $6/30$. The headcount also grew.
+  - text: 31%
+    why: That adds 25% to 6 percentage points, which are different units.
+    misconception: gq.percentage-points#points-vs-percent
+  - text: 45%
+    why: 'That adds the 25% and the 20%. The multipliers compound: $1.25 \times 1.2 = 1.5$.'
+    misconception: gq.successive-percent#add-successive
+  - text: 50%
+    why: Correct. Remote staff go from $0.3 \times 400 = 120$ to $0.36 \times 500 = 180$, a 50% increase.
+    correct: true
+  why: Count = share times headcount. The share rose from 30% to 36%, a factor of 1.2; the headcount by a factor of 1.25. $1.2 \times 1.25 = 1.5$.
+  status: draft
+- id: gq2.q30
+  concepts:
+  - gq.comparing-fractions
+  kind: calc
+  level: hard
+  source: *id001
+  q: Which of the following is the greatest?
+  options:
+  - text: $\dfrac{17}{23}$
+    why: Its complement $\frac{6}{23} \approx 0.261$ is larger than $\frac{10}{39} \approx 0.256$.
+  - text: $\dfrac{19}{26}$
+    why: Its complement $\frac{7}{26} \approx 0.269$ is the largest of the five, so this is the smallest fraction.
+  - text: $\dfrac{23}{31}$
+    why: 'The closest rival. Cross-multiply against $\frac{29}{39}$: $23 \times 39 = 897 < 899 = 29 \times 31$.'
+  - text: $\dfrac{29}{39}$
+    why: Correct. Its complement $\frac{10}{39} \approx 0.256$ is the smallest of the five complements.
+    correct: true
+  - text: $\dfrac{31}{42}$
+    why: 'The largest terms but not the largest value: its complement $\frac{11}{42} \approx 0.262$.'
+    misconception: gq.comparing-fractions#bigger-terms-bigger-fraction
+  why: All five are near 0.74. Compare the complements $\frac{6}{23}, \frac{7}{26}, \frac{8}{31}, \frac{10}{39}, \frac{11}{42}$; the smallest, $\frac{10}{39}$, marks the greatest fraction. Settle the close pair by cross-multiplying.
+  status: draft
+- id: gq2.q31
+  concepts:
+  - gq.ratio-vs-absolute
+  - gq.ratio-basics
+  kind: calc
+  level: hard
+  source: *id001
+  q: A company's employees are all men or women. What percent of its employees are women?<br>(1) The company has 60 male employees.<br>(2) The number of women is 25% of the number of men.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) gives the men but nothing about the women: 20 women make 25% of the staff, 60 women make 50%.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: Correct. (2) gives $w = 0.25m$, so women are $\frac{0.25m}{1.25m} = 20\%$ of the staff whatever $m$ is. (1) alone fixes nothing about the women.
+    correct: true
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (2) is already sufficient. A percent is a ratio, so it needs no actual count.
+    misconception: gq.ratio-vs-absolute#need-totals
+  - text: EACH statement ALONE is sufficient.
+    why: (1) alone says nothing about the women, so it cannot be sufficient.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: (2) fixes the ratio of women to men, and the percent depends only on that ratio.
+  why: 'The question asks for a ratio. (2) gives the ratio $w : m = 1 : 4$, so women are $\frac15 = 20\%$. (1) gives one count only.'
+  status: draft
+- id: gq2.q32
+  concepts:
+  - gq.percent-change
+  - gq.ratio-vs-absolute
+  kind: calc
+  level: hard
+  source: *id001
+  q: Did the price of a product rise by more than 10% from 2025 to 2026?<br>(1) The price rose by \$12.<br>(2) The 2026 price was \$130.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: 'A \$12 rise is more than 10% only if the 2025 price was below \$120: from \$100 the answer is yes, from \$150 it is no.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: 'The 2026 price alone says nothing about the change: from \$100 it is a 30% rise, from \$125 a 4% rise.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Correct. Together the 2025 price was \$118, and $12/118 \approx 10.2\% > 10\%$. The answer is yes.
+    correct: true
+  - text: EACH statement ALONE is sufficient.
+    why: Neither statement alone fixes the percent change; each pairs with both a yes and a no.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: 'Together the two prices are known, so the percent change is known. Dividing \$12 by \$130 gives about 9.2% and a wrong no, but it is still a definite answer: the base is the 2025 price.'
+    misconception: gq.percent-change#new-value-base
+  why: Percent change needs the change and the original. Together they give $12/118 > 10\%$.
+  status: draft
+- id: gq2.q33
+  concepts:
+  - gq.fraction-behaviour
+  - gq.comparing-fractions
+  kind: calc
+  level: hard
+  source: *id001
+  q: $x$ and $y$ are positive. Is $\dfrac{x}{y} > \dfrac{x + 3}{y + 3}$?<br>(1) $x > y$<br>(2) $x = 2y$
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(2) is also sufficient: with $y > 0$, $x = 2y$ forces $x > y$.'
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: '(1) is sufficient on its own: the question reduces to $x > y$.'
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Each statement alone already answers the question.
+  - text: EACH statement ALONE is sufficient.
+    why: 'Correct. Cross-multiplying by the positive $y(y + 3)$: $x(y + 3) > y(x + 3)$ iff $3x > 3y$ iff $x > y$. Both statements give $x > y$, so the answer is yes either way.'
+    correct: true
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: 'The question reduces to whether $x > y$, which each statement settles. Adding 3 to both terms does change the fraction: it moves it toward 1.'
+    misconception: gq.fraction-behaviour#same-change-keeps-value
+  why: 'Rephrase first: the question is $x > y$. A fraction above 1 falls toward 1 when the same amount is added to both terms.'
+  status: draft
+- id: gq2.q34
+  concepts:
+  - gq.percentage-points
+  - gq.ratio-vs-absolute
+  kind: calc
+  level: hard
+  source: *id001
+  q: Did the share of survey respondents who prefer brand K increase from 2025 to 2026?<br>(1) The number of respondents who prefer brand K rose by 10%.<br>(2) The total number of respondents rose by more than 5%.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: '(1) alone: if the total rose by 20%, the share fell; if it rose by 2%, the share rose.'
+    misconception: gq.percentage-points#share-vs-count
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: (2) alone says nothing about brand K.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: Together, the share rose if the total grew by 6% and fell if it grew by 15%. Only a total growth below 10% guarantees a rise.
+  - text: EACH statement ALONE is sufficient.
+    why: Neither statement alone compares the growth of K with the growth of the total.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: Correct. The share rises exactly when K grows faster than the total, that is when the total grows by less than 10%. Growth of more than 5% allows both 6% and 15%.
+    correct: true
+  why: Share = K over total, so its multiplier is $1.1 / (1 + g)$. It rises only if $g < 10\%$, and (2) allows $g$ on both sides of 10%.
+  status: draft
+- id: gq2.q35
+  concepts:
+  - gq.combining-ratios
+  - gq.ratio-vs-absolute
+  kind: calc
+  level: hard
+  source: *id001
+  q: A dough contains only flour, sugar and butter. What is the ratio of flour to butter by weight?<br>(1) The ratio of flour to sugar is 5 to 2, and the ratio of sugar to butter is 3 to 4.<br>(2) The dough weighs 1,200 grams.
+  options:
+  - text: Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.
+    why: 'Correct. With a common sugar term of 6, flour : sugar : butter $= 15 : 6 : 8$, so flour to butter is $15 : 8$. (2) gives only the total.'
+    correct: true
+  - text: Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.
+    why: A total weight says nothing about how it splits among the three ingredients.
+  - text: BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.
+    why: (1) already fixes the ratio. A ratio question needs no total.
+    misconception: gq.ratio-vs-absolute#need-totals
+  - text: EACH statement ALONE is sufficient.
+    why: (2) alone fixes nothing about the split.
+  - text: Statements (1) and (2) TOGETHER are NOT sufficient.
+    why: '(1) fixes the ratio once the two sugar terms are matched: $\frac{f}{b} = \frac{f}{s} \times \frac{s}{b} = \frac52 \times \frac34 = \frac{15}{8}$.'
+    misconception: gq.combining-ratios#no-common-term
+  why: 'Chain the ratios through sugar: $\frac52 \times \frac34 = \frac{15}{8}$. (1) is sufficient; (2) is not.'
+  status: draft
+- id: gq2.q36
+  concepts:
+  - gq.compound-growth
+  - gq.successive-percent
+  kind: calc
+  level: hard
+  source: *id001
+  q: A salary rises 10% in the first year and 20% in the second year. Which constant yearly percent increase would give the same salary after two years?
+  options:
+  - text: about 14.9%
+    why: 'Correct. The two years multiply to $1.1 \times 1.2 = 1.32$. A constant rate $r$ needs $(1 + r)^2 = 1.32$. Since $1.15^2 = 1.3225$ is just above 1.32, $r$ is just below 15%: $\sqrt{1.32} \approx 1.149$.'
+    correct: true
+  - text: 15%
+    why: That is the simple average of 10% and 20%. Rates that compound average geometrically, which lands slightly below 15%.
+    misconception: gq.compound-growth#average-the-rates
+  - text: 16%
+    why: That is half of the total 32% change. Compounding makes the constant rate smaller than half the total.
+    misconception: gq.compound-growth#average-the-rates
+  - text: 30%
+    why: That adds the two rates. It is not a yearly rate, and it misses the compounding.
+    misconception: gq.successive-percent#add-successive
+  - text: 32%
+    why: That is the total two-year change, not a yearly rate.
+  why: 'Solve $(1 + r)^2 = 1.32$. Test 15%: $1.3225$, a little too high, so $r$ is just under 15%.'
+  status: draft
+- id: gq2.q37
+  concepts:
+  - gq.weighted-percent
+  - gq.changing-ratios
+  kind: calc
+  level: hard
+  source: *id001
+  q: Group A has 60 people, with men and women in the ratio 3 to 2. In group B the ratio of men to women is 1 to 4. When the two groups are combined, there are as many men as women. How many people are in group B?
+  options:
+  - text: '12'
+    why: That is group A's surplus of men over women. Group B's surplus of women is $\frac35$ of its size, so B needs $12 / \frac35 = 20$ people.
+  - text: '20'
+    why: Correct. A has 36 men and 24 women. B has $\frac{n}{5}$ men and $\frac{4n}{5}$ women. $36 + \frac{n}{5} = 24 + \frac{4n}{5}$ gives $n = 20$.
+    correct: true
+  - text: '36'
+    why: 36 is the number of men in group A.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '60'
+    why: Equal sizes would make men $\frac{60\% + 20\%}{2} = 40\%$ of the total, not 50%.
+    misconception: gq.weighted-percent#simple-average
+  - text: '180'
+    why: That swaps the weights. Men are 60% of A and 20% of B; 50% is three times closer to A, so A is three times the size of B.
+    misconception: gq.weighted-percent#swapped-weights
+  why: 'Weighted average of the men''s share: 50% sits 10 points from A (60%) and 30 points from B (20%), so A : B $= 30 : 10 = 3 : 1$ and B has 20 people.'
+  status: draft
+- id: gq2.q38
+  concepts:
+  - gq.fraction-of-remainder
+  kind: calc
+  level: hard
+  source: *id001
+  q: Three partners split a profit. Ana takes $\frac{1}{4}$ of it, Bruno takes $\frac{2}{5}$ of what remains, and Carmen takes the rest. Carmen's share is \$2,700 more than Ana's. What is the total profit?
+  options:
+  - text: \$6,075
+    why: That is Carmen's share, $\frac{9}{20}$ of the profit.
+    misconception: gq.fraction-of-remainder#answer-wrong-quantity
+  - text: \$10,800
+    why: That treats \$2,700 as Ana's quarter of the profit. It is the gap between Carmen and Ana.
+  - text: \$13,500
+    why: Correct. Bruno gets $\frac25 \times \frac34 = \frac{3}{10}$ and Carmen $\frac34 - \frac{3}{10} = \frac{9}{20}$. The gap $\frac{9}{20} - \frac{5}{20} = \frac15$ is \$2,700, so the profit is \$13,500.
+    correct: true
+  - text: \$27,000
+    why: That takes Bruno's $\frac25$ of the whole profit. Carmen would get $\frac{7}{20}$ and the gap would be $\frac{1}{10}$. Bruno's share is of what remains.
+    misconception: gq.fraction-of-remainder#fraction-of-whole
+  - text: \$54,000
+    why: That uses a gap of $\frac{1}{20}$, a slip in $\frac{9}{20} - \frac{5}{20} = \frac{4}{20}$.
+  why: 'Shares: Ana $\frac{5}{20}$, Bruno $\frac{6}{20}$, Carmen $\frac{9}{20}$. Carmen minus Ana is $\frac{4}{20} = \frac15$ of the profit, so the profit is $5 \times 2{,}700 = 13{,}500$.'
+  status: draft
+- id: gq2.q39
+  concepts:
+  - gq.profit-markup-discount
+  - gq.successive-percent
+  kind: calc
+  level: hard
+  source: *id001
+  q: A shop prices an item 40% above its cost. In a sale it cuts that price by 20%, and it pays its staff a commission of 5% of the sale price. The shop's profit on the item is what percent of the cost?
+  options:
+  - text: 5.6%
+    why: That is the commission as a percent of the cost, $0.05 \times 1.12$.
+    misconception: gq.fraction-of-remainder#answer-wrong-quantity
+  - text: 6.4%
+    why: Correct. The sale price is $1.4 \times 0.8 = 1.12$ times the cost. The commission is $0.05 \times 1.12 = 0.056$. Profit $= 1.12 - 0.056 - 1 = 0.064$.
+    correct: true
+  - text: 7%
+    why: That subtracts 5 points from a 12% profit, as if the commission were 5% of cost. It is 5% of the sale price, 5.6% of cost.
+    misconception: gq.profit-markup-discount#wrong-base-profit
+  - text: 12%
+    why: That ignores the commission.
+  - text: 15%
+    why: 'That is $40 - 20 - 5$: percents with three different bases added as if they shared one.'
+    misconception: gq.successive-percent#add-successive
+  why: Cost 100, list 140, sale 112, commission 5.60, profit $112 - 5.60 - 100 = 6.40$.
+  status: draft
+- id: gq2.q40
+  concepts:
+  - gq.changing-ratios
+  kind: calc
+  level: hard
+  source: *id001
+  q: At a show the ratio of adults to children is 7 to 4. After 15 adults leave and 4 children arrive, the ratio of adults to children is 5 to 4. How many people were at the show at first?
+  options:
+  - text: '40'
+    why: 40 is the number of children at first.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '55'
+    why: 55 is the number of adults after 15 left.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '70'
+    why: 70 is the number of adults at first.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '99'
+    why: 99 is the total after the changes.
+    misconception: gq.ratio-basics#wrong-part
+  - text: '110'
+    why: 'Correct. $4(7k - 15) = 5(4k + 4)$ gives $8k = 80$, so $k = 10$: 70 adults and 40 children. Check: $55 : 44 = 5 : 4$.'
+    correct: true
+  why: Adults $7k$, children $4k$. After the changes $\frac{7k - 15}{4k + 4} = \frac54$, so $k = 10$ and the show began with $11k = 110$ people.
+  status: draft

@@ -1,0 +1,233 @@
+- id: gs1.x01
+  concepts:
+  - gs.section-timing
+  - gs.checkpoints
+  - gs.time-buffer
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Build a Quant pacing table
+  statement: Quant has 21 questions in 45 minutes. Build a pacing plan with two checkpoints and a finishing buffer of about 3 minutes. Give the clock reading (counting down) you want to see at each checkpoint.
+  hints:
+  - Pick a working pace just under the average of about 2:09.
+  - Split the 21 questions into three blocks of 7.
+  steps:
+  - 'Safe method, step 1: average = 45 / 21 = 2.14 minutes, about 2:09. A working pace of 2:00 leaves 21 × 9 seconds, about 3 minutes, as buffer.'
+  - 'Step 2: after question 7, 7 × 2:00 = 14:00 used, so the clock shows 31:00.'
+  - 'Step 3: after question 14, 28:00 used, so the clock shows 17:00.'
+  - 'Step 4: after question 21, 42:00 used, so the clock shows 3:00, the buffer for review.'
+  - 'Step 5: round the checkpoints down to numbers you can remember under stress: at least 30:00 after question 7 and at least 15:00 after question 14.'
+  result: 'Checkpoints: question 7 at 30:00 or more, question 14 at 15:00 or more, finish with about 3:00. The rounding gives a minute of slack at each checkpoint.'
+  alternatives: 'Fast method: think in 15-minute thirds. Seven questions per 15 minutes is the exact average; the 2:00 working pace is what creates the buffer. Check: 30 and 15 are the same numbers for all three sections, so you only memorise the question numbers (Quant 7 and 14, Verbal 8 and 16, Data Insights 7 and 14). The plan is advice, not an official rule.'
+  status: draft
+- id: gs1.x02
+  concepts:
+  - gs.checkpoints
+  - gs.time-buffer
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Checkpoints for Verbal and Data Insights
+  statement: Using the same 30 and 15 minute checkpoints, choose the checkpoint question numbers for Verbal (23 questions) and Data Insights (20 questions), and check that a working pace of 1:50 (Verbal) and 2:05 (Data Insights) meets them with a buffer at the end.
+  hints:
+  - Divide each section into three blocks as equal as possible.
+  - Multiply the working pace by the number of questions at each checkpoint.
+  steps:
+  - 'Safe method, step 1: Verbal blocks of 8, 8 and 7. At 1:50 a question: after question 8, 14:40 used, clock 30:20; after question 16, 29:20 used, clock 15:40; after question 23, 42:10 used, clock 2:50.'
+  - 'Step 2: Data Insights blocks of 7, 7 and 6. At 2:05: after question 7, 14:35 used, clock 30:25; after question 14, 29:10 used, clock 15:50; after question 20, 41:40 used, clock 3:20.'
+  - 'Step 3: both paces meet 30:00 and 15:00 with a few seconds to spare and leave 2:50 and 3:20 for review.'
+  - 'Step 4: whiteboard line before each section: "V: Q8 / 30, Q16 / 15" and "DI: Q7 / 30, Q14 / 15".'
+  result: 'Verbal: questions 8 and 16. Data Insights: questions 7 and 14. Both finish with about 3 minutes left at the working pace.'
+  alternatives: 'Fast method: in Verbal the first question of a Reading Comprehension passage includes the reading, so judge a checkpoint that falls mid-passage after the passage''s last question. Check: if a passage ends at question 9, read the clock there against roughly 28:30. This is advice from common coaching practice.'
+  status: draft
+- id: gs1.x03
+  concepts:
+  - gs.cut-rule
+  - gs.strategic-guess
+  - gs.bookmark-rule
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Triage a question that is not converging
+  statement: Data Insights, question 5, a Multi-Source Reasoning item with three tabs. At 1:00 you have read the tabs. At 2:15 you have tried to link a percentage in tab 2 to a total in tab 3 and the numbers do not fit. You see a second approach that might take 2 or 3 minutes. Write the decision sequence and the time each step should take.
+  hints:
+  - The hard stop for Data Insights is near double the average, about 4:30.
+  - What do you need from a later look if you guess now?
+  steps:
+  - 'Safe method, step 1: ask the cut question: do I know the next step for certain? No, the second approach is a maybe. Decision: cut.'
+  - 'Step 2: eliminate for 15 to 20 seconds. Any option that contradicts a figure you did confirm goes.'
+  - 'Step 3: choose among the survivors at once.'
+  - 'Step 4: bookmark and write on the whiteboard "Q5: two options left, link tab 2 percentage to tab 3 total" so a later look starts where you stopped.'
+  - 'Step 5: move on. Total time on question 5: about 2:40 instead of 5:00 or more.'
+  result: Cut at about 2:20, guess after a short elimination, bookmark with a note, move on. Total about 2:40.
+  alternatives: 'Fast method: one question at 2:00, "do I know the next step?", decides it. Check: the later questions in this Multi-Source set reuse the same tabs, so the reading time is not wasted. The rule is recommended practice from common coaching, not a GMAC rule.'
+  status: draft
+- id: gs1.x04
+  concepts:
+  - gs.checkpoints
+  - gs.strategic-guess
+  - gs.cut-rule
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Recover from a deficit at a checkpoint
+  statement: Quant, after question 14 the clock shows 12:20. Your checkpoint is 15:00. Work out the deficit, the pace needed without a guess, and the plan.
+  hints:
+  - Remaining questions times the working pace of 2:00 gives the time needed.
+  - One guess at about 30 seconds frees about 1:30 compared with a full attempt.
+  steps:
+  - 'Safe method, step 1: deficit = 15:00 minus 12:20 = 2:40.'
+  - 'Step 2: without a guess, 7 questions in 12:20 is about 1:46 each and no buffer for review.'
+  - 'Step 3: with one strategic guess at 0:30, the other 6 get 11:50, about 1:58 each. That is close to normal pace.'
+  - 'Step 4: plan: keep normal care, and the first time a question looks long or is your weakest type, eliminate, guess, bookmark. Recheck at question 18: you want about 6:00 or more left for 3 questions.'
+  result: Deficit 2:40. One strategic guess restores a near-normal pace of about 2:00 for the other six; recheck at question 18.
+  alternatives: 'Fast method: each strategic guess buys back about one and a half minutes. Deficit under 1:30: no guess, just stay at 2:00. Deficit 1:30 to 3:00: one guess. Above 3:00: two guesses, the second only if the next recheck is still behind. Check: never more guesses than the deficit needs. These bands are advice, not GMAC policy.'
+  status: draft
+- id: gs1.x05
+  concepts:
+  - gs.error-log
+  - gs.error-causes
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Diagnose an error log extract
+  statement: 'Two weeks of Data Insights entries (cause; type; position in set): content, Two-Part; trap, DS; trap, DS; timing, Multi-Source, last 3; execution, Table, middle; trap, DS; timing, Multi-Source, last 3; misread, Graphics, early; trap, DS; timing, Table, last 3; trap, Two-Part; execution, Table, middle. Count by cause and type, and set next week''s practice.'
+  hints:
+  - Count causes first, then types within the top causes.
+  - Each cause has its own fix.
+  steps:
+  - 'Safe method, step 1: 12 entries. Trap 5, timing 3, execution 2, content 1, misread 1.'
+  - 'Step 2: trap entries by type: Data Sufficiency 4, Two-Part 1. Timing entries: all in the last three questions, two of them Multi-Source.'
+  - 'Step 3: fix for the top line: Data Sufficiency trap drill. Before marking C, test each statement alone; before marking A or B, test the other statement alone too. 20 Data Sufficiency questions in sets of 5, each logged with the trap name.'
+  - 'Step 4: fix for the second line: checkpoints at questions 7 and 14 in every Data Insights set, and a rule to cut a Multi-Source item at about 2:00 if the tabs do not connect.'
+  - 'Step 5: execution in tables: add a check step (re-read the row and column label before answering). Content and misread are single entries; note them, no plan yet.'
+  result: 'Top causes: Data Sufficiency traps (4 of 12) and end-of-set timing (3 of 12). Next week: a Data Sufficiency trap drill and checkpoints with a Multi-Source cut rule.'
+  alternatives: 'Fast method: read the log by cause, then by position. A cause that dominates one type gets a drill; errors that cluster at the end of sets get a pacing fix, not more content. Check: in a week, the counts for those two lines should fall; if not, the rule is not specific enough.'
+  status: draft
+- id: gs1.x06
+  concepts:
+  - gs.behaviour-rule
+  - gs.error-causes
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Turn raw notes into behaviour rules
+  statement: 'Rewrite each raw note as a cause and a rule of the form "When I see X, I do Y": (a) "messed up the percent, careless"; (b) "didn''t know how to do the overlap thing"; (c) "picked the answer that was too strong, CR"; (d) "ran out of time on the last RC passage"; (e) "answered for Bob, question asked about Ana".'
+  hints:
+  - '"Careless" is not a cause; name the slip.'
+  - The trigger must be something you can see in the next question.
+  steps:
+  - 'Safe method, step 1: (a) cause execution: applied a percent change to the wrong base. Rule: when a question gives a percent change, I write "of what?" and the base before computing.'
+  - 'Step 2: (b) cause content: overlapping sets. Rule: when a question has two overlapping groups, I draw the two-by-two grid with totals before reading the options. Plus a study task: topic gq6 notes.'
+  - 'Step 3: (c) cause trap (too strong). Rule: when an option says "all", "only" or "never" in a Critical Reasoning question, I check whether the argument needs that much.'
+  - 'Step 4: (d) cause timing. Rule: at the Verbal checkpoint after question 16, if I am behind, I plan one strategic guess before the last passage.'
+  - 'Step 5: (e) cause misread. Rule: when a word problem names two people, I write the name asked about on the whiteboard before solving.'
+  result: Five entries with exact causes (execution, content, trap, timing, misread) and five rules with a visible trigger and an action.
+  alternatives: 'Fast method: test each rule with one question: could a stranger apply it on the next question without asking you what you meant? If not, sharpen the trigger. This format is advice in line with common coaching practice.'
+  status: draft
+- id: gs1.x07
+  concepts:
+  - gs.official-mocks
+  - gs.mock-review
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Plan the two free official practice exams
+  statement: 'Using `gmat/plan.md`, plan Official Practice Exams 1 and 2 from the free Starter Kit: dates, conditions, and what each must tell you.'
+  hints:
+  - The plan sets Exam 1 as the diagnostic and holds Exam 2 until after about four weeks of study.
+  - Conditions should match the real exam as closely as possible.
+  steps:
+  - 'Safe method, step 1: Exam 1, Saturday 2026-12-19 or Sunday 2026-12-20, as the diagnostic. Purpose: baseline total and section scores, which types and which timing habits cost points.'
+  - 'Step 2: Exam 2, Saturday 2027-01-30, after about four weeks of study. Purpose: the first real progress reading, compared with the plan''s checkpoint (at least 640 on the fast track).'
+  - 'Step 3: conditions for both: the time of day of the planned real slot, the planned section order and break, a whiteboard or laminated sheet with a marker, no pauses, phone in another room.'
+  - 'Step 4: review for both over two days: log scores in `data/gmat-log.yaml`, re-solve wrong and guessed questions untimed, timing review, error log entries with rules, three lines of actions.'
+  - 'Step 5: decision after Exam 2: buy Exams 3 to 6 before 2027-02-13, as `gmat/free-practice.md` advises.'
+  result: Exam 1 on 19 or 20 December as the diagnostic; Exam 2 on 30 January as the first progress reading; both at the real slot's time, with the planned order and break, each followed by a two-day review.
+  alternatives: 'Fast method: treat each official exam as a measurement you cannot repeat, so conditions are fixed and the review is planned before the exam is taken. Check: no other full mock in the week before each official exam. GMAC says these exams use the real algorithm, scoring and timing; the dates and conditions are the plan''s advice.'
+  status: draft
+- id: gs1.x08
+  concepts:
+  - gs.mock-review
+  - gs.cut-rule
+  - gs.checkpoints
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Read the timing of a Verbal mock
+  statement: 'Times in seconds for Verbal questions 1 to 23: 95, 120, 260, 70, 65, 150, 300, 110, 240, 80, 75, 90, 130, 105, 280, 100, 85, 70, 60, 75, 50, 30, 25. Questions 3, 9 and 15 open Reading Comprehension passages (3 to 6, 9 to 12, 15 to 17). Wrong: 7, 18, 20, 21, 22, 23. Find the time sinks and say what to change.'
+  hints:
+  - Double the Verbal average is about 3:55, 235 seconds.
+  - Judge passages as blocks, and compare the clock at questions 8 and 16 with the checkpoints.
+  steps:
+  - 'Safe method, step 1: running clock: after question 8, 25:30 left (checkpoint 30:00, 4:30 behind); after question 16, 7:10 left (checkpoint 15:00, 7:50 behind); finish with 0:35.'
+  - 'Step 2: questions over 235 seconds: 3 (260), 7 (300), 9 (240), 15 (280). Questions 3, 9 and 15 include passage reading, so judge them as blocks: passage 1 took 545 seconds for 4 questions, passage 2 took 485 for 4, passage 3 took 465 for 3.'
+  - 'Step 3: the single real sink is question 7, a Critical Reasoning question at 5:00, and it was wrong anyway.'
+  - 'Step 4: the third passage averaged 2:35 a question, well above the others.'
+  - 'Step 5: the result: questions 19 to 23 got 25 to 75 seconds each and four of the five are wrong. The errors at the end are caused by time lost earlier, not by those questions.'
+  result: 'Time sinks: question 7 (5:00, wrong) and the third passage (7:45 for 3 questions). Change: cut a Critical Reasoning question by about 4:00 at the latest when no answer stands out, and at the question 16 checkpoint plan a guess before the last passage instead of guessing the last five.'
+  alternatives: 'Fast method: compute the clock at the two checkpoints first; the gap tells you how much time was lost and where to look. Then scan for single questions above double the average outside passage openings. Check: the end-of-section errors should be logged with cause timing, not content. The thresholds are advice.'
+  status: draft
+- id: gs1.x09
+  concepts:
+  - gs.review-edit
+  - gs.edit-rule
+  - gs.bookmark-rule
+  type: solved
+  level: exam
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Spend 2:40 of review well
+  statement: 'Quant, last question answered with 2:40 left, one edit already used. Bookmarks: question 3 (a guess, options narrowed to two), question 9 (you may have copied 64 as 46), question 15 (felt unsure, no specific doubt), question 19 (a guess, nothing eliminated). Plan the review.'
+  hints:
+  - 'Rank by value per second: how likely a quick look finds a definite error.'
+  - Two edits remain.
+  steps:
+  - 'Safe method, step 1: question 9 first: check the copied number, about 20 seconds. If it was 46, re-solve the last step and change the answer (edit 2).'
+  - 'Step 2: question 3 next: two options left, about 60 to 80 seconds to test each against the stem. Change only if one clearly fails (edit 3).'
+  - 'Step 3: question 19 only if time remains: nothing was eliminated, so a quick elimination is worth trying; if no option falls in 30 seconds, keep the answer.'
+  - 'Step 4: question 15 last or not at all: there is no doubt to check, and a re-solve in the remaining seconds rarely beats the first attempt.'
+  result: 'Order: 9, 3, 19, 15. Use the remaining two edits only for a named error (a copying slip or a disproved option).'
+  alternatives: 'Fast method: review in the order checkable fact, narrowed guess, open guess, vague doubt. Check: the review ends when the clock does, so the highest-value item goes first. This ranking is recommended practice; the three-change limit is the official rule.'
+  status: draft
+- id: gs1.x10
+  concepts:
+  - gs.test-day-logistics
+  - gs.section-order
+  - gs.optional-break
+  type: solved
+  level: basic
+  source:
+    type: gen
+    note: Original exercise written for this subject
+  title: Write the test-day card
+  statement: 'Write the one card you will read the evening before a test-centre exam: logistics, order, break and the in-section rules. Use only official facts and your own rehearsed choices.'
+  hints:
+  - Logistics facts are in `gmat/overview.md`.
+  - 'The in-section rules are your rehearsed advice: checkpoints, cut rule, edit rule.'
+  steps:
+  - 'Safe method, step 1: logistics: ID current and matching the mba.com profile exactly; arrive 30 minutes before; phone and watch in the locker; 5 laminated pages and 2 markers; calculator in Data Insights only.'
+  - 'Step 2: order and break: the order rehearsed in the last two official mocks, and the break in the rehearsed position, 10 minutes, taken.'
+  - 'Step 3: pacing: 30 and 15 at the checkpoints (Quant 7 and 14, Verbal 8 and 16, Data Insights 7 and 14), finish with 2 to 3 minutes.'
+  - 'Step 4: cut and guess: at 2 minutes "do I know the next step?"; eliminate, guess, bookmark; never leave a question blank.'
+  - 'Step 5: review: checkable doubts first, change only for a named error, at most three per section. Bad stretch: breath, clock, next question.'
+  result: 'A five-line card: logistics, order and break, checkpoints, cut and guess, review and reset.'
+  alternatives: 'Fast method: if a line on the card was not rehearsed in a mock, take it off; test day is not the day to try something new. Check: every fact on the card appears in `gmat/overview.md`; every choice appears in your mock log.'
+  status: draft
